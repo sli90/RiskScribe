@@ -1,4 +1,4 @@
-# RiskScribe / ClearVis
+# RiskScribe
 
 RiskScribe is a research project on **automated, fact-locked infographic generation** for hazard communication and planning briefs. **ClearVis** is the guided product workflow on top of that pipeline.
 
