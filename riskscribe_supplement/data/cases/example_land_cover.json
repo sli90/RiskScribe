@@ -2,6 +2,64 @@
   "schema_version": "1.0",
   "request_id": "example_land_cover",
   "requirement": "Show the land-cover distribution in Mobile County, Alabama.",
+  "factual_content": {
+    "status": "frozen",
+    "scope": {
+      "county": "Mobile",
+      "state": "Alabama"
+    },
+    "measure": {
+      "field": "percent_area",
+      "label": "Area share",
+      "unit": "percent",
+      "display_precision": "two decimal places"
+    },
+    "records": [
+      {
+        "category": "Forest",
+        "percent_area": 32.63
+      },
+      {
+        "category": "Wetland",
+        "percent_area": 24.92
+      },
+      {
+        "category": "Developed",
+        "percent_area": 20.99
+      },
+      {
+        "category": "Agriculture",
+        "percent_area": 10.74
+      },
+      {
+        "category": "Grassland",
+        "percent_area": 3.89
+      },
+      {
+        "category": "Water",
+        "percent_area": 3.19
+      },
+      {
+        "category": "Shrub",
+        "percent_area": 2.91
+      },
+      {
+        "category": "Barren",
+        "percent_area": 0.74
+      }
+    ],
+    "source": {
+      "type": "PostGIS snapshot",
+      "table": "flai.tbllandcover",
+      "query_role": "county_land_cover_distribution",
+      "snapshot_id": "chart30_base_retrieval_snapshot_v1"
+    },
+    "display_constraints": [
+      "Use each category and percentage exactly as supplied.",
+      "The percentages are independently rounded and total 100.01%; do not renormalize them.",
+      "Do not invent comparisons, dates, thresholds, or additional values."
+    ]
+  },
   "options": {
     "retrieve_data": true,
     "retrieval_limit": 50,

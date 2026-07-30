@@ -2,7 +2,7 @@
 
 ## Included
 
-- Production ClearVis code and its stage-separated orchestrator.
+- Production RiskScribe code and its stage-separated orchestrator.
 - Background-media-aware Phase 4 rendering.
 - The active two-reviewer, deterministic-coordinator Phase 5 workflow.
 - The immutable registry, hash checks, bounded revisions, and two-round limit.
@@ -13,11 +13,12 @@
 - Official 30-chart and 82-layout evaluation runners.
 - Metric aggregation, blinded comparison, and exact sign-test scripts.
 - Small automated tests that verify the release structure and frozen artifacts.
+- A reviewer quick-start covering no-API checks, baselines, and the full run.
 - Official LTSim source with its original license and notices.
 
 ## Excluded
 
-- `ClearVis/` and every other working project directory.
+- Other working project directories.
 - One-off smoke, retry, gallery, model-comparison, and pilot scripts.
 - Deprecated `experimental_multiagent` code.
 - Generated galleries and bulk SVG/PNG output directories.

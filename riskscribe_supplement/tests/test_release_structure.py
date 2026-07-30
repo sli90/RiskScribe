@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class ReleaseStructureTests(unittest.TestCase):
     def test_public_entry_points_exist(self) -> None:
         expected = [
+            "REVIEWER_QUICK_START.md",
             "preprocessing/run_detection.py",
             "preprocessing/extract_features.py",
             "preprocessing/build_ltsim_matrix.py",

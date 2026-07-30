@@ -1,13 +1,16 @@
 # RiskScribe Reproducibility Supplement
 
-This package contains the frozen ClearVis/RiskScribe pipeline, LayoutBank
-discovery code, evaluation entry points, prompts, configurations, and compact
-run records used for the paper. It is organized from raw user requirement to a
-fact-locked, reviewed infographic.
+This package contains the frozen RiskScribe pipeline, LayoutBank discovery
+code, evaluation entry points, prompts, configurations, and compact run records
+used for the paper. It is organized from raw user requirement to a fact-locked,
+reviewed infographic.
+
+For the shortest copy-paste instructions, start with
+[`REVIEWER_QUICK_START.md`](REVIEWER_QUICK_START.md).
 
 ## What Is Included
 
-- production runtime stages under `src/clearvis/`;
+- production runtime and separated stage implementations under `src/`;
 - LayoutBank feature, LTSim, clustering, stability, coverage, and Level-2 code;
 - the frozen PostGIS retrieval snapshot and Docker setup;
 - 30 chart-diverse and 82 layout-identity evaluation inputs;
@@ -133,12 +136,16 @@ full render artifacts are present.
 
 ## Baselines
 
+The baselines use the frozen factual content in the example JSON and do not
+require Docker:
+
 ```powershell
 python baselines/run_image_gen.py data/cases/example_land_cover.json
 python baselines/run_code_interpreter.py data/cases/example_land_cover.json
 ```
 
-Baseline calls are API-dependent and save their own provenance manifests.
+Baseline calls require `OPENAI_API_KEY` and save their own provenance
+manifests. Pipeline options are excluded from the baseline model prompt.
 
 ## Verification
 
