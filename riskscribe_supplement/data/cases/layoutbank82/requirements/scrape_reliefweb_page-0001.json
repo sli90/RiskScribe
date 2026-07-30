@@ -1,0 +1,104 @@
+{
+  "source_file": "scrape_reliefweb_page-0001.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people about flood hazards, explain how moving water endangers pedestrians and vehicles, and instruct them to turn around instead of entering flooded areas.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "TURN AROUND\nDON’T DROWN®"
+    },
+    {
+      "reading_order": 2,
+      "text": "Most flood-related deaths and injuries could be\navoided if people followed this simple advice:\nTurn Around Don’t Drown®.  More than 50% of\nflood-related deaths are due to someone driving\nor walking into floodwaters."
+    },
+    {
+      "reading_order": 3,
+      "text": "6 inches of fast-moving water can knock adults\noff their feet and sweep them away."
+    },
+    {
+      "reading_order": 4,
+      "text": "12 inches of moving water can carry off a small\ncar."
+    },
+    {
+      "reading_order": 5,
+      "text": "18 to 24 inches of moving water can carry away\nlarger vehicles including trucks, vans and SUVs."
+    },
+    {
+      "reading_order": 6,
+      "text": "If you come to an area that is covered with water, you\nmay not know the depth of the water or the condition\nof the road or ground underneath. This is especially\ntrue at night, when your vision is more limited. Play it\nsafe. Whether driving or walking, any time you come\nto a flooded area, Turn Around Don’t Drown®."
+    },
+    {
+      "reading_order": 7,
+      "text": "Forces on Vehicles Crossing Streams"
+    },
+    {
+      "reading_order": 8,
+      "text": "The car will be carried when:\nBuoyancy force Greater Than Vehicle Weight"
+    },
+    {
+      "reading_order": 9,
+      "text": "Vehicle Weight"
+    },
+    {
+      "reading_order": 10,
+      "text": "Friction Force"
+    },
+    {
+      "reading_order": 11,
+      "text": "Buoyancy Force"
+    },
+    {
+      "reading_order": 12,
+      "text": "Stream Force"
+    },
+    {
+      "reading_order": 13,
+      "text": "There is no friction force once the vehicle is lifted off the road"
+    },
+    {
+      "reading_order": 14,
+      "text": "Nearly half of all flood fatalities are vehicle related"
+    },
+    {
+      "reading_order": 15,
+      "text": "LEARN MORE"
+    },
+    {
+      "reading_order": 16,
+      "text": "ABOUT FLOOD SAFETY AT:"
+    },
+    {
+      "reading_order": 17,
+      "text": "www.weather.gov/flood"
+    },
+    {
+      "reading_order": 18,
+      "text": "WHEN\nFLOODED\nTURN AROUND\nDON’T\nDROWN"
+    },
+    {
+      "reading_order": 19,
+      "text": "NATIONAL\nWEATHER\nSERVICE"
+    },
+    {
+      "reading_order": 20,
+      "text": "FLOOD\nSAFETY"
+    },
+    {
+      "reading_order": 21,
+      "text": "FOR YOU AND\nYOUR FAMILY"
+    },
+    {
+      "reading_order": 22,
+      "text": "U.S. NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION"
+    },
+    {
+      "reading_order": 23,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 24,
+      "text": "U.S. DEPARTMENT OF COMMERCE"
+    }
+  ],
+  "full_text": "TURN AROUND\nDON’T DROWN®\n\nMost flood-related deaths and injuries could be\navoided if people followed this simple advice:\nTurn Around Don’t Drown®.  More than 50% of\nflood-related deaths are due to someone driving\nor walking into floodwaters.\n\n6 inches of fast-moving water can knock adults\noff their feet and sweep them away.\n\n12 inches of moving water can carry off a small\ncar.\n\n18 to 24 inches of moving water can carry away\nlarger vehicles including trucks, vans and SUVs.\n\nIf you come to an area that is covered with water, you\nmay not know the depth of the water or the condition\nof the road or ground underneath. This is especially\ntrue at night, when your vision is more limited. Play it\nsafe. Whether driving or walking, any time you come\nto a flooded area, Turn Around Don’t Drown®.\n\nForces on Vehicles Crossing Streams\n\nThe car will be carried when:\nBuoyancy force Greater Than Vehicle Weight\n\nVehicle Weight\n\nFriction Force\n\nBuoyancy Force\n\nStream Force\n\nThere is no friction force once the vehicle is lifted off the road\n\nNearly half of all flood fatalities are vehicle related\n\nLEARN MORE\n\nABOUT FLOOD SAFETY AT:\n\nwww.weather.gov/flood\n\nWHEN\nFLOODED\nTURN AROUND\nDON’T\nDROWN\n\nNATIONAL\nWEATHER\nSERVICE\n\nFLOOD\nSAFETY\n\nFOR YOU AND\nYOUR FAMILY\n\nU.S. NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\n\nNOAA\n\nU.S. DEPARTMENT OF COMMERCE"
+}

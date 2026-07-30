@@ -1,0 +1,40 @@
+{
+  "source_file": "hurricanes-escalate-quickly.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people in the United States that hurricanes can intensify rapidly and instruct them to prepare well in advance with evacuation routes, emergency supplies, insurance and home protection, and a family communication plan.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Hurricanes can escalate quickly."
+    },
+    {
+      "reading_order": 2,
+      "text": "Category 5 hurricanes that struck the United States\nwere much weaker tropical storms just 72 hours prior.\nBe prepared — well ahead of the storm."
+    },
+    {
+      "reading_order": 3,
+      "text": "Know your potential\nevacuation routes"
+    },
+    {
+      "reading_order": 4,
+      "text": "Have an emergency supply\nkit ready to go"
+    },
+    {
+      "reading_order": 5,
+      "text": "Get an insurance checkup and\nstrengthen your home"
+    },
+    {
+      "reading_order": 6,
+      "text": "Have a family\ncommunication plan"
+    },
+    {
+      "reading_order": 7,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 8,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "Hurricanes can escalate quickly.\n\nCategory 5 hurricanes that struck the United States\nwere much weaker tropical storms just 72 hours prior.\nBe prepared — well ahead of the storm.\n\nKnow your potential\nevacuation routes\n\nHave an emergency supply\nkit ready to go\n\nGet an insurance checkup and\nstrengthen your home\n\nHave a family\ncommunication plan\n\nNOAA\n\nweather.gov"
+}

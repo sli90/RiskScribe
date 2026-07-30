@@ -1,0 +1,866 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value",
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value",
+        "comparison.series_summary"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Baldwin and Madison rainfall differ by 1.87 in",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Baldwin and Madison rainfall differ by 1.87 in",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value",
+        "comparison"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Period rainfall gap",
+        "value": 1.87,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 24,
+        "comparison_metric": "total_difference",
+        "comparison_intent": "series_comparison",
+        "higher_series": "Baldwin",
+        "series_statistics": [
+          {
+            "series": "Baldwin",
+            "record_count": 12,
+            "total": 55.58,
+            "minimum": 0.6,
+            "maximum": 7.77,
+            "range": 7.17
+          },
+          {
+            "series": "Madison",
+            "record_count": 12,
+            "total": 53.71,
+            "minimum": 2.05,
+            "maximum": 9.74,
+            "range": 7.69
+          }
+        ],
+        "comparison_analysis": {
+          "left_series": "Baldwin",
+          "right_series": "Madison",
+          "matched_period_count": 12,
+          "left_higher_period_count": 6,
+          "right_higher_period_count": 6,
+          "tied_period_count": 0,
+          "largest_gap": {
+            "date": "2025-08",
+            "difference_in": 4.91,
+            "higher_series": "Baldwin"
+          },
+          "month_to_month_changes": {
+            "Baldwin": {
+              "largest_rise": {
+                "from_date": "2025-11",
+                "to_date": "2025-12",
+                "change": 4.39
+              },
+              "largest_fall": {
+                "from_date": "2025-08",
+                "to_date": "2025-09",
+                "change": -5.49
+              }
+            },
+            "Madison": {
+              "largest_rise": {
+                "from_date": "2025-04",
+                "to_date": "2025-05",
+                "change": 3.52
+              },
+              "largest_fall": {
+                "from_date": "2025-05",
+                "to_date": "2025-06",
+                "change": -4.47
+              }
+            }
+          }
+        },
+        "comparison_summary_display": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"comparison_analysis\": {\"largest_gap\": {\"date\": \"2025-08\", \"difference_in\": 4.91, \"higher_series\": \"Baldwin\"}, \"left_higher_period_count\": 6, \"left_series\": \"Baldwin\", \"matched_period_count\": 12, \"month_to_month_chan...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Pyramid Chart",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_title": "Baldwin vs Madison precipitation",
+        "chart_subtitle": "Opposing bars = monthly precipitation (in) by county.",
+        "comparison_mode": "opposing_distributions",
+        "series_labels": [
+          "Baldwin",
+          "Madison"
+        ],
+        "mark_semantics": "Each opposing bar is one county-month precipitation observation; bar length encodes the recorded value."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtitle\": \"Opposing bars = monthly precipitation (in) by county.\", \"chart_subtype\": \"Pyramid Chart\", \"chart_title\": \"Baldwin vs Madison precipitation\", \"comparison_mode\": \"opposing_distributions\", \"mark_seman...",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "comparison.series_summary"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Each row is one matched month; opposing bars compare the two retrieved county series."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Each row is one matched month; opposing bars compare the two retrieved county series.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Bar length encodes recorded precipitation in inches, and visible labels preserve the exact values."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Bar length encodes recorded precipitation in inches, and visible labels preserve the exact values.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_03",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "06_action_panel_03",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "story_order_index": 6,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "category": "2025-01",
+          "series": "Baldwin",
+          "precipitation_in": 3.17,
+          "average": 3.705
+        },
+        {
+          "category": "2025-01",
+          "series": "Madison",
+          "precipitation_in": 4.24,
+          "average": 3.705
+        },
+        {
+          "category": "2025-02",
+          "series": "Baldwin",
+          "precipitation_in": 3.42,
+          "average": 4.529999999999999
+        },
+        {
+          "category": "2025-02",
+          "series": "Madison",
+          "precipitation_in": 5.639999999999999,
+          "average": 4.529999999999999
+        },
+        {
+          "category": "2025-03",
+          "series": "Baldwin",
+          "precipitation_in": 5.95,
+          "average": 6.02
+        },
+        {
+          "category": "2025-03",
+          "series": "Madison",
+          "precipitation_in": 6.089999999999999,
+          "average": 6.02
+        },
+        {
+          "category": "2025-04",
+          "series": "Baldwin",
+          "precipitation_in": 6.49,
+          "average": 6.3549999999999995
+        },
+        {
+          "category": "2025-04",
+          "series": "Madison",
+          "precipitation_in": 6.219999999999999,
+          "average": 6.3549999999999995
+        },
+        {
+          "category": "2025-05",
+          "series": "Baldwin",
+          "precipitation_in": 7.77,
+          "average": 8.754999999999999
+        },
+        {
+          "category": "2025-05",
+          "series": "Madison",
+          "precipitation_in": 9.74,
+          "average": 8.754999999999999
+        },
+        {
+          "category": "2025-06",
+          "series": "Baldwin",
+          "precipitation_in": 7.02,
+          "average": 6.145
+        },
+        {
+          "category": "2025-06",
+          "series": "Madison",
+          "precipitation_in": 5.27,
+          "average": 6.145
+        },
+        {
+          "category": "2025-07",
+          "series": "Baldwin",
+          "precipitation_in": 3.33,
+          "average": 2.9299999999999997
+        },
+        {
+          "category": "2025-07",
+          "series": "Madison",
+          "precipitation_in": 2.53,
+          "average": 2.9299999999999997
+        },
+        {
+          "category": "2025-08",
+          "series": "Baldwin",
+          "precipitation_in": 6.96,
+          "average": 4.505
+        },
+        {
+          "category": "2025-08",
+          "series": "Madison",
+          "precipitation_in": 2.0499999999999994,
+          "average": 4.505
+        },
+        {
+          "category": "2025-09",
+          "series": "Baldwin",
+          "precipitation_in": 1.4699999999999998,
+          "average": 2.6449999999999996
+        },
+        {
+          "category": "2025-09",
+          "series": "Madison",
+          "precipitation_in": 3.8199999999999994,
+          "average": 2.6449999999999996
+        },
+        {
+          "category": "2025-10",
+          "series": "Baldwin",
+          "precipitation_in": 4.41,
+          "average": 3.95
+        },
+        {
+          "category": "2025-10",
+          "series": "Madison",
+          "precipitation_in": 3.49,
+          "average": 3.95
+        },
+        {
+          "category": "2025-11",
+          "series": "Baldwin",
+          "precipitation_in": 0.5999999999999999,
+          "average": 1.5199999999999996
+        },
+        {
+          "category": "2025-11",
+          "series": "Madison",
+          "precipitation_in": 2.4399999999999995,
+          "average": 1.5199999999999996
+        },
+        {
+          "category": "2025-12",
+          "series": "Baldwin",
+          "precipitation_in": 4.99,
+          "average": 3.585
+        },
+        {
+          "category": "2025-12",
+          "series": "Madison",
+          "precipitation_in": 2.18,
+          "average": 3.585
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01003",
+        "county": "Baldwin",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1669.35653064889,
+        "centroid_latitude": 30.725276204836202,
+        "centroid_longitude": -87.72367626483211
+      },
+      "summary": {
+        "record_count": 24,
+        "evaluation_profile": "precipitation_two_group_distribution"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "3c4529a5999d99a7845f3070b96282af3510b7c36d905d708fd512fbb50fbda7",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Baldwin",
+            "type": "county",
+            "name": "Baldwin",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Madison",
+            "type": "county",
+            "name": "Madison",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Baldwin and Madison Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Difference in period precipitation totals",
+        "value": 1.87,
+        "unit": "in",
+        "display": "Difference in period precipitation totals: 1.87 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "comparison"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "1.87",
+          "1.9"
+        ],
+        "numeric_tokens": [
+          "1.87",
+          "1.9"
+        ]
+      },
+      {
+        "fact_id": "comparison.series_summary",
+        "kind": "series_comparison_summary",
+        "label": "County precipitation comparison",
+        "value": {
+          "intent": "series_comparison",
+          "series_statistics": [
+            {
+              "series": "Baldwin",
+              "record_count": 12,
+              "total": 55.58,
+              "minimum": 0.6,
+              "maximum": 7.77,
+              "range": 7.17
+            },
+            {
+              "series": "Madison",
+              "record_count": 12,
+              "total": 53.71,
+              "minimum": 2.05,
+              "maximum": 9.74,
+              "range": 7.69
+            }
+          ]
+        },
+        "unit": "in",
+        "display": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "comparison",
+          "series_summary",
+          "series_comparison"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history"
+        ],
+        "value_numeric_tokens": [
+          "0.6",
+          "12",
+          "2",
+          "2.05",
+          "53.7",
+          "53.71",
+          "55.58",
+          "55.6",
+          "7.17",
+          "7.2",
+          "7.69",
+          "7.7",
+          "7.77",
+          "7.8",
+          "9.7",
+          "9.74"
+        ],
+        "numeric_tokens": [
+          "0.6",
+          "12",
+          "2",
+          "2.05",
+          "53.7",
+          "53.71",
+          "55.58",
+          "55.6",
+          "7.17",
+          "7.2",
+          "7.69",
+          "7.7",
+          "7.77",
+          "7.8",
+          "9.7",
+          "9.74"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 24,
+        "unit": "records",
+        "display": "24 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "24"
+        ],
+        "numeric_tokens": [
+          "24"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "129eb260b90729f31ffccc38ecf711682610aff0bf86f124c733366652d5124f"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "comparison",
+      "location",
+      "observation_value",
+      "request_scope",
+      "series_comparison",
+      "series_summary",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "4563609a14cf4ef9956f358f54e686d7a81090b57d917b08a7c03974b060a1b8"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_07b95abaafb69dda006a6ad268939081a0859debd7f663f6c4",
+    "attempt_count": 4,
+    "generation_elapsed_seconds": 7.346,
+    "usage": {
+      "input_tokens": 9975,
+      "output_tokens": 890,
+      "total_tokens": 10865
+    },
+    "fact_packet_sha256": "4563609a14cf4ef9956f358f54e686d7a81090b57d917b08a7c03974b060a1b8",
+    "prompt_context_sha256": "701c975b8c8b218ce2a386f35aeaa2d3e3b9396c102769bfd3f7d9805c284a21",
+    "plan": {
+      "angle": "Baldwin and Madison rainfall comparison",
+      "headline": {
+        "role": "headline",
+        "text": "Baldwin and Madison rainfall differ by 1.87 in",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "hero.value",
+          "comparison.series_summary"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "observation_value",
+          "comparison",
+          "series_summary",
+          "series_comparison"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Period rainfall gap",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "comparison"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+          "fact_ids": [
+            "comparison.series_summary"
+          ],
+          "claim_tags": [
+            "comparison",
+            "series_summary",
+            "series_comparison"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "26fabdf37ad5a08a209b2df78e804adf8bb0eed96eea11d7e109b31751a4bb3d",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "4563609a14cf4ef9956f358f54e686d7a81090b57d917b08a7c03974b060a1b8",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "comparison.series_summary",
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

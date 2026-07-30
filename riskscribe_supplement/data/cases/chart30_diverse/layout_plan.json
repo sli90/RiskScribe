@@ -1,0 +1,1452 @@
+{
+  "schema": "clearvis_chart30_diverse_layout_plan_v1",
+  "version": "1.0.0",
+  "generated_at": "2026-07-29T00:53:47+00:00",
+  "evaluation_id": "clearvis_30_diverse_chart_layout_cases_v1",
+  "input_hashes": {
+    "usecases_sha256": "576aea5d9b821c1295742c91d61d7adc46e466ddc0b26ac6a33691ec3dcb501c",
+    "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869"
+  },
+  "method": {
+    "ranking": "Existing deterministic ClearVis atom-compatible LayoutBank ranking; its compatibility score and hard gates are unchanged.",
+    "hard_constraints": [
+      "training-split LayoutBank document",
+      "technical preflight pass",
+      "aesthetic preflight pass",
+      "target chart eligible for the retrieved data shape",
+      "one unique document_id per evaluation case"
+    ],
+    "assignment_order": [
+      "maximize the number of one-to-one assignments whose chart slot is in the declared square, wide, or multi band",
+      "order alternatives by the original compatibility rank",
+      "fill any unmatched case with its best unused passing layout"
+    ],
+    "production_note": "Unique chart and layout constraints are controlled evaluation conditions. Production may reuse the strongest eligible option.",
+    "candidate_limit": 50,
+    "preflight_limit": 220,
+    "llm_used": false
+  },
+  "coverage": {
+    "assignment_count": 30,
+    "unique_document_count": 30,
+    "unique_chart_count": 30,
+    "topic_count": 6,
+    "location_count": 28,
+    "framework_variant_count": 7,
+    "framework_variant_distribution": {
+      "Framework 0 - figure-dominant": 13,
+      "Framework 0 - text-dominant": 3,
+      "Framework 1 - figure-dominant": 5,
+      "Framework 1 - text-dominant": 2,
+      "Framework 2 - figure-dominant": 1,
+      "Framework 2 - text-dominant": 4,
+      "Framework 3 - text-dominant": 2
+    },
+    "orientation_distribution": {
+      "landscape": 28,
+      "portrait": 2
+    },
+    "preferred_chart_geometry_count": 23
+  },
+  "assignments": [
+    {
+      "case_id": "req_001",
+      "requirement": "Show how Jefferson County, Alabama land cover is divided among its major categories.",
+      "topic": "land cover",
+      "locations": [
+        "Jefferson"
+      ],
+      "target_subtype": "Pie Chart",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "8e6a7f5911a4593462e6a8258c96f9784632523dc3763f3793ef2cd406660afe",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 38,
+      "document_id": "056__images_wrn_social_media_2017_170901_debris_flows",
+      "compatibility_rank": 26,
+      "compatibility_score": 0.879414,
+      "framework_id": "1",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 1 - figure-dominant",
+      "canvas": {
+        "width": 961.0,
+        "height": 481.0,
+        "aspect_ratio": 1.997920997920998,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.950104,
+        "log_aspect_distance": 0.051184,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.475546,
+            "physical_aspect_ratio": 0.950104
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_002",
+      "requirement": "Summarize the shares of recorded flood-event types in Madison County, Alabama.",
+      "topic": "flood history",
+      "locations": [
+        "Madison"
+      ],
+      "target_subtype": "Donut Chart",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "81a41ae88b7404bc5959841a17e690e18385317aeeb330f00c4decfb36284f05",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 37,
+      "document_id": "403_what-to-wear-after-a-disaster-cleanup-pdf",
+      "compatibility_rank": 26,
+      "compatibility_score": 0.858848,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1700.0,
+        "height": 2200.0,
+        "aspect_ratio": 0.7727272727272727,
+        "orientation": "portrait"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.744646,
+        "log_aspect_distance": 0.294846,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.293437,
+            "physical_aspect_ratio": 0.744646
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_003",
+      "requirement": "Show agriculture's share of Houston County, Alabama land cover as one headline proportion.",
+      "topic": "land cover",
+      "locations": [
+        "Houston"
+      ],
+      "target_subtype": "Semicircle Donut",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "d2ba7383607f1470cc3f60094e89c3bde87d6a16eb5b378e03a9077aea1bce7c",
+      "eligible_layout_count": 50,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "306_pvh-statistics",
+      "compatibility_rank": 3,
+      "compatibility_score": 0.944922,
+      "framework_id": "1",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 1 - text-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 2.136943,
+        "log_aspect_distance": 0.289373,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.101555,
+            "physical_aspect_ratio": 2.136943
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_004",
+      "requirement": "Show how the combined recorded precipitation total for Madison and Montgomery Counties is composed by county and season.",
+      "topic": "precipitation",
+      "locations": [
+        "Madison",
+        "Montgomery"
+      ],
+      "target_subtype": "Stacked Bar",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "5f5dbdebcab7371869125f49ee6462a556e835421ab992189654a6643ba4ac5b",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "020_7-2024-red-flag-warning",
+      "compatibility_rank": 108,
+      "compatibility_score": 0.735207,
+      "framework_id": "2",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 2 - text-dominant",
+      "canvas": {
+        "width": 1600.0,
+        "height": 1067.0,
+        "aspect_ratio": 1.499531396438613,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 4.585526,
+        "log_aspect_distance": 1.052901,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.062057,
+            "physical_aspect_ratio": 4.585526
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_005",
+      "requirement": "Display the full Tuscaloosa County, Alabama land-cover distribution so large and small categories are easy to compare.",
+      "topic": "land cover",
+      "locations": [
+        "Tuscaloosa"
+      ],
+      "target_subtype": "Treemap",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "3e6c82095f709d299d71d93072db5cb0b61657aa1a302e63f08c03e5296cd07b",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "233_keep-your-lungs-healthy-infographics-for-twitter-final-active",
+      "compatibility_rank": 72,
+      "compatibility_score": 0.798344,
+      "framework_id": "1",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 1 - figure-dominant",
+      "canvas": {
+        "width": 2134.0,
+        "height": 1067.0,
+        "aspect_ratio": 2.0,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.923077,
+        "log_aspect_distance": 0.183923,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.12846,
+            "physical_aspect_ratio": 1.923077
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_006",
+      "requirement": "Present Barbour County, Alabama land-cover shares as an organic weighted-area composition.",
+      "topic": "land cover",
+      "locations": [
+        "Barbour"
+      ],
+      "target_subtype": "Voronoi Treemap",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "b37c45586924315fd61712c396d046bd25658c7646c4c6c59534ce7023c71852",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 38,
+      "document_id": "187_heat-escalate-quickly",
+      "compatibility_rank": 13,
+      "compatibility_score": 0.918212,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1400.0,
+        "height": 787.0,
+        "aspect_ratio": 1.778907242693774,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 1.079417,
+        "log_aspect_distance": 0.076421,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.372955,
+            "physical_aspect_ratio": 1.079417
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_007",
+      "requirement": "Show how Houston County's recorded precipitation is distributed across the four seasons as a 100-unit composition.",
+      "topic": "precipitation",
+      "locations": [
+        "Houston"
+      ],
+      "target_subtype": "Waffle Chart",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "71c83b5b32d08be3e63f13ef90f2dfd98a911b5a60d9d2f1d0506b72a0c5fc9e",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 37,
+      "document_id": "332_secure-your-home-spanish",
+      "compatibility_rank": 30,
+      "compatibility_score": 0.851422,
+      "framework_id": "2",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 2 - figure-dominant",
+      "canvas": {
+        "width": 1200.0,
+        "height": 675.0,
+        "aspect_ratio": 1.777777777777778,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.743265,
+        "log_aspect_distance": 0.296703,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.365357,
+            "physical_aspect_ratio": 0.743265
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_008",
+      "requirement": "Compare every Etowah County, Alabama land-cover category using scaled areas while retaining exact shares.",
+      "topic": "land cover",
+      "locations": [
+        "Etowah"
+      ],
+      "target_subtype": "Proportional Area",
+      "elected_category": "composition",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "20ff8dd427d96f7b1e8c783e746446a61f2b2df85db5366de5f9341fafdc5023",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 38,
+      "document_id": "411_wildfires-escalate-quickly",
+      "compatibility_rank": 17,
+      "compatibility_score": 0.907042,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1400.0,
+        "height": 787.0,
+        "aspect_ratio": 1.778907242693774,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 1.081433,
+        "log_aspect_distance": 0.078287,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.370027,
+            "physical_aspect_ratio": 1.081433
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_009",
+      "requirement": "Compare the recorded counts of major flood-event types in Colbert County, Alabama.",
+      "topic": "flood history",
+      "locations": [
+        "Colbert"
+      ],
+      "target_subtype": "Vertical Bar",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "9a8958b0b3a7ea2b877d0ad5c906a0f7998485b0acbf0282dc2dfc998f86f413",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "312_ready-gov_flood-watch_flood-warning",
+      "compatibility_rank": 104,
+      "compatibility_score": 0.741828,
+      "framework_id": "1",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 1 - text-dominant",
+      "canvas": {
+        "width": 3500.0,
+        "height": 1838.0,
+        "aspect_ratio": 1.904243743199129,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.902405,
+        "log_aspect_distance": 0.173115,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.147818,
+            "physical_aspect_ratio": 1.902405
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_010",
+      "requirement": "Rank Dallas County, Alabama social-vulnerability indicators from highest to lowest percentile.",
+      "topic": "social vulnerability",
+      "locations": [
+        "Dallas"
+      ],
+      "target_subtype": "Horizontal Bar",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "fbe31734be4570099c833e88ff423fda419d91de9279d283390d3063c650ee97",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 10,
+      "document_id": "194_heat-vulnerable-populations-actions",
+      "compatibility_rank": 115,
+      "compatibility_score": 0.726478,
+      "framework_id": "0",
+      "variant_id_within_framework": "1",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 0 - text-dominant",
+      "canvas": {
+        "width": 2500.0,
+        "height": 1407.0,
+        "aspect_ratio": 1.77683013503909,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.173789,
+        "log_aspect_distance": 0.309767,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.041112,
+            "physical_aspect_ratio": 1.173789
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_011",
+      "requirement": "Compare seasonal precipitation totals for Autauga and Elmore Counties, Alabama, side by side.",
+      "topic": "precipitation",
+      "locations": [
+        "Autauga",
+        "Elmore"
+      ],
+      "target_subtype": "Grouped Bar",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "2fa135191befb69da1792beed10fb38fd11e90e19bfc098894f7fdf214019cf8",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 13,
+      "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+      "compatibility_rank": 25,
+      "compatibility_score": 0.881859,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 961.0,
+        "height": 481.0,
+        "aspect_ratio": 1.997920997920998,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 0.93763,
+        "log_aspect_distance": 0.534403,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.469303,
+            "physical_aspect_ratio": 0.93763
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "runtime_revalidated_highest_ranked_unused_passing_layout_after_guidance_heading_contract_fix"
+    },
+    {
+      "case_id": "req_012",
+      "requirement": "Show the relative positions of Choctaw County, Alabama vulnerability indicators with minimal visual ink.",
+      "topic": "social vulnerability",
+      "locations": [
+        "Choctaw"
+      ],
+      "target_subtype": "Lollipop Chart",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "3c856ac22f97c969cfdd098d9c6c2161cc331af1e9b6a91d0d97a17f75a0f2ef",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 10,
+      "document_id": "065_after-the-storm-hazards",
+      "compatibility_rank": 16,
+      "compatibility_score": 0.8937,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 0.665741,
+        "log_aspect_distance": 0.876858,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.374284,
+            "physical_aspect_ratio": 0.665741
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_013",
+      "requirement": "Compare Lee County, Alabama's four social-vulnerability theme percentiles as one multidimensional profile.",
+      "topic": "social vulnerability",
+      "locations": [
+        "Lee"
+      ],
+      "target_subtype": "Radar Chart",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "15557897fad020ba31368d2861baec910482435d99b165aaae55612a480a2353",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 38,
+      "document_id": "201_helping-others-tornadoes",
+      "compatibility_rank": 13,
+      "compatibility_score": 0.916261,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.945882,
+        "log_aspect_distance": 0.055637,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.3294,
+            "physical_aspect_ratio": 0.945882
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_014",
+      "requirement": "Show recorded Lauderdale County, Alabama flood-event type counts with repeated public-facing symbols.",
+      "topic": "flood history",
+      "locations": [
+        "Lauderdale"
+      ],
+      "target_subtype": "Pictorial Chart",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "657c7d2710f42f57954579bce7683b9fdda3668513bdc22ca2768b2cca8e6ac3",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "329_scrape_reliefweb_page-0002",
+      "compatibility_rank": 96,
+      "compatibility_score": 0.747697,
+      "framework_id": "2",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 2 - text-dominant",
+      "canvas": {
+        "width": 1650.0,
+        "height": 1275.0,
+        "aspect_ratio": 1.294117647058824,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 2.348101,
+        "log_aspect_distance": 0.383603,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.111454,
+            "physical_aspect_ratio": 2.348101
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_015",
+      "requirement": "Compare 2025 recorded precipitation totals in Blount, Calhoun, Cherokee, Coffee, Escambia, and Geneva Counties, Alabama.",
+      "topic": "precipitation",
+      "locations": [
+        "Blount",
+        "Calhoun",
+        "Cherokee",
+        "Coffee",
+        "Escambia",
+        "Geneva"
+      ],
+      "target_subtype": "Dot Chart",
+      "elected_category": "categorical_comparison",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "f07a2f71be5f3b3f02cc9c80cbe00b0452b11f9e370f48fd62d1d33b7a94006c",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 14,
+      "document_id": "376_tropical-storms-2023",
+      "compatibility_rank": 16,
+      "compatibility_score": 0.856914,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.153281,
+        "log_aspect_distance": 0.327393,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.236975,
+            "physical_aspect_ratio": 1.153281
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "runtime_revalidated_unused_landscape_fallback_after_review_compaction_finding"
+    },
+    {
+      "case_id": "req_016",
+      "requirement": "Show Madison County, Alabama's monthly precipitation history during 2025.",
+      "topic": "precipitation",
+      "locations": [
+        "Madison"
+      ],
+      "target_subtype": "Line Graph",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "ae8188774694759e1c0e697c04176adafbafe6e5a99d21548d44a7509d7493d1",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 13,
+      "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+      "compatibility_rank": 145,
+      "compatibility_score": 0.672083,
+      "framework_id": "3",
+      "variant_id_within_framework": "1",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 3 - text-dominant",
+      "canvas": {
+        "width": 3300.0,
+        "height": 2550.0,
+        "aspect_ratio": 1.294117647058824,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.408621,
+        "log_aspect_distance": 0.127392,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.056311,
+            "physical_aspect_ratio": 1.408621
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_017",
+      "requirement": "Show the stored annual stage observations from the nearest Montgomery County, Alabama river gauge as discrete held readings.",
+      "topic": "river gauges",
+      "locations": [
+        "Montgomery"
+      ],
+      "target_subtype": "Stepped Line",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "10c4522a492903f7d7233928899aae5b5eefcdfd11b40bfcf66c2171312677a0",
+      "eligible_layout_count": 50,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "188_heat-hotcarseries-petsafety-1",
+      "compatibility_rank": 14,
+      "compatibility_score": 0.90683,
+      "framework_id": "1",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 1 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 0.667595,
+        "log_aspect_distance": 0.874077,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.373245,
+            "physical_aspect_ratio": 0.667595
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_018",
+      "requirement": "Show the magnitude of Jefferson County, Alabama's recorded flood-event counts by year.",
+      "topic": "flood history",
+      "locations": [
+        "Jefferson"
+      ],
+      "target_subtype": "Area Chart",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "7a1458a46571d7fde96cf47ca0d08d99a4d171d744a2e46cfd74aea2675d4d70",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+      "compatibility_rank": 56,
+      "compatibility_score": 0.800809,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 3500.0,
+        "height": 1838.0,
+        "aspect_ratio": 1.904243743199129,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.230389,
+        "log_aspect_distance": 0.262673,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.38295,
+            "physical_aspect_ratio": 1.230389
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_019",
+      "requirement": "Compare the 2025 monthly precipitation histories for Tuscaloosa and Walker Counties, Alabama as overlapping series.",
+      "topic": "precipitation",
+      "locations": [
+        "Tuscaloosa",
+        "Walker"
+      ],
+      "target_subtype": "Layered Area",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "9f356993307ebde94757481749e40fa930bb637a99e4daa2d30c14af3215b6e8",
+      "eligible_layout_count": 2,
+      "preferred_geometry_layout_count": 0,
+      "document_id": "251_lood-debrisflows-2023",
+      "compatibility_rank": 35,
+      "compatibility_score": 0.853305,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1600.0,
+        "height": 900.0,
+        "aspect_ratio": 1.777777777777778,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 0.905983,
+        "log_aspect_distance": 0.568738,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.31005,
+            "physical_aspect_ratio": 0.905983
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "runtime_revalidated_unused_layout_fallback_after_llm_atom_expansion"
+    },
+    {
+      "case_id": "req_020",
+      "requirement": "Show how Cullman County, Alabama flood-event type shares combine to 100 percent in each recorded year.",
+      "topic": "flood history",
+      "locations": [
+        "Cullman"
+      ],
+      "target_subtype": "Stacked Area",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "d55125718e387d68c6545ea50e1f7ca161f670e3af613bcc6f1b08a2d05810af",
+      "eligible_layout_count": 48,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+      "compatibility_rank": 82,
+      "compatibility_score": 0.768169,
+      "framework_id": "1",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 1 - figure-dominant",
+      "canvas": {
+        "width": 1200.0,
+        "height": 675.0,
+        "aspect_ratio": 1.777777777777778,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.561462,
+        "log_aspect_distance": 0.024381,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.174654,
+            "physical_aspect_ratio": 1.561462
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_021",
+      "requirement": "Track how DeKalb, Jefferson, and Montgomery Counties rank by annual recorded precipitation from 2020 through 2025.",
+      "topic": "precipitation",
+      "locations": [
+        "DeKalb",
+        "Jefferson",
+        "Montgomery"
+      ],
+      "target_subtype": "Bump Chart",
+      "elected_category": "trend_evolution",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "9be94de267ac2ba1ad7cdeba62ff93ad104c573374c8da6054d4146cfd361d93",
+      "eligible_layout_count": 21,
+      "preferred_geometry_layout_count": 7,
+      "document_id": "098_distant-hurricanes-rips-red-final",
+      "compatibility_rank": 20,
+      "compatibility_score": 0.850646,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1600.0,
+        "height": 900.0,
+        "aspect_ratio": 1.7777777777777777,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.10333,
+        "log_aspect_distance": 0.371671,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.581272,
+            "physical_aspect_ratio": 1.10333
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "runtime_revalidated_unused_landscape_fallback_after_review_compaction_finding"
+    },
+    {
+      "case_id": "req_022",
+      "requirement": "Show which Barbour County, Alabama vulnerability indicators sit above or below the 50th-percentile benchmark.",
+      "topic": "social vulnerability",
+      "locations": [
+        "Barbour"
+      ],
+      "target_subtype": "Diverging Bar",
+      "elected_category": "deviation_gap",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "d88bb4e5ce2e5eee8bc65385067b72980d24af92ce48c5b15e557543dc5df5ed",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 10,
+      "document_id": "153_floods-escalate-quickly",
+      "compatibility_rank": 27,
+      "compatibility_score": 0.869886,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1400.0,
+        "height": 787.0,
+        "aspect_ratio": 1.778907242693774,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.071429,
+        "log_aspect_distance": 0.40101,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.368996,
+            "physical_aspect_ratio": 1.071429
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_023",
+      "requirement": "Compare the recorded 2025 monthly precipitation distributions for Baldwin and Madison Counties using opposing bars.",
+      "topic": "precipitation",
+      "locations": [
+        "Baldwin",
+        "Madison"
+      ],
+      "target_subtype": "Pyramid Chart",
+      "elected_category": "deviation_gap",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "e397fee4a1cefeb384e7f571becd9332724bba9eaf2284581dec19e43177ce95",
+      "eligible_layout_count": 47,
+      "preferred_geometry_layout_count": 12,
+      "document_id": "410_wildfire-travel-speed-252801",
+      "compatibility_rank": 145,
+      "compatibility_score": 0.681987,
+      "framework_id": "2",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 2 - text-dominant",
+      "canvas": {
+        "width": 742.0,
+        "height": 1200.0,
+        "aspect_ratio": 0.6183333333333333,
+        "orientation": "portrait"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 2.17341,
+        "log_aspect_distance": 0.306294,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.073055,
+            "physical_aspect_ratio": 2.17341
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_024",
+      "requirement": "Compare Dallas and Shelby Counties' recorded social-vulnerability theme percentiles and show each gap.",
+      "topic": "social vulnerability",
+      "locations": [
+        "Dallas",
+        "Shelby"
+      ],
+      "target_subtype": "Dumbbell Plot",
+      "elected_category": "deviation_gap",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "e5b7446e7868cd9502963e32abbe93f534bd9ac31500bba421f4038ff4186459",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "090_caregivers-infographic-stats",
+      "compatibility_rank": 67,
+      "compatibility_score": 0.80258,
+      "framework_id": "1",
+      "variant_id_within_framework": "1",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 1 - figure-dominant",
+      "canvas": {
+        "width": 2134.0,
+        "height": 1067.0,
+        "aspect_ratio": 2.0,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.345257,
+        "log_aspect_distance": 0.173419,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.244269,
+            "physical_aspect_ratio": 1.345257
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_025",
+      "requirement": "Show the direction and gap between Houston and Jefferson Counties' recorded land-cover shares for each category.",
+      "topic": "land cover",
+      "locations": [
+        "Houston",
+        "Jefferson"
+      ],
+      "target_subtype": "Slope Chart",
+      "elected_category": "deviation_gap",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "f0e43d8e9c2c1e7ebd6d9785cceb8d35173c0c7c60493d0c24ce764944b7a43c",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "035_Hypertension_Age_1718",
+      "compatibility_rank": 36,
+      "compatibility_score": 0.854383,
+      "framework_id": "3",
+      "variant_id_within_framework": "1",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 3 - text-dominant",
+      "canvas": {
+        "width": 3501.0,
+        "height": 1751.0,
+        "aspect_ratio": 1.999428897772701,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.180387,
+        "log_aspect_distance": 0.304161,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.375784,
+            "physical_aspect_ratio": 1.180387
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_026",
+      "requirement": "Show the span from each stored stage observation to its corresponding recorded maximum for the nearest Etowah County river gauge.",
+      "topic": "river gauges",
+      "locations": [
+        "Etowah"
+      ],
+      "target_subtype": "Span Chart",
+      "elected_category": "deviation_gap",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "e9e88558ef5beb05e6e15454663eb379334aa79ed8ecfb2b5ef7dd4d1f9ca04e",
+      "eligible_layout_count": 50,
+      "preferred_geometry_layout_count": 9,
+      "document_id": "066_after-the-storm-outage",
+      "compatibility_rank": 20,
+      "compatibility_score": 0.889224,
+      "framework_id": "0",
+      "variant_id_within_framework": "1",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 0 - text-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": false,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 0.684008,
+        "log_aspect_distance": 0.849789,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.355226,
+            "physical_aspect_ratio": 0.684008
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_027",
+      "requirement": "Compare stored stage and discharge values for the nearest Monroe County, Alabama river gauge, with recorded maximum stage encoded by bubble size.",
+      "topic": "river gauges",
+      "locations": [
+        "Monroe"
+      ],
+      "target_subtype": "Bubble Chart",
+      "elected_category": "correlation_flow",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "e81b404b549d5de128329d97094bb8665f41cd6d1ce627590365f93c10f6284c",
+      "eligible_layout_count": 50,
+      "preferred_geometry_layout_count": 39,
+      "document_id": "200_helping-others-heat",
+      "compatibility_rank": 1,
+      "compatibility_score": 0.949056,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.944836,
+        "log_aspect_distance": 0.056744,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.330586,
+            "physical_aspect_ratio": 0.944836
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_028",
+      "requirement": "Compare Morgan County, Alabama flood-event counts across event types and years from 2020 through 2025 as a matrix.",
+      "topic": "flood history",
+      "locations": [
+        "Morgan"
+      ],
+      "target_subtype": "Heatmap",
+      "elected_category": "correlation_flow",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "7a93f3dc16cdd25411db6729a77a230a8e98ea350f6063df49e00902e140a8e2",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 36,
+      "document_id": "330_secure-boat-2023",
+      "compatibility_rank": 36,
+      "compatibility_score": 0.833321,
+      "framework_id": "0",
+      "variant_id_within_framework": "0",
+      "variant_label": "figure-dominant",
+      "framework_variant": "Framework 0 - figure-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "square",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.0,
+        "primary_slot_aspect_ratio": 0.910951,
+        "log_aspect_distance": 0.093266,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.303212,
+            "physical_aspect_ratio": 0.910951
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_029",
+      "requirement": "Show how Madison County, Alabama's recorded flood-event types flow into event-year groups.",
+      "topic": "flood history",
+      "locations": [
+        "Madison"
+      ],
+      "target_subtype": "Alluvial Diagram",
+      "elected_category": "correlation_flow",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "491a7095d797e7ee64c9e55ce20daaf5a3028b92b00c4f983bac59d76e3ebbdf",
+      "eligible_layout_count": 49,
+      "preferred_geometry_layout_count": 14,
+      "document_id": "073_bcs_postcard_flood",
+      "compatibility_rank": 88,
+      "compatibility_score": 0.766755,
+      "framework_id": "2",
+      "variant_id_within_framework": "0",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 2 - text-dominant",
+      "canvas": {
+        "width": 2550.0,
+        "height": 1909.0,
+        "aspect_ratio": 1.335777894185437,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "wide",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.6,
+        "primary_slot_aspect_ratio": 1.748711,
+        "log_aspect_distance": 0.088875,
+        "visual_slot_count": 1,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.216319,
+            "physical_aspect_ratio": 1.748711
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    },
+    {
+      "case_id": "req_030",
+      "requirement": "Create a coordinated Marshall County, Alabama brief combining precipitation, land cover, flood history, social vulnerability, and critical-infrastructure locations.",
+      "topic": "multi-source county risk context",
+      "locations": [
+        "Marshall"
+      ],
+      "target_subtype": "Multi-panel",
+      "elected_category": "bonus",
+      "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+      "retrieval_override_sha256": "9ee266036c369cc94256d2391479891a54f05bbc669a04b3585f4332ff86979c",
+      "eligible_layout_count": 11,
+      "preferred_geometry_layout_count": 11,
+      "document_id": "297_pre-season-prep",
+      "compatibility_rank": 25,
+      "compatibility_score": 0.875792,
+      "framework_id": "0",
+      "variant_id_within_framework": "1",
+      "variant_label": "text-dominant",
+      "framework_variant": "Framework 0 - text-dominant",
+      "canvas": {
+        "width": 1921.0,
+        "height": 1080.0,
+        "aspect_ratio": 1.778703703703704,
+        "orientation": "landscape"
+      },
+      "chart_slot": {
+        "preference": "multi",
+        "preferred_band_passed": true,
+        "target_aspect_ratio": 1.4,
+        "primary_slot_aspect_ratio": 0.993438,
+        "log_aspect_distance": 0.343056,
+        "visual_slot_count": 2,
+        "visual_slots": [
+          {
+            "block_id": "data_visual_01",
+            "block_type": "chart",
+            "area_fraction": 0.278035,
+            "physical_aspect_ratio": 0.993438
+          },
+          {
+            "block_id": "map_01",
+            "block_type": "map",
+            "area_fraction": 0.005921,
+            "physical_aspect_ratio": 0.897436
+          }
+        ]
+      },
+      "technical_preflight_status": "pass",
+      "final_acceptance_eligible": true,
+      "assignment_policy": "maximum_cardinality_preferred_geometry_matching_then_best_original_rank_for_unmatched_cases"
+    }
+  ]
+}

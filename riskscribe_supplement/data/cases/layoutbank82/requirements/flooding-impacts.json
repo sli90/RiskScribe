@@ -1,0 +1,48 @@
+{
+  "source_file": "flooding-impacts.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn the public about the impacts of extreme rainfall, including flooding, evacuations and rescues, travel disruption, road erosion, and water reaching locations that normally remain dry.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "What are the impacts\nof 15-25 inches of rain?"
+    },
+    {
+      "reading_order": 2,
+      "text": "Homes and businesses will be flooded."
+    },
+    {
+      "reading_order": 3,
+      "text": "Flooding will prompt evacuations and rescues."
+    },
+    {
+      "reading_order": 4,
+      "text": "Flooded roads could make travel and potential evacuations difficult."
+    },
+    {
+      "reading_order": 5,
+      "text": "Some roads may erode from underneath creating hidden dangers."
+    },
+    {
+      "reading_order": 6,
+      "text": "Locations that normally don’t flood will be covered in water."
+    },
+    {
+      "reading_order": 7,
+      "text": "Photo: U.S. Army National Guard"
+    },
+    {
+      "reading_order": 8,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION"
+    },
+    {
+      "reading_order": 9,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 10,
+      "text": "U.S. DEPARTMENT OF COMMERCE"
+    }
+  ],
+  "full_text": "What are the impacts\nof 15-25 inches of rain?\n\nHomes and businesses will be flooded.\n\nFlooding will prompt evacuations and rescues.\n\nFlooded roads could make travel and potential evacuations difficult.\n\nSome roads may erode from underneath creating hidden dangers.\n\nLocations that normally don’t flood will be covered in water.\n\nPhoto: U.S. Army National Guard\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\n\nNOAA\n\nU.S. DEPARTMENT OF COMMERCE"
+}

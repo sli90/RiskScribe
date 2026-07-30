@@ -1,0 +1,468 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:19:18+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "87bd9c5606f6d3667f114a5d5c88dfce5c19508859dc8568c533641bca31e8a7",
+  "narrative_plan_sha256": "c5ccf96a46f875b322d4ec8fa2ad9b10f0fae0e85fbad6c046b1c07ad0666ee8",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "1",
+    "variant_id_within_framework": "0",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 1 - text-dominant",
+    "document_id": "306_pvh-statistics",
+    "layout_candidate_score": 0.8896
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "13c23a6306ea1076bae112e8634d32ba5f01b0018ff6bb11c0b7110ee3a8c882",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 300,
+      "total_text_characters": 300,
+      "critical_characters": 227,
+      "average_action_length": 75.667,
+      "maximum_atom_length": 82,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 47,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 227,
+      "source_characters": 26,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "13c23a6306ea1076bae112e8634d32ba5f01b0018ff6bb11c0b7110ee3a8c882"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Agriculture covers 43.62% in Houston County, AL",
+      "content_payload": "Agriculture covers 43.62% in Houston County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value",
+        "request.location"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "category_share",
+        "location"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "306_pvh-statistics",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.13274336283185842,
+          "y1": 0.4324074074074074,
+          "x2": 0.4950546590317543,
+          "y2": 0.46944444444444444,
+          "cx": 0.31389901093180633,
+          "cy": 0.45092592592592595,
+          "width": 0.3623112961998959,
+          "height": 0.037037037037037035,
+          "aspect_ratio": 9.782404997397188
+        },
+        "area_fraction": 0.013418936896292439,
+        "primary_cell": "middle_left",
+        "detector_score": 0.4778,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "6af29b7f63f197687ddc1ccf89d6a9708c997fd7bcdc702969c3875d04d95bfa",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "6af29b7f63f197687ddc1ccf89d6a9708c997fd7bcdc702969c3875d04d95bfa"
+      },
+      "atom_source_block_snapshot_sha256": "d2ee17a4d816c7e711db7c966c7657a50bfef716348e62a9879f13d67b71eb95",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"focus_category\": \"Agriculture\", \"label\": \"Agriculture share\", \"provenance_class\": \"A\", \"source_target\": \"land_cover_distribution\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 43.62}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Agriculture share",
+        "value": 43.62,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "focus_category": "Agriculture",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "land_cover_distribution",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "category_share",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "306_pvh-statistics",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.08068714211348256,
+          "y1": 0.037037037037037035,
+          "x2": 0.9005726184279021,
+          "y2": 0.11574074074074074,
+          "cx": 0.4906298802706924,
+          "cy": 0.0763888888888889,
+          "width": 0.8198854763144195,
+          "height": 0.0787037037037037,
+          "aspect_ratio": 10.417368404936154
+        },
+        "area_fraction": 0.06452802359882005,
+        "primary_cell": "top_left",
+        "detector_score": 0.9524,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "fd796bcf5d5205e226dacd6cf2cfa7c9f360561545d6552e3d6ee7fcc06c2004",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "fd796bcf5d5205e226dacd6cf2cfa7c9f360561545d6552e3d6ee7fcc06c2004"
+      },
+      "atom_source_block_snapshot_sha256": "f93b57a724f30dc24b906171d84808635ee38a304175db58e2ca84b88a12db94",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Semicircle Donut\", \"focus_category\": \"Agriculture\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"land_cover_distribution\"]}",
+      "content_payload": {
+        "chart_subtype": "Semicircle Donut",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "focus_category": "Agriculture"
+      },
+      "source": [
+        "land_cover_distribution"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "306_pvh-statistics",
+        "page_index": 0,
+        "block_index": 11,
+        "layout_type": "table",
+        "bbox_norm": {
+          "x1": 0.5804268610098907,
+          "y1": 0.43796296296296294,
+          "x2": 0.9297241020301926,
+          "y2": 0.7287037037037037,
+          "cx": 0.7550754815200417,
+          "cy": 0.5833333333333334,
+          "width": 0.3492972410203019,
+          "height": 0.2907407407407408,
+          "aspect_ratio": 1.2014045232545414
+        },
+        "area_fraction": 0.10155493859293965,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9762,
+        "assignment_score": 0.9304,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "9d4db42de0f2505e3c518d4b2dd4dfff9ead0397458c3b7d0ad1acb1e0fb8a1d",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "9d4db42de0f2505e3c518d4b2dd4dfff9ead0397458c3b7d0ad1acb1e0fb8a1d"
+      },
+      "atom_source_block_snapshot_sha256": "0630d6f63f95a40ec70e7606274f3650fa7d6c19ae1657ea7bf6eb01e98ea39f",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The highlighted category is shown as a share of the selected land-cover total.\", \"The remaining arc groups all other available land-cover categories.\", \"Static land-cover context does not replace current hazard or e...",
+      "content_payload": [
+        "The highlighted category is shown as a share of the selected land-cover total.",
+        "The remaining arc groups all other available land-cover categories.",
+        "Static land-cover context does not replace current hazard or exposure information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Planning context",
+      "region": {
+        "document_id": "306_pvh-statistics",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.014575741801145237,
+          "y1": 0.48518518518518516,
+          "x2": 0.4596564289432587,
+          "y2": 0.9185185185185185,
+          "cx": 0.23711608537220197,
+          "cy": 0.7018518518518518,
+          "width": 0.44508068714211346,
+          "height": 0.43333333333333335,
+          "aspect_ratio": 1.0271092780202618
+        },
+        "area_fraction": 0.1928682977615825,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.4677,
+        "assignment_score": 0.52,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "df2916688659812cb2b60d063a798454c5ae6f5a7d7449626cc3e78d22436857",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "df2916688659812cb2b60d063a798454c5ae6f5a7d7449626cc3e78d22436857",
+        "action_02": "e70b58d805c66466a866dbb52e5f621eedc73beda0e7f7ef475958d1821cae94",
+        "action_03": "de49e7ffc16e318b2cfccb1dafd4a59f7c9af93a050b497d4e5d4da5512f672c"
+      },
+      "atom_source_block_snapshot_sha256": "1a6e5c9a9720a580fdc735ea544a17286b24a2d2c424cbf316cfb5b5e5417e26",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tbllandcover",
+      "content_payload": "Sources: flai.tbllandcover",
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "306_pvh-statistics",
+        "page_index": 0,
+        "block_index": 15,
+        "layout_type": "footer",
+        "bbox_norm": {
+          "x1": 0.07548152004164498,
+          "y1": 0.9324074074074075,
+          "x2": 0.17490890161374284,
+          "y2": 0.9666666666666667,
+          "cx": 0.12519521082769391,
+          "cy": 0.9495370370370371,
+          "width": 0.09942738157209786,
+          "height": 0.03425925925925921,
+          "aspect_ratio": 2.9022046512936712
+        },
+        "area_fraction": 0.0034063084427477927,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.8678,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c"
+      },
+      "atom_source_block_snapshot_sha256": "1261e4a8927623fcf445deeea109cdc1fcd6ed649d7fae0f407cfae4ab14ff62",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "13c23a6306ea1076bae112e8634d32ba5f01b0018ff6bb11c0b7110ee3a8c882",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 10,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "306_pvh-statistics",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

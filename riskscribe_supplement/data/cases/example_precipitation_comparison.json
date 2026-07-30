@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "request_id": "example_precipitation_comparison",
+  "requirement": "Compare recent monthly precipitation in Madison and Montgomery Counties, Alabama.",
+  "options": {
+    "retrieve_data": true,
+    "retrieval_limit": 24,
+    "use_llm_step1": false,
+    "require_gazetteer": true,
+    "use_llm_narrative": true,
+    "allow_narrative_fallback": false,
+    "chart_subtype_choice": null,
+    "layout_selection_mode": "phase3_variant",
+    "layout_document_choice": null,
+    "layout_candidate_limit": 3,
+    "aesthetic_policy": "report",
+    "map_provider": "coordinate_inset",
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2
+  },
+  "models": {}
+}

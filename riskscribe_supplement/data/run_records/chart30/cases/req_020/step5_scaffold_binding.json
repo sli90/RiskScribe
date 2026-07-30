@@ -1,0 +1,523 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:18:27+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "d64b43df3f39694dbc20961c567172ba143dd8651a6f3849ad24d81f4aaa3733",
+  "narrative_plan_sha256": "91a85c1bc9382bd89424e50261e2631b0fa6965905ab18517745bd73e82f4cad",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "1",
+    "variant_id_within_framework": "1",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 1 - figure-dominant",
+    "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "d63a2b49b71602bc9d537e5ff02758470af64786255141fd77a04fe16c7487d5",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 193,
+      "total_text_characters": 193,
+      "critical_characters": 130,
+      "average_action_length": 43.333,
+      "maximum_atom_length": 58,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 35,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 130,
+      "source_characters": 28,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "d63a2b49b71602bc9d537e5ff02758470af64786255141fd77a04fe16c7487d5"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Cullman County, AL flooding records",
+      "content_payload": "Cullman County, AL flooding records",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location"
+      ],
+      "claim_tags": [
+        "topic",
+        "location"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.04583333333333333,
+          "y1": 0.2474074074074074,
+          "x2": 0.45416666666666666,
+          "y2": 0.3362962962962963,
+          "cx": 0.25,
+          "cy": 0.29185185185185186,
+          "width": 0.4083333333333333,
+          "height": 0.0888888888888889,
+          "aspect_ratio": 4.593749999999999
+        },
+        "area_fraction": 0.036296296296296306,
+        "primary_cell": "top_left",
+        "detector_score": 0.6338,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "6e17690a69645c589374ce1295d911428e600f5cf3cab26a71a3c3f7a33d2133",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "6e17690a69645c589374ce1295d911428e600f5cf3cab26a71a3c3f7a33d2133"
+      },
+      "atom_source_block_snapshot_sha256": "3ef5b0068d8dd4e6ff87ae2b2a76c5c2dfc083ce0c55bbf0c81bbd2e827b514a",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Flood event history\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"records\", \"value\": 12}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Flood event history",
+        "value": 12,
+        "unit": "records",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "record_count"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.15333333333333332,
+          "y1": 0.09333333333333334,
+          "x2": 0.8466666666666667,
+          "y2": 0.1511111111111111,
+          "cx": 0.5,
+          "cy": 0.12222222222222223,
+          "width": 0.6933333333333334,
+          "height": 0.057777777777777775,
+          "aspect_ratio": 12.000000000000002
+        },
+        "area_fraction": 0.04005925925925926,
+        "primary_cell": "top_right",
+        "detector_score": 0.9598,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "50f34b9179ebd570cc195a460be2e42587a70cd5a8e9985778880bf25f3d652b",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "50f34b9179ebd570cc195a460be2e42587a70cd5a8e9985778880bf25f3d652b"
+      },
+      "atom_source_block_snapshot_sha256": "ffadeeb3ee2874741c11fce597ba2261a3589ef8bd11d588ff18ac1348b940d5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Stacked Area\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Stacked Area",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.5308333333333334,
+          "y1": 0.3688888888888889,
+          "x2": 0.9225,
+          "y2": 0.8148148148148148,
+          "cx": 0.7266666666666667,
+          "cy": 0.5918518518518519,
+          "width": 0.3916666666666666,
+          "height": 0.4459259259259259,
+          "aspect_ratio": 0.8783222591362125
+        },
+        "area_fraction": 0.1746543209876543,
+        "primary_cell": "middle_right",
+        "detector_score": 0.4921,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "69649cc7103107c7f576ab747c4b3e853f9474b3c03d22e9c6cf736f1efd6c3f",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "69649cc7103107c7f576ab747c4b3e853f9474b3c03d22e9c6cf736f1efd6c3f"
+      },
+      "atom_source_block_snapshot_sha256": "31148bd7eecfed582eb44e4da765a1529a9b59168a96fbd32f1f12f12dfc52e9",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Move to higher ground if flooding begins.\", \"Never drive through floodwater.\"]",
+      "content_payload": [
+        "Move to higher ground if flooding begins.",
+        "Never drive through floodwater."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5133333333333333,
+          "y1": 0.24888888888888888,
+          "x2": 0.9425,
+          "y2": 0.3348148148148148,
+          "cx": 0.7279166666666667,
+          "cy": 0.2918518518518518,
+          "width": 0.4291666666666667,
+          "height": 0.0859259259259259,
+          "aspect_ratio": 4.994612068965519
+        },
+        "area_fraction": 0.03687654320987654,
+        "primary_cell": "top_right",
+        "detector_score": 0.9343,
+        "assignment_score": 0.653407,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+        "action_02": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Follow local emergency alerts and evacuation instructions.\"]",
+      "content_payload": [
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.0725,
+          "y1": 0.682962962962963,
+          "x2": 0.4266666666666667,
+          "y2": 0.8088888888888889,
+          "cx": 0.24958333333333335,
+          "cy": 0.7459259259259259,
+          "width": 0.3541666666666667,
+          "height": 0.12592592592592589,
+          "aspect_ratio": 2.812500000000001
+        },
+        "area_fraction": 0.04459876543209875,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9156,
+        "assignment_score": 0.738874,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+        "page_index": 0,
+        "block_index": 13,
+        "layout_type": "footer",
+        "bbox_norm": {
+          "x1": 0.010833333333333334,
+          "y1": 0.965925925925926,
+          "x2": 0.0475,
+          "y2": 0.9837037037037037,
+          "cx": 0.029166666666666667,
+          "cy": 0.9748148148148148,
+          "width": 0.03666666666666667,
+          "height": 0.01777777777777778,
+          "aspect_ratio": 2.0624999999999996
+        },
+        "area_fraction": 0.000651851851851852,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.6515,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d"
+      },
+      "atom_source_block_snapshot_sha256": "12f5453bf615705bd048ac89c6b10f5c3a2a25845762a29ff824e304b5b284d1",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "d63a2b49b71602bc9d537e5ff02758470af64786255141fd77a04fe16c7487d5",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 4,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "009_22-331327-HUS-small-infographic-Dental-care2",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

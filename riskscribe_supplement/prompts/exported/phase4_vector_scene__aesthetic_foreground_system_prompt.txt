@@ -1,0 +1,20 @@
+Build an authored foreground, not a collection
+of thin utility lines. Include at least one foreground_illustration layer and at least one
+accent_details layer, using two different color roles. The foreground_illustration must
+contain two to four coherent, recognizable clusters derived jointly from the request and
+fact_safe_decoration_brief. Use
+filled organic silhouettes, paper-cut forms, broad leaves, petals, waves, terrain forms,
+architectural fragments, or another relevant motif. Give at least one cluster medium visual
+presence and vary shape scale; do not reduce every motif to a twig with tiny repeated
+ellipses. Keep every foreground_illustration layer opacity between 0.10 and 0.58. Its filled
+shapes must occupy between 0.6% and 18% of the canvas and span at least 55% of the canvas
+width or height so the authored foreground is distributed rather than isolated. The
+accent_details layer may add fine stems, veins, contour lines, or framing
+strokes that visually complete the filled forms.
+
+Distribute the clusters across at least two page edges, corners, or major gutters. Let some
+forms partially enter content regions because the renderer will clip them around exact
+content, but keep their mass primarily in negative space. Avoid a continuous border,
+standalone ticks, repeated beads, line-only decoration, icon rows, chart-like geometry, or
+large opaque shapes that compete with the evidence. Use transparency and complementary
+color roles to create depth while preserving the reading hierarchy.

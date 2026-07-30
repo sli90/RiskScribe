@@ -1,0 +1,32 @@
+{
+  "source_file": "helping-others-flood.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how to help neighbors and others prepare for flooding and stay safe after storms.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "HELPING OTHERS: FLOODING"
+    },
+    {
+      "reading_order": 2,
+      "text": "Connect with your neighbors about\nlocal flood risks and planning needs"
+    },
+    {
+      "reading_order": 3,
+      "text": "If flooding is expected, help others\nelevate and protect their belongings"
+    },
+    {
+      "reading_order": 4,
+      "text": "After storms, check on neighbors\nand keep others out of floodwater"
+    },
+    {
+      "reading_order": 5,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 6,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "HELPING OTHERS: FLOODING\n\nConnect with your neighbors about\nlocal flood risks and planning needs\n\nIf flooding is expected, help others\nelevate and protect their belongings\n\nAfter storms, check on neighbors\nand keep others out of floodwater\n\nNOAA\n\nweather.gov"
+}

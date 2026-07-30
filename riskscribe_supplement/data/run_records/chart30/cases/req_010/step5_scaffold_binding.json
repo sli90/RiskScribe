@@ -1,0 +1,465 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:39:18+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "b551e9dcc2694db318bdfa337b283ec867bc3480a79c1e3694f555dfe484203f",
+  "narrative_plan_sha256": "b6fede791d24be8073e46dcb203486d2f6ab512652fb3caf827f8b582d780e3e",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "1",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 0 - text-dominant",
+    "document_id": "194_heat-vulnerable-populations-actions",
+    "layout_candidate_score": 0.781101
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "0939e80dbc2034227bb84cb7fe95f4a67200c558066ce5bc9e55d494c5a783d5",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 303,
+      "total_text_characters": 303,
+      "critical_characters": 228,
+      "average_action_length": 76.0,
+      "maximum_atom_length": 84,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 55,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 228,
+      "source_characters": 20,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "0939e80dbc2034227bb84cb7fe95f4a67200c558066ce5bc9e55d494c5a783d5"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "No Vehicle percentile reaches 100% in Dallas County, AL",
+      "content_payload": "No Vehicle percentile reaches 100% in Dallas County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "194_heat-vulnerable-populations-actions",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.024,
+          "y1": 0.1847903340440654,
+          "x2": 0.1868,
+          "y2": 0.43425728500355365,
+          "cx": 0.1054,
+          "cy": 0.30952380952380953,
+          "width": 0.1628,
+          "height": 0.24946695095948826,
+          "aspect_ratio": 0.652591452991453
+        },
+        "area_fraction": 0.04061321961620469,
+        "primary_cell": "top_left",
+        "detector_score": 0.9598,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "de187fc8f55a675728d9e34cbf59041c7939529b115cb64156c4adaa20888bf7",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "de187fc8f55a675728d9e34cbf59041c7939529b115cb64156c4adaa20888bf7"
+      },
+      "atom_source_block_snapshot_sha256": "ed7fa1e91f96897c02b61405864798bdd2d26a4c3914da81482eb4cb12407348",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"No Vehicle percentile\", \"provenance_class\": \"A\", \"release_year\": null, \"source_target\": \"social_vulnerability_historical\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 100.0}",
+      "content_payload": {
+        "status": "bound",
+        "label": "No Vehicle percentile",
+        "value": 100.0,
+        "unit": "%",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "release_year": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "194_heat-vulnerable-populations-actions",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.028,
+          "y1": 0.03695806680881308,
+          "x2": 0.9744,
+          "y2": 0.1300639658848614,
+          "cx": 0.5012,
+          "cy": 0.08351101634683725,
+          "width": 0.9464,
+          "height": 0.09310589907604833,
+          "aspect_ratio": 10.164769465648856
+        },
+        "area_fraction": 0.08811542288557214,
+        "primary_cell": "top_right",
+        "detector_score": 0.9619,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "edfba4c7a9abaf018632d136cd6364f707299d2eb45ff6c96038d61cc5dfa5db",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "edfba4c7a9abaf018632d136cd6364f707299d2eb45ff6c96038d61cc5dfa5db"
+      },
+      "atom_source_block_snapshot_sha256": "210ccd1a3a6e0673dd5eea39f9a2d63189918100808b6a1849c27255876eb635",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Horizontal Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"social_vulnerability_historical\"]}",
+      "content_payload": {
+        "chart_subtype": "Horizontal Bar",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "194_heat-vulnerable-populations-actions",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.612,
+          "y1": 0.18621179815209665,
+          "x2": 0.7768,
+          "y2": 0.43567874911158494,
+          "cx": 0.6944,
+          "cy": 0.31094527363184077,
+          "width": 0.16480000000000006,
+          "height": 0.2494669509594883,
+          "aspect_ratio": 0.6606085470085472
+        },
+        "area_fraction": 0.04111215351812368,
+        "primary_cell": "top_right",
+        "detector_score": 0.9315,
+        "assignment_score": 0.713403,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "d91907fa054263db3b2632e27933a9d6c8f471d26e9f58c897f8fb8428d5a9cf",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "d91907fa054263db3b2632e27933a9d6c8f471d26e9f58c897f8fb8428d5a9cf"
+      },
+      "atom_source_block_snapshot_sha256": "12f0b2f4f7beb28566123b22b67fa2d3a4af83226d870d4c31e49aaabacb6909",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\", \"The historical release does not replace curre...",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability.",
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "194_heat-vulnerable-populations-actions",
+        "page_index": 0,
+        "block_index": 12,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.0376,
+          "y1": 0.5643212508884151,
+          "x2": 0.3456,
+          "y2": 0.8244491826581379,
+          "cx": 0.19160000000000002,
+          "cy": 0.6943852167732765,
+          "width": 0.308,
+          "height": 0.2601279317697228,
+          "aspect_ratio": 1.1840327868852458
+        },
+        "area_fraction": 0.08011940298507463,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9794,
+        "assignment_score": 0.860227,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+        "action_02": "c8960b1e1478e978d288eba98df1d725bec3a1a67a6bb71fa4b0bed26f489cbc",
+        "action_03": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblsvi",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "194_heat-vulnerable-populations-actions",
+        "page_index": 0,
+        "block_index": 22,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.9116,
+          "y1": 0.8827292110874201,
+          "x2": 0.9748,
+          "y2": 0.9786780383795309,
+          "cx": 0.9432,
+          "cy": 0.9307036247334755,
+          "width": 0.06320000000000003,
+          "height": 0.09594882729211085,
+          "aspect_ratio": 0.658684444444445
+        },
+        "area_fraction": 0.006063965884861409,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9308,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e"
+      },
+      "atom_source_block_snapshot_sha256": "cc281bd8d8dd445a54c9e92e9f7ceffd09c7dd7fcec25a8e3bb8dd38ba9d54e0",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "0939e80dbc2034227bb84cb7fe95f4a67200c558066ce5bc9e55d494c5a783d5",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 17,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "194_heat-vulnerable-populations-actions",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

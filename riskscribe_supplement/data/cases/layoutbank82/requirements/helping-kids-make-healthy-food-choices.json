@@ -1,0 +1,100 @@
+{
+  "source_file": "helping-kids-make-healthy-food-choices.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain to kids how to read Nutrition Facts labels to make healthy food choices, covering serving sizes, calories, and nutrient daily values.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Nutrition Facts"
+    },
+    {
+      "reading_order": 2,
+      "text": "Read the Label"
+    },
+    {
+      "reading_order": 3,
+      "text": "Helping Kids Make\nHealthy Food Choices"
+    },
+    {
+      "reading_order": 4,
+      "text": "1"
+    },
+    {
+      "reading_order": 5,
+      "text": "Size up Servings"
+    },
+    {
+      "reading_order": 6,
+      "text": "Read the Label for...\nServing Size!"
+    },
+    {
+      "reading_order": 7,
+      "text": "Food packages can—and often do—\ncontain more than one serving! If you\neat or drink two servings of the food\nor beverage, you are getting double\nthe calories and nutrients that are\nlisted on the label."
+    },
+    {
+      "reading_order": 8,
+      "text": "Nutrition Facts"
+    },
+    {
+      "reading_order": 9,
+      "text": "2"
+    },
+    {
+      "reading_order": 10,
+      "text": "Consider the Calories"
+    },
+    {
+      "reading_order": 11,
+      "text": "Read the Label for...\nCalories!"
+    },
+    {
+      "reading_order": 12,
+      "text": "How many calories are you really getting:\n100?  200?  300? Here’s how to know:"
+    },
+    {
+      "reading_order": 13,
+      "text": "1.Check the Nutrition Facts label for the\nserving size and figure out the number of\nservings you are actually eating or drinking\n2.Multiply the number of servings by calories\nper serving"
+    },
+    {
+      "reading_order": 14,
+      "text": "That’s how you’ll know the total number\nof calories you’re really consuming.\nSome containers may also have information\ndisplayed per package."
+    },
+    {
+      "reading_order": 15,
+      "text": "Nutrition Facts"
+    },
+    {
+      "reading_order": 16,
+      "text": "3"
+    },
+    {
+      "reading_order": 17,
+      "text": "Choose Nutrients Wisely"
+    },
+    {
+      "reading_order": 18,
+      "text": "Read the Label for...\nNutrients!"
+    },
+    {
+      "reading_order": 19,
+      "text": "• If a food has 5% DV or less of a\nnutrient per serving, it is considered\nlow in that nutrient.\n• If a food has 20% DV or more of a\nnutrient per serving, it is considered\nhigh in that nutrient."
+    },
+    {
+      "reading_order": 20,
+      "text": "Nutrition Facts"
+    },
+    {
+      "reading_order": 21,
+      "text": "www.fda.gov/nutritioneducation"
+    },
+    {
+      "reading_order": 22,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 23,
+      "text": "FDA"
+    }
+  ],
+  "full_text": "Nutrition Facts\n\nRead the Label\n\nHelping Kids Make\nHealthy Food Choices\n\n1\n\nSize up Servings\n\nRead the Label for...\nServing Size!\n\nFood packages can—and often do—\ncontain more than one serving! If you\neat or drink two servings of the food\nor beverage, you are getting double\nthe calories and nutrients that are\nlisted on the label.\n\nNutrition Facts\n\n2\n\nConsider the Calories\n\nRead the Label for...\nCalories!\n\nHow many calories are you really getting:\n100?  200?  300? Here’s how to know:\n\n1.Check the Nutrition Facts label for the\nserving size and figure out the number of\nservings you are actually eating or drinking\n2.Multiply the number of servings by calories\nper serving\n\nThat’s how you’ll know the total number\nof calories you’re really consuming.\nSome containers may also have information\ndisplayed per package.\n\nNutrition Facts\n\n3\n\nChoose Nutrients Wisely\n\nRead the Label for...\nNutrients!\n\n• If a food has 5% DV or less of a\nnutrient per serving, it is considered\nlow in that nutrient.\n• If a food has 20% DV or more of a\nnutrient per serving, it is considered\nhigh in that nutrient.\n\nNutrition Facts\n\nwww.fda.gov/nutritioneducation\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nFDA"
+}

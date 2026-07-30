@@ -1,0 +1,36 @@
+{
+  "source_file": "generator-safety.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn about carbon monoxide hazards from portable generators and instruct readers to operate generators outdoors away from openings and maintain a working battery-powered CO detector at home.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Practice Good Generator Safety"
+    },
+    {
+      "reading_order": 2,
+      "text": "It Can Save Your Life"
+    },
+    {
+      "reading_order": 3,
+      "text": "Portable generators produce carbon\nmonoxide (CO), which can kill within minutes."
+    },
+    {
+      "reading_order": 4,
+      "text": "Only use generators outside, away from\nwindows, doors and other openings."
+    },
+    {
+      "reading_order": 5,
+      "text": "Homes should have a working, battery-\npowered CO detector."
+    },
+    {
+      "reading_order": 6,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 7,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "Practice Good Generator Safety\n\nIt Can Save Your Life\n\nPortable generators produce carbon\nmonoxide (CO), which can kill within minutes.\n\nOnly use generators outside, away from\nwindows, doors and other openings.\n\nHomes should have a working, battery-\npowered CO detector.\n\nweather.gov\n\nNOAA"
+}

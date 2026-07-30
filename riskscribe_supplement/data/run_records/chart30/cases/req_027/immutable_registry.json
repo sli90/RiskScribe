@@ -1,0 +1,506 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location",
+        "request_scope"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "request.type"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Monroe County, AL river stage comparison",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Monroe County, AL river stage comparison",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value",
+        "topic"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value",
+        "request.topic"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Observed river stage",
+        "value": 7.23,
+        "unit": "ft",
+        "secondary_value": 125.73,
+        "secondary_unit": "cfs",
+        "source_target": "river_gauge_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value",
+          "request.topic"
+        ]
+      },
+      "source": "river_gauge_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\", \"request.topic\"], \"label\": \"Observed river stage\", \"provenance_class\": \"A\", \"secondary_unit\": \"cfs\", \"secondary_value\": 125.73, \"source_target\": \"river_gauge_history\", \"status\": \"bound\", \"u...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Bubble Chart",
+        "source_targets": [
+          "river_gauge_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "river_gauge_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Bubble Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"river_gauge_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this reading",
+      "block_type": "action_text",
+      "content_payload": [
+        "The reported time or period defines the context for later updates.",
+        "Change is interpreted against later readings from the same gauge."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The reported time or period defines the context for later updates.\", \"Change is interpreted against later readings from the same gauge.\"]",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this reading",
+      "block_type": "action_text",
+      "content_payload": [
+        "Local alerts remain the authority when river conditions or weather change."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Local alerts remain the authority when river conditions or weather change.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblrivergauge",
+      "source": [
+        "flai.tblrivergauge"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblrivergauge",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "river_gauge_history": {
+      "status": "ok",
+      "target_id": "river_gauge_history",
+      "records": [
+        {
+          "category": "2023",
+          "stage_ft": 7.352751677852345,
+          "discharge_cfs": 180.38422818791946,
+          "max_stage_ft": 11.36
+        },
+        {
+          "category": "2024",
+          "stage_ft": 7.270464480874316,
+          "discharge_cfs": 163.09262295081962,
+          "max_stage_ft": 12.66
+        },
+        {
+          "category": "2025",
+          "stage_ft": 7.225808219178079,
+          "discharge_cfs": 125.7263013698631,
+          "max_stage_ft": 11.53
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblrivergauge",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01099",
+        "county": "Monroe",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1019.00988677483,
+        "centroid_latitude": 31.568896482913935,
+        "centroid_longitude": -87.3687689208682
+      },
+      "summary": {
+        "record_count": 3,
+        "evaluation_profile": "gauge_two_quantitative"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "d6b9345fdb5ac9ff22171f03ddf196ce5d6e7b22bdb362c34ee50551f3f76f24",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "river_stage",
+        "unit": null,
+        "display": "River Stage",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Monroe County, Alabama",
+          "type": "county",
+          "name": "Monroe",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Monroe County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Latest stored river gauge history row",
+        "value": 7.23,
+        "unit": "ft",
+        "display": "Latest stored river gauge history row: 7.23 ft",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "7.2",
+          "7.23"
+        ],
+        "numeric_tokens": [
+          "7.2",
+          "7.23"
+        ]
+      },
+      {
+        "fact_id": "source.river_gauge_history",
+        "kind": "source",
+        "label": "Source for river_gauge_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblrivergauge",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblrivergauge",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.river_gauge_history.count",
+        "kind": "record_count",
+        "label": "Retrieved river_gauge_history record count",
+        "value": 3,
+        "unit": "records",
+        "display": "3 retrieved records",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "3"
+        ],
+        "numeric_tokens": [
+          "3"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "river_gauge_history": "2e6d31ed4c20d25c45a6dc7ff2fe73aa9501f1e37faae045aa4ae9fff0014bca"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "river_gauge_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "48b5efcb59676dd91c1904aa2ebde843ecaa43129a22613e1618490a340c4867"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_03ed1f742c9fb312006a6ad509439c819eb7a3a2be23ecd709",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 3.838,
+    "usage": {
+      "input_tokens": 4121,
+      "output_tokens": 243,
+      "total_tokens": 4364
+    },
+    "fact_packet_sha256": "48b5efcb59676dd91c1904aa2ebde843ecaa43129a22613e1618490a340c4867",
+    "prompt_context_sha256": "e8a0e1349a2b0af159135b9c12c395a74320c71c142795d59813b7e8fb708398",
+    "plan": {
+      "angle": "Monroe County, AL river stage comparison",
+      "headline": {
+        "role": "headline",
+        "text": "Monroe County, AL river stage comparison",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "request.type"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "request_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Observed river stage",
+        "fact_ids": [
+          "hero.value",
+          "request.topic"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "topic"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "6fcb1d43e3e5bd8b85f5bf0b4dd13880d5a8cdea0f4aeb5ac09f0e0011eb6039",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "48b5efcb59676dd91c1904aa2ebde843ecaa43129a22613e1618490a340c4867",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

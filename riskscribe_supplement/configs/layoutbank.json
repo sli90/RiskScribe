@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "corpus_size": 419,
+  "usable_documents": 410,
+  "feature_schema": {
+    "full": 279,
+    "reduced": 36,
+    "reduced_layout": 23,
+    "reduced_composition": 13
+  },
+  "level1": {
+    "representation": "type_aware_ltsim",
+    "random_seed": 24,
+    "train_fraction": 0.8,
+    "finalizer": "k_medoids",
+    "selected_k": 4,
+    "k_sweep": [4, 5, 6, 7],
+    "member_methods": [
+      "agglomerative_average",
+      "spectral",
+      "k_medoids"
+    ],
+    "kmedoids_seeds": [0, 13, 29, 47, 71, 101],
+    "spectral_n_init": 50,
+    "bootstrap_runs": 100,
+    "bootstrap_fraction": 0.8,
+    "tau_pairwise_percentile": 25,
+    "coverage_curve_percentiles": [10, 15, 20, 25, 30, 35, 40],
+    "jaccard_stable_threshold": 0.75,
+    "jaccard_provisional_threshold": 0.6
+  },
+  "level2": {
+    "feature_space": "reduced_36_composition",
+    "candidate_k": [2, 3],
+    "selection_metric": "silhouette",
+    "random_seed": 24,
+    "kmeans_n_init": 50
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "source_file": "fema-app-local-officials.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the importance of listening to local officials and provide ways to receive emergency alerts through the FEMA App, local National Weather Service alerts, and phone settings.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Listen to local officials"
+    },
+    {
+      "reading_order": 2,
+      "text": "Have multiple ways\nto receive emergency alerts"
+    },
+    {
+      "reading_order": 3,
+      "text": "• Download the free FEMA App –\navailable in English & Spanish"
+    },
+    {
+      "reading_order": 4,
+      "text": "• Sign up for weather alerts\nfrom your local NWS"
+    },
+    {
+      "reading_order": 5,
+      "text": "• Check the Wireless Emergency Alert\nsettings on your phone"
+    },
+    {
+      "reading_order": 6,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 7,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 8,
+      "text": "Andres Villarreal"
+    },
+    {
+      "reading_order": 9,
+      "text": "New York, NY"
+    },
+    {
+      "reading_order": 10,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 11,
+      "text": "Disaster Help"
+    },
+    {
+      "reading_order": 12,
+      "text": "Apply for Individual Assistance"
+    },
+    {
+      "reading_order": 13,
+      "text": "Check Application Status"
+    },
+    {
+      "reading_order": 14,
+      "text": "Find an Emergency Shelter"
+    },
+    {
+      "reading_order": 15,
+      "text": "Visit a Disaster Recovery Center"
+    },
+    {
+      "reading_order": 16,
+      "text": "Home"
+    },
+    {
+      "reading_order": 17,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 18,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 19,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 20,
+      "text": "More"
+    }
+  ],
+  "full_text": "Listen to local officials\n\nHave multiple ways\nto receive emergency alerts\n\n• Download the free FEMA App –\navailable in English & Spanish\n\n• Sign up for weather alerts\nfrom your local NWS\n\n• Check the Wireless Emergency Alert\nsettings on your phone\n\n[ILLEGIBLE]\n\nFEMA\n\nAndres Villarreal\n\nNew York, NY\n\n[ILLEGIBLE]\n\nDisaster Help\n\nApply for Individual Assistance\n\nCheck Application Status\n\nFind an Emergency Shelter\n\nVisit a Disaster Recovery Center\n\nHome\n\n[ILLEGIBLE]\n\n[ILLEGIBLE]\n\n[ILLEGIBLE]\n\nMore"
+}

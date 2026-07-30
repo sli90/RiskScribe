@@ -1,0 +1,60 @@
+{
+  "source_file": "STI_2018.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize the record number of new chlamydia, gonorrhea, and syphilis cases in 2018, including case totals for each disease and clarification of what the syphilis count includes.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Sexually Transmitted\nDiseases (STDs)"
+    },
+    {
+      "reading_order": 2,
+      "text": "There was a record number of\nnew chlamydia, gonorrhea, and\nsyphilis cases in 2018—nearly\n2.4 million new cases in total."
+    },
+    {
+      "reading_order": 3,
+      "text": "Syphilis"
+    },
+    {
+      "reading_order": 4,
+      "text": "35,063"
+    },
+    {
+      "reading_order": 5,
+      "text": "new\ncases"
+    },
+    {
+      "reading_order": 6,
+      "text": "Chlamydia"
+    },
+    {
+      "reading_order": 7,
+      "text": "1,758,668"
+    },
+    {
+      "reading_order": 8,
+      "text": "new\ncases"
+    },
+    {
+      "reading_order": 9,
+      "text": "Gonorrhea"
+    },
+    {
+      "reading_order": 10,
+      "text": "583,405"
+    },
+    {
+      "reading_order": 11,
+      "text": "new\ncases"
+    },
+    {
+      "reading_order": 12,
+      "text": "Syphilis includes primary and secondary syphilis."
+    },
+    {
+      "reading_order": 13,
+      "text": "#HealthUS"
+    }
+  ],
+  "full_text": "Sexually Transmitted\nDiseases (STDs)\n\nThere was a record number of\nnew chlamydia, gonorrhea, and\nsyphilis cases in 2018—nearly\n2.4 million new cases in total.\n\nSyphilis\n\n35,063\n\nnew\ncases\n\nChlamydia\n\n1,758,668\n\nnew\ncases\n\nGonorrhea\n\n583,405\n\nnew\ncases\n\nSyphilis includes primary and secondary syphilis.\n\n#HealthUS"
+}

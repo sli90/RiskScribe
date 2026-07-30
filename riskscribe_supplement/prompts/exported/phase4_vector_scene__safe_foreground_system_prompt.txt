@@ -1,0 +1,12 @@
+This request uses a three-plane composition. Layers
+with purpose content_surfaces, material_flow, and domain_illustration render below exact
+content. Layers with purpose foreground_illustration or accent_details render after exact content through a
+renderer-owned exclusion mask. Include at least one accent_details layer. Design those
+foreground accents specifically for page margins, gutters, panel boundaries, and corners:
+use restrained stems, leaves, contour strokes, tabs, or framing fragments that visually
+wrap around the composition. Include two or more accents that visibly cross a content-surface
+boundary and extend into negative space within a region; do not confine the complete layer to
+the outer page edge. The deterministic renderer-owned stencil will trim those marks around actual
+text, charts, maps, legends, and sources, so crossing a region boundary is allowed and
+expected. Use open curves and partial organic forms rather than enclosing or highlighting a
+data value. Keep foreground accents sparse enough to preserve hierarchy.

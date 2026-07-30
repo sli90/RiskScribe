@@ -1,0 +1,4287 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-07-30T04:42:19+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Create a coordinated Marshall County, Alabama brief combining precipitation, land cover, flood history, social vulnerability, and critical-infrastructure locations.",
+  "step1_record": {
+    "topic": "rainfall",
+    "location": {
+      "raw": "Marshall County, Alabama",
+      "type": "county",
+      "name": "Marshall",
+      "state_abbr": "AL"
+    },
+    "request_type": "history_report"
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "override_used": true,
+    "source_payload_sha256": "9ee266036c369cc94256d2391479891a54f05bbc669a04b3585f4332ff86979c",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "no_row_filter",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical period",
+        "date": null,
+        "source": "keyword"
+      },
+      "source_payload_sha256": "9ee266036c369cc94256d2391479891a54f05bbc669a04b3585f4332ff86979c",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "precipitation_history": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 12,
+          "selected_record_count": 12,
+          "original_period": {
+            "start": "2025-01-01",
+            "end": "2025-12-01"
+          },
+          "selected_period": {
+            "start": "2025-01-01",
+            "end": "2025-12-01"
+          },
+          "retained_records_are_unmodified": true
+        },
+        "land_cover_distribution": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 8,
+          "selected_record_count": 8,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        },
+        "flood_history": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 2,
+          "selected_record_count": 2,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        },
+        "social_vulnerability_historical": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 4,
+          "selected_record_count": 4,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        },
+        "critical_infrastructure": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 50,
+          "selected_record_count": 50,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "payload": {
+      "pipeline": "clearvis_step1_intake_router",
+      "version": "0.2.0-chart30-diverse-replay",
+      "user_requirement": "Create a coordinated Marshall County, Alabama brief combining precipitation, land cover, flood history, social vulnerability, and critical-infrastructure locations.",
+      "action_words": [
+        "multi-source county risk context"
+      ],
+      "time_context": {
+        "bucket": "historical",
+        "signals": [
+          "frozen_live_retrieval_evaluation"
+        ]
+      },
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Marshall",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "retrieval_plan": [
+        {
+          "target_id": "precipitation_history",
+          "priority": 1,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        },
+        {
+          "target_id": "land_cover_distribution",
+          "priority": 2,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        },
+        {
+          "target_id": "flood_history",
+          "priority": 3,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        },
+        {
+          "target_id": "social_vulnerability_historical",
+          "priority": 4,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        },
+        {
+          "target_id": "critical_infrastructure",
+          "priority": 5,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        }
+      ],
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "precipitation_history": {
+            "status": "ok",
+            "target_id": "precipitation_history",
+            "records": [
+              {
+                "date": "2025-01-01",
+                "series": "Marshall",
+                "precipitation_in": 3.72
+              },
+              {
+                "date": "2025-02-01",
+                "series": "Marshall",
+                "precipitation_in": 5.37
+              },
+              {
+                "date": "2025-03-01",
+                "series": "Marshall",
+                "precipitation_in": 5.45
+              },
+              {
+                "date": "2025-04-01",
+                "series": "Marshall",
+                "precipitation_in": 7.709999999999999
+              },
+              {
+                "date": "2025-05-01",
+                "series": "Marshall",
+                "precipitation_in": 9.98
+              },
+              {
+                "date": "2025-06-01",
+                "series": "Marshall",
+                "precipitation_in": 5.519999999999999
+              },
+              {
+                "date": "2025-07-01",
+                "series": "Marshall",
+                "precipitation_in": 2.58
+              },
+              {
+                "date": "2025-08-01",
+                "series": "Marshall",
+                "precipitation_in": 3.35
+              },
+              {
+                "date": "2025-09-01",
+                "series": "Marshall",
+                "precipitation_in": 2.5699999999999994
+              },
+              {
+                "date": "2025-10-01",
+                "series": "Marshall",
+                "precipitation_in": 4.98
+              },
+              {
+                "date": "2025-11-01",
+                "series": "Marshall",
+                "precipitation_in": 1.96
+              },
+              {
+                "date": "2025-12-01",
+                "series": "Marshall",
+                "precipitation_in": 1.93
+              }
+            ],
+            "summary": {
+              "record_count": 12,
+              "evaluation_profile": "multi_source_with_infrastructure"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblmonthlyprecipitation",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01095",
+              "county": "Marshall",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 632.7004166053,
+              "centroid_latitude": 34.36807881241144,
+              "centroid_longitude": -86.30694528690387
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 632.7004166053,
+                "centroid_latitude": 34.36807881241144,
+                "centroid_longitude": -86.30694528690387
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "multi_source_with_infrastructure",
+              "operations": [
+                "retain latest 12 immutable observations for 1 series",
+                "retain date, series label, and precipitation value"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_030:Marshall",
+              "source_records_sha256": "03f081f51319b2a3c7fd292beaf175396c30c3543caa36938f8f1cf67177471f",
+              "derived_records_sha256": "404b2a56276c316a6675fb7d88ab19dcdb97f68d29bb9d34506f34d25e2b49a2",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 12,
+              "selected_record_count": 12,
+              "original_period": {
+                "start": "2025-01-01",
+                "end": "2025-12-01"
+              },
+              "selected_period": {
+                "start": "2025-01-01",
+                "end": "2025-12-01"
+              },
+              "retained_records_are_unmodified": true
+            }
+          },
+          "land_cover_distribution": {
+            "status": "ok",
+            "target_id": "land_cover_distribution",
+            "records": [
+              {
+                "category": "Forest",
+                "raw_amount": 689068.0,
+                "percent_area": 37.84
+              },
+              {
+                "category": "Agriculture",
+                "raw_amount": 665672.0,
+                "percent_area": 36.56
+              },
+              {
+                "category": "Developed",
+                "raw_amount": 251537.0,
+                "percent_area": 13.81
+              },
+              {
+                "category": "Water",
+                "raw_amount": 159146.0,
+                "percent_area": 8.74
+              },
+              {
+                "category": "Wetland",
+                "raw_amount": 27206.0,
+                "percent_area": 1.49
+              },
+              {
+                "category": "Grassland",
+                "raw_amount": 15282.0,
+                "percent_area": 0.84
+              },
+              {
+                "category": "Shrub",
+                "raw_amount": 10337.0,
+                "percent_area": 0.57
+              },
+              {
+                "category": "Barren",
+                "raw_amount": 2568.0,
+                "percent_area": 0.14
+              }
+            ],
+            "summary": {
+              "record_count": 8,
+              "evaluation_profile": "composition_many"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tbllandcover",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01095",
+              "county": "Marshall",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 632.7004166053,
+              "centroid_latitude": 34.36807881241144,
+              "centroid_longitude": -86.30694528690387
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 632.7004166053,
+                "centroid_latitude": 34.36807881241144,
+                "centroid_longitude": -86.30694528690387
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "multi_source_with_infrastructure",
+              "operations": [
+                "retain all immutable land-cover rows and values"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_030:Marshall",
+              "source_records_sha256": "32077c465eea3e871a1e1c96f5124ae9af34da9097138ba559ccf5efa7df0888",
+              "derived_records_sha256": "8ee08f7b31fc7b3e7e84d7370483539d765331539bc91e478da0351c52c25ee0",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 8,
+              "selected_record_count": 8,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          },
+          "flood_history": {
+            "status": "ok",
+            "target_id": "flood_history",
+            "records": [
+              {
+                "event_type": "Flash Flood",
+                "event_count": 18
+              },
+              {
+                "event_type": "Flood",
+                "event_count": 1
+              }
+            ],
+            "summary": {
+              "record_count": 2,
+              "evaluation_profile": "flood_type_counts_few"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblfloodevents",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01095",
+              "county": "Marshall",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 632.7004166053,
+              "centroid_latitude": 34.36807881241144,
+              "centroid_longitude": -86.30694528690387
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 632.7004166053,
+                "centroid_latitude": 34.36807881241144,
+                "centroid_longitude": -86.30694528690387
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "multi_source_with_infrastructure",
+              "operations": [
+                "count frozen event records by immutable event_type"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_030:Marshall",
+              "source_records_sha256": "929d3cf1c34dfcd668217fc3c45637f6f50b7ebb036446f58fb11902e4d4b7b5",
+              "derived_records_sha256": "f9f70793113141abf66097c7086d199bc2dc6fb5ad2a8f518163368462dfc9ea",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 2,
+              "selected_record_count": 2,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          },
+          "social_vulnerability_historical": {
+            "status": "ok",
+            "target_id": "social_vulnerability_historical",
+            "records": [
+              {
+                "category": "Household Characteristics",
+                "group": "Marshall County",
+                "percentile": 84.85000000000001
+              },
+              {
+                "category": "Housing Type & Transportation",
+                "group": "Marshall County",
+                "percentile": 10.61
+              },
+              {
+                "category": "Racial & Ethnic Minority Status",
+                "group": "Marshall County",
+                "percentile": 24.240000000000002
+              },
+              {
+                "category": "Socioeconomic Status",
+                "group": "Marshall County",
+                "percentile": 34.849999999999994
+              }
+            ],
+            "summary": {
+              "record_count": 4,
+              "evaluation_profile": "svi_theme_profile"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblsvi",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01095",
+              "county": "Marshall",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 632.7004166053,
+              "centroid_latitude": 34.36807881241144,
+              "centroid_longitude": -86.30694528690387
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 632.7004166053,
+                "centroid_latitude": 34.36807881241144,
+                "centroid_longitude": -86.30694528690387
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "multi_source_with_infrastructure",
+              "operations": [
+                "retain official theme-level rows with immutable percentiles",
+                "convert 0-1 percentile proportions to 0-100 percentile units"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_030:Marshall",
+              "source_records_sha256": "76779aa31e9a587932a33efd19ee7bf60436654f1b24fa3e8b90199c5ad0a105",
+              "derived_records_sha256": "d0bd6039ec3983f81a7ad7824511aaaae75086657df712695ba2493b3c725f74",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 4,
+              "selected_record_count": 4,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          },
+          "critical_infrastructure": {
+            "status": "ok",
+            "target_id": "critical_infrastructure",
+            "records": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "College",
+                "name": "NEW BEGINNING COLLEGE OF COSMETOLOGY",
+                "address": "421 MARTLING ROAD",
+                "city": "ALBERTVILLE",
+                "latitude": 34.27872505100004,
+                "longitude": -86.196992051
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "College",
+                "name": "SNEAD STATE COMMUNITY COLLEGE",
+                "address": "102 ELDER STREET",
+                "city": "BOAZ",
+                "latitude": 34.20149486500003,
+                "longitude": -86.169897354
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Albertville Fire Department Station 1",
+                "address": "212 South Broad Street",
+                "city": "Albertville",
+                "latitude": 34.266115474,
+                "longitude": -86.209314754
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Albertville Fire Department Station 2",
+                "address": "590 Medlock Road",
+                "city": "Albertville",
+                "latitude": 34.243363471,
+                "longitude": -86.18115474499996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Albertville Fire Department Station 3",
+                "address": "402 Mitchell Avenue",
+                "city": "Albertville",
+                "latitude": 34.287378389000025,
+                "longitude": -86.23150908399998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Alder Springs Volunteer Fire Department",
+                "address": "5915 Hustleville Road",
+                "city": "Albertville",
+                "latitude": 34.34497949200005,
+                "longitude": -86.219224612
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Arab Fire Department",
+                "address": "653 4th Avenue Northwest",
+                "city": "Arab",
+                "latitude": 34.321142473,
+                "longitude": -86.50484184099997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Asbury Volunteer Fire Department",
+                "address": "4104 Martling Gap Road",
+                "city": "Albertville",
+                "latitude": 34.364611497000055,
+                "longitude": -86.14317374
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Beulah Volunteer Fire Department",
+                "address": "2686 Beulah Road",
+                "city": "Boaz",
+                "latitude": 34.243598984000016,
+                "longitude": -86.145989553
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Boaz Fire Department",
+                "address": "201 Brown Street",
+                "city": "Boaz",
+                "latitude": 34.20007853000004,
+                "longitude": -86.16370553999997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Brindlee Mountain Volunteer Fire Department Station 3",
+                "address": "12302 US Highway 231",
+                "city": "Union Grove",
+                "latitude": 34.41991839800005,
+                "longitude": -86.53563955199996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Brindlee Mountain Volunteer Fire Department Station 4 Substation",
+                "address": "15410 US Highway 231",
+                "city": "Union Grove",
+                "latitude": 34.461796857000024,
+                "longitude": -86.555171406
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Douglas Volunteer Fire Department",
+                "address": "135 State Highway 168",
+                "city": "Horton",
+                "latitude": 34.17397945000005,
+                "longitude": -86.32093178099996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Four - C Volunteer Fire Department",
+                "address": "3921 Brashiers Chapel Road",
+                "city": "Arab",
+                "latitude": 34.31914547600002,
+                "longitude": -86.43303582099998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Georgia Mountain Volunteer Fire Department Station 1",
+                "address": "2485 Georgia Mountain Road",
+                "city": "Guntersville",
+                "latitude": 34.38881894900004,
+                "longitude": -86.37077216199998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Georgia Mountain Volunteer Fire Department Station 2",
+                "address": "Waterworks Road",
+                "city": "Guntersville",
+                "latitude": 34.362475070000016,
+                "longitude": -86.35233196899998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Grant Fire and Rescue",
+                "address": "4770 Main Avenue",
+                "city": "Grant",
+                "latitude": 34.51852552400004,
+                "longitude": -86.25457178199997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Guntersville Fire and Rescue Station 1",
+                "address": "1745 Blount Avenue",
+                "city": "Guntersville",
+                "latitude": 34.34024348500003,
+                "longitude": -86.30786478699997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Guntersville Fire and Rescue Station 2",
+                "address": "12901 US Highway 431 South",
+                "city": "Guntersville",
+                "latitude": 34.30749596600003,
+                "longitude": -86.2956059
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Guntersville Fire and Rescue Station 3",
+                "address": "311 Buck Island Drive",
+                "city": "Guntersville",
+                "latitude": 34.39500349800005,
+                "longitude": -86.269612779
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Hebron Volunteer Fire Department",
+                "address": "90 Hebron School Road",
+                "city": "Grant",
+                "latitude": 34.48669251200005,
+                "longitude": -86.37994881599997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Mount Hebron Volunteer Fire Department",
+                "address": "3038 Mount Hebron Road",
+                "city": "Boaz",
+                "latitude": 34.144156278000025,
+                "longitude": -86.28364053499996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Nixon Chapel Volunteer Fire Department",
+                "address": "7925 Nixon Chapel Road",
+                "city": "Horton",
+                "latitude": 34.20307110300001,
+                "longitude": -86.38538480899996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Pleasant Grove Volunteer Fire Department",
+                "address": "7275 Section Line Road",
+                "city": "Albertville",
+                "latitude": 34.25749346700002,
+                "longitude": -86.33313878899997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Ruth Volunteer Fire Department",
+                "address": "3075 Matt Morrow Road",
+                "city": "Arab",
+                "latitude": 34.366453748000026,
+                "longitude": -86.55472346599998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "South Sauty Volunteer Fire Department",
+                "address": "122 Murphy Hill Drive",
+                "city": "Langston",
+                "latitude": 34.51492352900004,
+                "longitude": -86.11401174099996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Swearengin Volunteer Fire Department",
+                "address": "5120 Swearengin Road",
+                "city": "Scottsboro",
+                "latitude": 34.56623547800001,
+                "longitude": -86.18375509499998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Union Grove Volunteer Fire Department",
+                "address": "3680 Union Grove Road",
+                "city": "Union Grove",
+                "latitude": 34.40065771000002,
+                "longitude": -86.44586062499997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Wakefield Volunteer Fire Department",
+                "address": "777 South Sauty Road",
+                "city": "Langston",
+                "latitude": 34.45202150600005,
+                "longitude": -86.17557165299996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Fire/EMS",
+                "name": "Waterfront Fire Department",
+                "address": "5515 Scottsboro Highway",
+                "city": "Scottsboro",
+                "latitude": 34.48807152,
+                "longitude": -86.20307176399996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Hospital",
+                "name": "MARSHALL MEDICAL CENTERS NORTH CAMPUS",
+                "address": "8000 ALABAMA HIGHWAY 69",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.36491335000005,
+                "longitude": -86.42135152999998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Hospital",
+                "name": "MARSHALL MEDICAL CENTERS SOUTH CAMPUS",
+                "address": "2505 US HIGHWAY 431 SOUTH, PO DRAWER 758",
+                "city": "BOAZ",
+                "latitude": 34.221465850000016,
+                "longitude": -86.16062817
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "ALABAMA MARINE POLICE DISTRICT 1",
+                "address": "4242 AUBREY CARR SCENIC DRIVE",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.400768682000034,
+                "longitude": -86.20732348799999
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "ALBERTVILLE POLICE DEPARTMENT",
+                "address": "201 SOUTH BROAD STREET",
+                "city": "ALBERTVILLE",
+                "latitude": 34.26680710000005,
+                "longitude": -86.209748
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "ARAB POLICE DEPARTMENT / ARAB JAIL",
+                "address": "740 NORTH MAIN STREET, CITY HALL",
+                "city": "ARAB",
+                "latitude": 34.32796250000001,
+                "longitude": -86.4972224
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "BOAZ POLICE DEPARTMENT / BOAZ JAIL",
+                "address": "101 LINE AVENUE",
+                "city": "BOAZ",
+                "latitude": 34.19568450000003,
+                "longitude": -86.16472089999996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "CATHEDRAL CAVERNS STATE PARK CONSERVATION OFFICER",
+                "address": "637 CAVE ROAD",
+                "city": "WOODVILLE",
+                "latitude": 34.5738417,
+                "longitude": -86.22109259999996
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "CITY OF ALBERTVILLE FIRE MARSHAL - DEPUTY AND ASSISTANT CHIEF",
+                "address": "212 SOUTH BROAD STREET, ALBERTVILLE FIRE DEPARTMENT STATION 1",
+                "city": "ALBERTVILLE",
+                "latitude": 34.266152600000055,
+                "longitude": -86.20930929999997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "DOUGLAS POLICE DEPARTMENT",
+                "address": "55 STATE HIGHWAY 168, TOWN HALL",
+                "city": "HORTON",
+                "latitude": 34.173941300000024,
+                "longitude": -86.3225079
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "GRANT POLICE DEPARTMENT",
+                "address": "4766 MAIN AVENUE, TOWN HALL",
+                "city": "GRANT",
+                "latitude": 34.5180593,
+                "longitude": -86.2549932
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "GUNTERSVILLE POLICE DEPARTMENT",
+                "address": "340 BLOUNT AVENUE",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.36052345000002,
+                "longitude": -86.292509789
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "LAKE GUNTERSVILLE STATE PARK RANGER",
+                "address": "7966 STATE HIGHWAY 227, GUNTERSVILLE STATE PARK OFFICE",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.384731,
+                "longitude": -86.198114
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "MARSHALL COUNTY SHERIFFS DEPARTMENT / MARSHALL COUNTY JAIL",
+                "address": "423 BLOUNT AVENUE",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.35827350000005,
+                "longitude": -86.29298549999999
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Police",
+                "name": "MARSHALL COUNTY TASK UNIT",
+                "address": "424 BLOUNT AVENUE",
+                "city": "GUNTERSVILLE",
+                "latitude": 34.35875950000002,
+                "longitude": -86.29334469999998
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Private School",
+                "name": "MARSHALL CHRISTIAN SCHOOL",
+                "address": "1631 BRASHERS CHAPEL RD",
+                "city": "ALBERTVILLE",
+                "latitude": 34.31143,
+                "longitude": -86.238151
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Public School",
+                "name": "ALBERTVILLE ELEMENTARY SCHOOL",
+                "address": "145 WEST END DRIVE",
+                "city": "ALBERTVILLE",
+                "latitude": 34.25324305000004,
+                "longitude": -86.22182574299995
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Public School",
+                "name": "ALBERTVILLE HIGH SCHOOL",
+                "address": "402 E MCCORD AVE",
+                "city": "ALBERTVILLE",
+                "latitude": 34.262251083000024,
+                "longitude": -86.20485136999997
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Public School",
+                "name": "ALBERTVILLE INTERMEDIATE SCHOOL",
+                "address": "901 W MCKINNEY AVE",
+                "city": "ALBERTVILLE",
+                "latitude": 34.27332937600005,
+                "longitude": -86.220177735
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Public School",
+                "name": "ALBERTVILLE KINDERGARTEN AND PREK",
+                "address": "257 COUNTRY CLUB RD",
+                "city": "ALBERTVILLE",
+                "latitude": 34.28987088400004,
+                "longitude": -86.19324415099999
+              },
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "asset_type": "Public School",
+                "name": "ALBERTVILLE MIDDLE SCHOOL",
+                "address": "600 E ALABAMA AVE",
+                "city": "ALBERTVILLE",
+                "latitude": 34.26021465300005,
+                "longitude": -86.206138125
+              }
+            ],
+            "summary": {
+              "record_count": 50,
+              "evaluation_profile": "multi_source_with_infrastructure"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblinfrastructure",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01095",
+              "county": "Marshall",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 632.7004166053,
+              "centroid_latitude": 34.36807881241144,
+              "centroid_longitude": -86.30694528690387
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01095",
+                "county": "Marshall",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 632.7004166053,
+                "centroid_latitude": 34.36807881241144,
+                "centroid_longitude": -86.30694528690387
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "multi_source_with_infrastructure",
+              "operations": [
+                "sort immutable assets by asset_type and name",
+                "retain the first 50 records for map legibility"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_030:Marshall",
+              "source_records_sha256": "002c15e292adebb354329c475f79123be1a44ebf3ee7b72e9d32a20515c3ca56",
+              "derived_records_sha256": "34279e2f7dd0ceedab25e293bc506151cf2be4c8c1987af9ce6a6facac9f5bf6",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 50,
+              "selected_record_count": 50,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "data_profile": "multi_source_with_infrastructure",
+        "locations": [
+          "Marshall"
+        ],
+        "chart_option_policy": "evaluation_selected_from_deterministically_eligible_subtypes",
+        "immutable_after_step2": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "precipitation_history",
+            "land_cover_distribution",
+            "flood_history",
+            "social_vulnerability_historical",
+            "critical_infrastructure"
+          ]
+        }
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "no_row_filter",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical period",
+          "date": null,
+          "source": "keyword"
+        },
+        "source_payload_sha256": "9ee266036c369cc94256d2391479891a54f05bbc669a04b3585f4332ff86979c",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "precipitation_history": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 12,
+            "selected_record_count": 12,
+            "original_period": {
+              "start": "2025-01-01",
+              "end": "2025-12-01"
+            },
+            "selected_period": {
+              "start": "2025-01-01",
+              "end": "2025-12-01"
+            },
+            "retained_records_are_unmodified": true
+          },
+          "land_cover_distribution": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 8,
+            "selected_record_count": 8,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          },
+          "flood_history": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 2,
+            "selected_record_count": 2,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          },
+          "social_vulnerability_historical": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 4,
+            "selected_record_count": 4,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          },
+          "critical_infrastructure": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 50,
+            "selected_record_count": 50,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": true,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 1,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": 1,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": 1,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": 1,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": 1,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": 1,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": 1,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": 1,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": 1,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": 1,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": 1,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "many",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": "few",
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": "many",
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": "many",
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": "few",
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": "few",
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": "many",
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "few",
+                "retrieved_value": "few",
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": "many",
+                "catalog_value": "many",
+                "retrieved_value": "many",
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "few",
+                "retrieved_value": "few",
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "many",
+                "retrieved_value": "few",
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": "many",
+                "catalog_value": "many",
+                "retrieved_value": "many",
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": true,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": true,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": true,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": true,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 50
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "fields": [
+                  "asset_type",
+                  "name",
+                  "latitude",
+                  "longitude",
+                  "status"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "date",
+                  "precipitation_in",
+                  "series"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 2,
+                "record_fields": [
+                  "event_count",
+                  "event_type"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 4,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percentile"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "critical_infrastructure",
+                "value": false,
+                "record_count": 50,
+                "record_fields": [
+                  "address",
+                  "asset_type",
+                  "city",
+                  "county",
+                  "fips_county_code",
+                  "latitude",
+                  "longitude",
+                  "name",
+                  "state_abbr"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              },
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              },
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 2
+              },
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 4
+              },
+              {
+                "target_id": "critical_infrastructure",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 50
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": true,
+          "part_to_whole": true,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": true,
+          "spatial": true,
+          "single_value": false
+        },
+        "record_evidence": {
+          "precipitation_history": {
+            "temporal": true,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "few",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 12,
+            "record_fields": [
+              "date",
+              "precipitation_in",
+              "series"
+            ],
+            "numeric_fields": [
+              "precipitation_in"
+            ],
+            "relationship_numeric_fields": [
+              "precipitation_in"
+            ],
+            "categorical_fields": [
+              "series"
+            ],
+            "temporal_distinct_counts": {
+              "date": 12
+            }
+          },
+          "land_cover_distribution": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": true,
+            "n_categories": "many",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 8,
+            "record_fields": [
+              "category",
+              "percent_area",
+              "raw_amount"
+            ],
+            "numeric_fields": [
+              "percent_area",
+              "raw_amount"
+            ],
+            "relationship_numeric_fields": [
+              "percent_area",
+              "raw_amount"
+            ],
+            "categorical_fields": [
+              "category"
+            ],
+            "temporal_distinct_counts": {}
+          },
+          "flood_history": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "few",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 2,
+            "record_fields": [
+              "event_count",
+              "event_type"
+            ],
+            "numeric_fields": [
+              "event_count"
+            ],
+            "relationship_numeric_fields": [
+              "event_count"
+            ],
+            "categorical_fields": [
+              "event_type"
+            ],
+            "temporal_distinct_counts": {}
+          },
+          "social_vulnerability_historical": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "few",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 4,
+            "record_fields": [
+              "category",
+              "group",
+              "percentile"
+            ],
+            "numeric_fields": [
+              "percentile"
+            ],
+            "relationship_numeric_fields": [
+              "percentile"
+            ],
+            "categorical_fields": [
+              "category",
+              "group"
+            ],
+            "temporal_distinct_counts": {}
+          },
+          "critical_infrastructure": {
+            "temporal": false,
+            "spatial": true,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "many",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": true,
+            "flow": false,
+            "record_count": 50,
+            "record_fields": [
+              "address",
+              "asset_type",
+              "city",
+              "county",
+              "fips_county_code",
+              "latitude",
+              "longitude",
+              "name",
+              "state_abbr"
+            ],
+            "numeric_fields": [
+              "fips_county_code",
+              "latitude",
+              "longitude"
+            ],
+            "relationship_numeric_fields": [],
+            "categorical_fields": [
+              "address",
+              "asset_type",
+              "city",
+              "county",
+              "name",
+              "state_abbr"
+            ],
+            "temporal_distinct_counts": {}
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [
+          {
+            "target_id": "critical_infrastructure",
+            "label": "Critical Infrastructure",
+            "route": "map_slot",
+            "short_circuit": true,
+            "reason": "spatial = yes: geographic layers, terrain, and asset inventories route to the map/geospatial pipeline before IGenBench chart selection."
+          }
+        ],
+        "chartable_target_ids": [
+          "precipitation_history",
+          "land_cover_distribution",
+          "flood_history",
+          "social_vulnerability_historical"
+        ],
+        "chart_shape_signature": {
+          "temporal": true,
+          "part_to_whole": true,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": true,
+            "matched": true,
+            "category_id": "trend_evolution"
+          }
+        ],
+        "elected_category": {
+          "category_id": "trend_evolution",
+          "category_number": 3,
+          "label": "Trend & Evolution",
+          "signature_rule": "temporal = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "temporal",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": true
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "trend_evolution",
+            "category_number": 3,
+            "label": "Trend & Evolution",
+            "signature_rule": "temporal = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "temporal",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 1
+              },
+              {
+                "field": "n_categories",
+                "value": "many"
+              },
+              {
+                "field": "part_to_whole",
+                "value": true
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Line Graph",
+            "score": 96,
+            "reason": "a temporal axis with one continuous value series is present.",
+            "catalog_fit": "Continuous value over time, one or more series.",
+            "rank": 1
+          },
+          {
+            "subtype": "Area Chart",
+            "score": 86,
+            "reason": "single time series can emphasize magnitude or accumulation.",
+            "catalog_fit": "Single series over time emphasizing magnitude or accumulation.",
+            "rank": 2
+          },
+          {
+            "subtype": "Stepped Line",
+            "score": 68,
+            "reason": "use when observations are discrete readings or held states.",
+            "catalog_fit": "Value changes in discrete steps and holds between them.",
+            "rank": 3
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Line Graph",
+            "fit": "Continuous value over time, one or more series."
+          },
+          {
+            "name": "Stepped Line",
+            "fit": "Value changes in discrete steps and holds between them."
+          },
+          {
+            "name": "Area Chart",
+            "fit": "Single series over time emphasizing magnitude or accumulation."
+          },
+          {
+            "name": "Layered Area",
+            "fit": "Several time series overlaid with translucent areas."
+          },
+          {
+            "name": "Stacked Area",
+            "fit": "Several time series over time summing to a total."
+          },
+          {
+            "name": "Bump Chart",
+            "fit": "Rank positions changing over time."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Line Graph",
+            "fit": "Continuous value over time, one or more series."
+          },
+          {
+            "name": "Stepped Line",
+            "fit": "Value changes in discrete steps and holds between them."
+          },
+          {
+            "name": "Area Chart",
+            "fit": "Single series over time emphasizing magnitude or accumulation."
+          },
+          {
+            "name": "Layered Area",
+            "fit": "Several time series overlaid with translucent areas."
+          },
+          {
+            "name": "Stacked Area",
+            "fit": "Several time series over time summing to a total."
+          },
+          {
+            "name": "Bump Chart",
+            "fit": "Rank positions changing over time."
+          }
+        ],
+        "assembly_recommendation": {
+          "category_id": "bonus",
+          "category_number": 6,
+          "label": "Bonus",
+          "subtype": "Multi-panel",
+          "catalog_fit": "Several distinct datasets or relationships combined in one infographic.",
+          "reason": "Several distinct data targets were retrieved, so the compiler can assemble multiple slots or panels after each data component is routed."
+        },
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        },
+        "selected_subtype": {
+          "category_id": "bonus",
+          "category_number": 6,
+          "label": "Bonus",
+          "subtype": "Multi-panel",
+          "catalog_fit": "Several distinct datasets or relationships combined in one infographic.",
+          "reason": "Several distinct data targets were retrieved, so the compiler can assemble multiple slots or panels after each data component is routed.",
+          "selection_source": "validated_user_or_evaluation_choice",
+          "elected_category_unchanged": true
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "map_or_spatial_context",
+          "historical_time_series",
+          "part_to_whole_distribution",
+          "grouped_or_nested_category_view"
+        ],
+        "elected_chart_category": {
+          "category_id": "trend_evolution",
+          "category_number": 3,
+          "label": "Trend & Evolution",
+          "signature_rule": "temporal = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "temporal",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": true
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Line Graph",
+            "score": 96,
+            "reason": "a temporal axis with one continuous value series is present.",
+            "catalog_fit": "Continuous value over time, one or more series.",
+            "rank": 1
+          },
+          {
+            "subtype": "Area Chart",
+            "score": 86,
+            "reason": "single time series can emphasize magnitude or accumulation.",
+            "catalog_fit": "Single series over time emphasizing magnitude or accumulation.",
+            "rank": 2
+          },
+          {
+            "subtype": "Stepped Line",
+            "score": 68,
+            "reason": "use when observations are discrete readings or held states.",
+            "catalog_fit": "Value changes in discrete steps and holds between them.",
+            "rank": 3
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B curated knowledge is KG-only; this standalone run records empty KG if no node exists.",
+      "C": "Class C guidance uses approved templates when KG guidance is empty."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "d68d1a52ad3b36552fc2c56989a21c699e1e2150aefd71a6025df3a533f95322",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Marshall County, Alabama",
+          "type": "county",
+          "name": "Marshall",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Marshall County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "history_report",
+        "unit": null,
+        "display": "history report",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start": "2025-01-01",
+          "end": "2025-12-01"
+        },
+        "unit": null,
+        "display": "Jan 2025 to Dec 2025",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Precipitation total over selected period",
+        "value": 55.12,
+        "unit": "in",
+        "display": "Precipitation total over selected period: 55.12 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "55.1",
+          "55.12"
+        ],
+        "numeric_tokens": [
+          "55.1",
+          "55.12"
+        ]
+      },
+      {
+        "fact_id": "multi_source.summary",
+        "kind": "multi_source_summary",
+        "label": "Multi-source risk evidence",
+        "value": {
+          "precipitation_total_in": 55.12,
+          "flood_event_total": 19,
+          "flood_event_category_count": 2,
+          "highest_svi_dimension": {
+            "label": "Household Characteristics",
+            "percentile": 84.85
+          },
+          "largest_land_cover": {
+            "category": "Forest",
+            "percent_area": 37.84
+          }
+        },
+        "unit": null,
+        "display": "55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+        "source_ref": "multi_source_retrieval",
+        "provenance_class": "A",
+        "claim_tags": [
+          "multi_source_summary",
+          "retrieval_scope"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history",
+          "source.flood_history",
+          "source.social_vulnerability_historical",
+          "source.land_cover_distribution"
+        ],
+        "value_numeric_tokens": [
+          "19",
+          "2",
+          "37.8",
+          "37.84",
+          "55.1",
+          "55.12",
+          "84.8",
+          "84.85"
+        ],
+        "numeric_tokens": [
+          "19",
+          "2",
+          "37.8",
+          "37.84",
+          "55.1",
+          "55.12",
+          "84.8",
+          "84.85"
+        ]
+      },
+      {
+        "fact_id": "source.critical_infrastructure",
+        "kind": "source",
+        "label": "Source for critical_infrastructure",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblinfrastructure",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblinfrastructure",
+        "source_ref": "critical_infrastructure",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.critical_infrastructure.count",
+        "kind": "record_count",
+        "label": "Retrieved critical_infrastructure record count",
+        "value": 50,
+        "unit": "records",
+        "display": "50 retrieved records",
+        "source_ref": "critical_infrastructure",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "50"
+        ],
+        "numeric_tokens": [
+          "50"
+        ]
+      },
+      {
+        "fact_id": "source.flood_history",
+        "kind": "source",
+        "label": "Source for flood_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblfloodevents",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblfloodevents",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.flood_history.count",
+        "kind": "record_count",
+        "label": "Retrieved flood_history record count",
+        "value": 2,
+        "unit": "records",
+        "display": "2 retrieved records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2"
+        ],
+        "numeric_tokens": [
+          "2"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      },
+      {
+        "fact_id": "source.social_vulnerability_historical",
+        "kind": "source",
+        "label": "Source for social_vulnerability_historical",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblsvi",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.social_vulnerability_historical.count",
+        "kind": "record_count",
+        "label": "Retrieved social_vulnerability_historical record count",
+        "value": 4,
+        "unit": "records",
+        "display": "4 retrieved records",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "4"
+        ],
+        "numeric_tokens": [
+          "4"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "critical_infrastructure": "3d7550e7712c5ab86b2fae306bcf4aa189fca35e24c314a07b51467a74d30c6c",
+      "flood_history": "ec75a798b9a12c21a771b008a4674dd8089af39467301ad0d9f14935d59e4dcf",
+      "land_cover_distribution": "72cf3c3ab426f3a9c4fd5b34a579f591ac49a2413e959f32f0322e7ad4623c67",
+      "precipitation_history": "1a98c9aff1f2de1358411dfaf645747f8bbe96ee72391caeca24791fd8305824",
+      "social_vulnerability_historical": "39cc1f845499b200e607fc06c75411590de04ce68ae50b56e4e9dfe4a85bcc6a"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start': '2025-01-01', 'end': '2025-12-01'}",
+      "observation_period_value": {
+        "start": "2025-01-01",
+        "end": "2025-12-01"
+      },
+      "observation_period_display": "Jan 2025 to Dec 2025",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "multi_source_summary",
+      "observation_value",
+      "request_scope",
+      "retrieval_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0a4b18d946fc7a60006a6ad629274881a39b4120cd7570606a",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 4.294,
+    "usage": {
+      "input_tokens": 4996,
+      "output_tokens": 405,
+      "total_tokens": 5401
+    },
+    "fact_packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371",
+    "prompt_context_sha256": "15685a379deb1973b434ffb3c8b5656cc41f5b21abb7f37c31695630c352f389",
+    "plan": {
+      "angle": "Marshall County rainfall history",
+      "headline": {
+        "role": "headline",
+        "text": "Marshall County, AL rainfall history",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "request.type"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "request_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Precipitation total over selected period",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Jan 2025 to Dec 2025, with 55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+          "fact_ids": [
+            "observation.period",
+            "multi_source.summary"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness",
+            "multi_source_summary",
+            "retrieval_scope"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "07497221475c2c911433bee7ac0c3cf7e6b284c7ca18645d8da0d4fec7438a22",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "multi_source.summary",
+        "observation.period",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Marshall County, AL rainfall history",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.topic",
+              "request.location",
+              "request.type"
+            ],
+            "claim_tags": [
+              "topic",
+              "location",
+              "request_scope"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Precipitation total over selected period",
+              "value": 55.12,
+              "unit": "in",
+              "source_target": "precipitation_history",
+              "provenance_class": "A",
+              "record_count": 12,
+              "fact_ids": [
+                "hero.value"
+              ]
+            },
+            "source": "precipitation_history",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "hero.value"
+            ],
+            "claim_tags": [
+              "observation_value"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Multi-panel",
+            "source_targets": [
+              "precipitation_history",
+              "land_cover_distribution",
+              "flood_history",
+              "social_vulnerability_historical"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 requested a multi-panel assembly for several distinct data targets.",
+            "chart_title": "Multi-source risk evidence",
+            "chart_subtitle": "Each panel uses one requested retrieved dataset and its own labeled encoding.",
+            "panel_targets": [
+              "precipitation_history",
+              "land_cover_distribution",
+              "flood_history",
+              "social_vulnerability_historical"
+            ],
+            "panel_count": 4
+          },
+          {
+            "block_id": "evidence_map",
+            "block_type": "map",
+            "source_targets": [
+              "precipitation_history",
+              "land_cover_distribution",
+              "flood_history",
+              "social_vulnerability_historical",
+              "critical_infrastructure"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Spatial records or map-slot routing are available."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified narrative context and official reference comparison when available",
+        "blocks": [
+          {
+            "block_id": "context_narrative_1",
+            "block_type": "annotation",
+            "content": "Jan 2025 to Dec 2025, with 55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "observation.period",
+              "multi_source.summary"
+            ],
+            "claim_tags": [
+              "historical_scope",
+              "freshness",
+              "multi_source_summary",
+              "retrieval_scope"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "KG guidance or approved Class C template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Each panel retains its own label, unit, and source period.",
+              "Rainfall, flood events, vulnerability, and land cover provide complementary context.",
+              "Co-occurrence across these datasets does not establish causation."
+            ],
+            "heading": "About the evidence",
+            "guidance_mode": "interpretive",
+            "source": "approved_template_library",
+            "template_id": "TPL-MULTI-01",
+            "template_label": "Multi-source risk evidence interpretation set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tblmonthlyprecipitation, flai.tbllandcover, flai.tblfloodevents, flai.tblsvi, flai.tblinfrastructure",
+            "source_tables": [
+              "flai.tblmonthlyprecipitation",
+              "flai.tbllandcover",
+              "flai.tblfloodevents",
+              "flai.tblsvi",
+              "flai.tblinfrastructure"
+            ],
+            "provenance_class": "A",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "empty",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "reason": "No curated KG guidance node is configured for this standalone Step 2 run."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-MULTI-01",
+        "guidance_mode": "interpretive",
+        "selection_reason": "Phase 2 multi-panel assembly recommendation."
+      }
+    },
+    "fact_packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371",
+    "narrative_plan_sha256": "07497221475c2c911433bee7ac0c3cf7e6b284c7ca18645d8da0d4fec7438a22",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 3,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 1.5,
+        "z": 3.094584094628141,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 1,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Precipitation total over selected period",
+      "value": 55.12,
+      "unit": "in",
+      "source_target": "precipitation_history",
+      "provenance_class": "A",
+      "record_count": 12
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

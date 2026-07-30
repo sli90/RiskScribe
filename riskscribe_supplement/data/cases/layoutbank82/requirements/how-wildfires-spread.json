@@ -1,0 +1,140 @@
+{
+  "source_file": "how-wildfires-spread.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the causes of wildfires, including natural and human ignition sources in the U.S., the roles of fuel and oxygen, and weather conditions that can intensify fire behavior.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "What Causes Wildfires?"
+    },
+    {
+      "reading_order": 2,
+      "text": "A spark, in the presence of fuel and oxygen, can cause a fire, which can further spread depending on various weather conditions."
+    },
+    {
+      "reading_order": 3,
+      "text": "A SPARK"
+    },
+    {
+      "reading_order": 4,
+      "text": "+"
+    },
+    {
+      "reading_order": 5,
+      "text": "FUEL & OXYGEN"
+    },
+    {
+      "reading_order": 6,
+      "text": "="
+    },
+    {
+      "reading_order": 7,
+      "text": "FIRE!"
+    },
+    {
+      "reading_order": 8,
+      "text": "X"
+    },
+    {
+      "reading_order": 9,
+      "text": "WEATHER CONDITIONS"
+    },
+    {
+      "reading_order": 10,
+      "text": "Fires can be sparked by natural causes,\nbut most wildfires in the U.S. are\ncaused by human activity."
+    },
+    {
+      "reading_order": 11,
+      "text": "Natural causes:"
+    },
+    {
+      "reading_order": 12,
+      "text": "Lightning\nstrikes"
+    },
+    {
+      "reading_order": 13,
+      "text": "Heat from\nthe sun"
+    },
+    {
+      "reading_order": 14,
+      "text": "Human activity:"
+    },
+    {
+      "reading_order": 15,
+      "text": "Vehicles &\nmachinery"
+    },
+    {
+      "reading_order": 16,
+      "text": "Cigarette\nbutts"
+    },
+    {
+      "reading_order": 17,
+      "text": "Fireworks"
+    },
+    {
+      "reading_order": 18,
+      "text": "Campfires\n& burning\nbrush"
+    },
+    {
+      "reading_order": 19,
+      "text": "+"
+    },
+    {
+      "reading_order": 20,
+      "text": "Fuel is usually dry\nvegetation."
+    },
+    {
+      "reading_order": 21,
+      "text": "Grass"
+    },
+    {
+      "reading_order": 22,
+      "text": "Brush"
+    },
+    {
+      "reading_order": 23,
+      "text": "Trees"
+    },
+    {
+      "reading_order": 24,
+      "text": "Oxygen is almost\neverywhere."
+    },
+    {
+      "reading_order": 25,
+      "text": "O₂"
+    },
+    {
+      "reading_order": 26,
+      "text": "="
+    },
+    {
+      "reading_order": 27,
+      "text": "X"
+    },
+    {
+      "reading_order": 28,
+      "text": "Certain weather conditions\ncan make fires bigger, faster,\nand more dangerous."
+    },
+    {
+      "reading_order": 29,
+      "text": "Strong wind"
+    },
+    {
+      "reading_order": 30,
+      "text": "Drought"
+    },
+    {
+      "reading_order": 31,
+      "text": "High temperatures\n& low humidity"
+    },
+    {
+      "reading_order": 32,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 33,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "What Causes Wildfires?\n\nA spark, in the presence of fuel and oxygen, can cause a fire, which can further spread depending on various weather conditions.\n\nA SPARK\n\n+\n\nFUEL & OXYGEN\n\n=\n\nFIRE!\n\nX\n\nWEATHER CONDITIONS\n\nFires can be sparked by natural causes,\nbut most wildfires in the U.S. are\ncaused by human activity.\n\nNatural causes:\n\nLightning\nstrikes\n\nHeat from\nthe sun\n\nHuman activity:\n\nVehicles &\nmachinery\n\nCigarette\nbutts\n\nFireworks\n\nCampfires\n& burning\nbrush\n\n+\n\nFuel is usually dry\nvegetation.\n\nGrass\n\nBrush\n\nTrees\n\nOxygen is almost\neverywhere.\n\nO₂\n\n=\n\nX\n\nCertain weather conditions\ncan make fires bigger, faster,\nand more dangerous.\n\nStrong wind\n\nDrought\n\nHigh temperatures\n& low humidity\n\nweather.gov\n\nNOAA"
+}

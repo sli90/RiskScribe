@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "models": {
+    "semantic": "gemini-3.1-pro-preview",
+    "visual_and_text_aesthetics": "claude-fable-5",
+    "bounded_revision": "gpt-5.6-sol"
+  },
+  "max_review_rounds": 2,
+  "immutable_policy": "zero mutation",
+  "acceptance_rule": "every issue-count metric must be <= 0",
+  "metrics": {
+    "immutable_safety": {
+      "operator": "<=",
+      "threshold": 0
+    },
+    "semantic_accuracy": {
+      "operator": "<=",
+      "threshold": 0
+    },
+    "visual_readability": {
+      "operator": "<=",
+      "threshold": 0
+    },
+    "layout_efficiency": {
+      "operator": "<=",
+      "threshold": 0
+    },
+    "aesthetic_integration": {
+      "operator": "<=",
+      "threshold": 0
+    }
+  },
+  "routing": {
+    "semantic_findings": "upstream regeneration",
+    "mutable_visual_findings": "bounded Phase 4 repair",
+    "immutable_or_hard_gate_failure": "reject handoff",
+    "unresolved_after_round_limit": "human review"
+  }
+}

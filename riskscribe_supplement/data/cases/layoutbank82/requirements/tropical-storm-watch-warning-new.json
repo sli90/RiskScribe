@@ -1,0 +1,48 @@
+{
+  "source_file": "tropical-storm-watch-warning-new.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the difference between a tropical storm watch and a tropical storm warning, including when each is issued and what preparedness actions people should take.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "TROPICAL STORM\nWATCH"
+    },
+    {
+      "reading_order": 2,
+      "text": "A Tropical Storm Watch is issued when\ntropical storm conditions are possible,\ntypically within 48 hours."
+    },
+    {
+      "reading_order": 3,
+      "text": "Prepare your home by securing loose\nitems outside or moving them indoors.\nHave an emergency supply kit ready\nand charge your devices."
+    },
+    {
+      "reading_order": 4,
+      "text": "Tropical Storm Winds Possible."
+    },
+    {
+      "reading_order": 5,
+      "text": "TROPICAL STORM\nWARNING"
+    },
+    {
+      "reading_order": 6,
+      "text": "A Tropical Storm Warning is issued when\ntropical storm conditions are expected,\ntypically within 36 hours."
+    },
+    {
+      "reading_order": 7,
+      "text": "Follow the advice of local officials and\nbe ready to seek shelter in a sturdy\nstructure."
+    },
+    {
+      "reading_order": 8,
+      "text": "Tropical Storm Winds Expected!"
+    },
+    {
+      "reading_order": 9,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 10,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "TROPICAL STORM\nWATCH\n\nA Tropical Storm Watch is issued when\ntropical storm conditions are possible,\ntypically within 48 hours.\n\nPrepare your home by securing loose\nitems outside or moving them indoors.\nHave an emergency supply kit ready\nand charge your devices.\n\nTropical Storm Winds Possible.\n\nTROPICAL STORM\nWARNING\n\nA Tropical Storm Warning is issued when\ntropical storm conditions are expected,\ntypically within 36 hours.\n\nFollow the advice of local officials and\nbe ready to seek shelter in a sturdy\nstructure.\n\nTropical Storm Winds Expected!\n\nNOAA\n\nweather.gov"
+}

@@ -1,0 +1,721 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:26:18+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "4563609a14cf4ef9956f358f54e686d7a81090b57d917b08a7c03974b060a1b8",
+  "narrative_plan_sha256": "26fabdf37ad5a08a209b2df78e804adf8bb0eed96eea11d7e109b31751a4bb3d",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "2",
+    "variant_id_within_framework": "0",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 2 - text-dominant",
+    "document_id": "410_wildfire-travel-speed-252801",
+    "layout_candidate_score": 0.813424
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979",
+    "atom_count": 8,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 8,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 1,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 452,
+      "total_text_characters": 452,
+      "critical_characters": 259,
+      "average_action_length": 86.333,
+      "maximum_atom_length": 110,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "dominant",
+      "requires_image": true,
+      "title_characters": 46,
+      "deck_characters": 0,
+      "callout_characters": 110,
+      "action_total_characters": 259,
+      "source_characters": 37,
+      "has_statistics": true,
+      "story_block_count": 8,
+      "required_story_block_count": 7,
+      "story_role_count": 6,
+      "atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Baldwin and Madison rainfall differ by 1.87 in",
+      "content_payload": "Baldwin and Madison rainfall differ by 1.87 in",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value",
+        "comparison.series_summary"
+      ],
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value",
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.6212938005390836,
+          "y1": 0.04416666666666667,
+          "x2": 0.9609164420485176,
+          "y2": 0.16416666666666666,
+          "cx": 0.7911051212938005,
+          "cy": 0.10416666666666666,
+          "width": 0.339622641509434,
+          "height": 0.12,
+          "aspect_ratio": 2.8301886792452833
+        },
+        "area_fraction": 0.04075471698113208,
+        "primary_cell": "top_right",
+        "detector_score": 0.9534,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "769b3a77f8e54c8318518c6aecfbc71a0cb5920744df466ac32ea41065d041f1",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "769b3a77f8e54c8318518c6aecfbc71a0cb5920744df466ac32ea41065d041f1"
+      },
+      "atom_source_block_snapshot_sha256": "6aa856f537f0715e48e4355ab15166d2de75a4905ccc690c17b8f44e2aa6421c",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"comparison_analysis\": {\"largest_gap\": {\"date\": \"2025-08\", \"difference_in\": 4.91, \"higher_series\": \"Baldwin\"}, \"left_higher_period_count\": 6, \"left_series\": \"Baldwin\", \"matched_period_count\": 12, \"month_to_month_chan...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Period rainfall gap",
+        "value": 1.87,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 24,
+        "comparison_metric": "total_difference",
+        "comparison_intent": "series_comparison",
+        "higher_series": "Baldwin",
+        "series_statistics": [
+          {
+            "series": "Baldwin",
+            "record_count": 12,
+            "total": 55.58,
+            "minimum": 0.6,
+            "maximum": 7.77,
+            "range": 7.17
+          },
+          {
+            "series": "Madison",
+            "record_count": 12,
+            "total": 53.71,
+            "minimum": 2.05,
+            "maximum": 9.74,
+            "range": 7.69
+          }
+        ],
+        "comparison_analysis": {
+          "left_series": "Baldwin",
+          "right_series": "Madison",
+          "matched_period_count": 12,
+          "left_higher_period_count": 6,
+          "right_higher_period_count": 6,
+          "tied_period_count": 0,
+          "largest_gap": {
+            "date": "2025-08",
+            "difference_in": 4.91,
+            "higher_series": "Baldwin"
+          },
+          "month_to_month_changes": {
+            "Baldwin": {
+              "largest_rise": {
+                "from_date": "2025-11",
+                "to_date": "2025-12",
+                "change": 4.39
+              },
+              "largest_fall": {
+                "from_date": "2025-08",
+                "to_date": "2025-09",
+                "change": -5.49
+              }
+            },
+            "Madison": {
+              "largest_rise": {
+                "from_date": "2025-04",
+                "to_date": "2025-05",
+                "change": 3.52
+              },
+              "largest_fall": {
+                "from_date": "2025-05",
+                "to_date": "2025-06",
+                "change": -4.47
+              }
+            }
+          }
+        },
+        "comparison_summary_display": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "comparison"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.05929919137466307,
+          "y1": 0.03916666666666667,
+          "x2": 0.5741239892183289,
+          "y2": 0.13166666666666665,
+          "cx": 0.316711590296496,
+          "cy": 0.08541666666666667,
+          "width": 0.5148247978436657,
+          "height": 0.09249999999999999,
+          "aspect_ratio": 5.565673490201792
+        },
+        "area_fraction": 0.047621293800539075,
+        "primary_cell": "top_left",
+        "detector_score": 0.7393,
+        "assignment_score": 0.8272,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "cc9aa7b2d9191b9b88491477e9e276aef658bdb224fcf701d0fcb254a39604ee",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "cc9aa7b2d9191b9b88491477e9e276aef658bdb224fcf701d0fcb254a39604ee"
+      },
+      "atom_source_block_snapshot_sha256": "6197dbf910195d9b9fb5346727d9541705c883c19f8b02f8417a822de140f10d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtitle\": \"Opposing bars = monthly precipitation (in) by county.\", \"chart_subtype\": \"Pyramid Chart\", \"chart_title\": \"Baldwin vs Madison precipitation\", \"comparison_mode\": \"opposing_distributions\", \"mark_seman...",
+      "content_payload": {
+        "chart_subtype": "Pyramid Chart",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_title": "Baldwin vs Madison precipitation",
+        "chart_subtitle": "Opposing bars = monthly precipitation (in) by county.",
+        "comparison_mode": "opposing_distributions",
+        "series_labels": [
+          "Baldwin",
+          "Madison"
+        ],
+        "mark_semantics": "Each opposing bar is one county-month precipitation observation; bar length encodes the recorded value."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 16,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.4110512129380054,
+          "y1": 0.6058333333333333,
+          "x2": 0.9177897574123989,
+          "y2": 0.75,
+          "cx": 0.6644204851752021,
+          "cy": 0.6779166666666667,
+          "width": 0.5067385444743935,
+          "height": 0.14416666666666667,
+          "aspect_ratio": 3.5149494414408795
+        },
+        "area_fraction": 0.07305480682839173,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.5723,
+        "assignment_score": 0.799648,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "67d3c50159e28042c29321e9a48b762620d6d4c4aa411fd91c42da8c0fdeed8f",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "67d3c50159e28042c29321e9a48b762620d6d4c4aa411fd91c42da8c0fdeed8f"
+      },
+      "atom_source_block_snapshot_sha256": "90479910854782f36dfa7ff959f1e96d98515ebbbe7db896eb0ebb027dbf7e5c",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_supporting_fact_01",
+      "story_order_index": 3,
+      "story_role": "context",
+      "story_role_id": 3,
+      "communicative_job": "how unusual is this",
+      "block_id": "supporting_fact_01",
+      "block_type": "annotation",
+      "required": false,
+      "status": "bound",
+      "content_summary": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+      "content_payload": "Baldwin: 55.58 in total; monthly range 0.6 to 7.77 in; Madison: 53.71 in total; monthly range 2.05 to 9.74 in.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "comparison.series_summary"
+      ],
+      "claim_tags": [
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "presentation": "caption",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 11,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.637466307277628,
+          "y1": 0.275,
+          "x2": 0.9878706199460916,
+          "y2": 0.3591666666666667,
+          "cx": 0.8126684636118597,
+          "cy": 0.3170833333333334,
+          "width": 0.3504043126684636,
+          "height": 0.08416666666666667,
+          "aspect_ratio": 4.163219556456993
+        },
+        "area_fraction": 0.02949236298292902,
+        "primary_cell": "top_right",
+        "detector_score": 0.9442,
+        "assignment_score": 0.666363,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "supporting_fact_01",
+      "atom_ids": [
+        "supporting_fact_01"
+      ],
+      "atom_role": "SUPPORTING_FACT",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "719f3ed8d6a44af6540d3df1581499e25055d9d68cf805c69c41729303230ff7",
+      "atom_immutable_payload_sha256_by_id": {
+        "supporting_fact_01": "719f3ed8d6a44af6540d3df1581499e25055d9d68cf805c69c41729303230ff7"
+      },
+      "atom_source_block_snapshot_sha256": "c165aa90dd115b024eaaec438c6bb6eb3508e2c589ea017214b8f11932273725",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_01",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Each row is one matched month; opposing bars compare the two retrieved county series.\"]",
+      "content_payload": [
+        "Each row is one matched month; opposing bars compare the two retrieved county series."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this comparison",
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.05390835579514825,
+          "y1": 0.2825,
+          "x2": 0.40970350404312667,
+          "y2": 0.35583333333333333,
+          "cx": 0.23180592991913745,
+          "cy": 0.31916666666666665,
+          "width": 0.3557951482479784,
+          "height": 0.07333333333333336,
+          "aspect_ratio": 4.85175202156334
+        },
+        "area_fraction": 0.02609164420485176,
+        "primary_cell": "top_left",
+        "detector_score": 0.8113,
+        "assignment_score": 0.60164,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "7879ba0b5beeb273d7c3b2ace613035ad17fc0394edd6cb3b6c241c9f97e7d21",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "7879ba0b5beeb273d7c3b2ace613035ad17fc0394edd6cb3b6c241c9f97e7d21"
+      },
+      "atom_source_block_snapshot_sha256": "d0fe19453c876ea527069984d59e86889a36a9862d8d0093268cd99bcd112775",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Bar length encodes recorded precipitation in inches, and visible labels preserve the exact values.\"]",
+      "content_payload": [
+        "Bar length encodes recorded precipitation in inches, and visible labels preserve the exact values."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this comparison",
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.07142857142857142,
+          "y1": 0.4033333333333333,
+          "x2": 0.49865229110512127,
+          "y2": 0.4891666666666667,
+          "cx": 0.28504043126684636,
+          "cy": 0.44625000000000004,
+          "width": 0.4272237196765498,
+          "height": 0.08583333333333337,
+          "aspect_ratio": 4.9773637243869855
+        },
+        "area_fraction": 0.036670035938903875,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9548,
+        "assignment_score": 0.700816,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "15a645e23a4074039e0a5d92fa467699846ff7d42ef3d86650f9b60daf4044ce",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_02": "15a645e23a4074039e0a5d92fa467699846ff7d42ef3d86650f9b60daf4044ce"
+      },
+      "atom_source_block_snapshot_sha256": "d0fe19453c876ea527069984d59e86889a36a9862d8d0093268cd99bcd112775",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_action_panel_03",
+      "story_order_index": 6,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_03",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this comparison",
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 19,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.45956873315363883,
+          "y1": 0.7766666666666666,
+          "x2": 0.8274932614555256,
+          "y2": 0.9775,
+          "cx": 0.6435309973045822,
+          "cy": 0.8770833333333333,
+          "width": 0.36792452830188677,
+          "height": 0.20083333333333342,
+          "aspect_ratio": 1.8319893525405142
+        },
+        "area_fraction": 0.07389150943396229,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.5219,
+        "assignment_score": 0.820679,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_03",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8"
+      },
+      "atom_source_block_snapshot_sha256": "d0fe19453c876ea527069984d59e86889a36a9862d8d0093268cd99bcd112775",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "07_source_01",
+      "story_order_index": 7,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "410_wildfire-travel-speed-252801",
+        "page_index": 0,
+        "block_index": 21,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.8706199460916442,
+          "y1": 0.9275,
+          "x2": 0.977088948787062,
+          "y2": 0.9908333333333333,
+          "cx": 0.9238544474393531,
+          "cy": 0.9591666666666667,
+          "width": 0.10646900269541781,
+          "height": 0.06333333333333335,
+          "aspect_ratio": 1.6810895162434387
+        },
+        "area_fraction": 0.006743036837376463,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.6158,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d"
+      },
+      "atom_source_block_snapshot_sha256": "0d838bb9b0275ab2e940b907c2bf6948619e4b6cb2f49034571691c23de46477",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979",
+    "required_atom_count": 7,
+    "bound_atom_count": 8,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 3,
+        "groups": [
+          [
+            "action_01"
+          ],
+          [
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 9,
+    "action_atom_count": 3,
+    "action_panel_count": 3,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "410_wildfire-travel-speed-252801",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 8,
+    "bound_slot_count": 8,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "chart30": {
+    "case_count": 30,
+    "unique_chart_subtypes": 30,
+    "unique_layout_assignments": 30,
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "tonal_assignment": "odd_dark_even_mixed",
+    "workers": 2
+  },
+  "layoutbank82": {
+    "case_count": 82,
+    "layout_identity_source": "requirement filename",
+    "original_assets_redistributed": false
+  },
+  "random_seed": 24,
+  "sign_test": {
+    "null_win_probability": 0.5,
+    "ties_excluded": true,
+    "two_sided": true
+  }
+}

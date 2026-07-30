@@ -1,0 +1,92 @@
+{
+  "source_file": "spc-categories-circles-landscape.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the severe thunderstorm risk categories, including how severe thunderstorms are defined and the expected storm occurrence, coverage, duration, and intensity at each level, and remind readers that all thunderstorms carry lightning and flooding hazards.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Severe Thunderstorm Risk Categories"
+    },
+    {
+      "reading_order": 2,
+      "text": "Thunderstorms (no label)"
+    },
+    {
+      "reading_order": 3,
+      "text": "No severe storms expected"
+    },
+    {
+      "reading_order": 4,
+      "text": "Lightning/flooding threat\nexist with all storms"
+    },
+    {
+      "reading_order": 5,
+      "text": "Marginal (MRGL)"
+    },
+    {
+      "reading_order": 6,
+      "text": "Isolated severe storms possible"
+    },
+    {
+      "reading_order": 7,
+      "text": "Limited in duration and/or\ncoverage and/or intensity"
+    },
+    {
+      "reading_order": 8,
+      "text": "Slight (SLGT)"
+    },
+    {
+      "reading_order": 9,
+      "text": "Scattered severe storms possible"
+    },
+    {
+      "reading_order": 10,
+      "text": "Short-lived and/or not widespread,\nisolated intense storms"
+    },
+    {
+      "reading_order": 11,
+      "text": "Enhanced (ENH)"
+    },
+    {
+      "reading_order": 12,
+      "text": "Numerous severe storms possible"
+    },
+    {
+      "reading_order": 13,
+      "text": "More persistent and/or widespread,\na few intense"
+    },
+    {
+      "reading_order": 14,
+      "text": "Moderate (MDT)"
+    },
+    {
+      "reading_order": 15,
+      "text": "Widespread severe storms likely"
+    },
+    {
+      "reading_order": 16,
+      "text": "Long-lived, widespread and intense"
+    },
+    {
+      "reading_order": 17,
+      "text": "High (HIGH)"
+    },
+    {
+      "reading_order": 18,
+      "text": "Widespread severe storms expected"
+    },
+    {
+      "reading_order": 19,
+      "text": "Long-lived, very widespread and\nparticularly intense"
+    },
+    {
+      "reading_order": 20,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 21,
+      "text": "NWS defines a severe thunderstorm as measured wind gusts to at least 58 mph, and/or hail to at least one inch in diameter, and/or a tornado. All thunderstorm\ncategories imply lightning and the potential for flooding. Categories are also tied to the probability of a severe weather event within 25 miles of your location."
+    }
+  ],
+  "full_text": "Severe Thunderstorm Risk Categories\n\nThunderstorms (no label)\n\nNo severe storms expected\n\nLightning/flooding threat\nexist with all storms\n\nMarginal (MRGL)\n\nIsolated severe storms possible\n\nLimited in duration and/or\ncoverage and/or intensity\n\nSlight (SLGT)\n\nScattered severe storms possible\n\nShort-lived and/or not widespread,\nisolated intense storms\n\nEnhanced (ENH)\n\nNumerous severe storms possible\n\nMore persistent and/or widespread,\na few intense\n\nModerate (MDT)\n\nWidespread severe storms likely\n\nLong-lived, widespread and intense\n\nHigh (HIGH)\n\nWidespread severe storms expected\n\nLong-lived, very widespread and\nparticularly intense\n\n[ILLEGIBLE]\n\nNWS defines a severe thunderstorm as measured wind gusts to at least 58 mph, and/or hail to at least one inch in diameter, and/or a tornado. All thunderstorm\ncategories imply lightning and the potential for flooding. Categories are also tied to the probability of a severe weather event within 25 miles of your location."
+}

@@ -1,0 +1,529 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:37:31+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "48b5efcb59676dd91c1904aa2ebde843ecaa43129a22613e1618490a340c4867",
+  "narrative_plan_sha256": "6fcb1d43e3e5bd8b85f5bf0b4dd13880d5a8cdea0f4aeb5ac09f0e0011eb6039",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "200_helping-others-heat",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "87d55f9e4d6bfb5fae5844be7ae1b16296a11c49c6d04e329214e5a74b09b735",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 272,
+      "total_text_characters": 272,
+      "critical_characters": 205,
+      "average_action_length": 68.333,
+      "maximum_atom_length": 74,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 40,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 205,
+      "source_characters": 27,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "87d55f9e4d6bfb5fae5844be7ae1b16296a11c49c6d04e329214e5a74b09b735"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Monroe County, AL river stage comparison",
+      "content_payload": "Monroe County, AL river stage comparison",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "request.type"
+      ],
+      "claim_tags": [
+        "topic",
+        "location",
+        "request_scope"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.10827693909422176,
+          "y1": 0.1935185185185185,
+          "x2": 0.4424778761061947,
+          "y2": 0.30462962962962964,
+          "cx": 0.27537740760020823,
+          "cy": 0.24907407407407406,
+          "width": 0.33420093701197295,
+          "height": 0.11111111111111113,
+          "aspect_ratio": 3.007808433107756
+        },
+        "area_fraction": 0.037133437445774777,
+        "primary_cell": "top_left",
+        "detector_score": 0.9665,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "a3ddc61932fcf284af8f4d092b0115ff809de94f5996e606027ac958d55eadc3",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "a3ddc61932fcf284af8f4d092b0115ff809de94f5996e606027ac958d55eadc3"
+      },
+      "atom_source_block_snapshot_sha256": "f16aa0924bc44b70a35fd7f42017a124bbc2d44f64d122f4a8c74de5ebf5d8a2",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\", \"request.topic\"], \"label\": \"Observed river stage\", \"provenance_class\": \"A\", \"secondary_unit\": \"cfs\", \"secondary_value\": 125.73, \"source_target\": \"river_gauge_history\", \"status\": \"bound\", \"u...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Observed river stage",
+        "value": 7.23,
+        "unit": "ft",
+        "secondary_value": 125.73,
+        "secondary_unit": "cfs",
+        "source_target": "river_gauge_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value",
+          "request.topic"
+        ]
+      },
+      "source": "river_gauge_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value",
+        "request.topic"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "topic"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.01665799062988027,
+          "y1": 0.024074074074074074,
+          "x2": 0.8953669963560645,
+          "y2": 0.10740740740740741,
+          "cx": 0.4560124934929724,
+          "cy": 0.06574074074074074,
+          "width": 0.8787090057261843,
+          "height": 0.08333333333333334,
+          "aspect_ratio": 10.54450806871421
+        },
+        "area_fraction": 0.07322575047718204,
+        "primary_cell": "top_left",
+        "detector_score": 0.9448,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "0bf04b7f181e2be644389fc4341b6ad7a4ef6472dce521f7bbf04bf4567c53c7",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "0bf04b7f181e2be644389fc4341b6ad7a4ef6472dce521f7bbf04bf4567c53c7"
+      },
+      "atom_source_block_snapshot_sha256": "45bec8ce91db382482ec61e12e41719f1ed762c3214cc13ba3c151d19c6a9857",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Bubble Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"river_gauge_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Bubble Chart",
+        "source_targets": [
+          "river_gauge_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "river_gauge_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.5502342529932327,
+          "y1": 0.1527777777777778,
+          "x2": 0.9692868297761582,
+          "y2": 0.9416666666666667,
+          "cx": 0.7597605413846955,
+          "cy": 0.5472222222222223,
+          "width": 0.4190525767829255,
+          "height": 0.7888888888888889,
+          "aspect_ratio": 0.5311934071896239
+        },
+        "area_fraction": 0.3305859216843079,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9865,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "9b40c072d9367dd3bfda039d02113dfd1eebb5dea79fc03f8f49e9d66e58fe45",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "9b40c072d9367dd3bfda039d02113dfd1eebb5dea79fc03f8f49e9d66e58fe45"
+      },
+      "atom_source_block_snapshot_sha256": "d9523374e06815471efc9610d8cef56b98eabee7a43348ecc004af9a4a6433c8",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The reported time or period defines the context for later updates.\", \"Change is interpreted against later readings from the same gauge.\"]",
+      "content_payload": [
+        "The reported time or period defines the context for later updates.",
+        "Change is interpreted against later readings from the same gauge."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this reading",
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.10983862571577303,
+          "y1": 0.39537037037037037,
+          "x2": 0.5132743362831859,
+          "y2": 0.5101851851851852,
+          "cx": 0.31155648099947947,
+          "cy": 0.4527777777777778,
+          "width": 0.40343571056741284,
+          "height": 0.11481481481481481,
+          "aspect_ratio": 3.51379489849037
+        },
+        "area_fraction": 0.046320396398480734,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9712,
+        "assignment_score": 0.747138,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "e1a44a99897383e75a9669b700d4842738a5256946dc240221c1da374d7d52b7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "e1a44a99897383e75a9669b700d4842738a5256946dc240221c1da374d7d52b7",
+        "action_02": "4734765afbb310e9256265e50a3f41e4048c682b214f0e13ddf061eacd398fe1"
+      },
+      "atom_source_block_snapshot_sha256": "b1def78d3ffb7088dd615b46e2e81d0d29823542e90475ec2c7486caeaf6b146",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Local alerts remain the authority when river conditions or weather change.\"]",
+      "content_payload": [
+        "Local alerts remain the authority when river conditions or weather change."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this reading",
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.10879750130140552,
+          "y1": 0.6074074074074074,
+          "x2": 0.47058823529411764,
+          "y2": 0.7231481481481481,
+          "cx": 0.2896928682977616,
+          "cy": 0.6652777777777777,
+          "width": 0.3617907339927121,
+          "height": 0.1157407407407407,
+          "aspect_ratio": 3.1258719416970338
+        },
+        "area_fraction": 0.04187392754545278,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9726,
+        "assignment_score": 0.725795,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "051e52db66b07832f10b4c28ce674ca32f973bf14e8639e12a2db086c40065a6",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "051e52db66b07832f10b4c28ce674ca32f973bf14e8639e12a2db086c40065a6"
+      },
+      "atom_source_block_snapshot_sha256": "b1def78d3ffb7088dd615b46e2e81d0d29823542e90475ec2c7486caeaf6b146",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblrivergauge",
+      "content_payload": "Sources: flai.tblrivergauge",
+      "source": [
+        "flai.tblrivergauge"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "200_helping-others-heat",
+        "page_index": 0,
+        "block_index": 9,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.018740239458615304,
+          "y1": 0.8675925925925926,
+          "x2": 0.07704320666319625,
+          "y2": 0.9712962962962963,
+          "cx": 0.04789172306090578,
+          "cy": 0.9194444444444445,
+          "width": 0.05830296720458095,
+          "height": 0.10370370370370374,
+          "aspect_ratio": 0.5622071837584589
+        },
+        "area_fraction": 0.006046233636030619,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9468,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "b72c5b9b86b678e9d7edeeb455c6920b75d47757f26e0e9d276dac8abff6da80",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "b72c5b9b86b678e9d7edeeb455c6920b75d47757f26e0e9d276dac8abff6da80"
+      },
+      "atom_source_block_snapshot_sha256": "8ce12afbb70561aa94c6c35ee6fd1fab033656828414ef115f04ed7b73b357f5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "87d55f9e4d6bfb5fae5844be7ae1b16296a11c49c6d04e329214e5a74b09b735",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 4,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "200_helping-others-heat",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

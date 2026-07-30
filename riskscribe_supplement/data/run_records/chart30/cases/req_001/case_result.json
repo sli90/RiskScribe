@@ -1,0 +1,202 @@
+{
+  "case_id": "req_001",
+  "cohort": "standard_20",
+  "implementation_version": "1.0.0",
+  "status": "completed",
+  "requirement": "Show how Jefferson County, Alabama land cover is divided among its major categories.",
+  "topic": "land cover",
+  "locations": [
+    "Jefferson"
+  ],
+  "data_profile": "land_composition_few",
+  "source_target_ids": [
+    "land_cover_distribution"
+  ],
+  "target_subtype": "Pie Chart",
+  "selected_subtype": "Pie Chart",
+  "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+  "expected_category": "composition",
+  "elected_category": "composition",
+  "layout": {
+    "framework_id": "1",
+    "variant_label": "figure-dominant",
+    "document_id": "056__images_wrn_social_media_2017_170901_debris_flows"
+  },
+  "layout_assignment": {
+    "document_id": "056__images_wrn_social_media_2017_170901_debris_flows",
+    "compatibility_rank": 26,
+    "compatibility_score": 0.879414,
+    "framework_variant": "Framework 1 - figure-dominant",
+    "canvas": {
+      "width": 961.0,
+      "height": 481.0,
+      "aspect_ratio": 1.997920997920998,
+      "orientation": "landscape"
+    },
+    "chart_slot": {
+      "preference": "square",
+      "preferred_band_passed": true,
+      "target_aspect_ratio": 1.0,
+      "primary_slot_aspect_ratio": 0.950104,
+      "log_aspect_distance": 0.051184,
+      "visual_slot_count": 1,
+      "visual_slots": [
+        {
+          "block_id": "data_visual_01",
+          "block_type": "chart",
+          "area_fraction": 0.475546,
+          "physical_aspect_ratio": 0.950104
+        }
+      ]
+    },
+    "final_acceptance_eligible": true
+  },
+  "pipeline_status": "revised_approved",
+  "review": {
+    "status": "revised_approved",
+    "selected_round": 2,
+    "rounds_executed": 3,
+    "final_decision": {
+      "summary": "The five-metric scorecard is pass. Deterministic routing selected 0 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+      "status": "approved",
+      "mutable_revision_required": false,
+      "upstream_revision_required": false,
+      "phase4_compaction_required": false,
+      "human_review_required": false,
+      "hard_gate_failure_ids": [],
+      "mutable_finding_ids": [],
+      "upstream_finding_ids": [],
+      "canvas_compaction_finding_ids": [],
+      "human_finding_ids": [],
+      "deferred_minor_finding_ids": [],
+      "promoted_text_aesthetic_finding_ids": [],
+      "promoted_safe_focal_finding_ids": [],
+      "deferred_semantic_info_finding_ids": [],
+      "background_focal_authorizations": [],
+      "bounded_mutable_revision_allowed_with_upstream_findings": false,
+      "upstream_findings_block_final_approval": false,
+      "failed_metric_ids": [],
+      "instructions": [],
+      "repair_operations": [],
+      "phase4_action_requests": []
+    },
+    "actual_calls": {
+      "gemini": 1,
+      "claude": 3,
+      "openai_revision_rounds": 2
+    },
+    "revision_round_limit": 2
+  },
+  "duration_seconds": 442.55,
+  "usecase_sha256": "0e92329810d3a79734e35284c2f7a14bde5d9d5090c88b6a7bfe0d365bd65ad4",
+  "layout_assignment_sha256": "beee136aa9be06a69fc8c5ff75317ad5aa7b841115064840f16df54ae788f52f",
+  "immutable_input_sha256": "8e6a7f5911a4593462e6a8258c96f9784632523dc3763f3793ef2cd406660afe",
+  "execution": {
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "layout_selection_mode": "atom_compatible",
+    "layout_candidate_limit": 12,
+    "aesthetic_batch_context_sha256": "66594d10b9dea5af62b4f91944f79f7bcd223814cfd4ed9dc98dc942f86a09ce",
+    "tonal_mode": "dark"
+  },
+  "artifacts": {
+    "final_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/final.png",
+    "initial_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/initial.png",
+    "review_manifest": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/phase5/review_manifest.json",
+    "step2": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/step2_story_spec.json",
+    "step5": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/step5_scaffold_binding.json",
+    "layout_choice": "outputs/chart30_dark_mixed_agentic_v1/cases/req_001/layout_option_choice.json"
+  },
+  "selection_evidence": {
+    "eligible": true,
+    "eligible_subtypes": [
+      "Donut Chart",
+      "Pie Chart",
+      "Waffle Chart",
+      "Semicircle Donut"
+    ],
+    "eligible_option_count": 4,
+    "independent_top_1": "Donut Chart",
+    "selected_rank": 2,
+    "selection_source": "validated_user_or_evaluation_choice",
+    "option_basis": "ranked_eligible_subtype",
+    "elected_category": "composition"
+  },
+  "tonal_agentic_evaluation": {
+    "status": "pass",
+    "expected_tonal_mode": "dark",
+    "requested_mode_preserved": true,
+    "tonal_audit": {
+      "status": "pass",
+      "passed": true,
+      "requested_mode": "dark",
+      "background_relative_luminance": {
+        "paper": 0.0083,
+        "surface": 0.0149,
+        "plot": 0.0109
+      },
+      "foreground_relative_luminance": {
+        "ink": 0.9042,
+        "muted": 0.4529
+      },
+      "background_luminance_spread": 0.0067,
+      "failures": [],
+      "method": "wcag_relative_luminance_tonal_regime_v1"
+    },
+    "palette": {
+      "paper": "#101817",
+      "surface": "#172321",
+      "plot": "#121D1C",
+      "ink": "#F3F5EC",
+      "muted": "#A8B7AF",
+      "primary": "#E2A93B",
+      "secondary": "#58C7C2",
+      "highlight": "#FF8068",
+      "line": "#536B63",
+      "grid": "#344A44",
+      "chart_colors": [
+        "#E9B949",
+        "#62C9C3",
+        "#FF8068",
+        "#83C66A",
+        "#72A7E8",
+        "#D68BC4",
+        "#F09245",
+        "#B6A0E5"
+      ]
+    },
+    "primary_hue_degrees": 39.52,
+    "immutable_registry_equal_phase4_to_selected": true,
+    "quality_pass": true,
+    "quality_checks": {
+      "atom_integrity_preserved": true,
+      "no_text_truncation": true,
+      "text_within_surface_safe_area": true,
+      "layout_overlap_free": true,
+      "chart_internal_fit_passed": true,
+      "visual_encodings_explained": true,
+      "aesthetic_suitability_passed": true
+    },
+    "review": {
+      "status": "revised_approved",
+      "rounds_executed": 3,
+      "selected_round": 2,
+      "calls": {
+        "gemini": 1,
+        "claude": 3,
+        "openai_revision_rounds": 2
+      },
+      "text_aesthetic_findings": 2,
+      "text_aesthetic_finding_ids": [
+        "VIS-002",
+        "VIS-001"
+      ],
+      "repair_operations": [],
+      "failed_metric_ids": [],
+      "repair_feedback": null,
+      "mutable_revision_required": false
+    },
+    "review_approved": true,
+    "selected_artifact_source": "selected"
+  }
+}

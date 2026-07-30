@@ -1,0 +1,467 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:23:52+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "3613cb1cb1c13e6b19058612946b858c659fa125d1a9f1dd2e408239ef41b648",
+  "narrative_plan_sha256": "427a002ff11f59a7f4df5d88f65773878322bc158e81b939317fed1bff7f144a",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "153_floods-escalate-quickly",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "bfe3a70b2acb63717eb8e201ad36e109402116bb55e49da55c1ea27f1731a753",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 286,
+      "total_text_characters": 286,
+      "critical_characters": 228,
+      "average_action_length": 76.0,
+      "maximum_atom_length": 84,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 38,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 228,
+      "source_characters": 20,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "bfe3a70b2acb63717eb8e201ad36e109402116bb55e49da55c1ea27f1731a753"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Barbour County, AL crowding percentile",
+      "content_payload": "Barbour County, AL crowding percentile",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "topic"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "153_floods-escalate-quickly",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.02642857142857143,
+          "y1": 0.18424396442185514,
+          "x2": 0.42142857142857143,
+          "y2": 0.31512071156289706,
+          "cx": 0.22392857142857142,
+          "cy": 0.2496823379923761,
+          "width": 0.395,
+          "height": 0.13087674714104192,
+          "aspect_ratio": 3.0181067961165056
+        },
+        "area_fraction": 0.05169631512071156,
+        "primary_cell": "top_left",
+        "detector_score": 0.9834,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "1fa13ed1bd77b5b280affce3f850d872e102af906c0eb32a44c72ff64cea2b81",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "1fa13ed1bd77b5b280affce3f850d872e102af906c0eb32a44c72ff64cea2b81"
+      },
+      "atom_source_block_snapshot_sha256": "6ef8bf31992d6b6d136a21cc7619d9c76f88f7b1a4c8511e8b1c02d7792a1770",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Crowding percentile\", \"provenance_class\": \"A\", \"release_year\": null, \"source_target\": \"social_vulnerability_historical\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 98.48}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Crowding percentile",
+        "value": 98.48,
+        "unit": "%",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "release_year": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "153_floods-escalate-quickly",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.02214285714285714,
+          "y1": 0.052096569250317665,
+          "x2": 0.8307142857142857,
+          "y2": 0.156289707750953,
+          "cx": 0.42642857142857143,
+          "cy": 0.10419313850063533,
+          "width": 0.8085714285714286,
+          "height": 0.10419313850063533,
+          "aspect_ratio": 7.760313588850174
+        },
+        "area_fraction": 0.08424759484479943,
+        "primary_cell": "top_left",
+        "detector_score": 0.9723,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "bc561b4b71800d35c34ccecc74c73bd6c0832866358c4ed5d8cee39a5036d353",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "bc561b4b71800d35c34ccecc74c73bd6c0832866358c4ed5d8cee39a5036d353"
+      },
+      "atom_source_block_snapshot_sha256": "12c0ef32502d0375f6c239e2e7e136985e112ede12d525010faeed43c3c918b0",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Diverging Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"social_vulnerability_historical\"]}",
+      "content_payload": {
+        "chart_subtype": "Diverging Bar",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "153_floods-escalate-quickly",
+        "page_index": 0,
+        "block_index": 9,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.5057142857142857,
+          "y1": 0.1855146124523507,
+          "x2": 0.9771428571428571,
+          "y2": 0.9682337992376112,
+          "cx": 0.7414285714285713,
+          "cy": 0.576874205844981,
+          "width": 0.4714285714285714,
+          "height": 0.7827191867852605,
+          "aspect_ratio": 0.6022959183673469
+        },
+        "area_fraction": 0.3689961880559085,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9839,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "edafbf20a2d60715308b90f2028012cb887f5920a3ced37cbb4625c3f6a3c318",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "edafbf20a2d60715308b90f2028012cb887f5920a3ced37cbb4625c3f6a3c318"
+      },
+      "atom_source_block_snapshot_sha256": "1d1dd9735d74f2fc71d8ab0b7c9c974e2aba93bfeede842b071acac767db307d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\", \"The historical release does not replace curre...",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability.",
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "153_floods-escalate-quickly",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.16642857142857143,
+          "y1": 0.5374841168996188,
+          "x2": 0.4471428571428571,
+          "y2": 0.627700127064803,
+          "cx": 0.3067857142857143,
+          "cy": 0.582592121982211,
+          "width": 0.2807142857142857,
+          "height": 0.09021601016518421,
+          "aspect_ratio": 3.1115794768611678
+        },
+        "area_fraction": 0.025324922853512424,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9747,
+        "assignment_score": 0.64636,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+        "action_02": "c8960b1e1478e978d288eba98df1d725bec3a1a67a6bb71fa4b0bed26f489cbc",
+        "action_03": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblsvi",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "153_floods-escalate-quickly",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.025,
+          "y1": 0.8754764930114358,
+          "x2": 0.075,
+          "y2": 0.9682337992376112,
+          "cx": 0.05,
+          "cy": 0.9218551461245235,
+          "width": 0.049999999999999996,
+          "height": 0.0927573062261754,
+          "aspect_ratio": 0.5390410958904106
+        },
+        "area_fraction": 0.004637865311308769,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.8656,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e"
+      },
+      "atom_source_block_snapshot_sha256": "cc281bd8d8dd445a54c9e92e9f7ceffd09c7dd7fcec25a8e3bb8dd38ba9d54e0",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "bfe3a70b2acb63717eb8e201ad36e109402116bb55e49da55c1ea27f1731a753",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 6,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "153_floods-escalate-quickly",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

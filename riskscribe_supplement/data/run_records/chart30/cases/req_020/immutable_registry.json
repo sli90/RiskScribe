@@ -1,0 +1,540 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Cullman County, AL flooding records",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Cullman County, AL flooding records",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value",
+        "record_count"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Flood event history",
+        "value": 12,
+        "unit": "records",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Flood event history\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"records\", \"value\": 12}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Stacked Area",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Stacked Area\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "general",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Recommended actions",
+      "block_type": "action_text",
+      "content_payload": [
+        "Move to higher ground if flooding begins.",
+        "Never drive through floodwater."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Move to higher ground if flooding begins.\", \"Never drive through floodwater.\"]",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "general",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_02",
+      "story_role_id": 4,
+      "heading": "Recommended actions",
+      "block_type": "action_text",
+      "content_payload": [
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Follow local emergency alerts and evacuation instructions.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "flood_history": {
+      "status": "ok",
+      "target_id": "flood_history",
+      "records": [
+        {
+          "date": "2020",
+          "series": "Flash Flood",
+          "percent": 62.5
+        },
+        {
+          "date": "2020",
+          "series": "Flood",
+          "percent": 37.5
+        },
+        {
+          "date": "2021",
+          "series": "Flash Flood",
+          "percent": 90.0
+        },
+        {
+          "date": "2021",
+          "series": "Flood",
+          "percent": 10.0
+        },
+        {
+          "date": "2022",
+          "series": "Flash Flood",
+          "percent": 100.0
+        },
+        {
+          "date": "2022",
+          "series": "Flood",
+          "percent": 0.0
+        },
+        {
+          "date": "2023",
+          "series": "Flash Flood",
+          "percent": 0.0
+        },
+        {
+          "date": "2023",
+          "series": "Flood",
+          "percent": 100.0
+        },
+        {
+          "date": "2024",
+          "series": "Flash Flood",
+          "percent": 100.0
+        },
+        {
+          "date": "2024",
+          "series": "Flood",
+          "percent": 0.0
+        },
+        {
+          "date": "2025",
+          "series": "Flash Flood",
+          "percent": 100.0
+        },
+        {
+          "date": "2025",
+          "series": "Flood",
+          "percent": 0.0
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblfloodevents",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01043",
+        "county": "Cullman",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 754.394482709472,
+        "centroid_latitude": 34.128049298580315,
+        "centroid_longitude": -86.87352062379604
+      },
+      "summary": {
+        "record_count": 12,
+        "evaluation_profile": "temporal_part_to_whole"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "e50c8bcfd0779e3d46fb52a83326a36428e61c625e6ff7a28aa4627e32ff94c9",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "flooding",
+        "unit": null,
+        "display": "Flooding",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Cullman County, Alabama",
+          "type": "county",
+          "name": "Cullman",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Cullman County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Retrieved flood event records",
+        "value": 12,
+        "unit": "records",
+        "display": "Retrieved flood event records: 12 records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "record_count"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      },
+      {
+        "fact_id": "source.flood_history",
+        "kind": "source",
+        "label": "Source for flood_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblfloodevents",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblfloodevents",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.flood_history.count",
+        "kind": "record_count",
+        "label": "Retrieved flood_history record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "flood_history": "7f50855df4ccadc2ee845561b33f15fd574a54a21f41b379307025223fbe4968"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "flood_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "record_count",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "d64b43df3f39694dbc20961c567172ba143dd8651a6f3849ad24d81f4aaa3733"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_05cd9cb7d7940e3f006a6ad0915b54819d976bd1f0bdd8e77b",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 4.069,
+    "usage": {
+      "input_tokens": 4130,
+      "output_tokens": 233,
+      "total_tokens": 4363
+    },
+    "fact_packet_sha256": "d64b43df3f39694dbc20961c567172ba143dd8651a6f3849ad24d81f4aaa3733",
+    "prompt_context_sha256": "b53e3c20f2420641eca7dc3ae19971fd13f8ab25cd2d1baaaf054b3e65da1b91",
+    "plan": {
+      "angle": "Flooding records in Cullman County, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Cullman County, AL flooding records",
+        "fact_ids": [
+          "request.topic",
+          "request.location"
+        ],
+        "claim_tags": [
+          "topic",
+          "location"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Flood event history",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "record_count"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "91a85c1bc9382bd89424e50261e2631b0fa6965905ab18517745bd73e82f4cad",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "d64b43df3f39694dbc20961c567172ba143dd8651a6f3849ad24d81f4aaa3733",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

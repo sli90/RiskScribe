@@ -1,0 +1,1607 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-07-30T03:22:07+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Show how the combined recorded precipitation total for Madison and Montgomery Counties is composed by county and season.",
+  "step1_record": {
+    "topic": "rainfall",
+    "location": {
+      "raw": "Madison",
+      "type": "county",
+      "name": "Madison",
+      "state_abbr": "AL"
+    },
+    "request_type": "risk_brief",
+    "additional_locations": [
+      {
+        "raw": "Montgomery",
+        "type": "county",
+        "name": "Montgomery",
+        "state_abbr": "AL"
+      }
+    ]
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "override_used": true,
+    "source_payload_sha256": "5f5dbdebcab7371869125f49ee6462a556e835421ab992189654a6643ba4ac5b",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "no_row_filter",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical period",
+        "date": null,
+        "source": "keyword"
+      },
+      "source_payload_sha256": "5f5dbdebcab7371869125f49ee6462a556e835421ab992189654a6643ba4ac5b",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "precipitation_history": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 8,
+          "selected_record_count": 8,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "payload": {
+      "pipeline": "clearvis_step1_intake_router",
+      "version": "0.2.0-chart30-diverse-replay",
+      "user_requirement": "Show how the combined recorded precipitation total for Madison and Montgomery Counties is composed by county and season.",
+      "action_words": [
+        "precipitation"
+      ],
+      "time_context": {
+        "bucket": "historical",
+        "signals": [
+          "frozen_live_retrieval_evaluation"
+        ]
+      },
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Madison",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          },
+          {
+            "type": "county",
+            "name": "Montgomery",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "retrieval_plan": [
+        {
+          "target_id": "precipitation_history",
+          "priority": 1,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        }
+      ],
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "precipitation_history": {
+            "status": "ok",
+            "target_id": "precipitation_history",
+            "records": [
+              {
+                "group": "Madison",
+                "category": "Winter",
+                "percent": 14.819643633202956,
+                "raw_amount": 105.71
+              },
+              {
+                "group": "Madison",
+                "category": "Spring",
+                "percent": 15.73509413859332,
+                "raw_amount": 112.24
+              },
+              {
+                "group": "Madison",
+                "category": "Summer",
+                "percent": 11.68075591257658,
+                "raw_amount": 83.32
+              },
+              {
+                "group": "Madison",
+                "category": "Fall",
+                "percent": 8.2544756136883,
+                "raw_amount": 58.879999999999995
+              },
+              {
+                "group": "Montgomery",
+                "category": "Winter",
+                "percent": 11.804124433976813,
+                "raw_amount": 84.2
+              },
+              {
+                "group": "Montgomery",
+                "category": "Spring",
+                "percent": 14.30654273737926,
+                "raw_amount": 102.05
+              },
+              {
+                "group": "Montgomery",
+                "category": "Summer",
+                "percent": 14.61916978592758,
+                "raw_amount": 104.28000000000002
+              },
+              {
+                "group": "Montgomery",
+                "category": "Fall",
+                "percent": 8.7801937446552,
+                "raw_amount": 62.63
+              }
+            ],
+            "summary": {
+              "record_count": 8,
+              "evaluation_profile": "precipitation_season_share_grouped"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblmonthlyprecipitation",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01089",
+              "county": "Madison",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 811.451811001236,
+              "centroid_latitude": 34.76254371198812,
+              "centroid_longitude": -86.55161078600217
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01089",
+                "county": "Madison",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 811.451811001236,
+                "centroid_latitude": 34.76254371198812,
+                "centroid_longitude": -86.55161078600217
+              },
+              {
+                "fips_county_code": "01101",
+                "county": "Montgomery",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 801.802939758282,
+                "centroid_latitude": 32.22052664751583,
+                "centroid_longitude": -86.20140436276478
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "precipitation_season_share_grouped",
+              "operations": [
+                "map each immutable month to a meteorological season",
+                "sum precipitation by county and season",
+                "divide each county-season total by the combined retrieved total"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_004:Madison-Montgomery",
+              "source_records_sha256": "9759114dac8b84a9c2f45572d94e2ef0c6ea17439abaa76468a1ae8ac5720cd1",
+              "derived_records_sha256": "e06809c72fee962780c40cf66aa028332954b8b9ee4cf3b6f78149ed18067cc4",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 8,
+              "selected_record_count": 8,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "data_profile": "precipitation_season_share_grouped",
+        "locations": [
+          "Madison",
+          "Montgomery"
+        ],
+        "chart_option_policy": "evaluation_selected_from_deterministically_eligible_subtypes",
+        "immutable_after_step2": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "precipitation_history"
+          ]
+        }
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "no_row_filter",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical period",
+          "date": null,
+          "source": "keyword"
+        },
+        "source_payload_sha256": "5f5dbdebcab7371869125f49ee6462a556e835421ab992189654a6643ba4ac5b",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "precipitation_history": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 8,
+            "selected_record_count": 8,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": true,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 2,
+            "provenance": [
+              {
+                "source": "user_requirement",
+                "target_id": "county_locations",
+                "value": 2,
+                "fields": [
+                  "Madison",
+                  "Montgomery"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": 1,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": 2,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": 2,
+                "catalog_value": 1,
+                "retrieved_value": 2,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "few",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "few",
+                "retrieved_value": "few",
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "group",
+                  "percent",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": false,
+          "part_to_whole": true,
+          "n_series": 2,
+          "n_categories": "few",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "record_evidence": {
+          "precipitation_history": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": true,
+            "n_categories": "few",
+            "n_series": 2,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 8,
+            "record_fields": [
+              "category",
+              "group",
+              "percent",
+              "raw_amount"
+            ],
+            "numeric_fields": [
+              "percent",
+              "raw_amount"
+            ],
+            "relationship_numeric_fields": [
+              "percent",
+              "raw_amount"
+            ],
+            "categorical_fields": [
+              "category",
+              "group"
+            ],
+            "temporal_distinct_counts": {}
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "precipitation_history"
+        ],
+        "chart_shape_signature": {
+          "temporal": false,
+          "part_to_whole": true,
+          "n_series": 2,
+          "n_categories": "few",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 4,
+            "condition": "reference_cmp == yes",
+            "field": "reference_cmp",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 5,
+            "condition": "part_to_whole == yes",
+            "field": "part_to_whole",
+            "value": true,
+            "matched": true,
+            "category_id": "composition"
+          }
+        ],
+        "elected_category": {
+          "category_id": "composition",
+          "category_number": 1,
+          "label": "Composition",
+          "signature_rule": "part_to_whole = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "part_to_whole",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 2
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "composition",
+            "category_number": 1,
+            "label": "Composition",
+            "signature_rule": "part_to_whole = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "part_to_whole",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 2
+              },
+              {
+                "field": "n_categories",
+                "value": "few"
+              },
+              {
+                "field": "temporal",
+                "value": false
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Stacked Bar",
+            "score": 95,
+            "reason": "part_to_whole is true and multiple series/groups are present.",
+            "catalog_fit": "Parts of a total in one or a few bars.",
+            "rank": 1
+          },
+          {
+            "subtype": "Donut Chart",
+            "score": 90,
+            "reason": "part_to_whole is true with few categories.",
+            "catalog_fit": "Same as pie, with center space reserved for a total or label.",
+            "rank": 2
+          },
+          {
+            "subtype": "Pie Chart",
+            "score": 84,
+            "reason": "simple shares of one total are present.",
+            "catalog_fit": "Few parts, simple shares of a single total.",
+            "rank": 3
+          },
+          {
+            "subtype": "Waffle Chart",
+            "score": 74,
+            "reason": "percent/share fields can be represented as unit squares.",
+            "catalog_fit": "A proportion shown as a grid of unit squares.",
+            "rank": 4
+          },
+          {
+            "subtype": "Semicircle Donut",
+            "score": 68,
+            "reason": "works when the composition can be read as one proportion.",
+            "catalog_fit": "A single proportion or gauge-like read.",
+            "rank": 5
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Pie Chart",
+            "fit": "Few parts, simple shares of a single total."
+          },
+          {
+            "name": "Donut Chart",
+            "fit": "Same as pie, with center space reserved for a total or label."
+          },
+          {
+            "name": "Semicircle Donut",
+            "fit": "A single proportion or gauge-like read."
+          },
+          {
+            "name": "Stacked Bar",
+            "fit": "Parts of a total in one or a few bars."
+          },
+          {
+            "name": "Treemap",
+            "fit": "Many parts shown as nested or hierarchical rectangles."
+          },
+          {
+            "name": "Voronoi Treemap",
+            "fit": "Many parts as organic or irregular area packing."
+          },
+          {
+            "name": "Waffle Chart",
+            "fit": "A proportion shown as a grid of unit squares."
+          },
+          {
+            "name": "Proportional Area",
+            "fit": "Relative magnitudes shown by scaled shapes or circles."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Pie Chart",
+            "fit": "Few parts, simple shares of a single total."
+          },
+          {
+            "name": "Donut Chart",
+            "fit": "Same as pie, with center space reserved for a total or label."
+          },
+          {
+            "name": "Semicircle Donut",
+            "fit": "A single proportion or gauge-like read."
+          },
+          {
+            "name": "Stacked Bar",
+            "fit": "Parts of a total in one or a few bars."
+          },
+          {
+            "name": "Treemap",
+            "fit": "Many parts shown as nested or hierarchical rectangles."
+          },
+          {
+            "name": "Voronoi Treemap",
+            "fit": "Many parts as organic or irregular area packing."
+          },
+          {
+            "name": "Waffle Chart",
+            "fit": "A proportion shown as a grid of unit squares."
+          },
+          {
+            "name": "Proportional Area",
+            "fit": "Relative magnitudes shown by scaled shapes or circles."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        },
+        "selected_subtype": {
+          "subtype": "Stacked Bar",
+          "score": 95,
+          "reason": "part_to_whole is true and multiple series/groups are present.",
+          "catalog_fit": "Parts of a total in one or a few bars.",
+          "rank": 1,
+          "selection_source": "validated_user_or_evaluation_choice",
+          "elected_category_unchanged": true
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "part_to_whole_distribution"
+        ],
+        "elected_chart_category": {
+          "category_id": "composition",
+          "category_number": 1,
+          "label": "Composition",
+          "signature_rule": "part_to_whole = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "part_to_whole",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 2
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Stacked Bar",
+            "score": 95,
+            "reason": "part_to_whole is true and multiple series/groups are present.",
+            "catalog_fit": "Parts of a total in one or a few bars.",
+            "rank": 1
+          },
+          {
+            "subtype": "Donut Chart",
+            "score": 90,
+            "reason": "part_to_whole is true with few categories.",
+            "catalog_fit": "Same as pie, with center space reserved for a total or label.",
+            "rank": 2
+          },
+          {
+            "subtype": "Pie Chart",
+            "score": 84,
+            "reason": "simple shares of one total are present.",
+            "catalog_fit": "Few parts, simple shares of a single total.",
+            "rank": 3
+          },
+          {
+            "subtype": "Waffle Chart",
+            "score": 74,
+            "reason": "percent/share fields can be represented as unit squares.",
+            "catalog_fit": "A proportion shown as a grid of unit squares.",
+            "rank": 4
+          },
+          {
+            "subtype": "Semicircle Donut",
+            "score": 68,
+            "reason": "works when the composition can be read as one proportion.",
+            "catalog_fit": "A single proportion or gauge-like read.",
+            "rank": 5
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B curated knowledge is KG-only; this standalone run records empty KG if no node exists.",
+      "C": "Class C guidance uses approved templates when KG guidance is empty."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "18df98cf08fdc1391175931d67fe787b03981f9446f858e1779775cf5740d221",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Madison",
+            "type": "county",
+            "name": "Madison",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Montgomery",
+            "type": "county",
+            "name": "Montgomery",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Madison and Montgomery Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Recorded precipitation represented",
+        "value": 713.31,
+        "unit": "in",
+        "display": "Recorded precipitation represented: 713.31 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "713.3",
+          "713.31"
+        ],
+        "numeric_tokens": [
+          "713.3",
+          "713.31"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "256e8a81f662dccc56cb5e46b42e56afdc5b07cacfbeec366d28136846e01e9b"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0c3e2c8af755553f006a6ac35e8f30819e9f46e172e205f672",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 6.783,
+    "usage": {
+      "input_tokens": 4182,
+      "output_tokens": 234,
+      "total_tokens": 4416
+    },
+    "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+    "prompt_context_sha256": "57d80f2a0906923580dbcb7d9a5313c976420d65bb0b2ffd444ba1c94601f8f3",
+    "plan": {
+      "angle": "Rainfall in Madison and Montgomery Counties, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Rainfall in Madison and Montgomery Counties, AL",
+        "fact_ids": [
+          "request.topic",
+          "request.location"
+        ],
+        "claim_tags": [
+          "topic",
+          "location"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Recorded precipitation represented",
+        "fact_ids": [
+          "request.type",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "request_scope",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "ee8f5feea2d3e3d4f9528124bf0907c6de09631f317779c934990156bf9ec907",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Rainfall in Madison and Montgomery Counties, AL",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.topic",
+              "request.location"
+            ],
+            "claim_tags": [
+              "topic",
+              "location"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Recorded precipitation represented",
+              "value": 713.31,
+              "unit": "in",
+              "source_target": "precipitation_history",
+              "provenance_class": "A",
+              "record_count": 8,
+              "fact_ids": [
+                "request.type",
+                "hero.value"
+              ]
+            },
+            "source": "precipitation_history",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.type",
+              "hero.value"
+            ],
+            "claim_tags": [
+              "request_scope",
+              "observation_value"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Stacked Bar",
+            "source_targets": [
+              "precipitation_history"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified narrative context and official reference comparison when available",
+        "blocks": [],
+        "status": "not_available",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "KG guidance or approved Class C template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Each bar represents one county and is divided into seasonal segments.",
+              "Segment length encodes that county-season share of the combined retrieved total.",
+              "The selected period is historical and does not represent a current forecast."
+            ],
+            "heading": "About this composition",
+            "guidance_mode": "interpretive",
+            "source": "approved_template_library",
+            "template_id": "TPL-RAIN-08",
+            "template_label": "Historical county-season rainfall composition interpretation set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tblmonthlyprecipitation",
+            "source_tables": [
+              "flai.tblmonthlyprecipitation"
+            ],
+            "provenance_class": "A",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "empty",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "reason": "No curated KG guidance node is configured for this standalone Step 2 run."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-RAIN-08",
+        "guidance_mode": "interpretive",
+        "selection_reason": "Retrieved precipitation is a historical seasonal composition."
+      }
+    },
+    "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+    "narrative_plan_sha256": "ee8f5feea2d3e3d4f9528124bf0907c6de09631f317779c934990156bf9ec907",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 1,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 0.5,
+        "z": 0.2787320593948712,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Recorded precipitation represented",
+      "value": 713.31,
+      "unit": "in",
+      "source_target": "precipitation_history",
+      "provenance_class": "A",
+      "record_count": 8
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

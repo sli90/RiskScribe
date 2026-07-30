@@ -1,0 +1,52 @@
+{
+  "source_file": "outside-of-heatwaves.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn that heat-related deaths can occur outside heat waves and explain precautions for preventing heat illness, hot-car deaths, and harm to those at higher risk.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "HEAT DANGER"
+    },
+    {
+      "reading_order": 2,
+      "text": "BEYOND HEATWAVES"
+    },
+    {
+      "reading_order": 3,
+      "text": "Most heat-related deaths occur outside of\nheat waves. Stay Weather-Ready!"
+    },
+    {
+      "reading_order": 4,
+      "text": "Avoid overexertion and stay hydrated."
+    },
+    {
+      "reading_order": 5,
+      "text": "Heat stroke can occur even during\nmoderate heat."
+    },
+    {
+      "reading_order": 6,
+      "text": "NEVER leave people or pets in a vehicle."
+    },
+    {
+      "reading_order": 7,
+      "text": "Hot car deaths occur year-round."
+    },
+    {
+      "reading_order": 8,
+      "text": "Assist those who are at higher risk"
+    },
+    {
+      "reading_order": 9,
+      "text": "for heat-related illness, including children,\npregnant people, and older adults."
+    },
+    {
+      "reading_order": 10,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 11,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "HEAT DANGER\n\nBEYOND HEATWAVES\n\nMost heat-related deaths occur outside of\nheat waves. Stay Weather-Ready!\n\nAvoid overexertion and stay hydrated.\n\nHeat stroke can occur even during\nmoderate heat.\n\nNEVER leave people or pets in a vehicle.\n\nHot car deaths occur year-round.\n\nAssist those who are at higher risk\n\nfor heat-related illness, including children,\npregnant people, and older adults.\n\nweather.gov\n\nNOAA"
+}

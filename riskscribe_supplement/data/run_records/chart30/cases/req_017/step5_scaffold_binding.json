@@ -1,0 +1,526 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:01:23+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "f814db341c018fdb76b58049119e56e1387d2a4f963163d0efc400e1a0843202",
+  "narrative_plan_sha256": "736085aff5b94fa4f95feb9d50acafd72787b689ce8b25ba040b6a8abfbca2e8",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "1",
+    "variant_id_within_framework": "1",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 1 - figure-dominant",
+    "document_id": "188_heat-hotcarseries-petsafety-1",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "574ee16f8d88afb4eb6a7be75f2a22a061f3e0c9dbcd53c288140e8614248873",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 272,
+      "total_text_characters": 272,
+      "critical_characters": 205,
+      "average_action_length": 68.333,
+      "maximum_atom_length": 74,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 40,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 205,
+      "source_characters": 27,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "574ee16f8d88afb4eb6a7be75f2a22a061f3e0c9dbcd53c288140e8614248873"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Montgomery County river stage at 3.08 ft",
+      "content_payload": "Montgomery County river stage at 3.08 ft",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "topic"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.4242581988547631,
+          "y1": 0.28425925925925927,
+          "x2": 0.8917230609057782,
+          "y2": 0.3388888888888889,
+          "cx": 0.6579906298802707,
+          "cy": 0.3115740740740741,
+          "width": 0.4674648620510151,
+          "height": 0.05462962962962964,
+          "aspect_ratio": 8.556983915510106
+        },
+        "area_fraction": 0.025537432278712868,
+        "primary_cell": "top_right",
+        "detector_score": 0.9414,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "0d86d84f256e7f3cec123cee3f6c6b33ad6db7e363f5b1b6ec876bb34adcea08",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "0d86d84f256e7f3cec123cee3f6c6b33ad6db7e363f5b1b6ec876bb34adcea08"
+      },
+      "atom_source_block_snapshot_sha256": "92ca94b6db8a0bc1b51d09023b459074277ad737ffbe858d6c822cabb09b2d07",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Observed river stage\", \"provenance_class\": \"A\", \"secondary_unit\": null, \"secondary_value\": null, \"source_target\": \"river_gauge_history\", \"status\": \"bound\", \"unit\": \"ft\", \"value\":...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Observed river stage",
+        "value": 3.08,
+        "unit": "ft",
+        "secondary_value": null,
+        "secondary_unit": null,
+        "source_target": "river_gauge_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "river_gauge_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.40916189484643417,
+          "y1": 0.11481481481481481,
+          "x2": 0.9448204060385216,
+          "y2": 0.2037037037037037,
+          "cx": 0.6769911504424779,
+          "cy": 0.15925925925925927,
+          "width": 0.5356585111920874,
+          "height": 0.08888888888888888,
+          "aspect_ratio": 6.026158250910984
+        },
+        "area_fraction": 0.0476140898837411,
+        "primary_cell": "top_right",
+        "detector_score": 0.8966,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "de613fa79a0f8115d4667619df26319b12c8aee6d39308c4658b04af8b86f1d4",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "de613fa79a0f8115d4667619df26319b12c8aee6d39308c4658b04af8b86f1d4"
+      },
+      "atom_source_block_snapshot_sha256": "8e3a5850bf6193d3a9756f26e6cc9255794f87491678c538a9fb7656dd80a52f",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Stepped Line\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"river_gauge_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Stepped Line",
+        "source_targets": [
+          "river_gauge_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "river_gauge_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 0.3742842269651223,
+          "y2": 0.9972222222222222,
+          "cx": 0.18714211348256116,
+          "cy": 0.4986111111111111,
+          "width": 0.3742842269651223,
+          "height": 0.9972222222222222,
+          "aspect_ratio": 0.3753268014134931
+        },
+        "area_fraction": 0.3732445485568859,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9696,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "07354db8ed3c56f4e00eb95e9da5f4d23dc7380bfb244ea2b116849cc1da3b02",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "07354db8ed3c56f4e00eb95e9da5f4d23dc7380bfb244ea2b116849cc1da3b02"
+      },
+      "atom_source_block_snapshot_sha256": "0b9ac89da3ba7608de7594defdc26febae91ef50885c53526f08580a44c0ff0d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The reported time or period defines the context for later updates.\", \"Change is interpreted against later readings from the same gauge.\"]",
+      "content_payload": [
+        "The reported time or period defines the context for later updates.",
+        "Change is interpreted against later readings from the same gauge."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this reading",
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.40707964601769914,
+          "y1": 0.4703703703703704,
+          "x2": 0.8651743883394065,
+          "y2": 0.5638888888888889,
+          "cx": 0.6361270171785528,
+          "cy": 0.5171296296296296,
+          "width": 0.4580947423217074,
+          "height": 0.0935185185185185,
+          "aspect_ratio": 4.898438828786575
+        },
+        "area_fraction": 0.042840341643048556,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9761,
+        "assignment_score": 0.730434,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "e1a44a99897383e75a9669b700d4842738a5256946dc240221c1da374d7d52b7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "e1a44a99897383e75a9669b700d4842738a5256946dc240221c1da374d7d52b7",
+        "action_02": "4734765afbb310e9256265e50a3f41e4048c682b214f0e13ddf061eacd398fe1"
+      },
+      "atom_source_block_snapshot_sha256": "b1def78d3ffb7088dd615b46e2e81d0d29823542e90475ec2c7486caeaf6b146",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Local alerts remain the authority when river conditions or weather change.\"]",
+      "content_payload": [
+        "Local alerts remain the authority when river conditions or weather change."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this reading",
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.40760020822488285,
+          "y1": 0.6842592592592592,
+          "x2": 0.877147319104633,
+          "y2": 0.775,
+          "cx": 0.642373763664758,
+          "cy": 0.7296296296296296,
+          "width": 0.4695471108797501,
+          "height": 0.09074074074074079,
+          "aspect_ratio": 5.174600813776835
+        },
+        "area_fraction": 0.04260705265390327,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9734,
+        "assignment_score": 0.729314,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "051e52db66b07832f10b4c28ce674ca32f973bf14e8639e12a2db086c40065a6",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "051e52db66b07832f10b4c28ce674ca32f973bf14e8639e12a2db086c40065a6"
+      },
+      "atom_source_block_snapshot_sha256": "b1def78d3ffb7088dd615b46e2e81d0d29823542e90475ec2c7486caeaf6b146",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblrivergauge",
+      "content_payload": "Sources: flai.tblrivergauge",
+      "source": [
+        "flai.tblrivergauge"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "188_heat-hotcarseries-petsafety-1",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.4117647058823529,
+          "y1": 0.825,
+          "x2": 0.47631441957313897,
+          "y2": 0.9407407407407408,
+          "cx": 0.4440395627277459,
+          "cy": 0.8828703703703704,
+          "width": 0.06454971369078605,
+          "height": 0.11574074074074081,
+          "aspect_ratio": 0.5577095262883911
+        },
+        "area_fraction": 0.007471031677174315,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.856,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "b72c5b9b86b678e9d7edeeb455c6920b75d47757f26e0e9d276dac8abff6da80",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "b72c5b9b86b678e9d7edeeb455c6920b75d47757f26e0e9d276dac8abff6da80"
+      },
+      "atom_source_block_snapshot_sha256": "8ce12afbb70561aa94c6c35ee6fd1fab033656828414ef115f04ed7b73b357f5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "574ee16f8d88afb4eb6a7be75f2a22a061f3e0c9dbcd53c288140e8614248873",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 3,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "188_heat-hotcarseries-petsafety-1",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

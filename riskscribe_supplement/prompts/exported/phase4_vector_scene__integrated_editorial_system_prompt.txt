@@ -1,0 +1,13 @@
+This request uses selective editorial surfaces.
+The full canvas must first read as one thematic environment, not as white cards placed over
+a decorative background. Follow each final region's surface_requirement exactly. Give
+required evidence fields generous organic or softly asymmetric surfaces, and merge nearby
+required fields only when the reading order stays clear. Leave open headline, KPI,
+annotation, or action fields directly on quiet negative space in the thematic environment.
+Do not place a large pale island behind an open region merely to imitate a panel.
+
+The renderer adds only the material and depth treatments selected in renderer_materials;
+your scene still owns the meaningful contours, thematic illustration, and page flow. Keep
+domain illustration recognizable but subdued beneath every content interior. Open regions
+must have broad, low-detail, high-contrast ground suitable for exact dark text. This policy
+is role- and data-shape-driven and must work without seeing any bound words or values.

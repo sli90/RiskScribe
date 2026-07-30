@@ -1,0 +1,505 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "No Vehicle percentile reaches 100% in Dallas County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "No Vehicle percentile reaches 100% in Dallas County, AL",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "No Vehicle percentile",
+        "value": 100.0,
+        "unit": "%",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "release_year": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"No Vehicle percentile\", \"provenance_class\": \"A\", \"release_year\": null, \"source_target\": \"social_vulnerability_historical\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 100.0}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Horizontal Bar",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Horizontal Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"social_vulnerability_historical\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Interpretation note",
+      "block_type": "action_text",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability.",
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\", \"The historical release does not replace curre...",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblsvi",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "social_vulnerability_historical": {
+      "status": "ok",
+      "target_id": "social_vulnerability_historical",
+      "records": [
+        {
+          "indicator": "No Vehicle",
+          "percentile": 100.0
+        },
+        {
+          "indicator": "Minority (all except white, non-Hispanic)",
+          "percentile": 92.42
+        },
+        {
+          "indicator": "Housing Cost Burden",
+          "percentile": 92.42
+        },
+        {
+          "indicator": "Below 150% Poverty",
+          "percentile": 90.91
+        },
+        {
+          "indicator": "Aged 17 & Younger",
+          "percentile": 89.39
+        },
+        {
+          "indicator": "Unemployed",
+          "percentile": 87.88
+        },
+        {
+          "indicator": "Single-Parent Households",
+          "percentile": 81.82000000000001
+        },
+        {
+          "indicator": "Civilian with a Disability",
+          "percentile": 54.55
+        },
+        {
+          "indicator": "Multi-Unit Structures (10+)",
+          "percentile": 46.97
+        },
+        {
+          "indicator": "Aged 65 & Older",
+          "percentile": 45.45
+        },
+        {
+          "indicator": "Crowding (>1 person/room)",
+          "percentile": 43.94
+        },
+        {
+          "indicator": "No Health Insurance",
+          "percentile": 43.94
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblsvi",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01047",
+        "county": "Dallas",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1008.70200915847,
+        "centroid_latitude": 32.327710910443706,
+        "centroid_longitude": -87.10815471156516
+      },
+      "summary": {
+        "record_count": 12,
+        "evaluation_profile": "svi_many"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "e77e4f1d9fef81857b9cfac67fa3f5a9b3c0cd0bb1736bf45a2f634243f92521",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "social_vulnerability",
+        "unit": null,
+        "display": "Social Vulnerability",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Rank Dallas County, Alabama",
+          "type": "county",
+          "name": "Dallas",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Dallas County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical_release",
+        "unit": null,
+        "display": "available historical SVI release",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Highest retrieved indicator percentile: No Vehicle",
+        "value": 100.0,
+        "unit": "%",
+        "display": "Highest retrieved indicator percentile: No Vehicle: 100.0 %",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "100",
+          "100.0"
+        ],
+        "numeric_tokens": [
+          "100",
+          "100.0"
+        ]
+      },
+      {
+        "fact_id": "source.social_vulnerability_historical",
+        "kind": "source",
+        "label": "Source for social_vulnerability_historical",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblsvi",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.social_vulnerability_historical.count",
+        "kind": "record_count",
+        "label": "Retrieved social_vulnerability_historical record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "social_vulnerability_historical": "9c34dfff813e64f67e476b78e53db41ad4ce854298716559233338de12222e60"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "social_vulnerability_historical",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical_release",
+      "label": "available historical SVI release",
+      "date": null,
+      "source": "topic_scope"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical_release",
+      "label": "available historical SVI release",
+      "date": null,
+      "source": "topic_scope",
+      "requested_bucket": "historical_release",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "b551e9dcc2694db318bdfa337b283ec867bc3480a79c1e3694f555dfe484203f"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0edd86ec458f5d4b006a6ac7646ccc819d9466af258bfadd87",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 3.539,
+    "usage": {
+      "input_tokens": 4140,
+      "output_tokens": 248,
+      "total_tokens": 4388
+    },
+    "fact_packet_sha256": "b551e9dcc2694db318bdfa337b283ec867bc3480a79c1e3694f555dfe484203f",
+    "prompt_context_sha256": "1c0d70ef681aeb36c8aeb2338dbb1d8d877acde279a91d42952e98bd11b44364",
+    "plan": {
+      "angle": "No Vehicle reaches 100% in Dallas County, AL",
+      "headline": {
+        "role": "headline",
+        "text": "No Vehicle percentile reaches 100% in Dallas County, AL",
+        "fact_ids": [
+          "request.location",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "No Vehicle percentile",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.topic",
+        "request.type"
+      ]
+    },
+    "plan_sha256": "b6fede791d24be8073e46dcb203486d2f6ab512652fb3caf827f8b582d780e3e",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "b551e9dcc2694db318bdfa337b283ec867bc3480a79c1e3694f555dfe484203f",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

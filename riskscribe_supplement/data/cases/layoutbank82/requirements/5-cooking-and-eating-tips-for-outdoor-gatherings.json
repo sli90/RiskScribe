@@ -1,0 +1,152 @@
+{
+  "source_file": "5-cooking-and-eating-tips-for-outdoor-gatherings.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Instruya sobre cómo prevenir las enfermedades transmitidas por alimentos al preparar, empacar, limpiar, cocinar y controlar el tiempo de los alimentos en reuniones al aire libre, y advierta que las bacterias se multiplican más rápidamente en climas cálidos.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "5"
+    },
+    {
+      "reading_order": 2,
+      "text": "Consejos Para Cocinar Y Comer en\nSus Reuniones Al Aire Libre"
+    },
+    {
+      "reading_order": 3,
+      "text": "FDA"
+    },
+    {
+      "reading_order": 4,
+      "text": "Las bacterias transmitidas por los alimentos se multiplican más rápidamente\nen climas cálidos. Esto puede provocar una enfermedad transmitida por los\nalimentos (también conocida como intoxicación alimentaria)."
+    },
+    {
+      "reading_order": 5,
+      "text": "Siga estos consejos para asegurarse de que su canasta de picnic y su hielera estén llenas teniendo en mente la inocuidad alimentaria."
+    },
+    {
+      "reading_order": 6,
+      "text": "1."
+    },
+    {
+      "reading_order": 7,
+      "text": "PREPARE\nEN CASA"
+    },
+    {
+      "reading_order": 8,
+      "text": "Descongele las carnes, aves y\nmariscos en el refrigerador, en\nagua fría o en el microondas. Los\nalimentos descongelados en agua\nfría o en el microondas deben\ncocinarse inmediatamente."
+    },
+    {
+      "reading_order": 9,
+      "text": "No reutilice la salsa de marinado\nque hayan tocado alimentos\ncrudos, a menos que la haya\nhervido primero."
+    },
+    {
+      "reading_order": 10,
+      "text": "Lave todas las frutas y verduras\nantes de comerlas, incluso si\nplanea pelarlas."
+    },
+    {
+      "reading_order": 11,
+      "text": "2."
+    },
+    {
+      "reading_order": 12,
+      "text": "EMPAQUE CORRECTAMENTE\nSU HIELERA"
+    },
+    {
+      "reading_order": 13,
+      "text": "ALIMENTOS CRUDOS"
+    },
+    {
+      "reading_order": 14,
+      "text": "ALIMENTOS LISTOS PARA COMER"
+    },
+    {
+      "reading_order": 15,
+      "text": "Empaque su hielera con mucho hielo o\npaquetes de hielo congelados y asegúrese\nde que esté a 40°F o menos."
+    },
+    {
+      "reading_order": 16,
+      "text": "Empaque las carnes, aves y mariscos\ncrudos en una hielera separada de los\nalimentos que ya están cocidos o listos\npara comer, como bebidas, frutas y\nverduras."
+    },
+    {
+      "reading_order": 17,
+      "text": "Ponga las hieleras en el compartimiento\nentre los pasajeros del automóvil, que\ngeneralmente es más fresco que la\ncajuela o el maletero."
+    },
+    {
+      "reading_order": 18,
+      "text": "3."
+    },
+    {
+      "reading_order": 19,
+      "text": "MANTÉNGA\nLIMPIO"
+    },
+    {
+      "reading_order": 20,
+      "text": "Lávese las manos con agua y jabón\nantes y después de manipular alimentos."
+    },
+    {
+      "reading_order": 21,
+      "text": "Si no tiene acceso a agua corriente, use\nuna botella de agua, un poco de jabón,\ny toallas de papel, o considere usar\ntoallitas húmedas desechables para\nlavarse las manos."
+    },
+    {
+      "reading_order": 22,
+      "text": "Nunca use la misma bandeja y utensilios\npara alimentos cocidos que se usó para\ncarnes, aves o mariscos crudos."
+    },
+    {
+      "reading_order": 23,
+      "text": "AGUA"
+    },
+    {
+      "reading_order": 24,
+      "text": "JABÓN"
+    },
+    {
+      "reading_order": 25,
+      "text": "4."
+    },
+    {
+      "reading_order": 26,
+      "text": "COCINE LOS ALIMENTOS\nCOMPLETAMENTE"
+    },
+    {
+      "reading_order": 27,
+      "text": "Hamburguesas\n160°F"
+    },
+    {
+      "reading_order": 28,
+      "text": "Pollo\n165°F"
+    },
+    {
+      "reading_order": 29,
+      "text": "Bistecs\n145°F"
+    },
+    {
+      "reading_order": 30,
+      "text": "Pescado\n145°F"
+    },
+    {
+      "reading_order": 31,
+      "text": "Cocine las carnes, aves y\nmariscos a una temperatura\ninterna segura. ¡Siempre use un\ntermómetro para alimentos para\nestar seguro!"
+    },
+    {
+      "reading_order": 32,
+      "text": "Cocine las hamburguesas a\nuna temperatura interna de\n160°F, el pollo y el pavo\n(incluido el molido) a 165°F\ny los bistecs, chuletas y\npescado a 145°F."
+    },
+    {
+      "reading_order": 33,
+      "text": "5."
+    },
+    {
+      "reading_order": 34,
+      "text": "PONGA\nATENCIÓN AL TIEMPO"
+    },
+    {
+      "reading_order": 35,
+      "text": "No deje que los alimentos fríos o calientes se queden\nen la \"Zona de Peligro\" (entre 40°F y 140°F) durante\nmás de 2 horas, o 1 hora si la temperatura exterior es\nsuperior a los 90°F."
+    },
+    {
+      "reading_order": 36,
+      "text": "Mantenga las hieleras portátiles alejadas del sol directo\ncuando estén al aire libre y manténgalas cerradas lo\nmás posible que pueda."
+    }
+  ],
+  "full_text": "5\n\nConsejos Para Cocinar Y Comer en\nSus Reuniones Al Aire Libre\n\nFDA\n\nLas bacterias transmitidas por los alimentos se multiplican más rápidamente\nen climas cálidos. Esto puede provocar una enfermedad transmitida por los\nalimentos (también conocida como intoxicación alimentaria).\n\nSiga estos consejos para asegurarse de que su canasta de picnic y su hielera estén llenas teniendo en mente la inocuidad alimentaria.\n\n1.\n\nPREPARE\nEN CASA\n\nDescongele las carnes, aves y\nmariscos en el refrigerador, en\nagua fría o en el microondas. Los\nalimentos descongelados en agua\nfría o en el microondas deben\ncocinarse inmediatamente.\n\nNo reutilice la salsa de marinado\nque hayan tocado alimentos\ncrudos, a menos que la haya\nhervido primero.\n\nLave todas las frutas y verduras\nantes de comerlas, incluso si\nplanea pelarlas.\n\n2.\n\nEMPAQUE CORRECTAMENTE\nSU HIELERA\n\nALIMENTOS CRUDOS\n\nALIMENTOS LISTOS PARA COMER\n\nEmpaque su hielera con mucho hielo o\npaquetes de hielo congelados y asegúrese\nde que esté a 40°F o menos.\n\nEmpaque las carnes, aves y mariscos\ncrudos en una hielera separada de los\nalimentos que ya están cocidos o listos\npara comer, como bebidas, frutas y\nverduras.\n\nPonga las hieleras en el compartimiento\nentre los pasajeros del automóvil, que\ngeneralmente es más fresco que la\ncajuela o el maletero.\n\n3.\n\nMANTÉNGA\nLIMPIO\n\nLávese las manos con agua y jabón\nantes y después de manipular alimentos.\n\nSi no tiene acceso a agua corriente, use\nuna botella de agua, un poco de jabón,\ny toallas de papel, o considere usar\ntoallitas húmedas desechables para\nlavarse las manos.\n\nNunca use la misma bandeja y utensilios\npara alimentos cocidos que se usó para\ncarnes, aves o mariscos crudos.\n\nAGUA\n\nJABÓN\n\n4.\n\nCOCINE LOS ALIMENTOS\nCOMPLETAMENTE\n\nHamburguesas\n160°F\n\nPollo\n165°F\n\nBistecs\n145°F\n\nPescado\n145°F\n\nCocine las carnes, aves y\nmariscos a una temperatura\ninterna segura. ¡Siempre use un\ntermómetro para alimentos para\nestar seguro!\n\nCocine las hamburguesas a\nuna temperatura interna de\n160°F, el pollo y el pavo\n(incluido el molido) a 165°F\ny los bistecs, chuletas y\npescado a 145°F.\n\n5.\n\nPONGA\nATENCIÓN AL TIEMPO\n\nNo deje que los alimentos fríos o calientes se queden\nen la \"Zona de Peligro\" (entre 40°F y 140°F) durante\nmás de 2 horas, o 1 hora si la temperatura exterior es\nsuperior a los 90°F.\n\nMantenga las hieleras portátiles alejadas del sol directo\ncuando estén al aire libre y manténgalas cerradas lo\nmás posible que pueda."
+}

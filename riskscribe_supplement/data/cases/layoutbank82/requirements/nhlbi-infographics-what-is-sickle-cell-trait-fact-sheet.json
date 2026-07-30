@@ -1,0 +1,152 @@
+{
+  "source_file": "nhlbi-infographics-what-is-sickle-cell-trait-fact-sheet.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain sickle cell trait, including how it differs from sickle cell disease, who is affected in the United States, how it is identified through newborn screening, possible health complications, and ways people can protect their health.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "WHAT IS SICKLE CELL TRAIT?"
+    },
+    {
+      "reading_order": 2,
+      "text": "People have sickle cell trait when they inherit a copy of the sickle cell gene\nfrom one parent and a copy of the gene for normal hemoglobin, called\nhemoglobin A, from the other. People who have sickle cell trait make about\n60 percent normal hemoglobin (hemoglobin A), and about 40 percent sickle\nhemoglobin (hemoglobin S). They may be called carriers because they can\npass on the gene for sickle hemoglobin when they have children."
+    },
+    {
+      "reading_order": 3,
+      "text": "Is sickle cell trait the same\nas sickle cell disease?"
+    },
+    {
+      "reading_order": 4,
+      "text": "No, they are different. Sickle cell disease is a\nblood disorder that affects the shape of red blood\ncells and can cause episodes of pain, anemia,\nand other problems. Most people with sickle\ncell trait have no symptoms and usually carry\non normal lives. Sickle cell trait does not lead to\nsickle cell disease."
+    },
+    {
+      "reading_order": 5,
+      "text": "Also, while people with sickle cell trait have only\none copy of the sickle cell disease gene, people\nwith sickle cell disease either have two copies\nof the sickle cell gene, or one copy of the sickle\ncell gene and another faulty hemoglobin gene.\nHowever, people with sickle cell trait can pass\ntheir sickle cell gene down to their children. If both\nparents have sickle cell trait, there is a greater\nchance that one or more of their children will be\nborn with sickle cell disease."
+    },
+    {
+      "reading_order": 6,
+      "text": "Who is affected by sickle\ncell trait?"
+    },
+    {
+      "reading_order": 7,
+      "text": "Anyone can have sickle cell trait, but it is most\ncommon among people with African, Middle\nEastern, Mediterranean, or South Asian ancestry."
+    },
+    {
+      "reading_order": 8,
+      "text": "•  More than 2 million people in the United States\n   and about 1 in 13 Black babies born in the\n   United States have sickle cell trait."
+    },
+    {
+      "reading_order": 9,
+      "text": "•  Sickle cell disease, on the other hand, affects\n   more than 100,000 people in the United States\n   and 9 out of 10 of those people are of African\n   ancestry or identify as Black."
+    },
+    {
+      "reading_order": 10,
+      "text": "How do I know if\nI have sickle cell trait?"
+    },
+    {
+      "reading_order": 11,
+      "text": "In the United States babies are screened for\nmany inherited conditions including sickle\ncell disease and sickle cell trait as part of\nthe newborn screening program at a state\nnewborn screening lab."
+    },
+    {
+      "reading_order": 12,
+      "text": "•  Within the first 24-48 hours after birth,\n   a baby’s heel is pricked and a few drops\n   of blood are collected onto a special\n   paper card."
+    },
+    {
+      "reading_order": 13,
+      "text": "•  If the screening test is positive, the\n   baby’s doctor will order more tests to\n   find out for sure if the baby has sickle\n   cell trait or sickle cell disease and offer\n   genetic counseling if needed."
+    },
+    {
+      "reading_order": 14,
+      "text": "For more information about newborn screening\nlabs, visit www.cdc.gov/newborn-screening."
+    },
+    {
+      "reading_order": 15,
+      "text": "If you are unsure of your sickle cell status,\ntalk to your healthcare provider to find out if\nyou may need to be tested."
+    },
+    {
+      "reading_order": 16,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 17,
+      "text": "NIH\nNational Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 18,
+      "text": "Blood Diseases\n& Disorders\nEducation Program"
+    },
+    {
+      "reading_order": 19,
+      "text": "sicklecell.nhlbi.nih.gov"
+    },
+    {
+      "reading_order": 20,
+      "text": "WHAT IS SICKLE CELL TRAIT?"
+    },
+    {
+      "reading_order": 21,
+      "text": "What health problems might\npeople living with sickle cell\ntrait have?"
+    },
+    {
+      "reading_order": 22,
+      "text": "Sickle cell trait almost never causes serious\nmedical problems, but in rare cases some\npeople can experience complications such\nas damage to their kidneys or spleen. They\nalso may be at increased risk of developing\nblood clots, and they are at a higher risk of\ndeveloping complications if they experience\nan eye injury."
+    },
+    {
+      "reading_order": 23,
+      "text": "A person with sickle cell trait is more likely\nto have complications if their body needs\nmore oxygen than usual, such as when they\nengage in intense physical activity, become\ndehydrated, are active at high elevations,\nor are exposed to extreme hot or cold\ntemperatures. Tell your healthcare provider\nif you experience pain at high altitudes or\nnotice dark colored urine."
+    },
+    {
+      "reading_order": 24,
+      "text": "How can people living with sickle\ncell trait take care of their health?"
+    },
+    {
+      "reading_order": 25,
+      "text": "Whether you have sickle cell trait or not, it’s\nimportant to be proactive about your overall\nhealth. Make sure you:"
+    },
+    {
+      "reading_order": 26,
+      "text": "•  Drink plenty of water"
+    },
+    {
+      "reading_order": 27,
+      "text": "•  Eat a healthy diet"
+    },
+    {
+      "reading_order": 28,
+      "text": "•  Exercise regularly"
+    },
+    {
+      "reading_order": 29,
+      "text": "•  Get enough sleep"
+    },
+    {
+      "reading_order": 30,
+      "text": "•  Manage stress"
+    },
+    {
+      "reading_order": 31,
+      "text": "•  Do not smoke"
+    },
+    {
+      "reading_order": 32,
+      "text": "For more information, visit\nnhlbi.nih.gov/health/sickle-\ncell-disease/sickle-cell-trait"
+    },
+    {
+      "reading_order": 33,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 34,
+      "text": "NIH\nNational Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 35,
+      "text": "Blood Diseases\n& Disorders\nEducation Program"
+    },
+    {
+      "reading_order": 36,
+      "text": "NIH Publication No. 25-HL-3060\nMarch 2025"
+    }
+  ],
+  "full_text": "WHAT IS SICKLE CELL TRAIT?\n\nPeople have sickle cell trait when they inherit a copy of the sickle cell gene\nfrom one parent and a copy of the gene for normal hemoglobin, called\nhemoglobin A, from the other. People who have sickle cell trait make about\n60 percent normal hemoglobin (hemoglobin A), and about 40 percent sickle\nhemoglobin (hemoglobin S). They may be called carriers because they can\npass on the gene for sickle hemoglobin when they have children.\n\nIs sickle cell trait the same\nas sickle cell disease?\n\nNo, they are different. Sickle cell disease is a\nblood disorder that affects the shape of red blood\ncells and can cause episodes of pain, anemia,\nand other problems. Most people with sickle\ncell trait have no symptoms and usually carry\non normal lives. Sickle cell trait does not lead to\nsickle cell disease.\n\nAlso, while people with sickle cell trait have only\none copy of the sickle cell disease gene, people\nwith sickle cell disease either have two copies\nof the sickle cell gene, or one copy of the sickle\ncell gene and another faulty hemoglobin gene.\nHowever, people with sickle cell trait can pass\ntheir sickle cell gene down to their children. If both\nparents have sickle cell trait, there is a greater\nchance that one or more of their children will be\nborn with sickle cell disease.\n\nWho is affected by sickle\ncell trait?\n\nAnyone can have sickle cell trait, but it is most\ncommon among people with African, Middle\nEastern, Mediterranean, or South Asian ancestry.\n\n•  More than 2 million people in the United States\n   and about 1 in 13 Black babies born in the\n   United States have sickle cell trait.\n\n•  Sickle cell disease, on the other hand, affects\n   more than 100,000 people in the United States\n   and 9 out of 10 of those people are of African\n   ancestry or identify as Black.\n\nHow do I know if\nI have sickle cell trait?\n\nIn the United States babies are screened for\nmany inherited conditions including sickle\ncell disease and sickle cell trait as part of\nthe newborn screening program at a state\nnewborn screening lab.\n\n•  Within the first 24-48 hours after birth,\n   a baby’s heel is pricked and a few drops\n   of blood are collected onto a special\n   paper card.\n\n•  If the screening test is positive, the\n   baby’s doctor will order more tests to\n   find out for sure if the baby has sickle\n   cell trait or sickle cell disease and offer\n   genetic counseling if needed.\n\nFor more information about newborn screening\nlabs, visit www.cdc.gov/newborn-screening.\n\nIf you are unsure of your sickle cell status,\ntalk to your healthcare provider to find out if\nyou may need to be tested.\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\nNational Heart, Lung,\nand Blood Institute\n\nBlood Diseases\n& Disorders\nEducation Program\n\nsicklecell.nhlbi.nih.gov\n\nWHAT IS SICKLE CELL TRAIT?\n\nWhat health problems might\npeople living with sickle cell\ntrait have?\n\nSickle cell trait almost never causes serious\nmedical problems, but in rare cases some\npeople can experience complications such\nas damage to their kidneys or spleen. They\nalso may be at increased risk of developing\nblood clots, and they are at a higher risk of\ndeveloping complications if they experience\nan eye injury.\n\nA person with sickle cell trait is more likely\nto have complications if their body needs\nmore oxygen than usual, such as when they\nengage in intense physical activity, become\ndehydrated, are active at high elevations,\nor are exposed to extreme hot or cold\ntemperatures. Tell your healthcare provider\nif you experience pain at high altitudes or\nnotice dark colored urine.\n\nHow can people living with sickle\ncell trait take care of their health?\n\nWhether you have sickle cell trait or not, it’s\nimportant to be proactive about your overall\nhealth. Make sure you:\n\n•  Drink plenty of water\n\n•  Eat a healthy diet\n\n•  Exercise regularly\n\n•  Get enough sleep\n\n•  Manage stress\n\n•  Do not smoke\n\nFor more information, visit\nnhlbi.nih.gov/health/sickle-\ncell-disease/sickle-cell-trait\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\nNational Heart, Lung,\nand Blood Institute\n\nBlood Diseases\n& Disorders\nEducation Program\n\nNIH Publication No. 25-HL-3060\nMarch 2025"
+}

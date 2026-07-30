@@ -1,0 +1,64 @@
+{
+  "source_file": "lightning-types-infographic.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the different types of lightning and related atmospheric electrical phenomena, including how they occur and their defining characteristics.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "LIGHTNING TYPES"
+    },
+    {
+      "reading_order": 2,
+      "text": "In cloud-to-ground lightning (CG),\na stepped leader, will zigzag downward\nin roughly 50-yard segments in a forked\npattern. This stepped leader is invisible to\nthe human eye."
+    },
+    {
+      "reading_order": 3,
+      "text": "A return stroke of bright luminosity travels\nabout 60,000 miles per second back towards\nthe cloud. A flash consists of one or perhaps\nas many as 20 return strokes."
+    },
+    {
+      "reading_order": 4,
+      "text": "Cloud flashes sometimes have visible channels that\nextend out into the air around the storm but do not\nstrike the ground, known as cloud-to-air (CA)."
+    },
+    {
+      "reading_order": 5,
+      "text": "The terms sheet lightning or intra-cloud lightning (IC)\nrefers to lightning embedded within a cloud that lights\nup as a sheet of luminosity during the flash."
+    },
+    {
+      "reading_order": 6,
+      "text": "Lightning can also travel from cloud-to-cloud (CC)."
+    },
+    {
+      "reading_order": 7,
+      "text": "Large thunderstorms are capable of producing\nother kinds of electrical phenomena called\ntransient luminous events (TLEs) that occur\nhigh in the atmosphere. They are rarely observed\nvisually and not well understood."
+    },
+    {
+      "reading_order": 8,
+      "text": "The most common TLEs include red sprites,\nblue jets, and elves."
+    },
+    {
+      "reading_order": 9,
+      "text": "Ball lightning is a rare and randomly occurring\nbright ball of light observed floating or moving\nthrough the atmosphere close to the ground."
+    },
+    {
+      "reading_order": 10,
+      "text": "Observations have widely-varying identifying\ncharacteristics for ball lightning, but the most\ncommon description is that of a sphere having\na radius of 15–50 cm, orange or reddish in color,\nand lasting for only a few seconds."
+    },
+    {
+      "reading_order": 11,
+      "text": "weather.gov/lightning"
+    },
+    {
+      "reading_order": 12,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION"
+    },
+    {
+      "reading_order": 13,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 14,
+      "text": "U.S. DEPARTMENT OF COMMERCE"
+    }
+  ],
+  "full_text": "LIGHTNING TYPES\n\nIn cloud-to-ground lightning (CG),\na stepped leader, will zigzag downward\nin roughly 50-yard segments in a forked\npattern. This stepped leader is invisible to\nthe human eye.\n\nA return stroke of bright luminosity travels\nabout 60,000 miles per second back towards\nthe cloud. A flash consists of one or perhaps\nas many as 20 return strokes.\n\nCloud flashes sometimes have visible channels that\nextend out into the air around the storm but do not\nstrike the ground, known as cloud-to-air (CA).\n\nThe terms sheet lightning or intra-cloud lightning (IC)\nrefers to lightning embedded within a cloud that lights\nup as a sheet of luminosity during the flash.\n\nLightning can also travel from cloud-to-cloud (CC).\n\nLarge thunderstorms are capable of producing\nother kinds of electrical phenomena called\ntransient luminous events (TLEs) that occur\nhigh in the atmosphere. They are rarely observed\nvisually and not well understood.\n\nThe most common TLEs include red sprites,\nblue jets, and elves.\n\nBall lightning is a rare and randomly occurring\nbright ball of light observed floating or moving\nthrough the atmosphere close to the ground.\n\nObservations have widely-varying identifying\ncharacteristics for ball lightning, but the most\ncommon description is that of a sphere having\na radius of 15–50 cm, orange or reddish in color,\nand lasting for only a few seconds.\n\nweather.gov/lightning\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\n\nNOAA\n\nU.S. DEPARTMENT OF COMMERCE"
+}

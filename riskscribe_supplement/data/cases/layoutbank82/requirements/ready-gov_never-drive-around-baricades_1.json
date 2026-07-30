@@ -1,0 +1,28 @@
+{
+  "source_file": "ready-gov_never-drive-around-baricades_1.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people never to drive around flood barricades, explaining the risk of vehicle fatalities, unknown water depth, and unstable ground after water recedes.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "NEVER DRIVE\nAROUND\nBARRICADES"
+    },
+    {
+      "reading_order": 2,
+      "text": "Most flood-related fatalities\noccur in vehicles."
+    },
+    {
+      "reading_order": 3,
+      "text": "You don’t know how deep the water is."
+    },
+    {
+      "reading_order": 4,
+      "text": "Even when the water recedes,\nthe ground may be unstable."
+    },
+    {
+      "reading_order": 5,
+      "text": "Ready®"
+    }
+  ],
+  "full_text": "NEVER DRIVE\nAROUND\nBARRICADES\n\nMost flood-related fatalities\noccur in vehicles.\n\nYou don’t know how deep the water is.\n\nEven when the water recedes,\nthe ground may be unstable.\n\nReady®"
+}

@@ -1,0 +1,100 @@
+{
+  "source_file": "less-sodium-in-your-diet.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Encourage choosing foods with less sodium and explain how the Daily Value per serving identifies a high-sodium option.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Choose\nLess Sodium"
+    },
+    {
+      "reading_order": 2,
+      "text": "Nutrition Facts"
+    },
+    {
+      "reading_order": 3,
+      "text": "4 servings per container"
+    },
+    {
+      "reading_order": 4,
+      "text": "Serving size 1 1/2 cup (208g)"
+    },
+    {
+      "reading_order": 5,
+      "text": "Amount per serving"
+    },
+    {
+      "reading_order": 6,
+      "text": "Calories"
+    },
+    {
+      "reading_order": 7,
+      "text": "240"
+    },
+    {
+      "reading_order": 8,
+      "text": "% Daily Value*"
+    },
+    {
+      "reading_order": 9,
+      "text": "Total Fat 4g"
+    },
+    {
+      "reading_order": 10,
+      "text": "5%"
+    },
+    {
+      "reading_order": 11,
+      "text": "Saturated Fat 1.5g"
+    },
+    {
+      "reading_order": 12,
+      "text": "8%"
+    },
+    {
+      "reading_order": 13,
+      "text": "Trans Fat 0g"
+    },
+    {
+      "reading_order": 14,
+      "text": "Cholesterol 5mg"
+    },
+    {
+      "reading_order": 15,
+      "text": "2%"
+    },
+    {
+      "reading_order": 16,
+      "text": "Sodium 460mg"
+    },
+    {
+      "reading_order": 17,
+      "text": "20%"
+    },
+    {
+      "reading_order": 18,
+      "text": "Dietary Fiber 7g"
+    },
+    {
+      "reading_order": 19,
+      "text": "25%"
+    },
+    {
+      "reading_order": 20,
+      "text": "Total Sugars 4g"
+    },
+    {
+      "reading_order": 21,
+      "text": "Includes 2g Added Sugars"
+    },
+    {
+      "reading_order": 22,
+      "text": "4%"
+    },
+    {
+      "reading_order": 23,
+      "text": "20% DV\nor more per\nserving is\nconsidered\nhigh!"
+    }
+  ],
+  "full_text": "Choose\nLess Sodium\n\nNutrition Facts\n\n4 servings per container\n\nServing size 1 1/2 cup (208g)\n\nAmount per serving\n\nCalories\n\n240\n\n% Daily Value*\n\nTotal Fat 4g\n\n5%\n\nSaturated Fat 1.5g\n\n8%\n\nTrans Fat 0g\n\nCholesterol 5mg\n\n2%\n\nSodium 460mg\n\n20%\n\nDietary Fiber 7g\n\n25%\n\nTotal Sugars 4g\n\nIncludes 2g Added Sugars\n\n4%\n\n20% DV\nor more per\nserving is\nconsidered\nhigh!"
+}

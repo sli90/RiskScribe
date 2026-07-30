@@ -1,0 +1,52 @@
+{
+  "source_file": "hpw-2022-evacuation-plan.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how to prepare for a hurricane by developing an evacuation plan, including checking evacuation zones, planning routes and supplies, accounting for pets, and following official evacuation orders.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Hurricane Preparedness"
+    },
+    {
+      "reading_order": 2,
+      "text": "Develop an Evacuation Plan"
+    },
+    {
+      "reading_order": 3,
+      "text": "HURRICANE\nEVACUATION\nROUTE"
+    },
+    {
+      "reading_order": 4,
+      "text": "Find out if\nyou live in an\nevacuation zone"
+    },
+    {
+      "reading_order": 5,
+      "text": "INTERSTATE\n495"
+    },
+    {
+      "reading_order": 6,
+      "text": "Plan several\nroutes"
+    },
+    {
+      "reading_order": 7,
+      "text": "Have a go bag\nfor supplies"
+    },
+    {
+      "reading_order": 8,
+      "text": "Plan for\nyour pets"
+    },
+    {
+      "reading_order": 9,
+      "text": "Follow evacuation\norders if given"
+    },
+    {
+      "reading_order": 10,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 11,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "Hurricane Preparedness\n\nDevelop an Evacuation Plan\n\nHURRICANE\nEVACUATION\nROUTE\n\nFind out if\nyou live in an\nevacuation zone\n\nINTERSTATE\n495\n\nPlan several\nroutes\n\nHave a go bag\nfor supplies\n\nPlan for\nyour pets\n\nFollow evacuation\norders if given\n\nweather.gov\n\nNOAA"
+}

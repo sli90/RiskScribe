@@ -1,0 +1,32 @@
+{
+  "source_file": "tsunami-know-your-zone.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Encourage people to learn their tsunami hazard zone and direct them to tsunami safety information.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Know Your Zone!"
+    },
+    {
+      "reading_order": 2,
+      "text": "Tsunamis"
+    },
+    {
+      "reading_order": 3,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION"
+    },
+    {
+      "reading_order": 4,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 5,
+      "text": "U.S. DEPARTMENT OF COMMERCE"
+    },
+    {
+      "reading_order": 6,
+      "text": "weather.gov/tsunamisafety"
+    }
+  ],
+  "full_text": "Know Your Zone!\n\nTsunamis\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\n\nNOAA\n\nU.S. DEPARTMENT OF COMMERCE\n\nweather.gov/tsunamisafety"
+}

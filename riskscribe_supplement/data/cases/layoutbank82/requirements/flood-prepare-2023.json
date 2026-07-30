@@ -1,0 +1,44 @@
+{
+  "source_file": "flood-prepare-2023.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how to prepare for floods before they happen by checking floodplain risk, planning alternate routes around roads likely to flood, and identifying the fastest way to higher ground.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "PREPARE FOR FLOODS\nBEFORE THEY HAPPEN"
+    },
+    {
+      "reading_order": 2,
+      "text": "Flooding can occur any time of year.\nAre you prepared?"
+    },
+    {
+      "reading_order": 3,
+      "text": "Find out if you’re in a floodplain."
+    },
+    {
+      "reading_order": 4,
+      "text": "Visit floodsmart.gov to learn more."
+    },
+    {
+      "reading_order": 5,
+      "text": "Determine the roads likely to flood"
+    },
+    {
+      "reading_order": 6,
+      "text": "so that you can plan alternate routes."
+    },
+    {
+      "reading_order": 7,
+      "text": "Identify the fastest way to\nhigher ground."
+    },
+    {
+      "reading_order": 8,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 9,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "PREPARE FOR FLOODS\nBEFORE THEY HAPPEN\n\nFlooding can occur any time of year.\nAre you prepared?\n\nFind out if you’re in a floodplain.\n\nVisit floodsmart.gov to learn more.\n\nDetermine the roads likely to flood\n\nso that you can plan alternate routes.\n\nIdentify the fastest way to\nhigher ground.\n\nweather.gov\n\nNOAA"
+}

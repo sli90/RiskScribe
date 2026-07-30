@@ -1,0 +1,502 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "topic"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Barbour County, AL crowding percentile",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Barbour County, AL crowding percentile",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Crowding percentile",
+        "value": 98.48,
+        "unit": "%",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "release_year": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Crowding percentile\", \"provenance_class\": \"A\", \"release_year\": null, \"source_target\": \"social_vulnerability_historical\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 98.48}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Diverging Bar",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Diverging Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"social_vulnerability_historical\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Interpretation note",
+      "block_type": "action_text",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability.",
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\", \"The historical release does not replace curre...",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblsvi",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "social_vulnerability_historical": {
+      "status": "ok",
+      "target_id": "social_vulnerability_historical",
+      "records": [
+        {
+          "indicator": "Crowding (>1 person/room)",
+          "percentile": 98.48,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "Group Quarters",
+          "percentile": 98.48,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "No High School Diploma",
+          "percentile": 98.48,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "Single-Parent Households",
+          "percentile": 95.45,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "No Vehicle",
+          "percentile": 95.45,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "English Language Proficiency (limited)",
+          "percentile": 90.91,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "Below 150% Poverty",
+          "percentile": 86.36,
+          "baseline": 50.0
+        },
+        {
+          "indicator": "Minority (all except white, non-Hispanic)",
+          "percentile": 81.82000000000001,
+          "baseline": 50.0
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblsvi",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01005",
+        "county": "Barbour",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 901.2763016824,
+        "centroid_latitude": 31.86787575659881,
+        "centroid_longitude": -85.38946410309921
+      },
+      "summary": {
+        "record_count": 8,
+        "evaluation_profile": "svi_reference"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "9b629c22c235a7328303311656212dd1c4555af1ed33d117d43ee909831d8ce5",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "social_vulnerability",
+        "unit": null,
+        "display": "Social Vulnerability",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Barbour County, Alabama",
+          "type": "county",
+          "name": "Barbour",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Barbour County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical_release",
+        "unit": null,
+        "display": "available historical SVI release",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Highest retrieved indicator percentile: Crowding (>1 person/room)",
+        "value": 98.48,
+        "unit": "%",
+        "display": "Highest retrieved indicator percentile: Crowding (>1 person/room): 98.48 %",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "98.48",
+          "98.5"
+        ],
+        "numeric_tokens": [
+          "1",
+          "98.48",
+          "98.5"
+        ]
+      },
+      {
+        "fact_id": "source.social_vulnerability_historical",
+        "kind": "source",
+        "label": "Source for social_vulnerability_historical",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblsvi",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.social_vulnerability_historical.count",
+        "kind": "record_count",
+        "label": "Retrieved social_vulnerability_historical record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "social_vulnerability_historical": "7db7a49c36d34819a0784e32e07a272f6f79c1d20e311ecc2bfabc93e21e50e8"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "social_vulnerability_historical",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical_release",
+      "label": "available historical SVI release",
+      "date": null,
+      "source": "topic_scope"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical_release",
+      "label": "available historical SVI release",
+      "date": null,
+      "source": "topic_scope",
+      "requested_bucket": "historical_release",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "3613cb1cb1c13e6b19058612946b858c659fa125d1a9f1dd2e408239ef41b648"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_070422d1e9ac301d006a6ad1d3523c81a3a7303c490595e45e",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 4.852,
+    "usage": {
+      "input_tokens": 1970,
+      "output_tokens": 118,
+      "total_tokens": 2088
+    },
+    "fact_packet_sha256": "3613cb1cb1c13e6b19058612946b858c659fa125d1a9f1dd2e408239ef41b648",
+    "prompt_context_sha256": "c42bc9d23e270a7b92009b8baf12e299c630e2fee20459f1cefaffba28c8448c",
+    "plan": {
+      "angle": "Barbour County, AL social vulnerability",
+      "headline": {
+        "role": "headline",
+        "text": "Barbour County, AL crowding percentile",
+        "fact_ids": [
+          "request.location",
+          "hero.value",
+          "request.topic"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value",
+          "topic"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Crowding percentile",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "427a002ff11f59a7f4df5d88f65773878322bc158e81b939317fed1bff7f144a",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "3613cb1cb1c13e6b19058612946b858c659fa125d1a9f1dd2e408239ef41b648",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

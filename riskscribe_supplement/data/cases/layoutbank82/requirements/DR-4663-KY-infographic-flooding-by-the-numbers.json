@@ -1,0 +1,240 @@
+{
+  "source_file": "DR-4663-KY-infographic-flooding-by-the-numbers.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize Kentucky flood recovery assistance, including aid to survivors and households, small-business and home loans, public assistance projects, temporary housing, flood insurance claims, and voluntary property acquisition.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "DR-4663-KY FLOODING\nRECOVERY UPDATE\nBY THE NUMBERS"
+    },
+    {
+      "reading_order": 2,
+      "text": "Individual & Public Assistance"
+    },
+    {
+      "reading_order": 3,
+      "text": "Public Assistance"
+    },
+    {
+      "reading_order": 4,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 5,
+      "text": "FEMA Individuals and Households Program"
+    },
+    {
+      "reading_order": 6,
+      "text": "$107.9M"
+    },
+    {
+      "reading_order": 7,
+      "text": "Total Approved for Survivors"
+    },
+    {
+      "reading_order": 8,
+      "text": "$94M"
+    },
+    {
+      "reading_order": 9,
+      "text": "Housing Assistance"
+    },
+    {
+      "reading_order": 10,
+      "text": "Home Repair Assistance"
+    },
+    {
+      "reading_order": 11,
+      "text": "5,900\nHouseholds"
+    },
+    {
+      "reading_order": 12,
+      "text": "Rental Assistance"
+    },
+    {
+      "reading_order": 13,
+      "text": "5,289\nRenters"
+    },
+    {
+      "reading_order": 14,
+      "text": "$13.7M"
+    },
+    {
+      "reading_order": 15,
+      "text": "Other Needs Assistance"
+    },
+    {
+      "reading_order": 16,
+      "text": "U.S. Small\nBusiness Administration"
+    },
+    {
+      "reading_order": 17,
+      "text": "SBA"
+    },
+    {
+      "reading_order": 18,
+      "text": "780"
+    },
+    {
+      "reading_order": 19,
+      "text": "Total Loans Approved"
+    },
+    {
+      "reading_order": 20,
+      "text": "$58,817,000"
+    },
+    {
+      "reading_order": 21,
+      "text": "Total Dollars Approved"
+    },
+    {
+      "reading_order": 22,
+      "text": "730\nHome Loans Approved"
+    },
+    {
+      "reading_order": 23,
+      "text": "$53,021,600\nTotal Dollars Approved"
+    },
+    {
+      "reading_order": 24,
+      "text": "50\nBusiness Loans Approved"
+    },
+    {
+      "reading_order": 25,
+      "text": "$5,795,400\nTotal Dollars Approved"
+    },
+    {
+      "reading_order": 26,
+      "text": "Public Assistance-Projects by Category"
+    },
+    {
+      "reading_order": 27,
+      "text": "$49.4M\nTotal Obligated"
+    },
+    {
+      "reading_order": 28,
+      "text": "408\nTotal Projects"
+    },
+    {
+      "reading_order": 29,
+      "text": "Public\nUtilities"
+    },
+    {
+      "reading_order": 30,
+      "text": "50"
+    },
+    {
+      "reading_order": 31,
+      "text": "Recreation/\nOther"
+    },
+    {
+      "reading_order": 32,
+      "text": "18"
+    },
+    {
+      "reading_order": 33,
+      "text": "Total\nAdmin Cost"
+    },
+    {
+      "reading_order": 34,
+      "text": "14"
+    },
+    {
+      "reading_order": 35,
+      "text": "Debris\nRemoval"
+    },
+    {
+      "reading_order": 36,
+      "text": "28"
+    },
+    {
+      "reading_order": 37,
+      "text": "Protective\nMeasures"
+    },
+    {
+      "reading_order": 38,
+      "text": "72"
+    },
+    {
+      "reading_order": 39,
+      "text": "Roads &\nBridges"
+    },
+    {
+      "reading_order": 40,
+      "text": "204"
+    },
+    {
+      "reading_order": 41,
+      "text": "Water\nFacilities"
+    },
+    {
+      "reading_order": 42,
+      "text": "0"
+    },
+    {
+      "reading_order": 43,
+      "text": "Public\nBuildings"
+    },
+    {
+      "reading_order": 44,
+      "text": "22"
+    },
+    {
+      "reading_order": 45,
+      "text": "FEMA Direct Temporary Housing"
+    },
+    {
+      "reading_order": 46,
+      "text": "129"
+    },
+    {
+      "reading_order": 47,
+      "text": "Total Housed"
+    },
+    {
+      "reading_order": 48,
+      "text": "92"
+    },
+    {
+      "reading_order": 49,
+      "text": "Currently\nHoused"
+    },
+    {
+      "reading_order": 50,
+      "text": "37"
+    },
+    {
+      "reading_order": 51,
+      "text": "Moved from\nTemporary to\nPermanent\nHousing"
+    },
+    {
+      "reading_order": 52,
+      "text": "National Flood Insurance Program"
+    },
+    {
+      "reading_order": 53,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 54,
+      "text": "400+\nClaims paid"
+    },
+    {
+      "reading_order": 55,
+      "text": "$24M\nTotal"
+    },
+    {
+      "reading_order": 56,
+      "text": "Voluntary Participants/FEMA Acquisition"
+    },
+    {
+      "reading_order": 57,
+      "text": "241\nproperties"
+    },
+    {
+      "reading_order": 58,
+      "text": "$40.9M\nTotal"
+    }
+  ],
+  "full_text": "DR-4663-KY FLOODING\nRECOVERY UPDATE\nBY THE NUMBERS\n\nIndividual & Public Assistance\n\nPublic Assistance\n\nFEMA\n\nFEMA Individuals and Households Program\n\n$107.9M\n\nTotal Approved for Survivors\n\n$94M\n\nHousing Assistance\n\nHome Repair Assistance\n\n5,900\nHouseholds\n\nRental Assistance\n\n5,289\nRenters\n\n$13.7M\n\nOther Needs Assistance\n\nU.S. Small\nBusiness Administration\n\nSBA\n\n780\n\nTotal Loans Approved\n\n$58,817,000\n\nTotal Dollars Approved\n\n730\nHome Loans Approved\n\n$53,021,600\nTotal Dollars Approved\n\n50\nBusiness Loans Approved\n\n$5,795,400\nTotal Dollars Approved\n\nPublic Assistance-Projects by Category\n\n$49.4M\nTotal Obligated\n\n408\nTotal Projects\n\nPublic\nUtilities\n\n50\n\nRecreation/\nOther\n\n18\n\nTotal\nAdmin Cost\n\n14\n\nDebris\nRemoval\n\n28\n\nProtective\nMeasures\n\n72\n\nRoads &\nBridges\n\n204\n\nWater\nFacilities\n\n0\n\nPublic\nBuildings\n\n22\n\nFEMA Direct Temporary Housing\n\n129\n\nTotal Housed\n\n92\n\nCurrently\nHoused\n\n37\n\nMoved from\nTemporary to\nPermanent\nHousing\n\nNational Flood Insurance Program\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\n400+\nClaims paid\n\n$24M\nTotal\n\nVoluntary Participants/FEMA Acquisition\n\n241\nproperties\n\n$40.9M\nTotal"
+}

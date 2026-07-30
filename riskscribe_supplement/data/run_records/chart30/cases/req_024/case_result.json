@@ -1,0 +1,207 @@
+{
+  "case_id": "req_024",
+  "cohort": "complex_10",
+  "implementation_version": "1.0.0",
+  "status": "completed",
+  "requirement": "Compare Dallas and Shelby Counties' recorded social-vulnerability theme percentiles and show each gap.",
+  "topic": "social vulnerability",
+  "locations": [
+    "Dallas",
+    "Shelby"
+  ],
+  "data_profile": "svi_two_county_theme",
+  "source_target_ids": [
+    "social_vulnerability_historical"
+  ],
+  "target_subtype": "Dumbbell Plot",
+  "selected_subtype": "Dumbbell Plot",
+  "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+  "expected_category": "deviation_gap",
+  "elected_category": "deviation_gap",
+  "layout": {
+    "framework_id": "1",
+    "variant_label": "figure-dominant",
+    "document_id": "090_caregivers-infographic-stats"
+  },
+  "layout_assignment": {
+    "document_id": "090_caregivers-infographic-stats",
+    "compatibility_rank": 67,
+    "compatibility_score": 0.80258,
+    "framework_variant": "Framework 1 - figure-dominant",
+    "canvas": {
+      "width": 2134.0,
+      "height": 1067.0,
+      "aspect_ratio": 2.0,
+      "orientation": "landscape"
+    },
+    "chart_slot": {
+      "preference": "wide",
+      "preferred_band_passed": true,
+      "target_aspect_ratio": 1.6,
+      "primary_slot_aspect_ratio": 1.345257,
+      "log_aspect_distance": 0.173419,
+      "visual_slot_count": 1,
+      "visual_slots": [
+        {
+          "block_id": "data_visual_01",
+          "block_type": "chart",
+          "area_fraction": 0.244269,
+          "physical_aspect_ratio": 1.345257
+        }
+      ]
+    },
+    "final_acceptance_eligible": true
+  },
+  "pipeline_status": "upstream_required",
+  "review": {
+    "status": "upstream_required",
+    "selected_round": 0,
+    "rounds_executed": 1,
+    "final_decision": {
+      "summary": "The five-metric scorecard is fail. Deterministic routing selected 0 mutable repair(s), 0 canvas-compaction request(s), 1 upstream issue(s), and 0 human-only issue(s).",
+      "status": "upstream_required",
+      "mutable_revision_required": false,
+      "upstream_revision_required": true,
+      "phase4_compaction_required": false,
+      "human_review_required": false,
+      "hard_gate_failure_ids": [],
+      "mutable_finding_ids": [],
+      "upstream_finding_ids": [
+        "SEM-001"
+      ],
+      "canvas_compaction_finding_ids": [],
+      "human_finding_ids": [],
+      "deferred_minor_finding_ids": [],
+      "promoted_text_aesthetic_finding_ids": [],
+      "promoted_safe_focal_finding_ids": [],
+      "deferred_semantic_info_finding_ids": [],
+      "background_focal_authorizations": [],
+      "bounded_mutable_revision_allowed_with_upstream_findings": false,
+      "upstream_findings_block_final_approval": true,
+      "failed_metric_ids": [
+        "semantic_accuracy"
+      ],
+      "instructions": [],
+      "repair_operations": [],
+      "phase4_action_requests": []
+    },
+    "actual_calls": {
+      "gemini": 1,
+      "claude": 1,
+      "openai_revision_rounds": 0
+    },
+    "revision_round_limit": 2
+  },
+  "duration_seconds": 238.73,
+  "usecase_sha256": "6ea339e78b28dec6697d2cc7f07286e4b1d3b415ee4c2b2bad486aec180cdf73",
+  "layout_assignment_sha256": "fbbb85fbeff2e121f0e36a690d778bb9247933914c268854c89791e22e2a3750",
+  "immutable_input_sha256": "e5b7446e7868cd9502963e32abbe93f534bd9ac31500bba421f4038ff4186459",
+  "execution": {
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "layout_selection_mode": "atom_compatible",
+    "layout_candidate_limit": 12,
+    "aesthetic_batch_context_sha256": "d09f0c823d34ad475539483ad1df192c40eafdac3138e341a5729062e9daa23b",
+    "tonal_mode": "mixed"
+  },
+  "artifacts": {
+    "final_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/final.png",
+    "initial_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/initial.png",
+    "review_manifest": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/phase5/review_manifest.json",
+    "step2": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/step2_story_spec.json",
+    "step5": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/step5_scaffold_binding.json",
+    "layout_choice": "outputs/chart30_dark_mixed_agentic_v1/cases/req_024/layout_option_choice.json"
+  },
+  "selection_evidence": {
+    "eligible": true,
+    "eligible_subtypes": [
+      "Diverging Bar",
+      "Dumbbell Plot",
+      "Slope Chart",
+      "Span Chart",
+      "Pyramid Chart"
+    ],
+    "eligible_option_count": 5,
+    "independent_top_1": "Diverging Bar",
+    "selected_rank": 2,
+    "selection_source": "validated_user_or_evaluation_choice",
+    "option_basis": "ranked_eligible_subtype",
+    "elected_category": "deviation_gap"
+  },
+  "tonal_agentic_evaluation": {
+    "status": "fail",
+    "expected_tonal_mode": "mixed",
+    "requested_mode_preserved": true,
+    "tonal_audit": {
+      "status": "pass",
+      "passed": true,
+      "requested_mode": "mixed",
+      "background_relative_luminance": {
+        "paper": 0.0141,
+        "surface": 0.0266,
+        "plot": 0.0354
+      },
+      "foreground_relative_luminance": {
+        "ink": 0.8892,
+        "muted": 0.5299
+      },
+      "background_luminance_spread": 0.0213,
+      "failures": [],
+      "method": "wcag_relative_luminance_tonal_regime_v1"
+    },
+    "palette": {
+      "paper": "#152129",
+      "surface": "#1E3036",
+      "plot": "#24383D",
+      "ink": "#F6F2E8",
+      "muted": "#B7C3C2",
+      "primary": "#F07A5C",
+      "secondary": "#E6B85C",
+      "highlight": "#73D2C6",
+      "line": "#607278",
+      "grid": "#43585D",
+      "chart_colors": [
+        "#F47D61",
+        "#F2C14E",
+        "#67D5C4",
+        "#8DB4FF",
+        "#D985E8",
+        "#A9D36E",
+        "#FF9F43",
+        "#C7A6FF"
+      ]
+    },
+    "primary_hue_degrees": 12.16,
+    "immutable_registry_equal_phase4_to_selected": true,
+    "quality_pass": true,
+    "quality_checks": {
+      "atom_integrity_preserved": true,
+      "no_text_truncation": true,
+      "text_within_surface_safe_area": true,
+      "layout_overlap_free": true,
+      "chart_internal_fit_passed": true,
+      "visual_encodings_explained": true,
+      "aesthetic_suitability_passed": false
+    },
+    "review": {
+      "status": "upstream_required",
+      "rounds_executed": 1,
+      "selected_round": 0,
+      "calls": {
+        "gemini": 1,
+        "claude": 1,
+        "openai_revision_rounds": 0
+      },
+      "text_aesthetic_findings": 0,
+      "text_aesthetic_finding_ids": [],
+      "repair_operations": [],
+      "failed_metric_ids": [
+        "semantic_accuracy"
+      ],
+      "repair_feedback": "Failed metrics: semantic_accuracy. Return to the responsible retrieval, narrative, chart-routing, or binding step. Regenerate from verified records and do not invent data. - SEM-001: Include the state abbreviation 'AL' or 'Alabama' in the headline or chart subtitle to ensure the location is unambiguously identified.",
+      "mutable_revision_required": false
+    },
+    "review_approved": false,
+    "selected_artifact_source": "selected"
+  }
+}

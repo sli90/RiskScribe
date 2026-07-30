@@ -1,0 +1,108 @@
+{
+  "schema": "clearvis_layoutbank20_text_aesthetics_selection_v1",
+  "experiment_id": "layoutbank20_text_aesthetics_v1",
+  "source_collection": {
+    "directory_name": "36_cases",
+    "observed_case_directory_count": 53,
+    "selection_uses": "directory_names_only"
+  },
+  "selection_method": {
+    "count": 20,
+    "ordering": "frozen_manifest_order",
+    "criteria": [
+      "filename-matched LayoutBank requirement is bundled",
+      "topic and visual-form diversity",
+      "mix of portrait, landscape, text-led, statistic-led, and image-led layouts",
+      "relevance for evaluating typography, text color, hierarchy, and reading surfaces"
+    ]
+  },
+  "review_configuration": {
+    "mode": "review-and-revise",
+    "max_rounds": 2,
+    "promote_actionable_minor_text_aesthetics": true,
+    "immutable_copy": true,
+    "layoutbank_document_identity_locked": true
+  },
+  "cases": [
+    {
+      "stem": "2-asthma-in-kids-infographic-prevalence",
+      "topic": "pediatric asthma prevalence"
+    },
+    {
+      "stem": "353635-a-tickbiteprevention-edits2",
+      "topic": "tick-bite prevention"
+    },
+    {
+      "stem": "are-you-prepared-emergency-kit-infographic",
+      "topic": "emergency preparedness kit"
+    },
+    {
+      "stem": "bcs_postcard_earthquake",
+      "topic": "earthquake safety"
+    },
+    {
+      "stem": "campingsafety",
+      "topic": "camping weather safety"
+    },
+    {
+      "stem": "DR-4663-KY-infographic-flooding-by-the-numbers",
+      "topic": "flood recovery statistics"
+    },
+    {
+      "stem": "eq-september-29-2009",
+      "topic": "earthquake event"
+    },
+    {
+      "stem": "fema_stakeholder-engagement-levee-analysis-mapping-procedure_infographic",
+      "topic": "levee analysis workflow"
+    },
+    {
+      "stem": "flood-cleanup-infographic-color-medium",
+      "topic": "flood cleanup"
+    },
+    {
+      "stem": "generator-safety",
+      "topic": "generator safety"
+    },
+    {
+      "stem": "heat-outside-2022",
+      "topic": "extreme heat safety"
+    },
+    {
+      "stem": "how-wildfires-spread",
+      "topic": "wildfire spread"
+    },
+    {
+      "stem": "lightning-do-and-dont",
+      "topic": "lightning safety"
+    },
+    {
+      "stem": "nhlbi-infographics-asthma-in-ai-an-mini-infographic",
+      "topic": "asthma disparity statistics"
+    },
+    {
+      "stem": "owlie-floods-2-5_page-0001",
+      "topic": "child-focused flood preparedness"
+    },
+    {
+      "stem": "PHE_2018",
+      "topic": "public-health emergency statistics"
+    },
+    {
+      "stem": "sodium-look-at-the-label",
+      "topic": "nutrition label guidance"
+    },
+    {
+      "stem": "smoke-protect-yourself",
+      "topic": "smoke exposure protection"
+    },
+    {
+      "stem": "storm-surge-impacts",
+      "topic": "storm-surge impacts"
+    },
+    {
+      "stem": "tornado-safe-places",
+      "topic": "tornado shelter guidance"
+    }
+  ]
+}

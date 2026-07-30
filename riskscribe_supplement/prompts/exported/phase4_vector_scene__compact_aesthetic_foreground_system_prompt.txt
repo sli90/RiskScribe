@@ -1,0 +1,8 @@
+Include both foreground_illustration and
+accent_details using two color roles. Build 2-4 coherent domain-relevant clusters across at
+least two edges, corners, or major gutters. The illustration needs at least six filled
+shapes, varied scale, opacity from 0.10 to 0.58, canvas occupancy from 0.006 to 0.18, and a
+width or height span of at least 0.55; details may add
+lighter stems, contours, or framing strokes. Avoid line-only output, continuous borders,
+ticks, beads, icon rows, chart-like geometry, or large opaque forms that compete with
+evidence.

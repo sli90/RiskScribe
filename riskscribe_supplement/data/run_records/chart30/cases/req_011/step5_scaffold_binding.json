@@ -1,0 +1,661 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:42:11+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "ee5d1463c5a16fcc1843203cbfce6ddf84a25be173de64098b8395722e181e5b",
+  "narrative_plan_sha256": "857c2f0da5d8556eb1745c706a2f39d05801710feb4bd99e4836b51028941805",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "e73d43ecd607918a966ca97a7e9dfe0ee06df69c4ecbf94b3b520536f5674bd0",
+    "atom_count": 8,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 8,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 1,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 438,
+      "total_text_characters": 438,
+      "critical_characters": 220,
+      "average_action_length": 73.333,
+      "maximum_atom_length": 145,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "dominant",
+      "requires_image": true,
+      "title_characters": 36,
+      "deck_characters": 0,
+      "callout_characters": 145,
+      "action_total_characters": 220,
+      "source_characters": 37,
+      "has_statistics": true,
+      "story_block_count": 8,
+      "required_story_block_count": 7,
+      "story_role_count": 6,
+      "atoms_sha256": "e73d43ecd607918a966ca97a7e9dfe0ee06df69c4ecbf94b3b520536f5674bd0"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Elmore's rainfall total tops Autauga",
+      "content_payload": "Elmore's rainfall total tops Autauga",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "request.type",
+        "comparison.series_summary"
+      ],
+      "claim_tags": [
+        "comparison",
+        "location",
+        "request_scope",
+        "series_comparison",
+        "series_summary"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5723204994797086,
+          "y1": 0.316008316008316,
+          "x2": 0.9198751300728408,
+          "y2": 0.47401247401247404,
+          "cx": 0.7460978147762747,
+          "cy": 0.39501039501039503,
+          "width": 0.3475546305931322,
+          "height": 0.158004158004158,
+          "aspect_ratio": 2.199654964674955
+        },
+        "area_fraction": 0.054915076767314025,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9314,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "a72c8d075139fec7c643d8cf58fa002071b3c6fdf33857b7c06a97019a6f4bbc",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "a72c8d075139fec7c643d8cf58fa002071b3c6fdf33857b7c06a97019a6f4bbc"
+      },
+      "atom_source_block_snapshot_sha256": "a6a2acfc85d7d076603e4af2c56827fa54caef342f64f20f54f1b14544f9d8a5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"comparison_analysis\": {\"largest_gap\": {\"date\": \"Summer\", \"difference_in\": 11.62, \"higher_series\": \"Elmore\"}, \"left_higher_period_count\": 2, \"left_series\": \"Autauga\", \"matched_period_count\": 4, \"month_to_month_change...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Period precipitation gap",
+        "value": 18.24,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 8,
+        "comparison_metric": "total_difference",
+        "comparison_intent": "series_comparison",
+        "higher_series": "Elmore",
+        "series_statistics": [
+          {
+            "series": "Autauga",
+            "record_count": 4,
+            "total": 344.92,
+            "minimum": 55.02,
+            "maximum": 107.82,
+            "range": 52.8
+          },
+          {
+            "series": "Elmore",
+            "record_count": 4,
+            "total": 363.16,
+            "minimum": 65.06,
+            "maximum": 106.53,
+            "range": 41.47
+          }
+        ],
+        "comparison_analysis": {
+          "left_series": "Autauga",
+          "right_series": "Elmore",
+          "matched_period_count": 4,
+          "left_higher_period_count": 2,
+          "right_higher_period_count": 2,
+          "tied_period_count": 0,
+          "largest_gap": {
+            "date": "Summer",
+            "difference_in": 11.62,
+            "higher_series": "Elmore"
+          },
+          "month_to_month_changes": {
+            "Autauga": {
+              "largest_rise": {
+                "from_date": "Fall",
+                "to_date": "Spring",
+                "change": 52.8
+              },
+              "largest_fall": {
+                "from_date": "Spring",
+                "to_date": "Summer",
+                "change": -19.54
+              }
+            },
+            "Elmore": {
+              "largest_rise": {
+                "from_date": "Fall",
+                "to_date": "Spring",
+                "change": 41.47
+              },
+              "largest_fall": {
+                "from_date": "Summer",
+                "to_date": "Winter",
+                "change": -8.23
+              }
+            }
+          }
+        },
+        "comparison_summary_display": "Autauga: 344.92 in total; seasonal total range 55.02 to 107.82 in; Elmore: 363.16 in total; seasonal total range 65.06 to 106.53 in.",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "comparison"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.5348595213319459,
+          "y1": 0.006237006237006237,
+          "x2": 0.9334027055150884,
+          "y2": 0.2806652806652807,
+          "cx": 0.7341311134235171,
+          "cy": 0.14345114345114346,
+          "width": 0.3985431841831425,
+          "height": 0.27442827442827444,
+          "aspect_ratio": 1.4522672090309965
+        },
+        "area_fraction": 0.10937151832052976,
+        "primary_cell": "top_right",
+        "detector_score": 0.479,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "6e99dd1472f929b5d97c2be3413d12b4ae9d7768c78dbfc7bd2c94662fc61ab9",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "6e99dd1472f929b5d97c2be3413d12b4ae9d7768c78dbfc7bd2c94662fc61ab9"
+      },
+      "atom_source_block_snapshot_sha256": "ddc2349d39ab20347bc55824a1386a895bc197e6fe48e1a583a8a7cfd01f48ec",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtitle\": \"Seasonal precipitation totals (in); adjacent bars compare counties within each season.\", \"chart_subtype\": \"Grouped Bar\", \"chart_title\": \"Autauga vs Elmore precipitation\", \"comparison_mode\": \"series...",
+      "content_payload": {
+        "chart_subtype": "Grouped Bar",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_title": "Autauga vs Elmore precipitation",
+        "chart_subtitle": "Seasonal precipitation totals (in); adjacent bars compare counties within each season.",
+        "comparison_mode": "series_comparison",
+        "series_labels": [
+          "Autauga",
+          "Elmore"
+        ],
+        "mark_semantics": "Each bar is one county-season precipitation total; grouped bars compare the two counties."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.0,
+          "y1": 0.0,
+          "x2": 0.46930280957336107,
+          "y2": 1.0,
+          "cx": 0.23465140478668053,
+          "cy": 0.5,
+          "width": 0.46930280957336107,
+          "height": 1.0,
+          "aspect_ratio": 0.46930280957336107
+        },
+        "area_fraction": 0.46930280957336107,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9464,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "074c45da25ab635531f9b5eead25b7333c2dbd6701bd869ace82b92cede8d0b9",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "074c45da25ab635531f9b5eead25b7333c2dbd6701bd869ace82b92cede8d0b9"
+      },
+      "atom_source_block_snapshot_sha256": "f1c034c4937f9f37a21fc9ba4920c4f3bdf8ba488d8461ddf11e99a157050a63",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_supporting_fact_01",
+      "story_order_index": 3,
+      "story_role": "context",
+      "story_role_id": 3,
+      "communicative_job": "how unusual is this",
+      "block_id": "supporting_fact_01",
+      "block_type": "annotation",
+      "required": false,
+      "status": "bound",
+      "content_summary": "Autauga recorded 344.92 in total with a 55.02 to 107.82 in seasonal total range; Elmore recorded 363.16 in total with a 65.06 to 106.53 in range.",
+      "content_payload": "Autauga recorded 344.92 in total with a 55.02 to 107.82 in seasonal total range; Elmore recorded 363.16 in total with a 65.06 to 106.53 in range.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "comparison.series_summary"
+      ],
+      "claim_tags": [
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "presentation": "caption",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5702393340270552,
+          "y1": 0.5239085239085239,
+          "x2": 0.9698231009365245,
+          "y2": 0.6070686070686071,
+          "cx": 0.7700312174817898,
+          "cy": 0.5654885654885655,
+          "width": 0.3995837669094693,
+          "height": 0.08316008316008316,
+          "aspect_ratio": 4.804994797086368
+        },
+        "area_fraction": 0.03322941928561075,
+        "primary_cell": "middle_right",
+        "detector_score": 0.8797,
+        "assignment_score": 0.684301,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "supporting_fact_01",
+      "atom_ids": [
+        "supporting_fact_01"
+      ],
+      "atom_role": "SUPPORTING_FACT",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "d427e55984b9c79ae05d4ce20712861c19b2400f7fc25a753cdd6f85f6ab2705",
+      "atom_immutable_payload_sha256_by_id": {
+        "supporting_fact_01": "d427e55984b9c79ae05d4ce20712861c19b2400f7fc25a753cdd6f85f6ab2705"
+      },
+      "atom_source_block_snapshot_sha256": "4e1006366290c243164fe0ea10635d7377a155604e2720c97f873fb11b8f1446",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_01",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Seasonal totals aggregate the available monthly observations into Winter, Spring, Summer, and Fall.\", \"Adjacent bars compare the two counties within each season.\"]",
+      "content_payload": [
+        "Seasonal totals aggregate the available monthly observations into Winter, Spring, Summer, and Fall.",
+        "Adjacent bars compare the two counties within each season."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this comparison",
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5691987513007284,
+          "y1": 0.6652806652806653,
+          "x2": 0.9167533818938606,
+          "y2": 0.7442827442827443,
+          "cx": 0.7429760665972944,
+          "cy": 0.7047817047817049,
+          "width": 0.3475546305931322,
+          "height": 0.079002079002079,
+          "aspect_ratio": 4.39930992934991
+        },
+        "area_fraction": 0.027457538383657012,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.8782,
+        "assignment_score": 0.656596,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "f2e9766f2075fb2e79e335a20268edd333d9e65bfa56933c894ea874bb917025",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "f2e9766f2075fb2e79e335a20268edd333d9e65bfa56933c894ea874bb917025",
+        "action_02": "66deca14702a7fa2a0c89835222f0c5149f00ca1eacb498f2b2877b3d4b5c99b"
+      },
+      "atom_source_block_snapshot_sha256": "e12ba6b9a242a257f20a53cb9e07dcae1738c46f25218e3031f77bd9ad75e0eb",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_action_panel_02",
+      "story_order_index": 6,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Historical seasonal totals do not represent a current forecast.\"]",
+      "content_payload": [
+        "Historical seasonal totals do not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this comparison",
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5691987513007284,
+          "y1": 0.7983367983367984,
+          "x2": 0.854318418314256,
+          "y2": 0.8773388773388774,
+          "cx": 0.7117585848074922,
+          "cy": 0.8378378378378379,
+          "width": 0.28511966701352764,
+          "height": 0.079002079002079,
+          "aspect_ratio": 3.609014732460705
+        },
+        "area_fraction": 0.02252504645844917,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.8797,
+        "assignment_score": 0.63292,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "09ada0c98c20859914cafa6434225aacb3a386870ea9f5c255a2a35b4ab41506",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "09ada0c98c20859914cafa6434225aacb3a386870ea9f5c255a2a35b4ab41506"
+      },
+      "atom_source_block_snapshot_sha256": "e12ba6b9a242a257f20a53cb9e07dcae1738c46f25218e3031f77bd9ad75e0eb",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "07_source_01",
+      "story_order_index": 7,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+        "page_index": 0,
+        "block_index": 11,
+        "layout_type": "vision_footnote",
+        "bbox_norm": {
+          "x1": 0.4620187304890739,
+          "y1": 0.9438669438669439,
+          "x2": 0.619146722164412,
+          "y2": 0.9896049896049897,
+          "cx": 0.540582726326743,
+          "cy": 0.9667359667359667,
+          "width": 0.15712799167533814,
+          "height": 0.04573804573804574,
+          "aspect_ratio": 3.4353892725380746
+        },
+        "area_fraction": 0.0071867272699738865,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.5248,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d"
+      },
+      "atom_source_block_snapshot_sha256": "0d838bb9b0275ab2e940b907c2bf6948619e4b6cb2f49034571691c23de46477",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "e73d43ecd607918a966ca97a7e9dfe0ee06df69c4ecbf94b3b520536f5674bd0",
+    "required_atom_count": 7,
+    "bound_atom_count": 8,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 6,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "058__images_wrn_social_media_2017_170901_flood_warning",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 7,
+    "bound_slot_count": 7,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

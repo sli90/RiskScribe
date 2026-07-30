@@ -1,0 +1,1640 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-07-30T04:33:43+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Show the direction and gap between Houston and Jefferson Counties' recorded land-cover shares for each category.",
+  "step1_record": {
+    "topic": "land_cover",
+    "location": {
+      "raw": "Houston",
+      "type": "county",
+      "name": "Houston",
+      "state_abbr": "AL"
+    },
+    "request_type": "comparison",
+    "additional_locations": [
+      {
+        "raw": "Jefferson",
+        "type": "county",
+        "name": "Jefferson",
+        "state_abbr": "AL"
+      }
+    ]
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "override_used": true,
+    "source_payload_sha256": "f0e43d8e9c2c1e7ebd6d9785cceb8d35173c0c7c60493d0c24ce764944b7a43c",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "no_row_filter",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical period",
+        "date": null,
+        "source": "keyword"
+      },
+      "source_payload_sha256": "f0e43d8e9c2c1e7ebd6d9785cceb8d35173c0c7c60493d0c24ce764944b7a43c",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "land_cover_distribution": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 16,
+          "selected_record_count": 16,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "payload": {
+      "pipeline": "clearvis_step1_intake_router",
+      "version": "0.2.0-chart30-diverse-replay",
+      "user_requirement": "Show the direction and gap between Houston and Jefferson Counties' recorded land-cover shares for each category.",
+      "action_words": [
+        "land cover"
+      ],
+      "time_context": {
+        "bucket": "historical",
+        "signals": [
+          "frozen_live_retrieval_evaluation"
+        ]
+      },
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Houston",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          },
+          {
+            "type": "county",
+            "name": "Jefferson",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "retrieval_plan": [
+        {
+          "target_id": "land_cover_distribution",
+          "priority": 1,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        }
+      ],
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "land_cover_distribution": {
+            "status": "ok",
+            "target_id": "land_cover_distribution",
+            "records": [
+              {
+                "category": "Agriculture",
+                "group": "Houston",
+                "value": 43.62,
+                "baseline": 0.0
+              },
+              {
+                "category": "Wetland",
+                "group": "Houston",
+                "value": 17.44,
+                "baseline": 0.0
+              },
+              {
+                "category": "Developed",
+                "group": "Houston",
+                "value": 17.15,
+                "baseline": 0.0
+              },
+              {
+                "category": "Forest",
+                "group": "Houston",
+                "value": 16.24,
+                "baseline": 0.0
+              },
+              {
+                "category": "Shrub",
+                "group": "Houston",
+                "value": 3.0,
+                "baseline": 0.0
+              },
+              {
+                "category": "Grassland",
+                "group": "Houston",
+                "value": 1.93,
+                "baseline": 0.0
+              },
+              {
+                "category": "Water",
+                "group": "Houston",
+                "value": 0.56,
+                "baseline": 0.0
+              },
+              {
+                "category": "Barren",
+                "group": "Houston",
+                "value": 0.07,
+                "baseline": 0.0
+              },
+              {
+                "category": "Forest",
+                "group": "Jefferson",
+                "value": 51.52,
+                "baseline": 0.0
+              },
+              {
+                "category": "Developed",
+                "group": "Jefferson",
+                "value": 35.29,
+                "baseline": 0.0
+              },
+              {
+                "category": "Agriculture",
+                "group": "Jefferson",
+                "value": 6.03,
+                "baseline": 0.0
+              },
+              {
+                "category": "Grassland",
+                "group": "Jefferson",
+                "value": 2.19,
+                "baseline": 0.0
+              },
+              {
+                "category": "Shrub",
+                "group": "Jefferson",
+                "value": 1.59,
+                "baseline": 0.0
+              },
+              {
+                "category": "Barren",
+                "group": "Jefferson",
+                "value": 1.24,
+                "baseline": 0.0
+              },
+              {
+                "category": "Water",
+                "group": "Jefferson",
+                "value": 1.11,
+                "baseline": 0.0
+              },
+              {
+                "category": "Wetland",
+                "group": "Jefferson",
+                "value": 1.03,
+                "baseline": 0.0
+              }
+            ],
+            "summary": {
+              "record_count": 16,
+              "evaluation_profile": "land_two_county_reference"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tbllandcover",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01069",
+              "county": "Houston",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 576.66376656156,
+              "centroid_latitude": 31.151710044553173,
+              "centroid_longitude": -85.30038816122735
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01069",
+                "county": "Houston",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 576.66376656156,
+                "centroid_latitude": 31.151710044553173,
+                "centroid_longitude": -85.30038816122735
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 1132.30040606325,
+                "centroid_latitude": 33.554502014529,
+                "centroid_longitude": -86.89137185507751
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "land_two_county_reference",
+              "operations": [
+                "retain immutable land-cover percentage by county and category",
+                "attach zero only as routing reference metadata"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_025:Houston-Jefferson",
+              "source_records_sha256": "a983ad943f7074197cc069ab8a14cc47651de869eda9b2636c97fa8d52aa448e",
+              "derived_records_sha256": "c529774b7e501017a5acaaf5229f2e7db6280b952989549432780d00b03145a0",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 16,
+              "selected_record_count": 16,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "data_profile": "land_two_county_reference",
+        "locations": [
+          "Houston",
+          "Jefferson"
+        ],
+        "chart_option_policy": "evaluation_selected_from_deterministically_eligible_subtypes",
+        "immutable_after_step2": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "land_cover_distribution"
+          ]
+        }
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "no_row_filter",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical period",
+          "date": null,
+          "source": "keyword"
+        },
+        "source_payload_sha256": "f0e43d8e9c2c1e7ebd6d9785cceb8d35173c0c7c60493d0c24ce764944b7a43c",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "land_cover_distribution": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 16,
+            "selected_record_count": 16,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 2,
+            "provenance": [
+              {
+                "source": "user_requirement",
+                "target_id": "county_locations",
+                "value": 2,
+                "fields": [
+                  "Houston",
+                  "Jefferson"
+                ]
+              },
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": 1,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": 2,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": 2,
+                "catalog_value": 1,
+                "retrieved_value": 2,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "many",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": "many",
+                "catalog_value": "many",
+                "retrieved_value": "many",
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 16,
+                "record_fields": [
+                  "baseline",
+                  "category",
+                  "group",
+                  "value"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 16
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": false,
+          "part_to_whole": false,
+          "n_series": 2,
+          "n_categories": "many",
+          "reference_cmp": true,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "record_evidence": {
+          "land_cover_distribution": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "many",
+            "n_series": 2,
+            "reference_cmp": true,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 16,
+            "record_fields": [
+              "baseline",
+              "category",
+              "group",
+              "value"
+            ],
+            "numeric_fields": [
+              "baseline",
+              "value"
+            ],
+            "relationship_numeric_fields": [
+              "value"
+            ],
+            "categorical_fields": [
+              "category",
+              "group"
+            ],
+            "temporal_distinct_counts": {}
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "land_cover_distribution"
+        ],
+        "chart_shape_signature": {
+          "temporal": false,
+          "part_to_whole": false,
+          "n_series": 2,
+          "n_categories": "many",
+          "reference_cmp": true,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 4,
+            "condition": "reference_cmp == yes",
+            "field": "reference_cmp",
+            "value": true,
+            "matched": true,
+            "category_id": "deviation_gap"
+          }
+        ],
+        "elected_category": {
+          "category_id": "deviation_gap",
+          "category_number": 4,
+          "label": "Deviation & Gap",
+          "signature_rule": "reference_cmp = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "reference_cmp",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 2
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 4: reference_cmp == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "deviation_gap",
+            "category_number": 4,
+            "label": "Deviation & Gap",
+            "signature_rule": "reference_cmp = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "reference_cmp",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 2
+              },
+              {
+                "field": "n_categories",
+                "value": "many"
+              },
+              {
+                "field": "part_to_whole",
+                "value": false
+              },
+              {
+                "field": "temporal",
+                "value": false
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 4: reference_cmp == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Diverging Bar",
+            "score": 92,
+            "reason": "reference_cmp is true, so values can be shown above/below a baseline.",
+            "catalog_fit": "Values above or below a baseline.",
+            "rank": 1
+          },
+          {
+            "subtype": "Dumbbell Plot",
+            "score": 88,
+            "reason": "two groups or states can be compared with endpoint gaps.",
+            "catalog_fit": "Two states or time-points per category.",
+            "rank": 2
+          },
+          {
+            "subtype": "Slope Chart",
+            "score": 82,
+            "reason": "valid for exactly two time points or states per item.",
+            "catalog_fit": "Change between exactly two time points per item.",
+            "rank": 3
+          },
+          {
+            "subtype": "Span Chart",
+            "score": 76,
+            "reason": "appropriate if min/max or low/high bounds are derived.",
+            "catalog_fit": "Minimum and maximum range per category.",
+            "rank": 4
+          },
+          {
+            "subtype": "Pyramid Chart",
+            "score": 40,
+            "reason": "requires two opposing distributions, which the signature does not prove.",
+            "catalog_fit": "Two opposing distributions by category.",
+            "rank": 5
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Diverging Bar",
+            "fit": "Values above or below a baseline."
+          },
+          {
+            "name": "Pyramid Chart",
+            "fit": "Two opposing distributions by category."
+          },
+          {
+            "name": "Dumbbell Plot",
+            "fit": "Two states or time-points per category."
+          },
+          {
+            "name": "Slope Chart",
+            "fit": "Change between exactly two time points per item."
+          },
+          {
+            "name": "Span Chart",
+            "fit": "Minimum and maximum range per category."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Diverging Bar",
+            "fit": "Values above or below a baseline."
+          },
+          {
+            "name": "Pyramid Chart",
+            "fit": "Two opposing distributions by category."
+          },
+          {
+            "name": "Dumbbell Plot",
+            "fit": "Two states or time-points per category."
+          },
+          {
+            "name": "Slope Chart",
+            "fit": "Change between exactly two time points per item."
+          },
+          {
+            "name": "Span Chart",
+            "fit": "Minimum and maximum range per category."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        },
+        "selected_subtype": {
+          "subtype": "Slope Chart",
+          "score": 82,
+          "reason": "valid for exactly two time points or states per item.",
+          "catalog_fit": "Change between exactly two time points per item.",
+          "rank": 3,
+          "selection_source": "validated_user_or_evaluation_choice",
+          "elected_category_unchanged": true
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "comparison_or_threshold_view"
+        ],
+        "elected_chart_category": {
+          "category_id": "deviation_gap",
+          "category_number": 4,
+          "label": "Deviation & Gap",
+          "signature_rule": "reference_cmp = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "reference_cmp",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 2
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 4: reference_cmp == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Diverging Bar",
+            "score": 92,
+            "reason": "reference_cmp is true, so values can be shown above/below a baseline.",
+            "catalog_fit": "Values above or below a baseline.",
+            "rank": 1
+          },
+          {
+            "subtype": "Dumbbell Plot",
+            "score": 88,
+            "reason": "two groups or states can be compared with endpoint gaps.",
+            "catalog_fit": "Two states or time-points per category.",
+            "rank": 2
+          },
+          {
+            "subtype": "Slope Chart",
+            "score": 82,
+            "reason": "valid for exactly two time points or states per item.",
+            "catalog_fit": "Change between exactly two time points per item.",
+            "rank": 3
+          },
+          {
+            "subtype": "Span Chart",
+            "score": 76,
+            "reason": "appropriate if min/max or low/high bounds are derived.",
+            "catalog_fit": "Minimum and maximum range per category.",
+            "rank": 4
+          },
+          {
+            "subtype": "Pyramid Chart",
+            "score": 40,
+            "reason": "requires two opposing distributions, which the signature does not prove.",
+            "catalog_fit": "Two opposing distributions by category.",
+            "rank": 5
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B curated knowledge is KG-only; this standalone run records empty KG if no node exists.",
+      "C": "Class C guidance uses approved templates when KG guidance is empty."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "71d9a821ecbb366c3d1e815a03a02241cbb75c1670018c425e4df9df453365f2",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "land_cover",
+        "unit": null,
+        "display": "Land Cover",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Houston",
+            "type": "county",
+            "name": "Houston",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Jefferson",
+            "type": "county",
+            "name": "Jefferson",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Houston and Jefferson Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Forest share in Jefferson County",
+        "value": 51.52,
+        "unit": "%",
+        "display": "Forest share in Jefferson County: 51.52 %",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "category_share"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "51.5",
+          "51.52"
+        ],
+        "numeric_tokens": [
+          "51.5",
+          "51.52"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 16,
+        "unit": "records",
+        "display": "16 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "16"
+        ],
+        "numeric_tokens": [
+          "16"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "land_cover_distribution": "cb7ca1ea23dfaf4a61b7a73096e4213d63ac50b6dbd2bf6ab03c7dcbef9e740e"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "land_cover_distribution",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "category_share",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0da0a825ae30196f006a6ad42664d081a29e1b547055d2f09e",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 3.355,
+    "usage": {
+      "input_tokens": 4204,
+      "output_tokens": 253,
+      "total_tokens": 4457
+    },
+    "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+    "prompt_context_sha256": "7ec650c89402c5c3b08e4e3b5973d8428ffb7398a8f57664f9c5d1fd1328536d",
+    "plan": {
+      "angle": "Forest share comparison in Houston and Jefferson Counties, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Houston and Jefferson County forest share",
+        "fact_ids": [
+          "request.location",
+          "request.type",
+          "request.topic",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "location",
+          "request_scope",
+          "topic",
+          "observation_value",
+          "category_share"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Forest share",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "category_share"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "6be391d7eeec2b8aea2b04d3a19283cf73dc26bc4f15b9870e2c5d1c143b5e58",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Houston and Jefferson County forest share",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.location",
+              "request.type",
+              "request.topic",
+              "hero.value"
+            ],
+            "claim_tags": [
+              "location",
+              "request_scope",
+              "topic",
+              "observation_value",
+              "category_share"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Forest share",
+              "value": 51.52,
+              "unit": "%",
+              "source_target": "land_cover_distribution",
+              "provenance_class": "A",
+              "focus_category": "Forest",
+              "focus_group": "Jefferson",
+              "fact_ids": [
+                "hero.value"
+              ]
+            },
+            "source": "land_cover_distribution",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "hero.value"
+            ],
+            "claim_tags": [
+              "observation_value",
+              "category_share"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Slope Chart",
+            "source_targets": [
+              "land_cover_distribution"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape.",
+            "chart_subtitle": "Houston vs Jefferson County land-cover shares (%).",
+            "mark_semantics": "Each slope connects the two county shares for one land-cover category.",
+            "series_labels": [
+              "Houston",
+              "Jefferson"
+            ]
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified narrative context and official reference comparison when available",
+        "blocks": [],
+        "status": "not_available",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "KG guidance or approved Class C template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Land-cover shares provide context for local risk planning.",
+              "Developed, wetland, forest, and water categories describe different parts of the landscape.",
+              "Static land-cover context does not replace current hazard or exposure information."
+            ],
+            "heading": "Planning context",
+            "guidance_mode": "interpretive",
+            "source": "approved_template_library",
+            "template_id": "TPL-LC-01",
+            "template_label": "Land cover context guidance set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tbllandcover",
+            "source_tables": [
+              "flai.tbllandcover"
+            ],
+            "provenance_class": "A",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "empty",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "reason": "No curated KG guidance node is configured for this standalone Step 2 run."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-LC-01",
+        "guidance_mode": "interpretive",
+        "selection_reason": "Topic-based approved template selection."
+      }
+    },
+    "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+    "narrative_plan_sha256": "6be391d7eeec2b8aea2b04d3a19283cf73dc26bc4f15b9870e2c5d1c143b5e58",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 1,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 0.5,
+        "z": 0.2787320593948712,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Forest share in Jefferson County",
+      "value": 51.52,
+      "unit": "%",
+      "source_target": "land_cover_distribution",
+      "provenance_class": "A",
+      "focus_category": "Forest",
+      "focus_group": "Jefferson"
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

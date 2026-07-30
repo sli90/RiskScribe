@@ -1,0 +1,56 @@
+{
+  "source_file": "EDVisit_2018.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Compare women and men by the age-adjusted percentage of adults age 18 and older who had an emergency department visit in the past 12 months in 2018.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Emergency department"
+    },
+    {
+      "reading_order": 2,
+      "text": "In 2018, women were more likely\nthan men to have an ED visit in the\npast 12 months."
+    },
+    {
+      "reading_order": 3,
+      "text": "#HealthUS"
+    },
+    {
+      "reading_order": 4,
+      "text": "Age-adjusted percentage of adults 18+ who\nhad an ED visit in past 12 months, 2018"
+    },
+    {
+      "reading_order": 5,
+      "text": "23.6%"
+    },
+    {
+      "reading_order": 6,
+      "text": "Women"
+    },
+    {
+      "reading_order": 7,
+      "text": "18.9%"
+    },
+    {
+      "reading_order": 8,
+      "text": "Men"
+    },
+    {
+      "reading_order": 9,
+      "text": "120"
+    },
+    {
+      "reading_order": 10,
+      "text": "99%\nSPO2"
+    },
+    {
+      "reading_order": 11,
+      "text": "80\nbpm"
+    },
+    {
+      "reading_order": 12,
+      "text": "88"
+    }
+  ],
+  "full_text": "Emergency department\n\nIn 2018, women were more likely\nthan men to have an ED visit in the\npast 12 months.\n\n#HealthUS\n\nAge-adjusted percentage of adults 18+ who\nhad an ED visit in past 12 months, 2018\n\n23.6%\n\nWomen\n\n18.9%\n\nMen\n\n120\n\n99%\nSPO2\n\n80\nbpm\n\n88"
+}

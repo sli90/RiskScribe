@@ -1,0 +1,224 @@
+{
+  "source_file": "flood-information-sheet.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people about flood hazards and explain how to prepare for, respond during, and stay safe after a flood.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "BE PREPARED FOR A\nFLOOD"
+    },
+    {
+      "reading_order": 2,
+      "text": "Pay attention to local\nofficials and evacuate\nflooded areas. Entering\nfloodwaters could result in\ninjury or death."
+    },
+    {
+      "reading_order": 3,
+      "text": "U.S. DEPARTMENT OF HOMELAND SECURITY"
+    },
+    {
+      "reading_order": 4,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 5,
+      "text": "FEMA V-1005/July 2024"
+    },
+    {
+      "reading_order": 6,
+      "text": "A flood is a\ntemporary\noverflow of water\nonto land that is\nnormally dry. It is\nthe most common\nnatural disaster\nin the world."
+    },
+    {
+      "reading_order": 7,
+      "text": "Floods . . ."
+    },
+    {
+      "reading_order": 8,
+      "text": "can happen\nanywhere in\nthe United\nStates and\nits territories."
+    },
+    {
+      "reading_order": 9,
+      "text": "can result from rainfall;\nsnowmelt; coastal or\ntropical storms; storm surge;\nand overflows of dams and\nother water systems."
+    },
+    {
+      "reading_order": 10,
+      "text": "can occur slowly\nover many days\nor happen very\nquickly."
+    },
+    {
+      "reading_order": 11,
+      "text": "can cause power outages;\npollute drinking water\nsystems; and damage\nhomes, buildings, and\ninfrastructure."
+    },
+    {
+      "reading_order": 12,
+      "text": "PROTECT YOURSELF FROM A FLOOD"
+    },
+    {
+      "reading_order": 13,
+      "text": "Sign up to receive emergency\nalerts. Follow instructions\nfrom local officials."
+    },
+    {
+      "reading_order": 14,
+      "text": "Turn around, don’t drown!\nDo not walk, swim or\ndrive through floodwaters."
+    },
+    {
+      "reading_order": 15,
+      "text": "Plan to evacuate AND be\nready to shelter in place."
+    },
+    {
+      "reading_order": 16,
+      "text": "Move to higher ground or a\nhigher floor to stay above rising\nfloodwaters. Do not become\ntrapped in a basement or attic."
+    },
+    {
+      "reading_order": 17,
+      "text": "Stay off bridges over fast-\nmoving water. Fast-moving\nwater can wash bridges\naway without warning."
+    },
+    {
+      "reading_order": 18,
+      "text": "Purchase flood insurance.\nStandard insurance policies\ndo not cover flooding. Get\nflood coverage under\nthe National Flood\nInsurance Program."
+    },
+    {
+      "reading_order": 19,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM®"
+    },
+    {
+      "reading_order": 20,
+      "text": "HOW TO STAY SAFE"
+    },
+    {
+      "reading_order": 21,
+      "text": "WHEN A FLOOD THREATENS"
+    },
+    {
+      "reading_order": 22,
+      "text": "Prepare\nNOW"
+    },
+    {
+      "reading_order": 23,
+      "text": "Know your area’s type of flood risk\nand consider your personal risk of\nexperiencing impacts. Visit FEMA’s Flood\nMap Service Center at https://msc.fema.\ngov/portal for more information."
+    },
+    {
+      "reading_order": 24,
+      "text": "Sign up to receive emergency alerts and\nnotifications from your local emergency\nmanagement office. Learn what common\nalerts and warnings mean before you are\nimpacted by a flood."
+    },
+    {
+      "reading_order": 25,
+      "text": "Purchase flood insurance.\nStandard insurance policies\ndo not cover flooding. Get\nflood coverage under the\nNational Flood Insurance\nProgram."
+    },
+    {
+      "reading_order": 26,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM®"
+    },
+    {
+      "reading_order": 27,
+      "text": "Have a communication plan to stay\nconnected with family, friends and\nneighbors during and after a flood. Plan\nto text or message because you may not\nbe able to make or receive phone calls."
+    },
+    {
+      "reading_order": 28,
+      "text": "Develop an evacuation plan. Consider\nwhere you will go and how you will get\nthere. Practice your evacuation route."
+    },
+    {
+      "reading_order": 29,
+      "text": "Be ready to shelter in place. Evacuation\nis not always possible or the safest\noption."
+    },
+    {
+      "reading_order": 30,
+      "text": "Gather enough food, water and\nemergency supplies to last you several\ndays. Consider everyone’s specific\nneeds, including medication. Have\nextra batteries and chargers for mobile\ndevices."
+    },
+    {
+      "reading_order": 31,
+      "text": "Keep important documents in a\ndry, safe place such as a fireproof,\nwaterproof container, and create\npassword-protected digital copies."
+    },
+    {
+      "reading_order": 32,
+      "text": "Protect your property. Move valued\nitems to higher levels. Elevate critical\nutilities. Install a back valve and a\nbattery-operated sump pump. Declutter\ndrains and gutters. Use sandbags to\ncreate a flood barrier."
+    },
+    {
+      "reading_order": 33,
+      "text": "Survive\nDURING"
+    },
+    {
+      "reading_order": 34,
+      "text": "Pay attention to weather reports and\nlocal news updates and stay alert for\npotential signs of flash flooding. Follow\nthe instructions in all emergency alert\nnotifications."
+    },
+    {
+      "reading_order": 35,
+      "text": "Evacuate immediately when ordered\nto. Do not underestimate the threat of\nflooding by failing to evacuate when it is\nsafe to do so. Take critical supplies and\ndocuments with you when you evacuate."
+    },
+    {
+      "reading_order": 36,
+      "text": "Move to higher ground or the highest\nlevel of a building to avoid becoming\ntrapped by rising floodwater but do not\nclimb into a closed attic."
+    },
+    {
+      "reading_order": 37,
+      "text": "Do not attempt to cross floodwaters.\nFloodwater can pose a drowning risk for\neveryone — regardless of their ability to\nswim."
+    },
+    {
+      "reading_order": 38,
+      "text": "Do not drive through floodwaters. The\ndepth of the water is not always obvious\nand just a foot of moving water can\nsweep a vehicle — even a sports utility\nvehicle — off the road."
+    },
+    {
+      "reading_order": 39,
+      "text": "Do not drive into underground roads or\nthrough tunnels during a flood."
+    },
+    {
+      "reading_order": 40,
+      "text": "Never drive around barriers blocking\na flooded road. Floodwaters may have\ndamaged the road or made it unsafe."
+    },
+    {
+      "reading_order": 41,
+      "text": "Be Safe\nAFTER"
+    },
+    {
+      "reading_order": 42,
+      "text": "After an evacuation, return to your home\nonly after local officials have said it is\nsafe to do so. Pay attention to and follow\nguidance from local officials."
+    },
+    {
+      "reading_order": 43,
+      "text": "Do not assume your drinking water is safe\nto use or consume after a flood. Check\nwith your local health department."
+    },
+    {
+      "reading_order": 44,
+      "text": "Stay away from floodwater. It may contain\nhazards, including sharp objects, downed\npower lines, sewage, bacteria, chemicals,\ndiseased insects and wild or stray animals."
+    },
+    {
+      "reading_order": 45,
+      "text": "Be careful when going outdoors after\na flood. Be alert for downed or unstable\ntrees, utility poles and power lines."
+    },
+    {
+      "reading_order": 46,
+      "text": "Do not touch electrical equipment if it is\nwet or if you are standing in water."
+    },
+    {
+      "reading_order": 47,
+      "text": "Only use generators and other fuel-\nburning equipment outdoors and at least\n20 feet away from building openings\nlike windows, doors or garages to avoid\ncarbon monoxide poisoning."
+    },
+    {
+      "reading_order": 48,
+      "text": "Before attempting to clean up debris or\nrepair any property damaged by a flood,\nhire a qualified flood adjuster. Remember\nto wear protective gear when you clean\nup flood debris."
+    },
+    {
+      "reading_order": 49,
+      "text": "Document any property damage with\nphotographs. Contact your flood insurer\nto file a flood insurance claim. Register\nwith FEMA for additional assistance."
+    },
+    {
+      "reading_order": 50,
+      "text": "Take an Active Role in\nYour Safety"
+    },
+    {
+      "reading_order": 51,
+      "text": "Visit Ready.gov/floods and use\nFEMA’s A Guide for Alerts and\nWarnings at https://go.dhs.\ngov/3nN to learn more about flood\nwatches and warnings. Download\nthe free FEMA app to get more\ninformation about how to prepare."
+    },
+    {
+      "reading_order": 52,
+      "text": "U.S. DEPARTMENT OF HOMELAND SECURITY"
+    },
+    {
+      "reading_order": 53,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 54,
+      "text": "FEMA V-1005"
+    }
+  ],
+  "full_text": "BE PREPARED FOR A\nFLOOD\n\nPay attention to local\nofficials and evacuate\nflooded areas. Entering\nfloodwaters could result in\ninjury or death.\n\nU.S. DEPARTMENT OF HOMELAND SECURITY\n\nFEMA\n\nFEMA V-1005/July 2024\n\nA flood is a\ntemporary\noverflow of water\nonto land that is\nnormally dry. It is\nthe most common\nnatural disaster\nin the world.\n\nFloods . . .\n\ncan happen\nanywhere in\nthe United\nStates and\nits territories.\n\ncan result from rainfall;\nsnowmelt; coastal or\ntropical storms; storm surge;\nand overflows of dams and\nother water systems.\n\ncan occur slowly\nover many days\nor happen very\nquickly.\n\ncan cause power outages;\npollute drinking water\nsystems; and damage\nhomes, buildings, and\ninfrastructure.\n\nPROTECT YOURSELF FROM A FLOOD\n\nSign up to receive emergency\nalerts. Follow instructions\nfrom local officials.\n\nTurn around, don’t drown!\nDo not walk, swim or\ndrive through floodwaters.\n\nPlan to evacuate AND be\nready to shelter in place.\n\nMove to higher ground or a\nhigher floor to stay above rising\nfloodwaters. Do not become\ntrapped in a basement or attic.\n\nStay off bridges over fast-\nmoving water. Fast-moving\nwater can wash bridges\naway without warning.\n\nPurchase flood insurance.\nStandard insurance policies\ndo not cover flooding. Get\nflood coverage under\nthe National Flood\nInsurance Program.\n\nNATIONAL FLOOD\nINSURANCE PROGRAM®\n\nHOW TO STAY SAFE\n\nWHEN A FLOOD THREATENS\n\nPrepare\nNOW\n\nKnow your area’s type of flood risk\nand consider your personal risk of\nexperiencing impacts. Visit FEMA’s Flood\nMap Service Center at https://msc.fema.\ngov/portal for more information.\n\nSign up to receive emergency alerts and\nnotifications from your local emergency\nmanagement office. Learn what common\nalerts and warnings mean before you are\nimpacted by a flood.\n\nPurchase flood insurance.\nStandard insurance policies\ndo not cover flooding. Get\nflood coverage under the\nNational Flood Insurance\nProgram.\n\nNATIONAL FLOOD\nINSURANCE PROGRAM®\n\nHave a communication plan to stay\nconnected with family, friends and\nneighbors during and after a flood. Plan\nto text or message because you may not\nbe able to make or receive phone calls.\n\nDevelop an evacuation plan. Consider\nwhere you will go and how you will get\nthere. Practice your evacuation route.\n\nBe ready to shelter in place. Evacuation\nis not always possible or the safest\noption.\n\nGather enough food, water and\nemergency supplies to last you several\ndays. Consider everyone’s specific\nneeds, including medication. Have\nextra batteries and chargers for mobile\ndevices.\n\nKeep important documents in a\ndry, safe place such as a fireproof,\nwaterproof container, and create\npassword-protected digital copies.\n\nProtect your property. Move valued\nitems to higher levels. Elevate critical\nutilities. Install a back valve and a\nbattery-operated sump pump. Declutter\ndrains and gutters. Use sandbags to\ncreate a flood barrier.\n\nSurvive\nDURING\n\nPay attention to weather reports and\nlocal news updates and stay alert for\npotential signs of flash flooding. Follow\nthe instructions in all emergency alert\nnotifications.\n\nEvacuate immediately when ordered\nto. Do not underestimate the threat of\nflooding by failing to evacuate when it is\nsafe to do so. Take critical supplies and\ndocuments with you when you evacuate.\n\nMove to higher ground or the highest\nlevel of a building to avoid becoming\ntrapped by rising floodwater but do not\nclimb into a closed attic.\n\nDo not attempt to cross floodwaters.\nFloodwater can pose a drowning risk for\neveryone — regardless of their ability to\nswim.\n\nDo not drive through floodwaters. The\ndepth of the water is not always obvious\nand just a foot of moving water can\nsweep a vehicle — even a sports utility\nvehicle — off the road.\n\nDo not drive into underground roads or\nthrough tunnels during a flood.\n\nNever drive around barriers blocking\na flooded road. Floodwaters may have\ndamaged the road or made it unsafe.\n\nBe Safe\nAFTER\n\nAfter an evacuation, return to your home\nonly after local officials have said it is\nsafe to do so. Pay attention to and follow\nguidance from local officials.\n\nDo not assume your drinking water is safe\nto use or consume after a flood. Check\nwith your local health department.\n\nStay away from floodwater. It may contain\nhazards, including sharp objects, downed\npower lines, sewage, bacteria, chemicals,\ndiseased insects and wild or stray animals.\n\nBe careful when going outdoors after\na flood. Be alert for downed or unstable\ntrees, utility poles and power lines.\n\nDo not touch electrical equipment if it is\nwet or if you are standing in water.\n\nOnly use generators and other fuel-\nburning equipment outdoors and at least\n20 feet away from building openings\nlike windows, doors or garages to avoid\ncarbon monoxide poisoning.\n\nBefore attempting to clean up debris or\nrepair any property damaged by a flood,\nhire a qualified flood adjuster. Remember\nto wear protective gear when you clean\nup flood debris.\n\nDocument any property damage with\nphotographs. Contact your flood insurer\nto file a flood insurance claim. Register\nwith FEMA for additional assistance.\n\nTake an Active Role in\nYour Safety\n\nVisit Ready.gov/floods and use\nFEMA’s A Guide for Alerts and\nWarnings at https://go.dhs.\ngov/3nN to learn more about flood\nwatches and warnings. Download\nthe free FEMA app to get more\ninformation about how to prepare.\n\nU.S. DEPARTMENT OF HOMELAND SECURITY\n\nFEMA\n\nFEMA V-1005"
+}

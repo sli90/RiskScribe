@@ -1,0 +1,669 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "1 annual precipitation leader change across DeKalb, Jefferson and Montgomery Counties, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "1 annual precipitation leader change across DeKalb, Jefferson and Montgomery Counties, AL",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Annual precipitation leader changes",
+        "value": 1,
+        "unit": "change",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 18,
+        "leader_sequence": [
+          "DeKalb",
+          "DeKalb",
+          "DeKalb",
+          "Montgomery",
+          "Montgomery",
+          "Montgomery"
+        ],
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Annual precipitation leader changes\", \"leader_sequence\": [\"DeKalb\", \"DeKalb\", \"DeKalb\", \"Montgomery\", \"Montgomery\", \"Montgomery\"], \"provenance_class\": \"A\", \"record_count\": 18, \"s...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Bump Chart",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Bump Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "historical_scope",
+        "freshness"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "observation.period"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Annual records span 2020 to 2025.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Annual records span 2020 to 2025.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Rank #1 identifies the retrieved series with the highest recorded precipitation at each recorded period.",
+        "Follow the colored lines to compare all retrieved series; rank encodes ordering rather than precipitation magnitude.",
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Rank #1 identifies the retrieved series with the highest recorded precipitation at each recorded period.\", \"Follow the colored lines to compare all retrieved series; rank encodes ordering rather than precipitation m...",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "date": "2020",
+          "year": 2020,
+          "series": "DeKalb",
+          "precipitation_in": 73.81
+        },
+        {
+          "date": "2020",
+          "year": 2020,
+          "series": "Jefferson",
+          "precipitation_in": 70.32
+        },
+        {
+          "date": "2020",
+          "year": 2020,
+          "series": "Montgomery",
+          "precipitation_in": 65.99
+        },
+        {
+          "date": "2021",
+          "year": 2021,
+          "series": "DeKalb",
+          "precipitation_in": 72.01
+        },
+        {
+          "date": "2021",
+          "year": 2021,
+          "series": "Jefferson",
+          "precipitation_in": 69.97
+        },
+        {
+          "date": "2021",
+          "year": 2021,
+          "series": "Montgomery",
+          "precipitation_in": 59.599999999999994
+        },
+        {
+          "date": "2022",
+          "year": 2022,
+          "series": "DeKalb",
+          "precipitation_in": 62.07
+        },
+        {
+          "date": "2022",
+          "year": 2022,
+          "series": "Jefferson",
+          "precipitation_in": 60.04
+        },
+        {
+          "date": "2022",
+          "year": 2022,
+          "series": "Montgomery",
+          "precipitation_in": 58.83
+        },
+        {
+          "date": "2023",
+          "year": 2023,
+          "series": "DeKalb",
+          "precipitation_in": 50.400000000000006
+        },
+        {
+          "date": "2023",
+          "year": 2023,
+          "series": "Jefferson",
+          "precipitation_in": 47.85
+        },
+        {
+          "date": "2023",
+          "year": 2023,
+          "series": "Montgomery",
+          "precipitation_in": 54.019999999999996
+        },
+        {
+          "date": "2024",
+          "year": 2024,
+          "series": "DeKalb",
+          "precipitation_in": 50.84000000000001
+        },
+        {
+          "date": "2024",
+          "year": 2024,
+          "series": "Jefferson",
+          "precipitation_in": 51.22
+        },
+        {
+          "date": "2024",
+          "year": 2024,
+          "series": "Montgomery",
+          "precipitation_in": 62.31999999999999
+        },
+        {
+          "date": "2025",
+          "year": 2025,
+          "series": "DeKalb",
+          "precipitation_in": 51.94
+        },
+        {
+          "date": "2025",
+          "year": 2025,
+          "series": "Jefferson",
+          "precipitation_in": 49.199999999999996
+        },
+        {
+          "date": "2025",
+          "year": 2025,
+          "series": "Montgomery",
+          "precipitation_in": 52.39999999999999
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01049",
+        "county": "DeKalb",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 781.401980656259,
+        "centroid_latitude": 34.45666387956039,
+        "centroid_longitude": -85.80524480140278
+      },
+      "summary": {
+        "record_count": 18,
+        "evaluation_profile": "precipitation_rank_three_counties"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "bd6f82db1ff2b8481d5e2feafb59f58eed942ce9f830e617cd33576d7c43216f",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "DeKalb",
+            "type": "county",
+            "name": "DeKalb",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Jefferson",
+            "type": "county",
+            "name": "Jefferson",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Montgomery",
+            "type": "county",
+            "name": "Montgomery",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "DeKalb, Jefferson and Montgomery Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2020-2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "-2025",
+          "2020"
+        ]
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start_year": 2020,
+          "end_year": 2025
+        },
+        "unit": null,
+        "display": "Annual records from 2020 to 2025",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2020",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "2020",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Annual precipitation leader changes",
+        "value": 1,
+        "unit": "change",
+        "display": "Annual precipitation leader changes: 1 change",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "1"
+        ],
+        "numeric_tokens": [
+          "1"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 18,
+        "unit": "records",
+        "display": "18 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "18"
+        ],
+        "numeric_tokens": [
+          "18"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "e30c5987da961fbc8c4d25d1170f936509102cd7db73ddce82c3237994af2b20"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start_year': 2020, 'end_year': 2025}",
+      "observation_period_value": {
+        "start_year": 2020,
+        "end_year": 2025
+      },
+      "observation_period_display": "Annual records from 2020 to 2025",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "8b5e5263ff68fe5ec79f0ae3484dd94135d60cdf2462fefefe9b20fbbf7c886f"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0fb64cba5d511b6d006a6ad18586288191af0bc43cc74115d9",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 4.661,
+    "usage": {
+      "input_tokens": 2154,
+      "output_tokens": 176,
+      "total_tokens": 2330
+    },
+    "fact_packet_sha256": "8b5e5263ff68fe5ec79f0ae3484dd94135d60cdf2462fefefe9b20fbbf7c886f",
+    "prompt_context_sha256": "159d8b9dab015c6c2e8315cdd4e4ef98cd878450ef5fdb4c907bf59ce35af23e",
+    "plan": {
+      "angle": "Annual precipitation leader changed once across DeKalb, Jefferson and Montgomery Counties, AL.",
+      "headline": {
+        "role": "headline",
+        "text": "1 annual precipitation leader change across DeKalb, Jefferson and Montgomery Counties, AL",
+        "fact_ids": [
+          "request.location",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Annual precipitation leader changes",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual records span 2020 to 2025.",
+          "fact_ids": [
+            "observation.period"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.topic",
+        "request.type"
+      ]
+    },
+    "plan_sha256": "33def2a3e417eeaa20dbfe94e7919adf46e4d011fa356eb9cc5dcf4c0cc0ca38",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "8b5e5263ff68fe5ec79f0ae3484dd94135d60cdf2462fefefe9b20fbbf7c886f",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "topic"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Montgomery County river stage at 3.08 ft",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Montgomery County river stage at 3.08 ft",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Observed river stage",
+        "value": 3.08,
+        "unit": "ft",
+        "secondary_value": null,
+        "secondary_unit": null,
+        "source_target": "river_gauge_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "river_gauge_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Observed river stage\", \"provenance_class\": \"A\", \"secondary_unit\": null, \"secondary_value\": null, \"source_target\": \"river_gauge_history\", \"status\": \"bound\", \"unit\": \"ft\", \"value\":...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Stepped Line",
+        "source_targets": [
+          "river_gauge_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "river_gauge_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Stepped Line\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"river_gauge_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this reading",
+      "block_type": "action_text",
+      "content_payload": [
+        "The reported time or period defines the context for later updates.",
+        "Change is interpreted against later readings from the same gauge."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The reported time or period defines the context for later updates.\", \"Change is interpreted against later readings from the same gauge.\"]",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this reading",
+      "block_type": "action_text",
+      "content_payload": [
+        "Local alerts remain the authority when river conditions or weather change."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Local alerts remain the authority when river conditions or weather change.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblrivergauge",
+      "source": [
+        "flai.tblrivergauge"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblrivergauge",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "river_gauge_history": {
+      "status": "ok",
+      "target_id": "river_gauge_history",
+      "records": [
+        {
+          "date": "2020",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.7514754098360643
+        },
+        {
+          "date": "2021",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.7595342465753463
+        },
+        {
+          "date": "2022",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.4394794520547936
+        },
+        {
+          "date": "2023",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.2031388888888848
+        },
+        {
+          "date": "2024",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.5006685236768753
+        },
+        {
+          "date": "2025",
+          "series": "Montgomery County gauge",
+          "stage_ft": 3.083342465753428
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblrivergauge",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01101",
+        "county": "Montgomery",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 801.802939758282,
+        "centroid_latitude": 32.22052664751583,
+        "centroid_longitude": -86.20140436276478
+      },
+      "summary": {
+        "record_count": 6,
+        "evaluation_profile": "gauge_stage_single_series"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "d5bdd001a7fbc6dc11e6495afbee416876f7671e051fa78f9ab4b32107e661ad",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "river_stage",
+        "unit": null,
+        "display": "River Stage",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Montgomery County, Alabama",
+          "type": "county",
+          "name": "Montgomery",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Montgomery County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "status_update",
+        "unit": null,
+        "display": "status update",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Latest stored river gauge history row",
+        "value": 3.08,
+        "unit": "ft",
+        "display": "Latest stored river gauge history row: 3.08 ft",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "3.08",
+          "3.1"
+        ],
+        "numeric_tokens": [
+          "3.08",
+          "3.1"
+        ]
+      },
+      {
+        "fact_id": "source.river_gauge_history",
+        "kind": "source",
+        "label": "Source for river_gauge_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblrivergauge",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblrivergauge",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.river_gauge_history.count",
+        "kind": "record_count",
+        "label": "Retrieved river_gauge_history record count",
+        "value": 6,
+        "unit": "records",
+        "display": "6 retrieved records",
+        "source_ref": "river_gauge_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "6"
+        ],
+        "numeric_tokens": [
+          "6"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "river_gauge_history": "2563a8599b64ff6cefa9fe200c295544f1892cca88fa5b46035aba2bdad0ad02"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "river_gauge_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "f814db341c018fdb76b58049119e56e1387d2a4f963163d0efc400e1a0843202"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_09b22601385ac223006a6acc919a7c8192adbcea832a75a17e",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 1.771,
+    "usage": {
+      "input_tokens": 1954,
+      "output_tokens": 125,
+      "total_tokens": 2079
+    },
+    "fact_packet_sha256": "f814db341c018fdb76b58049119e56e1387d2a4f963163d0efc400e1a0843202",
+    "prompt_context_sha256": "cb62976feed9a66b9ed969e206b8aaaeab558b5bede353798b4741bb6d9ab7b1",
+    "plan": {
+      "angle": "Montgomery County river stage at 3.08 ft",
+      "headline": {
+        "role": "headline",
+        "text": "Montgomery County river stage at 3.08 ft",
+        "fact_ids": [
+          "request.location",
+          "hero.value",
+          "request.topic"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value",
+          "topic"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Observed river stage",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "736085aff5b94fa4f95feb9d50acafd72787b689ce8b25ba040b6a8abfbca2e8",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "f814db341c018fdb76b58049119e56e1387d2a4f963163d0efc400e1a0843202",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

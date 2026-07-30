@@ -1,0 +1,527 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:45:25+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "e887205a3eb73e732dc42e2348d502efceb968dc93969a49ad0ef8b01b03bd1a",
+  "narrative_plan_sha256": "a694d5da3683b0aa35934e3571a63954e6579f0d81af98a3b791d4dd52e369f6",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "201_helping-others-tornadoes",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "9bb42049a4cdc0a179e4307a22c513e7aba56181a23eab57d6a7206407824cfb",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 302,
+      "total_text_characters": 302,
+      "critical_characters": 228,
+      "average_action_length": 76.0,
+      "maximum_atom_length": 84,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 54,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 228,
+      "source_characters": 20,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "9bb42049a4cdc0a179e4307a22c513e7aba56181a23eab57d6a7206407824cfb"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Lee County, AL housing-transportation percentile leads",
+      "content_payload": "Lee County, AL housing-transportation percentile leads",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic",
+        "request.type"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "topic",
+        "request_scope"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11140031233732431,
+          "y1": 0.1935185185185185,
+          "x2": 0.4986985944820406,
+          "y2": 0.3648148148148148,
+          "cx": 0.3050494534096825,
+          "cy": 0.2791666666666667,
+          "width": 0.3872982821447163,
+          "height": 0.1712962962962963,
+          "aspect_ratio": 2.2609845660340193
+        },
+        "area_fraction": 0.06634276129330789,
+        "primary_cell": "top_left",
+        "detector_score": 0.9813,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "d90dee797836aac7f95afaf10ba626cea2ced20ea1e25d6268c1c318371a0d0d",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "d90dee797836aac7f95afaf10ba626cea2ced20ea1e25d6268c1c318371a0d0d"
+      },
+      "atom_source_block_snapshot_sha256": "a1a293dc8a7b4e8bca4f04592de2b80fa514be0dad0f87bb1437673b2fe01326",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Housing Type & Transportation percentile\", \"provenance_class\": \"A\", \"release_year\": null, \"source_target\": \"social_vulnerability_historical\", \"status\": \"bound\", \"unit\": \"%\", \"val...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Housing Type & Transportation percentile",
+        "value": 83.33,
+        "unit": "%",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "release_year": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.016137428422696512,
+          "y1": 0.024074074074074074,
+          "x2": 0.8271733472149921,
+          "y2": 0.10740740740740741,
+          "cx": 0.4216553878188443,
+          "cy": 0.06574074074074074,
+          "width": 0.8110359187922956,
+          "height": 0.08333333333333334,
+          "aspect_ratio": 9.732431025507546
+        },
+        "area_fraction": 0.06758632656602465,
+        "primary_cell": "top_left",
+        "detector_score": 0.9455,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "3c91cfa7ae14e5210fb6348594f3837d3911723e51c2730fac62febdab414985",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "3c91cfa7ae14e5210fb6348594f3837d3911723e51c2730fac62febdab414985"
+      },
+      "atom_source_block_snapshot_sha256": "da888e21d8bc90aa03c457e3be59c39780fff811f9287eb6e3453c05c6c60679",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Radar Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"social_vulnerability_historical\"]}",
+      "content_payload": {
+        "chart_subtype": "Radar Chart",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.5497136907860489,
+          "y1": 0.15185185185185185,
+          "x2": 0.9682457053617908,
+          "y2": 0.9388888888888889,
+          "cx": 0.7589796980739199,
+          "cy": 0.5453703703703704,
+          "width": 0.41853201457574185,
+          "height": 0.787037037037037,
+          "aspect_ratio": 0.5317818538138838
+        },
+        "area_fraction": 0.32940019665683384,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9875,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "45a7753e9dd9ac4f3c256b421f5702371cae7f4265ca9043620d299ce8a23a4a",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "45a7753e9dd9ac4f3c256b421f5702371cae7f4265ca9043620d299ce8a23a4a"
+      },
+      "atom_source_block_snapshot_sha256": "6cc431cbd442ad85200cb3845c222f27631a4a95c024bde43268d08531140c4e",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\"]",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11192087454450807,
+          "y1": 0.4537037037037037,
+          "x2": 0.4747527329515877,
+          "y2": 0.5648148148148148,
+          "cx": 0.2933368037480479,
+          "cy": 0.5092592592592593,
+          "width": 0.36283185840707965,
+          "height": 0.11111111111111105,
+          "aspect_ratio": 3.2654867256637186
+        },
+        "area_fraction": 0.04031465093411994,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9733,
+        "assignment_score": 0.71831,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+        "action_02": "c8960b1e1478e978d288eba98df1d725bec3a1a67a6bb71fa4b0bed26f489cbc"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The historical release does not replace current local information.\"]",
+      "content_payload": [
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11140031233732431,
+          "y1": 0.6481481481481481,
+          "x2": 0.4659031754294638,
+          "y2": 0.762962962962963,
+          "cx": 0.28865174388339404,
+          "cy": 0.7055555555555555,
+          "width": 0.3545028630921395,
+          "height": 0.11481481481481481,
+          "aspect_ratio": 3.0876055817702475
+        },
+        "area_fraction": 0.04070218057724565,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9713,
+        "assignment_score": 0.72017,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblsvi",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "201_helping-others-tornadoes",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.018740239458615304,
+          "y1": 0.8675925925925926,
+          "x2": 0.07652264445601249,
+          "y2": 0.9712962962962963,
+          "cx": 0.0476314419573139,
+          "cy": 0.9194444444444445,
+          "width": 0.05778240499739719,
+          "height": 0.10370370370370374,
+          "aspect_ratio": 0.5571874767606155
+        },
+        "area_fraction": 0.0059922494071374885,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.893,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e"
+      },
+      "atom_source_block_snapshot_sha256": "cc281bd8d8dd445a54c9e92e9f7ceffd09c7dd7fcec25a8e3bb8dd38ba9d54e0",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "9bb42049a4cdc0a179e4307a22c513e7aba56181a23eab57d6a7206407824cfb",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 4,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "201_helping-others-tornadoes",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

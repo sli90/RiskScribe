@@ -1,0 +1,1678 @@
+{
+    "snapshot_id":  "chart30_base_retrieval_snapshot_v1",
+    "provenance":  {
+                       "source":  "prior_successful_clearvis_routed_retrieval",
+                       "source_evaluation":  "phase4_20_topic_diverse_background_media_aware_batch_v1",
+                       "copied_at":  "2026-07-28T16:36:03.9488640Z",
+                       "immutable_base":  true
+                   },
+    "targets":  {
+                    "land_cover_distribution":  {
+                                                    "status":  "ok",
+                                                    "target_id":  "land_cover_distribution",
+                                                    "records":  [
+                                                                    {
+                                                                        "category":  "Forest",
+                                                                        "raw_amount":  1193931.0,
+                                                                        "percent_area":  32.63
+                                                                    },
+                                                                    {
+                                                                        "category":  "Wetland",
+                                                                        "raw_amount":  911881.0,
+                                                                        "percent_area":  24.92
+                                                                    },
+                                                                    {
+                                                                        "category":  "Developed",
+                                                                        "raw_amount":  767986.0,
+                                                                        "percent_area":  20.99
+                                                                    },
+                                                                    {
+                                                                        "category":  "Agriculture",
+                                                                        "raw_amount":  393058.0,
+                                                                        "percent_area":  10.74
+                                                                    },
+                                                                    {
+                                                                        "category":  "Grassland",
+                                                                        "raw_amount":  142493.0,
+                                                                        "percent_area":  3.89
+                                                                    },
+                                                                    {
+                                                                        "category":  "Water",
+                                                                        "raw_amount":  116634.0,
+                                                                        "percent_area":  3.19
+                                                                    },
+                                                                    {
+                                                                        "category":  "Shrub",
+                                                                        "raw_amount":  106355.0,
+                                                                        "percent_area":  2.91
+                                                                    },
+                                                                    {
+                                                                        "category":  "Barren",
+                                                                        "raw_amount":  26978.0,
+                                                                        "percent_area":  0.74
+                                                                    }
+                                                                ],
+                                                    "summary":  {
+                                                                    "record_count":  8
+                                                                },
+                                                    "source":  {
+                                                                   "type":  "postgres",
+                                                                   "table":  "flai.tbllandcover",
+                                                                   "query_role":  "county_land_cover_distribution"
+                                                               },
+                                                    "resolved_county":  {
+                                                                            "fips_county_code":  "01097",
+                                                                            "county":  "Mobile",
+                                                                            "state_abbr":  "AL",
+                                                                            "state":  "Alabama",
+                                                                            "area_sqmi":  1272.1798428132,
+                                                                            "centroid_latitude":  30.78693462559515,
+                                                                            "centroid_longitude":  -88.2082045914411
+                                                                        }
+                                                },
+                    "precipitation_history":  {
+                                                  "status":  "ok",
+                                                  "target_id":  "precipitation_history",
+                                                  "records":  [
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2021-11-01",
+                                                                      "year":  2021,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  0.6099999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2021-12-01",
+                                                                      "year":  2021,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  3.78
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-01-01",
+                                                                      "year":  2022,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  2.52
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-02-01",
+                                                                      "year":  2022,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  2.25
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-03-01",
+                                                                      "year":  2022,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  4.81
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-04-01",
+                                                                      "year":  2022,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  4.86
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-05-01",
+                                                                      "year":  2022,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  7.349999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-06-01",
+                                                                      "year":  2022,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  4.469999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-07-01",
+                                                                      "year":  2022,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  10.839999999999998
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-08-01",
+                                                                      "year":  2022,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  11.89
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-09-01",
+                                                                      "year":  2022,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  1.03
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-10-01",
+                                                                      "year":  2022,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  2.53
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-11-01",
+                                                                      "year":  2022,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  5.21
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2022-12-01",
+                                                                      "year":  2022,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  4.8
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-01-01",
+                                                                      "year":  2023,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  4.48
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-02-01",
+                                                                      "year":  2023,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  2.68
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-03-01",
+                                                                      "year":  2023,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  3.65
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-04-01",
+                                                                      "year":  2023,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  5.82
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-05-01",
+                                                                      "year":  2023,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  3.42
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-06-01",
+                                                                      "year":  2023,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  8.02
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-07-01",
+                                                                      "year":  2023,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  5.969999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-08-01",
+                                                                      "year":  2023,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  2.93
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-09-01",
+                                                                      "year":  2023,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  2.3399999999999994
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-10-01",
+                                                                      "year":  2023,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  1.71
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-11-01",
+                                                                      "year":  2023,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  3.8
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2023-12-01",
+                                                                      "year":  2023,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  4.55
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-01-01",
+                                                                      "year":  2024,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  5.49
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-02-01",
+                                                                      "year":  2024,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  1.21
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-03-01",
+                                                                      "year":  2024,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  6.93
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-04-01",
+                                                                      "year":  2024,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  4.369999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-05-01",
+                                                                      "year":  2024,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  7.2
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-06-01",
+                                                                      "year":  2024,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  5.95
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-07-01",
+                                                                      "year":  2024,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  7.57
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-08-01",
+                                                                      "year":  2024,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  2.52
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-09-01",
+                                                                      "year":  2024,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  5.69
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-10-01",
+                                                                      "year":  2024,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  1.4699999999999998
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-11-01",
+                                                                      "year":  2024,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  5.71
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2024-12-01",
+                                                                      "year":  2024,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  8.36
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-01-01",
+                                                                      "year":  2025,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  3.17
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-02-01",
+                                                                      "year":  2025,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  3.42
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-03-01",
+                                                                      "year":  2025,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  5.95
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-04-01",
+                                                                      "year":  2025,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  6.49
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-05-01",
+                                                                      "year":  2025,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  7.77
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-06-01",
+                                                                      "year":  2025,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  7.02
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-07-01",
+                                                                      "year":  2025,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  3.33
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-08-01",
+                                                                      "year":  2025,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  6.96
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-09-01",
+                                                                      "year":  2025,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  1.4699999999999998
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-10-01",
+                                                                      "year":  2025,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  4.41
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-11-01",
+                                                                      "year":  2025,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  0.5999999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Baldwin",
+                                                                      "county":  "Baldwin",
+                                                                      "fips_county_code":  "01003",
+                                                                      "date":  "2025-12-01",
+                                                                      "year":  2025,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  4.99
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2021-11-01",
+                                                                      "year":  2021,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  0.6899999999999998
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2021-12-01",
+                                                                      "year":  2021,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  3.4399999999999995
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-01-01",
+                                                                      "year":  2022,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  2.45
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-02-01",
+                                                                      "year":  2022,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  2.68
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-03-01",
+                                                                      "year":  2022,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  5.199999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-04-01",
+                                                                      "year":  2022,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  4.91
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-05-01",
+                                                                      "year":  2022,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  7.73
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-06-01",
+                                                                      "year":  2022,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  4.19
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-07-01",
+                                                                      "year":  2022,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  9.71
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-08-01",
+                                                                      "year":  2022,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  12.19
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-09-01",
+                                                                      "year":  2022,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  1.23
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-10-01",
+                                                                      "year":  2022,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  2.9
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-11-01",
+                                                                      "year":  2022,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  6.13
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2022-12-01",
+                                                                      "year":  2022,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  4.74
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-01-01",
+                                                                      "year":  2023,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  4.659999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-02-01",
+                                                                      "year":  2023,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  3.33
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-03-01",
+                                                                      "year":  2023,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  4.25
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-04-01",
+                                                                      "year":  2023,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  7.19
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-05-01",
+                                                                      "year":  2023,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  4.07
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-06-01",
+                                                                      "year":  2023,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  7.889999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-07-01",
+                                                                      "year":  2023,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  7.1499999999999995
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-08-01",
+                                                                      "year":  2023,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  2.91
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-09-01",
+                                                                      "year":  2023,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  2.51
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-10-01",
+                                                                      "year":  2023,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  1.6
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-11-01",
+                                                                      "year":  2023,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  3.8399999999999994
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2023-12-01",
+                                                                      "year":  2023,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  5.869999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-01-01",
+                                                                      "year":  2024,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  7.19
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-02-01",
+                                                                      "year":  2024,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  1.8899999999999997
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-03-01",
+                                                                      "year":  2024,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  6.63
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-04-01",
+                                                                      "year":  2024,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  4.27
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-05-01",
+                                                                      "year":  2024,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  8.53
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-06-01",
+                                                                      "year":  2024,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  6.28
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-07-01",
+                                                                      "year":  2024,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  8.28
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-08-01",
+                                                                      "year":  2024,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  2.36
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-09-01",
+                                                                      "year":  2024,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  4.94
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-10-01",
+                                                                      "year":  2024,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  0.98
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-11-01",
+                                                                      "year":  2024,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  4.81
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2024-12-01",
+                                                                      "year":  2024,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  7.65
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-01-01",
+                                                                      "year":  2025,
+                                                                      "month":  1,
+                                                                      "precipitation_in":  3.71
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-02-01",
+                                                                      "year":  2025,
+                                                                      "month":  2,
+                                                                      "precipitation_in":  3.58
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-03-01",
+                                                                      "year":  2025,
+                                                                      "month":  3,
+                                                                      "precipitation_in":  5.749999999999999
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-04-01",
+                                                                      "year":  2025,
+                                                                      "month":  4,
+                                                                      "precipitation_in":  6.66
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-05-01",
+                                                                      "year":  2025,
+                                                                      "month":  5,
+                                                                      "precipitation_in":  10.05
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-06-01",
+                                                                      "year":  2025,
+                                                                      "month":  6,
+                                                                      "precipitation_in":  7.73
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-07-01",
+                                                                      "year":  2025,
+                                                                      "month":  7,
+                                                                      "precipitation_in":  4.33
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-08-01",
+                                                                      "year":  2025,
+                                                                      "month":  8,
+                                                                      "precipitation_in":  6.38
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-09-01",
+                                                                      "year":  2025,
+                                                                      "month":  9,
+                                                                      "precipitation_in":  1.4599999999999997
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-10-01",
+                                                                      "year":  2025,
+                                                                      "month":  10,
+                                                                      "precipitation_in":  3.7899999999999996
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-11-01",
+                                                                      "year":  2025,
+                                                                      "month":  11,
+                                                                      "precipitation_in":  0.57
+                                                                  },
+                                                                  {
+                                                                      "series":  "Mobile",
+                                                                      "county":  "Mobile",
+                                                                      "fips_county_code":  "01097",
+                                                                      "date":  "2025-12-01",
+                                                                      "year":  2025,
+                                                                      "month":  12,
+                                                                      "precipitation_in":  5.37
+                                                                  }
+                                                              ],
+                                                  "summary":  {
+                                                                  "record_count":  100
+                                                              },
+                                                  "source":  {
+                                                                 "type":  "postgres",
+                                                                 "table":  "flai.tblmonthlyprecipitation",
+                                                                 "query_role":  "latest_monthly_precipitation_multi_county"
+                                                             },
+                                                  "resolved_county":  {
+                                                                          "fips_county_code":  "01097",
+                                                                          "county":  "Mobile",
+                                                                          "state_abbr":  "AL",
+                                                                          "state":  "Alabama",
+                                                                          "area_sqmi":  1272.1798428132,
+                                                                          "centroid_latitude":  30.78693462559515,
+                                                                          "centroid_longitude":  -88.2082045914411
+                                                                      },
+                                                  "resolved_counties":  [
+                                                                            {
+                                                                                "fips_county_code":  "01097",
+                                                                                "county":  "Mobile",
+                                                                                "state_abbr":  "AL",
+                                                                                "state":  "Alabama",
+                                                                                "area_sqmi":  1272.1798428132,
+                                                                                "centroid_latitude":  30.78693462559515,
+                                                                                "centroid_longitude":  -88.2082045914411
+                                                                            },
+                                                                            {
+                                                                                "fips_county_code":  "01003",
+                                                                                "county":  "Baldwin",
+                                                                                "state_abbr":  "AL",
+                                                                                "state":  "Alabama",
+                                                                                "area_sqmi":  1669.35653064889,
+                                                                                "centroid_latitude":  30.725276204836202,
+                                                                                "centroid_longitude":  -87.72367626483211
+                                                                            }
+                                                                        ]
+                                              },
+                    "river_gauge_history":  {
+                                                "status":  "ok",
+                                                "target_id":  "river_gauge_history",
+                                                "records":  [
+                                                                {
+                                                                    "date":  "2020-01-01",
+                                                                    "year":  2020,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  4.617896174863391,
+                                                                    "max_stage_ft":  13.09,
+                                                                    "discharge_cfs":  225.560655737705
+                                                                },
+                                                                {
+                                                                    "date":  "2021-01-01",
+                                                                    "year":  2021,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  5.8292876712328745,
+                                                                    "max_stage_ft":  17.75,
+                                                                    "discharge_cfs":  397.0449315068493
+                                                                },
+                                                                {
+                                                                    "date":  "2022-01-01",
+                                                                    "year":  2022,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  4.986876712328767,
+                                                                    "max_stage_ft":  12.26,
+                                                                    "discharge_cfs":  265.3057534246576
+                                                                },
+                                                                {
+                                                                    "date":  "2023-01-01",
+                                                                    "year":  2023,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  4.226328767123286,
+                                                                    "max_stage_ft":  13.05,
+                                                                    "discharge_cfs":  186.5865753424658
+                                                                },
+                                                                {
+                                                                    "date":  "2024-01-01",
+                                                                    "year":  2024,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  4.364999999999999,
+                                                                    "max_stage_ft":  14.81,
+                                                                    "discharge_cfs":  207.06475409836068
+                                                                },
+                                                                {
+                                                                    "date":  "2025-01-01",
+                                                                    "year":  2025,
+                                                                    "gauge_id":  "CHICKASAW CREEK NEAR KUSHLA AL",
+                                                                    "stage_ft":  4.18720547945205,
+                                                                    "max_stage_ft":  12.87,
+                                                                    "discharge_cfs":  177.071506849315
+                                                                }
+                                                            ],
+                                                "summary":  {
+                                                                "record_count":  6
+                                                            },
+                                                "source":  {
+                                                               "type":  "postgres",
+                                                               "table":  "flai.tblrivergauge",
+                                                               "query_role":  "nearest_gauge_history"
+                                                           },
+                                                "resolved_county":  {
+                                                                        "fips_county_code":  "01097",
+                                                                        "county":  "Mobile",
+                                                                        "state_abbr":  "AL",
+                                                                        "state":  "Alabama",
+                                                                        "area_sqmi":  1272.1798428132,
+                                                                        "centroid_latitude":  30.78693462559515,
+                                                                        "centroid_longitude":  -88.2082045914411
+                                                                    },
+                                                "selected_gauge":  "CHICKASAW CREEK NEAR KUSHLA AL"
+                                            },
+                    "flood_history":  {
+                                          "status":  "ok",
+                                          "target_id":  "flood_history",
+                                          "records":  [
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2025-05-10",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6724,
+                                                              "longitude":  -88.1225
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2025-04-06",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.618,
+                                                              "longitude":  -88.2541
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2025-04-06",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6886,
+                                                              "longitude":  -88.0611
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2025-04-06",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.48,
+                                                              "longitude":  -88.17
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2024-07-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6708,
+                                                              "longitude":  -88.129
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2024-07-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6708,
+                                                              "longitude":  -88.129
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2024-07-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6901,
+                                                              "longitude":  -88.1065
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2024-07-05",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.8177,
+                                                              "longitude":  -88.0769
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.5073,
+                                                              "longitude":  -88.1213
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.55,
+                                                              "longitude":  -88.12
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.51,
+                                                              "longitude":  -88.24
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.4282,
+                                                              "longitude":  -88.1087
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.46,
+                                                              "longitude":  -88.17
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.54,
+                                                              "longitude":  -88.26
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.5526,
+                                                              "longitude":  -88.1734
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.52,
+                                                              "longitude":  -88.22
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.4444,
+                                                              "longitude":  -88.2818
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.54,
+                                                              "longitude":  -88.17
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.2531,
+                                                              "longitude":  -88.123
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.4442,
+                                                              "longitude":  -88.2661
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.4781,
+                                                              "longitude":  -88.3356
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.48,
+                                                              "longitude":  -88.33
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.46,
+                                                              "longitude":  -88.17
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2023-06-16",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.75,
+                                                              "longitude":  -88.09
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.47,
+                                                              "longitude":  -88.35
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.5017,
+                                                              "longitude":  -88.24
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-25",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.25,
+                                                              "longitude":  -88.12
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-24",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.4898,
+                                                              "longitude":  -88.2181
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-24",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6747,
+                                                              "longitude":  -88.1722
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-18",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6945,
+                                                              "longitude":  -88.0412
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-18",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6391,
+                                                              "longitude":  -88.2465
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-08-18",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.7,
+                                                              "longitude":  -88.0968
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-07-09",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6687,
+                                                              "longitude":  -88.0599
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2022-07-09",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6866,
+                                                              "longitude":  -88.0745
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-09-15",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.3985,
+                                                              "longitude":  -88.2667
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-09-15",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.66,
+                                                              "longitude":  -88.19
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-08-31",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6067,
+                                                              "longitude":  -88.1429
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-08-30",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6566,
+                                                              "longitude":  -88.3171
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-08-30",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6585,
+                                                              "longitude":  -88.2417
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-06-22",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.5855,
+                                                              "longitude":  -88.0827
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.5593,
+                                                              "longitude":  -88.0905
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.69,
+                                                              "longitude":  -88.05
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-06-19",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.59,
+                                                              "longitude":  -88.17
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-05-04",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.6922,
+                                                              "longitude":  -88.1078
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-04-24",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.687,
+                                                              "longitude":  -88.0597
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-04-15",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.55,
+                                                              "longitude":  -88.25
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2021-04-15",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.7,
+                                                              "longitude":  -88.07
+                                                          },
+                                                          {
+                                                              "event_type":  "Flash Flood",
+                                                              "event_date":  "2020-06-07",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.7473,
+                                                              "longitude":  -88.0877
+                                                          },
+                                                          {
+                                                              "event_type":  "Flood",
+                                                              "event_date":  "2020-02-12",
+                                                              "warning_zone":  "MOBILE CO.",
+                                                              "latitude":  30.8117,
+                                                              "longitude":  -88.0798
+                                                          }
+                                                      ],
+                                          "summary":  {
+                                                          "record_count":  49
+                                                      },
+                                          "source":  {
+                                                         "type":  "postgres",
+                                                         "table":  "flai.tblfloodevents",
+                                                         "query_role":  "recent_flood_events"
+                                                     },
+                                          "resolved_county":  {
+                                                                  "fips_county_code":  "01097",
+                                                                  "county":  "Mobile",
+                                                                  "state_abbr":  "AL",
+                                                                  "state":  "Alabama",
+                                                                  "area_sqmi":  1272.1798428132,
+                                                                  "centroid_latitude":  30.78693462559515,
+                                                                  "centroid_longitude":  -88.2082045914411
+                                                              },
+                                          "views":  {
+                                                        "event_type_summary":  [
+                                                                                   {
+                                                                                       "event_type":  "Flash Flood",
+                                                                                       "event_count":  48,
+                                                                                       "latest_event_date":  "2025-05-10"
+                                                                                   },
+                                                                                   {
+                                                                                       "event_type":  "Flood",
+                                                                                       "event_count":  1,
+                                                                                       "latest_event_date":  "2020-02-12"
+                                                                                   }
+                                                                               ],
+                                                        "yearly_counts":  [
+                                                                              {
+                                                                                  "year":  2020,
+                                                                                  "event_count":  2
+                                                                              },
+                                                                              {
+                                                                                  "year":  2021,
+                                                                                  "event_count":  13
+                                                                              },
+                                                                              {
+                                                                                  "year":  2022,
+                                                                                  "event_count":  10
+                                                                              },
+                                                                              {
+                                                                                  "year":  2023,
+                                                                                  "event_count":  16
+                                                                              },
+                                                                              {
+                                                                                  "year":  2024,
+                                                                                  "event_count":  4
+                                                                              },
+                                                                              {
+                                                                                  "year":  2025,
+                                                                                  "event_count":  4
+                                                                              }
+                                                                          ]
+                                                    }
+                                      },
+                    "social_vulnerability_historical":  {
+                                                            "status":  "ok",
+                                                            "target_id":  "social_vulnerability_historical",
+                                                            "records":  [
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  null,
+                                                                                "percentile":  0.5606,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  "Aged 17 \u0026 Younger",
+                                                                                "percentile":  0.8485,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  "Aged 65 \u0026 Older",
+                                                                                "percentile":  0.1818,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  "Civilian with a Disability",
+                                                                                "percentile":  0.0758,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  "English Language Proficiency (limited)",
+                                                                                "percentile":  0.6515,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Household Characteristics",
+                                                                                "indicator":  "Single-Parent Households",
+                                                                                "percentile":  0.7727,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  null,
+                                                                                "percentile":  0.7727,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  "Crowding (\u003e1 person/room)",
+                                                                                "percentile":  0.7121,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  "Group Quarters",
+                                                                                "percentile":  0.5758,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  "Mobile Homes",
+                                                                                "percentile":  0.0455,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  "Multi-Unit Structures (10+)",
+                                                                                "percentile":  0.9242,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Housing Type \u0026 Transportation",
+                                                                                "indicator":  "No Vehicle",
+                                                                                "percentile":  0.5758,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Racial \u0026 Ethnic Minority Status",
+                                                                                "indicator":  null,
+                                                                                "percentile":  0.6818,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Racial \u0026 Ethnic Minority Status",
+                                                                                "indicator":  "Minority (all except white, non-Hispanic)",
+                                                                                "percentile":  0.6818,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  null,
+                                                                                "percentile":  0.6364,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  "Below 150% Poverty",
+                                                                                "percentile":  0.4394,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  "Housing Cost Burden",
+                                                                                "percentile":  0.8939,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  "No Health Insurance",
+                                                                                "percentile":  0.8182,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  "No High School Diploma",
+                                                                                "percentile":  0.197,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            },
+                                                                            {
+                                                                                "release_year":  2022,
+                                                                                "theme":  "Socioeconomic Status",
+                                                                                "indicator":  "Unemployed",
+                                                                                "percentile":  0.6212,
+                                                                                "overall_national":  0.8304,
+                                                                                "overall_state":  0.7424
+                                                                            }
+                                                                        ],
+                                                            "summary":  {
+                                                                            "record_count":  20
+                                                                        },
+                                                            "source":  {
+                                                                           "type":  "postgres",
+                                                                           "table":  "flai.tblsvi",
+                                                                           "query_role":  "svi_theme_and_variable_rows"
+                                                                       },
+                                                            "resolved_county":  {
+                                                                                    "fips_county_code":  "01097",
+                                                                                    "county":  "Mobile",
+                                                                                    "state_abbr":  "AL",
+                                                                                    "state":  "Alabama",
+                                                                                    "area_sqmi":  1272.1798428132,
+                                                                                    "centroid_latitude":  30.78693462559515,
+                                                                                    "centroid_longitude":  -88.2082045914411
+                                                                                }
+                                                        }
+                }
+}

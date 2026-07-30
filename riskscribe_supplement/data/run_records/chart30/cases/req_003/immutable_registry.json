@@ -1,0 +1,474 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "observation_value",
+        "category_share",
+        "location"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value",
+        "request.location"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Agriculture covers 43.62% in Houston County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Agriculture covers 43.62% in Houston County, AL",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "category_share",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Agriculture share",
+        "value": 43.62,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "focus_category": "Agriculture",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "land_cover_distribution",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"focus_category\": \"Agriculture\", \"label\": \"Agriculture share\", \"provenance_class\": \"A\", \"source_target\": \"land_cover_distribution\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 43.62}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Semicircle Donut",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "focus_category": "Agriculture"
+      },
+      "source": [
+        "land_cover_distribution"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Semicircle Donut\", \"focus_category\": \"Agriculture\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"land_cover_distribution\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Planning context",
+      "block_type": "action_text",
+      "content_payload": [
+        "The highlighted category is shown as a share of the selected land-cover total.",
+        "The remaining arc groups all other available land-cover categories.",
+        "Static land-cover context does not replace current hazard or exposure information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The highlighted category is shown as a share of the selected land-cover total.\", \"The remaining arc groups all other available land-cover categories.\", \"Static land-cover context does not replace current hazard or e...",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tbllandcover",
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tbllandcover",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "land_cover_distribution": {
+      "status": "ok",
+      "target_id": "land_cover_distribution",
+      "records": [
+        {
+          "category": "Agriculture",
+          "raw_amount": 723396.0,
+          "percent_area": 43.62
+        },
+        {
+          "category": "All other cover",
+          "raw_amount": 935195.0,
+          "percent_area": 56.38
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tbllandcover",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01069",
+        "county": "Houston",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 576.66376656156,
+        "centroid_latitude": 31.151710044553173,
+        "centroid_longitude": -85.30038816122735
+      },
+      "summary": {
+        "record_count": 2,
+        "evaluation_profile": "land_binary_category"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "458c57c02278056ea913a318c170a9e7f2cc26a14661c62fda425dead871cc41",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "land_cover",
+        "unit": null,
+        "display": "Land Cover",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Houston County, Alabama",
+          "type": "county",
+          "name": "Houston",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Houston County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "static_baseline",
+        "unit": null,
+        "display": "available land-cover baseline",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Agriculture share",
+        "value": 43.62,
+        "unit": "%",
+        "display": "Agriculture share: 43.62 %",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "category_share"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "43.6",
+          "43.62"
+        ],
+        "numeric_tokens": [
+          "43.6",
+          "43.62"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 2,
+        "unit": "records",
+        "display": "2 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2"
+        ],
+        "numeric_tokens": [
+          "2"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "land_cover_distribution": "34d72fce876f1599389e066758cce3e0207315263c92560d37bc1a7ada928e71"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "land_cover_distribution",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "static_baseline",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "category_share",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "87bd9c5606f6d3667f114a5d5c88dfce5c19508859dc8568c533641bca31e8a7"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0b48e7bb30b236a1006a6ac2b7856081a1998aa23cb144fa26",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 1.723,
+    "usage": {
+      "input_tokens": 1954,
+      "output_tokens": 128,
+      "total_tokens": 2082
+    },
+    "fact_packet_sha256": "87bd9c5606f6d3667f114a5d5c88dfce5c19508859dc8568c533641bca31e8a7",
+    "prompt_context_sha256": "8843c977344154bcab4ffe6d7dcb7b4833a61aa7bf5b7bacd7a7a4a496a01839",
+    "plan": {
+      "angle": "Agriculture share in Houston County, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Agriculture covers 43.62% in Houston County, AL",
+        "fact_ids": [
+          "hero.value",
+          "request.location"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "category_share",
+          "location"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Agriculture share",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "category_share",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.topic",
+        "request.type"
+      ]
+    },
+    "plan_sha256": "c5ccf96a46f875b322d4ec8fa2ad9b10f0fae0e85fbad6c046b1c07ad0666ee8",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "87bd9c5606f6d3667f114a5d5c88dfce5c19508859dc8568c533641bca31e8a7",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

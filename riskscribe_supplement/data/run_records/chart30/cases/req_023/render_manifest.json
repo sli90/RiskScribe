@@ -1,0 +1,3354 @@
+{
+  "pipeline": "clearvis_phase4_fact_locked_svg_renderer",
+  "version": "0.23.0",
+  "generated_at": "2026-07-30T04:33:02+00:00",
+  "status": "rendered",
+  "canvas": {
+    "width": 742,
+    "height": 1200,
+    "aspect_ratio": 0.6183333333333333,
+    "orientation": "portrait",
+    "document_id": "410_wildfire-travel-speed-252801",
+    "page_index": 0,
+    "size_source": "layoutbank_native_canvas_catalog",
+    "catalog": "layout_canvas_sizes.csv",
+    "catalog_sha256": "64ac977f4dd0bb681d7d930c3cce34d69d4a8e73ff2a4ee26ae2cc8e0bcfff03",
+    "design_coordinate_space": {
+      "width": 1200.0,
+      "height": 1940.700808625337,
+      "scale_to_native": 0.6183333333333333
+    },
+    "format": "SVG",
+    "view_box": [
+      0,
+      0,
+      742,
+      1200
+    ]
+  },
+  "immutable": {
+    "registry_sha256": "35b95d8615fa7b533a615c2ebd9c5dbd11321e7b69dc635b866ddc69e81af5ca",
+    "binding_count": 8,
+    "data_target_count": 1,
+    "authority": "Retrieved records and factual values are renderer-owned and immutable. Verified narrative copy is authored upstream and frozen at the Step 5 handoff."
+  },
+  "verified_narrative": {
+    "authority": "openai_llm",
+    "model": "gpt-5.4-mini",
+    "plan_sha256": "26fabdf37ad5a08a209b2df78e804adf8bb0eed96eea11d7e109b31751a4bb3d",
+    "validation_status": "pass",
+    "numeric_grounding": "pass",
+    "raw_records_received": false,
+    "copy_frozen_after_verification": true
+  },
+  "content_atoms": {
+    "mode": "immutable_atoms",
+    "contract": {
+      "atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979",
+      "atom_count": 8,
+      "signature": {
+        "schema": "clearvis_atom_content_signature_v1",
+        "atom_count": 8,
+        "action_count": 3,
+        "critical_atom_count": 4,
+        "supporting_fact_count": 1,
+        "statistic_count": 1,
+        "source_count": 1,
+        "visual_atom_count": 1,
+        "total_characters": 452,
+        "total_text_characters": 452,
+        "critical_characters": 259,
+        "average_action_length": 86.333,
+        "maximum_atom_length": 110,
+        "required_hierarchy_levels": 3,
+        "estimated_hierarchy_levels": 3,
+        "preferred_repeated_regions": 3,
+        "image_requirement": "dominant",
+        "requires_image": true,
+        "title_characters": 46,
+        "deck_characters": 0,
+        "callout_characters": 110,
+        "action_total_characters": 259,
+        "source_characters": 37,
+        "has_statistics": true,
+        "story_block_count": 8,
+        "required_story_block_count": 7,
+        "story_role_count": 6,
+        "atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979"
+      }
+    },
+    "integrity_audit": {
+      "status": "pass",
+      "source_atoms_sha256": "05454db773a416a7513c5e4953e17f0b44c18363884e09361462004c38077979",
+      "required_atom_count": 7,
+      "bound_atom_count": 8,
+      "all_required_atoms_bound_once": true,
+      "immutable_payload_hashes_preserved": true,
+      "immutable_content_changed": false
+    },
+    "allocation": {
+      "status": "complete",
+      "method": "monotonic_role_aware_region_assignment_v1",
+      "operations": [
+        {
+          "operation": "distribute_repeated_atoms",
+          "atom_count": 3,
+          "panel_count": 3,
+          "groups": [
+            [
+              "action_01"
+            ],
+            [
+              "action_02"
+            ],
+            [
+              "action_03"
+            ]
+          ],
+          "content_changed": false
+        }
+      ],
+      "operation_count": 1,
+      "virtual_region_split_count": 0,
+      "discarded_too_small_region_count": 9,
+      "action_atom_count": 3,
+      "action_panel_count": 3,
+      "immutable_content_changed": false
+    },
+    "bounded_repair": {
+      "status": "not_needed",
+      "enabled": false,
+      "operations": [],
+      "immutable_content_changed": false,
+      "operation_count": 0,
+      "trigger": {
+        "technical_status_before": "pass",
+        "aesthetic_status_before": "pass"
+      }
+    }
+  },
+  "mutable": {
+    "decoration_contract": {
+      "authority": "openai_llm",
+      "method": "responses_api_structured_output",
+      "model": "gpt-5.6-sol",
+      "prompt_version": "shape_aware_v17_compact_controlled_contextual_typography_tonal_modes",
+      "prompt_profile": "compact",
+      "design_context_sha256": "d15287a47783e26cd0cccd2f776d03ccf2160861a29fad8efd67d5f1887ad4fd",
+      "fact_safe_decoration_brief_sha256": "c56fcfef2a251021e9c5b55e1662896ec09fab02b8794623d319992e61777c3c",
+      "fact_safe_decoration_brief": {
+        "schema": "clearvis_fact_safe_decoration_semantics_v1",
+        "request_semantics": {
+          "topic": "rainfall",
+          "request_type": "comparison",
+          "action_terms": [],
+          "hazards": [],
+          "audience": [],
+          "time_bucket": "historical",
+          "relative_window": null,
+          "location": {
+            "type": "county",
+            "name": "Baldwin",
+            "state": "AL"
+          },
+          "locations": [
+            {
+              "type": "county",
+              "name": "Baldwin",
+              "state": "AL"
+            },
+            {
+              "type": "county",
+              "name": "Madison",
+              "state": "AL"
+            }
+          ]
+        },
+        "data_targets": [
+          {
+            "target_id": "precipitation_history",
+            "label": "precipitation history",
+            "retrieval_kind": null,
+            "time_scope": [],
+            "density_band": "moderate",
+            "field_semantics": [
+              {
+                "field": "average",
+                "label": "average",
+                "role": "quantitative_measure_values_withheld",
+                "unit": null
+              },
+              {
+                "field": "category",
+                "label": "category",
+                "role": "categorical_dimension",
+                "unit": null
+              },
+              {
+                "field": "precipitation_in",
+                "label": "precipitation in",
+                "role": "quantitative_measure_values_withheld",
+                "unit": "inches"
+              },
+              {
+                "field": "series",
+                "label": "series",
+                "role": "context_dimension_values_withheld",
+                "unit": null
+              }
+            ],
+            "unordered_category_vocabularies": {},
+            "source_semantics": {
+              "provider_type": "postgres",
+              "query_role": "chart30_diverse_read_only_export"
+            }
+          }
+        ],
+        "multi_target": false,
+        "semantic_use_policy": {
+          "purpose": "motif_material_palette_and_visual_rhythm_only",
+          "raw_records_received": false,
+          "numeric_measurements_received": false,
+          "row_order_received": false,
+          "rankings_or_dominance_received": false,
+          "status_values_received": false,
+          "category_vocabularies_are_unordered": true,
+          "factual_encoding_authority": false
+        }
+      },
+      "response_id": "resp_0babf07f78113c9c006a6ad37009fc81a2857d84251a093379",
+      "attempt_count": 2,
+      "layout_attempt_count": 1,
+      "style_attempt_count": 1,
+      "generation_elapsed_seconds": 29.774,
+      "attempt_elapsed_seconds": [
+        8.562,
+        21.201
+      ],
+      "parse_failure_count": 0,
+      "usage": {
+        "input_tokens": 15947,
+        "output_tokens": 2642,
+        "total_tokens": 18589
+      },
+      "layout_generation": {
+        "status": "generated",
+        "model": null,
+        "prompt_version": null,
+        "response_id": "resp_036db10aaa1c9fa8006a6ad36672b881a091e457c4187c150b",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 8.567,
+        "audit": {
+          "status": "pass",
+          "strategy": "narrative_spine",
+          "template_relationship": "controlled",
+          "hierarchy_rationale": "Preserves the scaffold’s two-lane reading order and successful open editorial treatment. The headline remains the hook, while the opposing-bar chart receives primary evidence emphasis and an unframed surface that supports larger, less-orn10",
+          "changed_region_count": 0,
+          "controlled_noop_accepted": true,
+          "controlled_noop_uses_base_compatibility_gate": true,
+          "mutable_region_count": 7,
+          "mean_iou_with_base_layout": 1.0,
+          "maximum_allowed_edge_shift": 0.125,
+          "maximum_observed_edge_shift": 0.0,
+          "maximum_allowed_center_shift": 0.05,
+          "maximum_observed_center_shift": 0.0,
+          "maximum_allowed_dimension_change": 0.15,
+          "maximum_observed_dimension_change": 0.0,
+          "source_edge_distance_enforced": true,
+          "structural_reference_mode": false,
+          "controlled_layout_mode": true,
+          "source_spatial_relationships_preserved": true,
+          "topology_audit": {
+            "status": "pass",
+            "relationship_count": 18,
+            "relationships": [
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "02_data_visual_01",
+                "base_gap": 0.155201,
+                "required_gap": 0.008,
+                "render_gap": 0.155201,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "03_supporting_fact_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "00_title_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.507072,
+                "required_gap": 0.008,
+                "render_gap": 0.507072,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.660008,
+                "required_gap": 0.008,
+                "render_gap": 0.660008,
+                "passed": true
+              },
+              {
+                "first": "01_statistic_01",
+                "relation": "above",
+                "second": "04_action_panel_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "01_statistic_01",
+                "relation": "above",
+                "second": "05_action_panel_02",
+                "base_gap": 0.402,
+                "required_gap": 0.008,
+                "render_gap": 0.402,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "02_data_visual_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "02_data_visual_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "05_action_panel_02",
+                "relation": "left_of",
+                "second": "02_data_visual_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "02_data_visual_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "02_data_visual_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.166936,
+                "required_gap": 0.008,
+                "render_gap": 0.166936,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "03_supporting_fact_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.365871,
+                "required_gap": 0.008,
+                "render_gap": 0.365871,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.518807,
+                "required_gap": 0.008,
+                "render_gap": 0.518807,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "above",
+                "second": "05_action_panel_02",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "05_action_panel_02",
+                "relation": "left_of",
+                "second": "06_action_panel_03",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "06_action_panel_03",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              }
+            ],
+            "failures": [],
+            "minimum_orthogonal_overlap_fraction": 0.2,
+            "maximum_center_shift": 0.05,
+            "maximum_dimension_change": 0.15
+          },
+          "geometry_frozen_after_validation": true,
+          "decorative_whitespace_delegated_to_design_plate": false,
+          "reserved_image_region_protected": true,
+          "locked_binding_ids": [
+            "07_source_01"
+          ],
+          "region_treatments": {
+            "00_title_01": {
+              "surface": "open",
+              "accent_role": "primary",
+              "emphasis": "hero"
+            },
+            "01_statistic_01": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "02_data_visual_01": {
+              "surface": "open",
+              "accent_role": "highlight",
+              "emphasis": "primary"
+            },
+            "03_supporting_fact_01": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "04_action_panel_01": {
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "05_action_panel_02": {
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "06_action_panel_03": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "quiet"
+            }
+          },
+          "source_layout_mode": "template_elastic",
+          "source_layout_document_id": "410_wildfire-travel-speed-252801"
+        }
+      },
+      "style_generation": {
+        "status": "generated",
+        "model": "gpt-5.6-sol",
+        "response_id": "resp_0babf07f78113c9c006a6ad37009fc81a2857d84251a093379",
+        "attempt_count": 1,
+        "attempt_elapsed_seconds": [
+          21.201
+        ],
+        "parse_failure_count": 0
+      },
+      "plan": {
+        "design_name": "Rain Ledger at Dusk — Legibility Revision",
+        "rationale": "Retains the successful dark editorial rainfall treatment, balanced warm–cool comparison palette, open masthead, washed reading surfaces, and edge-bound precipitation atmosphere. The chart presentation is revised only through compiler-owned styling: strong value-label emphasis, un",
+        "palette": {
+          "paper": "#0E171D",
+          "surface": "#16242B",
+          "plot": "#111F26",
+          "ink": "#F4F7F2",
+          "muted": "#A9B8B5",
+          "primary": "#F2A65A",
+          "secondary": "#56C6D2",
+          "highlight": "#FF7474",
+          "line": "#49616A",
+          "grid": "#30464E",
+          "chart_colors": [
+            "#F2A65A",
+            "#56C6D2",
+            "#FF7474",
+            "#B8D86A",
+            "#D993D3",
+            "#82A9FA",
+            "#FFD166",
+            "#BFA6FF"
+          ]
+        },
+        "background": {
+          "pattern": "none",
+          "density": 8,
+          "opacity": 0.14,
+          "atmosphere": "layered"
+        },
+        "panels": {
+          "style": "flat",
+          "corner_radius": 12.0,
+          "border_width": 0.0,
+          "silhouette": "soft",
+          "material": "wash",
+          "depth": "flat"
+        },
+        "typography": {
+          "font_family": "Corbel",
+          "headline_font_family": "Constantia",
+          "body_font_family": "Corbel",
+          "headline_weight": 700,
+          "body_weight": 400,
+          "display_color_role": "primary",
+          "body_color_role": "ink"
+        },
+        "composition": {
+          "visual_language": "editorial",
+          "headline_scale": "masthead",
+          "kpi_treatment": "editorial_statement",
+          "context_treatment": "editorial_caption",
+          "action_treatment": "editorial_notes",
+          "chart_treatment": "soft_frame",
+          "visual_rhythm": "asymmetric"
+        },
+        "chart_style": {
+          "plot_surface": "tinted",
+          "plot_corner_radius": 10.0,
+          "frame_accent": "none",
+          "grid_mode": "minimal",
+          "grid_weight": "hairline",
+          "axis_emphasis": "quiet",
+          "line_weight": "standard",
+          "line_marker": "none",
+          "series_label_mode": "direct",
+          "marker_scale": "small",
+          "mark_opacity": 0.92,
+          "value_label_emphasis": "strong",
+          "treemap_spacing": "balanced",
+          "bubble_outline": "surface",
+          "map_marker": "ring"
+        },
+        "decorative_elements": [
+          {
+            "primitive": "line",
+            "x": 0.025,
+            "y": 0.12,
+            "width": 0.035,
+            "height": 0.12,
+            "rotation": 18.0,
+            "color_role": "secondary",
+            "opacity": 0.24,
+            "stroke_width": 1.0,
+            "repetitions": 3
+          },
+          {
+            "primitive": "circle",
+            "x": 0.965,
+            "y": 0.09,
+            "width": 0.045,
+            "height": 0.028,
+            "rotation": 0.0,
+            "color_role": "primary",
+            "opacity": 0.18,
+            "stroke_width": 1.0,
+            "repetitions": 2
+          },
+          {
+            "primitive": "stripe_cluster",
+            "x": 0.035,
+            "y": 0.89,
+            "width": 0.05,
+            "height": 0.11,
+            "rotation": -14.0,
+            "color_role": "highlight",
+            "opacity": 0.14,
+            "stroke_width": 1.0,
+            "repetitions": 4
+          },
+          {
+            "primitive": "dot_cluster",
+            "x": 0.94,
+            "y": 0.875,
+            "width": 0.075,
+            "height": 0.05,
+            "rotation": 0.0,
+            "color_role": "secondary",
+            "opacity": 0.16,
+            "stroke_width": 1.0,
+            "repetitions": 6
+          },
+          {
+            "primitive": "line",
+            "x": 0.5,
+            "y": 0.975,
+            "width": 0.3195,
+            "height": 0.01,
+            "rotation": 0.0,
+            "color_role": "line",
+            "opacity": 0.22,
+            "stroke_width": 1.0,
+            "repetitions": 1
+          }
+        ],
+        "thematic_background": {
+          "concept": "Edge-bound rainfall traces and shallow runoff arcs create atmosphere without entering factual interiors or implying monthly magnitude, county rank, or precipitation dominance.",
+          "color_role": "secondary",
+          "opacity": 0.16,
+          "svg": "<svg viewBox=\"0 0 742 1200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 64 C18 94 16 130 5 166\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M22 8 C48 18 69 15 92 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M734 118 C720 145 721 179 738 205\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M5 1090 C31 1075 55 1078 80 1095 C104 1111 129 1112 151 1097\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M590 1194 C616 1178 645 1179 670 1193 C694 1207 718 1205 739 1188\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"236\" r=\"4\" fill=\"currentColor\"/><circle cx=\"728\" cy=\"294\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"12\" y1=\"330\" x2=\"3\" y2=\"362\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"738\" y1=\"832\" x2=\"725\" y2=\"872\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"40\" cy=\"1178\" rx=\"24\" ry=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+        },
+        "thematic_icons": {
+          "page_top_right": {
+            "semantic_role": "topic: rainfall",
+            "color_role": "secondary",
+            "opacity": 0.28,
+            "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 52 C13 52 10 36 21 31 C25 18 44 16 51 28 C62 20 78 27 78 40 C90 44 87 59 76 59 L25 59\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M39 66 C39 66 31 77 31 83 C31 89 36 93 42 91 C47 89 49 84 47 79 C45 74 39 66 39 66 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 66 C62 66 55 76 55 81 C55 87 60 90 65 88 C70 86 71 81 69 77 C67 72 62 66 62 66 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></svg>"
+          },
+          "kpi_watermark": {
+            "semantic_role": "data context: historical precipitation record",
+            "color_role": "primary",
+            "opacity": 0.18,
+            "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"20\" width=\"64\" height=\"65\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"18\" y1=\"37\" x2=\"82\" y2=\"37\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"34\" cy=\"29\" r=\"3\" fill=\"currentColor\"/><circle cx=\"66\" cy=\"29\" r=\"3\" fill=\"currentColor\"/><path d=\"M29 69 C38 57 44 76 53 62 C61 51 67 66 73 53\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></svg>"
+          },
+          "actions_watermark": {
+            "semantic_role": "planning and action: prepare for rainfall",
+            "color_role": "highlight",
+            "opacity": 0.2,
+            "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 47 C23 24 40 14 52 14 C68 14 82 27 87 47 C77 41 68 41 60 47 C51 41 42 41 34 47 C28 42 22 42 16 47 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M52 15 L52 72 C52 82 44 88 36 83\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 74 L70 82 L86 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/></svg>"
+          }
+        },
+        "layout_composition": {
+          "strategy": "narrative_spine",
+          "template_relationship": "controlled",
+          "hierarchy_rationale": "Preserves the scaffold’s two-lane reading order and successful open editorial treatment. The headline remains the hook, while the opposing-bar chart receives primary evidence emphasis and an unframed surface that supports larger, less-orn10",
+          "regions": [
+            {
+              "binding_id": "00_title_01",
+              "x1": 0.506652,
+              "y1": 0.145667,
+              "x2": 0.965,
+              "y2": 0.261659,
+              "surface": "open",
+              "accent_role": "primary",
+              "emphasis": "hero"
+            },
+            {
+              "binding_id": "01_statistic_01",
+              "x1": 0.059299,
+              "y1": 0.039167,
+              "x2": 0.574124,
+              "y2": 0.131667,
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            {
+              "binding_id": "02_data_visual_01",
+              "x1": 0.506652,
+              "y1": 0.41686,
+              "x2": 0.965,
+              "y2": 0.754731,
+              "surface": "open",
+              "accent_role": "highlight",
+              "emphasis": "primary"
+            },
+            {
+              "binding_id": "03_supporting_fact_01",
+              "x1": 0.506652,
+              "y1": 0.275659,
+              "x2": 0.965,
+              "y2": 0.40286,
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            {
+              "binding_id": "04_action_panel_01",
+              "x1": 0.053908,
+              "y1": 0.145667,
+              "x2": 0.498652,
+              "y2": 0.519667,
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            {
+              "binding_id": "05_action_panel_02",
+              "x1": 0.053908,
+              "y1": 0.533667,
+              "x2": 0.498652,
+              "y2": 0.907667,
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            {
+              "binding_id": "06_action_panel_03",
+              "x1": 0.506652,
+              "y1": 0.768731,
+              "x2": 0.965,
+              "y2": 0.907667,
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "quiet"
+            }
+          ]
+        }
+      },
+      "plan_sha256": "0341312229c50ace7867bb10f388973b813873317a472b39a54dae31a959879b",
+      "validation": {
+        "status": "pass",
+        "contrast_ratios": {
+          "ink_on_paper": 16.768,
+          "ink_on_surface": 14.707,
+          "ink_on_plot": 15.574,
+          "muted_on_surface": 7.727,
+          "muted_on_plot": 8.183,
+          "display_text_on_paper": 8.954,
+          "display_text_on_surface": 7.854,
+          "body_text_on_paper": 16.768,
+          "body_text_on_surface": 14.707
+        },
+        "chart_color_count": 8,
+        "accent_hue_family_count": 3,
+        "chart_hue_family_count": 7,
+        "batch_palette_novelty": {
+          "status": "pass",
+          "passed": true,
+          "history_count": 0,
+          "minimum_primary_hue_distance_required": 0.0,
+          "minimum_primary_hue_distance_observed": null,
+          "primary_hue_degrees": 30.0,
+          "primary_hue_distances": [],
+          "primary_hue_novelty_passed": true,
+          "style_signature": {
+            "paper": "#0e171d",
+            "material": "wash",
+            "silhouette": "soft",
+            "atmosphere": "layered",
+            "headline_font_family": "Constantia",
+            "body_font_family": "Corbel",
+            "visual_rhythm": "asymmetric"
+          },
+          "duplicate_style_signature_case_ids": [],
+          "complete_style_signature_novelty_passed": true,
+          "method": "batch_primary_hue_and_complete_style_signature_v1"
+        },
+        "tonal_palette": {
+          "status": "pass",
+          "passed": true,
+          "requested_mode": "dark",
+          "background_relative_luminance": {
+            "paper": 0.0079,
+            "surface": 0.0161,
+            "plot": 0.0124
+          },
+          "foreground_relative_luminance": {
+            "ink": 0.9217,
+            "muted": 0.4605
+          },
+          "background_luminance_spread": 0.0081,
+          "failures": [],
+          "method": "wcag_relative_luminance_tonal_regime_v1"
+        },
+        "chart_style_validated": true,
+        "chart_style_tokens": {
+          "plot_surface": "tinted",
+          "plot_corner_radius": 10.0,
+          "frame_accent": "none",
+          "grid_mode": "minimal",
+          "grid_weight": "hairline",
+          "axis_emphasis": "quiet",
+          "line_weight": "standard",
+          "line_marker": "none",
+          "series_label_mode": "direct",
+          "marker_scale": "small",
+          "mark_opacity": 0.92,
+          "value_label_emphasis": "strong",
+          "treemap_spacing": "balanced",
+          "bubble_outline": "surface",
+          "map_marker": "ring"
+        },
+        "editorial_surface_tokens": {
+          "style": "flat",
+          "corner_radius": 12.0,
+          "border_width": 0.0,
+          "silhouette": "soft",
+          "material": "wash",
+          "depth": "flat"
+        },
+        "selected_chart_surface": "tinted",
+        "decorative_element_count": 5,
+        "thematic_background_validated": true,
+        "thematic_icon_count": 3,
+        "creative_layout_enabled": true,
+        "creative_layout_validated": true,
+        "creative_layout_audit": {
+          "status": "pass",
+          "strategy": "narrative_spine",
+          "template_relationship": "controlled",
+          "hierarchy_rationale": "Preserves the scaffold’s two-lane reading order and successful open editorial treatment. The headline remains the hook, while the opposing-bar chart receives primary evidence emphasis and an unframed surface that supports larger, less-orn10",
+          "changed_region_count": 0,
+          "controlled_noop_accepted": true,
+          "controlled_noop_uses_base_compatibility_gate": true,
+          "mutable_region_count": 7,
+          "mean_iou_with_base_layout": 1.0,
+          "maximum_allowed_edge_shift": 0.125,
+          "maximum_observed_edge_shift": 0.0,
+          "maximum_allowed_center_shift": 0.05,
+          "maximum_observed_center_shift": 0.0,
+          "maximum_allowed_dimension_change": 0.15,
+          "maximum_observed_dimension_change": 0.0,
+          "source_edge_distance_enforced": true,
+          "structural_reference_mode": false,
+          "controlled_layout_mode": true,
+          "source_spatial_relationships_preserved": true,
+          "topology_audit": {
+            "status": "pass",
+            "relationship_count": 18,
+            "relationships": [
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "02_data_visual_01",
+                "base_gap": 0.155201,
+                "required_gap": 0.008,
+                "render_gap": 0.155201,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "03_supporting_fact_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "00_title_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.507072,
+                "required_gap": 0.008,
+                "render_gap": 0.507072,
+                "passed": true
+              },
+              {
+                "first": "00_title_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.660008,
+                "required_gap": 0.008,
+                "render_gap": 0.660008,
+                "passed": true
+              },
+              {
+                "first": "01_statistic_01",
+                "relation": "above",
+                "second": "04_action_panel_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "01_statistic_01",
+                "relation": "above",
+                "second": "05_action_panel_02",
+                "base_gap": 0.402,
+                "required_gap": 0.008,
+                "render_gap": 0.402,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "02_data_visual_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "02_data_visual_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "05_action_panel_02",
+                "relation": "left_of",
+                "second": "02_data_visual_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "02_data_visual_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "02_data_visual_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.166936,
+                "required_gap": 0.008,
+                "render_gap": 0.166936,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "left_of",
+                "second": "03_supporting_fact_01",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "06_action_panel_03",
+                "base_gap": 0.365871,
+                "required_gap": 0.008,
+                "render_gap": 0.365871,
+                "passed": true
+              },
+              {
+                "first": "03_supporting_fact_01",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.518807,
+                "required_gap": 0.008,
+                "render_gap": 0.518807,
+                "passed": true
+              },
+              {
+                "first": "04_action_panel_01",
+                "relation": "above",
+                "second": "05_action_panel_02",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              },
+              {
+                "first": "05_action_panel_02",
+                "relation": "left_of",
+                "second": "06_action_panel_03",
+                "base_gap": 0.008,
+                "required_gap": 0.008,
+                "render_gap": 0.008,
+                "passed": true
+              },
+              {
+                "first": "06_action_panel_03",
+                "relation": "above",
+                "second": "07_source_01",
+                "base_gap": 0.014,
+                "required_gap": 0.008,
+                "render_gap": 0.014,
+                "passed": true
+              }
+            ],
+            "failures": [],
+            "minimum_orthogonal_overlap_fraction": 0.2,
+            "maximum_center_shift": 0.05,
+            "maximum_dimension_change": 0.15
+          },
+          "geometry_frozen_after_validation": true,
+          "decorative_whitespace_delegated_to_design_plate": false,
+          "reserved_image_region_protected": true,
+          "locked_binding_ids": [
+            "07_source_01"
+          ],
+          "region_treatments": {
+            "00_title_01": {
+              "surface": "open",
+              "accent_role": "primary",
+              "emphasis": "hero"
+            },
+            "01_statistic_01": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "02_data_visual_01": {
+              "surface": "open",
+              "accent_role": "highlight",
+              "emphasis": "primary"
+            },
+            "03_supporting_fact_01": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "04_action_panel_01": {
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "05_action_panel_02": {
+              "surface": "open",
+              "accent_role": "secondary",
+              "emphasis": "supporting"
+            },
+            "06_action_panel_03": {
+              "surface": "accent_rule",
+              "accent_role": "secondary",
+              "emphasis": "quiet"
+            }
+          },
+          "source_layout_mode": "template_elastic",
+          "source_layout_document_id": "410_wildfire-travel-speed-252801"
+        },
+        "svg_sanitizer": "text_free_allowlist_v1",
+        "validator_action": "accept_or_reject_only"
+      },
+      "retrieved_records_received": false,
+      "content_payloads_received": false,
+      "fact_safe_decoration_brief_received": true,
+      "unordered_category_vocabulary_received": true,
+      "numeric_measurements_received": false,
+      "row_order_received": false,
+      "rankings_or_dominance_received": false,
+      "status_values_received": false,
+      "layout_change_authority": "bounded_topology_preserving_geometry",
+      "chart_style_change_authority": "bounded_presentation_tokens",
+      "chart_data_change_authority": false,
+      "chart_encoding_change_authority": false,
+      "creative_layout_enabled": true,
+      "structural_reference_layout": false,
+      "controlled_layout": true,
+      "layout_locked_for_style_regeneration": false,
+      "revision_requested": true,
+      "revision_prompt_version": "phase5_mutable_revision_v5_contextual_typography_surfaces",
+      "revision_context_sha256": "0dc10dc30545e49f867b71d19fccdc60d310f75e2630704d604123b18d9a646c",
+      "hand_authored_style_presets": false,
+      "aesthetic_batch_context": {
+        "experiment_id": "clearvis_chart30_dark_mixed_agentic_v1",
+        "case_id": "req_023",
+        "tonal_mode": "dark",
+        "tonal_variant_slot": 12,
+        "evaluation_constraint": "Run the complete ClearVis pipeline with a coherent dark-ground editorial treatment. Preserve all immutable facts and allow only bounded presentation revisions during Phase 5.",
+        "diversity_objective": "Choose a topic- and data-shape-specific multi-family palette. Do not default to blue-teal when the request semantics support a different family.",
+        "diversity_policy": {
+          "minimum_primary_hue_distance_degrees": 0,
+          "avoid_complete_style_signature_repetition": true
+        },
+        "prior_accepted_styles": []
+      },
+      "aesthetic_batch_context_sha256": "a9d61cf9ef07b7f6fde6c844d6a0356a968e4b9731dafe530bce4d2587ee91f8"
+    },
+    "generated_vector_scene_contract": {
+      "authority": "openai_llm_mutable_vector_scene",
+      "method": "responses_api_structured_output",
+      "model": "gpt-5.6-sol",
+      "status": "not_requested",
+      "reason": "vector_scene_mode_disabled",
+      "retrieved_records_received": false,
+      "content_payloads_received": false,
+      "immutable_values_received": false,
+      "chart_or_map_replacement_authority": false,
+      "immutable_content_change_authority": false,
+      "safe_foreground_accents": false
+    },
+    "generated_design_plate_contract": {
+      "authority": "openai_image_model_mutable_design_plate",
+      "method": "images.edit_masked_then_deterministic_local_composite",
+      "model": "gpt-image-2",
+      "prompt_profile": "illustrated_background_only",
+      "prompt_version": "phase5_background_focal_patch_v1_local_masked_composite",
+      "scope": "full_canvas_mutable_design_plate_below_exact_foreground",
+      "retrieved_records_received": false,
+      "content_payloads_received": false,
+      "immutable_values_received": false,
+      "raw_user_request_received": true,
+      "chart_or_map_replacement_authority": false,
+      "immutable_content_change_authority": false,
+      "protected_regions": [
+        {
+          "binding_id": "00_title_01",
+          "block_type": "headline",
+          "story_role": "hook_situation",
+          "box": {
+            "x1": 0.5067,
+            "y1": 0.1457,
+            "x2": 0.965,
+            "y2": 0.2617
+          }
+        },
+        {
+          "binding_id": "01_statistic_01",
+          "block_type": "kpi",
+          "story_role": "hook_situation",
+          "box": {
+            "x1": 0.0593,
+            "y1": 0.0392,
+            "x2": 0.5741,
+            "y2": 0.1317
+          }
+        },
+        {
+          "binding_id": "02_data_visual_01",
+          "block_type": "chart",
+          "story_role": "evidence",
+          "box": {
+            "x1": 0.5067,
+            "y1": 0.4169,
+            "x2": 0.965,
+            "y2": 0.7547
+          }
+        },
+        {
+          "binding_id": "03_supporting_fact_01",
+          "block_type": "annotation",
+          "story_role": "context",
+          "box": {
+            "x1": 0.5067,
+            "y1": 0.2757,
+            "x2": 0.965,
+            "y2": 0.3405
+          }
+        },
+        {
+          "binding_id": "04_action_panel_01",
+          "block_type": "action_text",
+          "story_role": "action",
+          "box": {
+            "x1": 0.0539,
+            "y1": 0.1457,
+            "x2": 0.4987,
+            "y2": 0.3845
+          }
+        },
+        {
+          "binding_id": "05_action_panel_02",
+          "block_type": "action_text",
+          "story_role": "action",
+          "box": {
+            "x1": 0.0539,
+            "y1": 0.5337,
+            "x2": 0.4987,
+            "y2": 0.7725
+          }
+        },
+        {
+          "binding_id": "06_action_panel_03",
+          "block_type": "action_text",
+          "story_role": "action",
+          "box": {
+            "x1": 0.5067,
+            "y1": 0.7687,
+            "x2": 0.965,
+            "y2": 0.823
+          }
+        },
+        {
+          "binding_id": "07_source_01",
+          "block_type": "footer",
+          "story_role": "source",
+          "box": {
+            "x1": 0.703,
+            "y1": 0.9217,
+            "x2": 0.965,
+            "y2": 0.985
+          }
+        }
+      ],
+      "protected_region_count": 8,
+      "content_region_count": 8,
+      "occupied_media_regions": [],
+      "occupied_media_region_count": 0,
+      "render_layer": "below_all_verified_text_data_marks_legends_and_sources",
+      "guide_contains_user_content": false,
+      "guide_contains_immutable_values": false,
+      "foreground_compiler": "deterministic_svg_renderer",
+      "renderer_guarded_roles": [
+        "action_text",
+        "annotation",
+        "chart",
+        "footer",
+        "headline",
+        "kpi"
+      ],
+      "fallback": "preserve_source_design_plate",
+      "protection_method": "anonymous_role_guide_plus_content_fit_contextual_surfaces_v2",
+      "panel_boundary_authority": "deterministic_layout_renderer",
+      "generated_panel_boundary_authority": false,
+      "renderer_fit_surface_mode": "content_fit_contextual_surfaces_v2",
+      "geometry_precision": "deterministic_renderer_owned",
+      "image_model_panel_authority": false,
+      "status": "generated",
+      "prompt": "Edit only the transparent region in the supplied mask. Preserve the supplied mutable background plate everywhere else. Inside the editable region, add one recognizable, text-free, fact-neutral educational illustration that supports the topic and visual story. Integrate it into the existing page material, palette, lighting, texture, and edge rhythm; do not create a separate inset. Do not add any words, letters, numbers, pseudo-writing, chart marks, maps, legends, labels, logos, signage, boxes, cards, panels, plaques, frames, or vignettes. Do not imply a measurement, threshold, severity, event, trend, or official condition. Keep the illustration clear enough to read as a focal subject but quiet enough for foreground content placed elsewhere. Topic: rainfall. Location context: Baldwin. User intent: Compare the recorded specified monthly precipitation distributions for Baldwin and Madison Counties using opposing bars.. Existing visual concept: Edge-bound rainfall traces and shallow runoff arcs create atmosphere without entering factual interiors or implying monthly magnitude, county rank, or precipitation dominance.. Existing palette anchors: #0E171D, #16242B, #F2A65A, #56C6D2, #FF7474, #49616A. Reviewer direction: If deterministically authorized, paint one text-free, fact-neutral rainfall illustration inside this box only, e.g. a rain gauge or falling-rain motif in the existing amber/cyan dusk palette, blended into the current plate. It must stay clear of all protected regions and must not imply any data values or rankings..",
+      "prompt_sha256": "07cba5ec60a1c3895d6630ccac4095893ab8db76f469d6f2b3c104c6602fe9a4",
+      "requested_size": "752x1216",
+      "quality": "high",
+      "output_format": "png",
+      "input_fidelity": "model_default",
+      "fit_mode": "xMidYMid_slice_aligned_to_guide_content_frame",
+      "guide_sha256": "e2412cc8a61e12acc240743dc968b9f9c17e41151993983d456c63e175841ed9",
+      "guide_byte_count": 6146,
+      "guide_content_frame": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1216,
+        "source_width": 752,
+        "source_height": 1216
+      },
+      "guide_geometry_mode": "content_fit_reading_surfaces_v1",
+      "guide_layout_adjustments": [
+        {
+          "binding_id": "00_title_01",
+          "applied": false,
+          "reason": "source_height_retained",
+          "original_height": 225.106,
+          "surface_height": 225.106,
+          "height_reduction_fraction": 0.0,
+          "anchor": "source_top_edge"
+        },
+        {
+          "binding_id": "01_statistic_01",
+          "applied": false,
+          "reason": "full_visual_region_required",
+          "original_height": 179.515,
+          "surface_height": 179.515
+        },
+        {
+          "binding_id": "02_data_visual_01",
+          "applied": false,
+          "reason": "full_visual_region_required",
+          "original_height": 655.707,
+          "surface_height": 655.707
+        },
+        {
+          "binding_id": "03_supporting_fact_01",
+          "applied": true,
+          "reason": "text_footprint",
+          "original_height": 246.859,
+          "surface_height": 125.82,
+          "height_reduction_fraction": 0.490317,
+          "anchor": "source_top_edge"
+        },
+        {
+          "binding_id": "04_action_panel_01",
+          "applied": true,
+          "reason": "text_footprint",
+          "original_height": 725.822,
+          "surface_height": 463.579,
+          "height_reduction_fraction": 0.361305,
+          "anchor": "source_top_edge"
+        },
+        {
+          "binding_id": "05_action_panel_02",
+          "applied": true,
+          "reason": "text_footprint",
+          "original_height": 725.822,
+          "surface_height": 463.579,
+          "height_reduction_fraction": 0.361305,
+          "anchor": "source_top_edge"
+        },
+        {
+          "binding_id": "06_action_panel_03",
+          "applied": true,
+          "reason": "text_footprint",
+          "original_height": 269.633,
+          "surface_height": 105.278,
+          "height_reduction_fraction": 0.60955,
+          "anchor": "source_top_edge"
+        },
+        {
+          "binding_id": "07_source_01",
+          "applied": false,
+          "reason": "full_visual_region_required",
+          "original_height": 122.91,
+          "surface_height": 122.91
+        }
+      ],
+      "accepted_layout_geometry_changed": false,
+      "attempt_count": 1,
+      "generation_elapsed_seconds": 123.023,
+      "request_id": "req_56ca28e359c34269be5040314926de32",
+      "created": 1785385981,
+      "actual_size": {
+        "width": 752,
+        "height": 1216
+      },
+      "mime_type": "image/png",
+      "image_sha256": "f8185f5791179f7912bb158bc7a026584568efaf277c0657da6a4fe04b76dbb8",
+      "image_byte_count": 1411184,
+      "usage": {
+        "input_tokens": 1230,
+        "input_tokens_details": {
+          "image_tokens": 912,
+          "text_tokens": 318
+        },
+        "output_tokens": 4127,
+        "total_tokens": 5357,
+        "output_tokens_details": {
+          "image_tokens": 4127,
+          "text_tokens": 0
+        }
+      },
+      "text_safety_scan": {
+        "status": "pass",
+        "passed": true,
+        "detected_tokens": [],
+        "method": "tesseract_dual_psm_consensus_v3",
+        "candidate_token_count": 2
+      },
+      "legibility_scan": {
+        "status": "renderer_guarded",
+        "passed": true,
+        "method": "content_fit_contextual_surface_guard_v2",
+        "minimum_contrast_ratio": 4.5,
+        "regions": [
+          {
+            "binding_id": "00_title_01",
+            "block_type": "headline",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "01_statistic_01",
+            "block_type": "kpi",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "02_data_visual_01",
+            "block_type": "chart",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "03_supporting_fact_01",
+            "block_type": "annotation",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "04_action_panel_01",
+            "block_type": "action_text",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "05_action_panel_02",
+            "block_type": "action_text",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "06_action_panel_03",
+            "block_type": "action_text",
+            "passed": true,
+            "renderer_guarded": true
+          },
+          {
+            "binding_id": "07_source_01",
+            "block_type": "footer",
+            "passed": true,
+            "renderer_guarded": true
+          }
+        ]
+      },
+      "guide_conditioning_applied": true,
+      "geometric_adherence_validation": "input-conditioned atmosphere; exact panel and foreground geometry enforced by deterministic renderer fit surfaces",
+      "revised_prompt_sha256": null,
+      "phase5_operation_scope": "authorized_local_mutable_background_patch_below_exact_foreground",
+      "background_focal_patch": {
+        "finding_id": "VIS-003",
+        "status": "applied",
+        "authorized_bbox": [
+          0.06,
+          0.79,
+          0.49,
+          0.975
+        ],
+        "authorized_pixel_bbox": [
+          45,
+          961,
+          368,
+          1186
+        ],
+        "source_image_sha256": "d9284fa31e4e9a14669bd3e2462ad1c8e6f57e0de4631c349e62ae7898cef455",
+        "source_contract_sha256": "3acddeddb69e6a66f1f6a896438972e2eca45295b5448e1d165334a098b2a80a",
+        "mask_sha256": "848a6e12cdda3793aca50292bc677b70040a379e78f9b2e5851033710942d6bb",
+        "outside_authorized_pixel_invariant_required": true,
+        "candidate_image_sha256": "cafc06493581b94e30abff6f0cf57f0b6cf813042f6b9af317a788930a0b0c36",
+        "composite_image_sha256": "f8185f5791179f7912bb158bc7a026584568efaf277c0657da6a4fe04b76dbb8",
+        "outside_authorized_changed_pixel_count": 0,
+        "outside_authorized_pixel_invariant": true
+      }
+    },
+    "generated_image_contract": {
+      "authority": "openai_image_model_mutable_decoration",
+      "method": "images.generate",
+      "model": "gpt-image-2",
+      "prompt_version": "layoutbank_mutable_image_slot_v3_required_media",
+      "slot": null,
+      "retrieved_records_received": false,
+      "content_payloads_received": false,
+      "chart_or_map_replacement_authority": false,
+      "immutable_content_change_authority": false,
+      "fallback": "render_without_generated_raster",
+      "status": "not_required",
+      "reason": "no_large_unbound_layoutbank_image_region",
+      "minimum_area_fraction": 0.08,
+      "required_by_layout": false,
+      "phase5_revision_reuse": {
+        "status": "reused_without_regeneration",
+        "mutable_focal_media_changed": false
+      }
+    },
+    "layout_policy": "tolerant",
+    "tolerance": 0.12,
+    "creative_layout": true,
+    "structural_reference_layout": false,
+    "controlled_layout": true,
+    "vector_scene": false,
+    "layered_vector_scene": false,
+    "integrated_editorial_scene": false,
+    "design_plate_profile": "illustrated_background_only",
+    "design_plate_max_attempts": 1,
+    "design_plate_capacity_rebalance": false,
+    "compact_canvas": true,
+    "vector_scene_max_attempts": 5,
+    "prompt_profile": "compact",
+    "preserve_source_image_slot": false,
+    "phase5_revision_requested": true,
+    "phase5_background_focal_patch_requested": true,
+    "phase5_background_plate_revision_requested": false,
+    "phase5_background_plate_reused": false,
+    "phase5_focal_media_revision_requested": false,
+    "aesthetic_batch_context": {
+      "experiment_id": "clearvis_chart30_dark_mixed_agentic_v1",
+      "case_id": "req_023",
+      "tonal_mode": "dark",
+      "tonal_variant_slot": 12,
+      "evaluation_constraint": "Run the complete ClearVis pipeline with a coherent dark-ground editorial treatment. Preserve all immutable facts and allow only bounded presentation revisions during Phase 5.",
+      "diversity_objective": "Choose a topic- and data-shape-specific multi-family palette. Do not default to blue-teal when the request semantics support a different family.",
+      "diversity_policy": {
+        "minimum_primary_hue_distance_degrees": 0,
+        "avoid_complete_style_signature_repetition": true
+      },
+      "prior_accepted_styles": []
+    },
+    "aesthetic_policy": "report",
+    "target_display_width": 960,
+    "multi_agent_review": "not_run",
+    "authority": "OpenAI proposes mutable composition, chart presentation, decoration, and optional image-slot artwork; deterministic code validates geometry and compiles all immutable content."
+  },
+  "layout_audit": {
+    "policy": "tolerant",
+    "mode": "template_elastic_llm_composed",
+    "source_document_id": "410_wildfire-travel-speed-252801",
+    "topology_preserved": true,
+    "global_reflow_applied": false,
+    "tolerance": 0.12,
+    "template_fidelity_mean_iou": 1.0,
+    "allocated_box_area_fraction_before": 0.334319,
+    "allocated_box_area_fraction_after": 0.726893,
+    "allocated_area_expansion_factor": 2.174248,
+    "elastic_fill": {
+      "applied": true,
+      "strategy": "topology_preserving_elastic_fill",
+      "reason": "bound regions expanded inside source-derived columns and bands",
+      "content_envelope": {
+        "top": 0.145667,
+        "bottom": 0.907667,
+        "height": 0.762
+      },
+      "lane_assignments": {
+        "04_action_panel_01": "left",
+        "05_action_panel_02": "left",
+        "00_title_01": "right",
+        "02_data_visual_01": "right",
+        "03_supporting_fact_01": "right",
+        "06_action_panel_03": "right",
+        "01_statistic_01": "top_band",
+        "07_source_01": "footer"
+      },
+      "lanes": {
+        "left": {
+          "binding_ids": [
+            "04_action_panel_01",
+            "05_action_panel_02"
+          ],
+          "x1": 0.053908,
+          "x2": 0.498652,
+          "top": 0.145667,
+          "bottom": 0.907667,
+          "filled_height": 0.762
+        },
+        "right": {
+          "binding_ids": [
+            "00_title_01",
+            "03_supporting_fact_01",
+            "02_data_visual_01",
+            "06_action_panel_03"
+          ],
+          "x1": 0.506652,
+          "x2": 0.965,
+          "top": 0.145667,
+          "bottom": 0.907667,
+          "filled_height": 0.762
+        }
+      },
+      "gutter_repair": {
+        "applied": true,
+        "original_left_x2": 0.498652,
+        "original_right_x1": 0.411051,
+        "repaired_left_x2": 0.498652,
+        "repaired_right_x1": 0.506652,
+        "maximum_edge_shift": 0.095601,
+        "tolerance": 0.12,
+        "gap": 0.008
+      },
+      "topology_checks": {
+        "lane_membership_preserved": true,
+        "vertical_order_preserved": true,
+        "safe_horizontal_gutter": true,
+        "native_canvas_preserved": true
+      }
+    },
+    "image_slot_layout": {
+      "status": "not_applied",
+      "reason": "no eligible mutable image slot"
+    },
+    "generated_image_box": null,
+    "reflow_reasons": [
+      "topology-preserving elastic fill applied within template-derived lanes"
+    ],
+    "boxes": {
+      "00_title_01": {
+        "x1": 0.506652,
+        "y1": 0.145667,
+        "x2": 0.965,
+        "y2": 0.261659,
+        "width": 0.458348,
+        "height": 0.115992
+      },
+      "01_statistic_01": {
+        "x1": 0.059299,
+        "y1": 0.039167,
+        "x2": 0.574124,
+        "y2": 0.131667,
+        "width": 0.514825,
+        "height": 0.0925
+      },
+      "02_data_visual_01": {
+        "x1": 0.506652,
+        "y1": 0.41686,
+        "x2": 0.965,
+        "y2": 0.754731,
+        "width": 0.458348,
+        "height": 0.337871
+      },
+      "03_supporting_fact_01": {
+        "x1": 0.506652,
+        "y1": 0.275659,
+        "x2": 0.965,
+        "y2": 0.40286,
+        "width": 0.458348,
+        "height": 0.127201
+      },
+      "04_action_panel_01": {
+        "x1": 0.053908,
+        "y1": 0.145667,
+        "x2": 0.498652,
+        "y2": 0.519667,
+        "width": 0.444744,
+        "height": 0.374
+      },
+      "05_action_panel_02": {
+        "x1": 0.053908,
+        "y1": 0.533667,
+        "x2": 0.498652,
+        "y2": 0.907667,
+        "width": 0.444744,
+        "height": 0.374
+      },
+      "06_action_panel_03": {
+        "x1": 0.506652,
+        "y1": 0.768731,
+        "x2": 0.965,
+        "y2": 0.907667,
+        "width": 0.458348,
+        "height": 0.138936
+      },
+      "07_source_01": {
+        "x1": 0.703,
+        "y1": 0.921667,
+        "x2": 0.965,
+        "y2": 0.985,
+        "width": 0.262,
+        "height": 0.063333
+      }
+    },
+    "adjustments": [
+      {
+        "binding_id": "00_title_01",
+        "base_box": {
+          "x1": 0.506652,
+          "y1": 0.145667,
+          "x2": 0.965,
+          "y2": 0.261659,
+          "width": 0.458348,
+          "height": 0.115992
+        },
+        "render_box": {
+          "x1": 0.506652,
+          "y1": 0.145667,
+          "x2": 0.965,
+          "y2": 0.261659,
+          "width": 0.458348,
+          "height": 0.115992
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "01_statistic_01",
+        "base_box": {
+          "x1": 0.059299,
+          "y1": 0.039167,
+          "x2": 0.574124,
+          "y2": 0.131667,
+          "width": 0.514825,
+          "height": 0.0925
+        },
+        "render_box": {
+          "x1": 0.059299,
+          "y1": 0.039167,
+          "x2": 0.574124,
+          "y2": 0.131667,
+          "width": 0.514825,
+          "height": 0.0925
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "02_data_visual_01",
+        "base_box": {
+          "x1": 0.506652,
+          "y1": 0.41686,
+          "x2": 0.965,
+          "y2": 0.754731,
+          "width": 0.458348,
+          "height": 0.337871
+        },
+        "render_box": {
+          "x1": 0.506652,
+          "y1": 0.41686,
+          "x2": 0.965,
+          "y2": 0.754731,
+          "width": 0.458348,
+          "height": 0.337871
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "03_supporting_fact_01",
+        "base_box": {
+          "x1": 0.506652,
+          "y1": 0.275659,
+          "x2": 0.965,
+          "y2": 0.40286,
+          "width": 0.458348,
+          "height": 0.127201
+        },
+        "render_box": {
+          "x1": 0.506652,
+          "y1": 0.275659,
+          "x2": 0.965,
+          "y2": 0.40286,
+          "width": 0.458348,
+          "height": 0.127201
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "04_action_panel_01",
+        "base_box": {
+          "x1": 0.053908,
+          "y1": 0.145667,
+          "x2": 0.498652,
+          "y2": 0.519667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "render_box": {
+          "x1": 0.053908,
+          "y1": 0.145667,
+          "x2": 0.498652,
+          "y2": 0.519667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "05_action_panel_02",
+        "base_box": {
+          "x1": 0.053908,
+          "y1": 0.533667,
+          "x2": 0.498652,
+          "y2": 0.907667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "render_box": {
+          "x1": 0.053908,
+          "y1": 0.533667,
+          "x2": 0.498652,
+          "y2": 0.907667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      },
+      {
+        "binding_id": "06_action_panel_03",
+        "base_box": {
+          "x1": 0.506652,
+          "y1": 0.768731,
+          "x2": 0.965,
+          "y2": 0.907667,
+          "width": 0.458348,
+          "height": 0.138936
+        },
+        "render_box": {
+          "x1": 0.506652,
+          "y1": 0.768731,
+          "x2": 0.965,
+          "y2": 0.907667,
+          "width": 0.458348,
+          "height": 0.138936
+        },
+        "edge_shift": 0.0,
+        "center_shift": 0.0,
+        "width_change": 0.0,
+        "height_change": 0.0,
+        "dimension_change": 0.0,
+        "authority": "openai_bounded_topology_preserving_geometry"
+      }
+    ],
+    "overlap_warnings": [],
+    "vertical_void_audit": {
+      "status": "pass",
+      "maximum_allowed_gap": 0.2,
+      "largest_interior_gap": 0.014,
+      "interior_gaps": [
+        {
+          "y1": 0.131667,
+          "y2": 0.145667,
+          "height": 0.014
+        }
+      ],
+      "footer_excluded": true,
+      "interpretation": "A gap is measured only when no non-footer content region occupies that vertical band anywhere across the page."
+    },
+    "empty_region_audit": {
+      "status": "pass",
+      "maximum_allowed_fraction": 0.28,
+      "largest_empty_fraction": 0.051539,
+      "largest_empty_rectangle": {
+        "x1": 0.574124,
+        "y1": 0.039167,
+        "x2": 0.965,
+        "y2": 0.145667,
+        "width": 0.390876,
+        "height": 0.1065
+      },
+      "content_envelope": {
+        "x1": 0.035,
+        "y1": 0.039167,
+        "x2": 0.965,
+        "y2": 0.907667,
+        "width": 0.93,
+        "height": 0.8685
+      },
+      "footer_excluded": true,
+      "interpretation": "The largest axis-aligned region containing no non-footer binding is measured relative to the occupied content envelope."
+    },
+    "page_utilization_audit": {
+      "status": "pass",
+      "minimum_required_vertical_coverage": 0.45,
+      "non_footer_vertical_coverage": 0.933871,
+      "non_footer_content_envelope": {
+        "top": 0.039167,
+        "bottom": 0.907667,
+        "height": 0.8685
+      },
+      "footer_excluded": true,
+      "interpretation": "Coverage is the non-footer content span divided by the usable page height. It prevents a large footer or decorative source region from masking an otherwise mostly unused native canvas."
+    },
+    "compatibility_gate": {
+      "status": "pass",
+      "blocking_reasons": [],
+      "maximum_overlap_fraction": 0.02,
+      "maximum_interior_vertical_gap": 0.2,
+      "maximum_empty_interior_rectangle_fraction": 0.28,
+      "minimum_non_footer_vertical_coverage": 0.45
+    },
+    "status": "pass",
+    "design_plate_whitespace_policy": {
+      "status": "not_required",
+      "original_gate_status": "pass",
+      "waived_reasons": [],
+      "remaining_blocking_reasons": []
+    },
+    "typography_preflight": {
+      "status": "pass",
+      "overflow_binding_ids": [],
+      "binding_audits": [
+        {
+          "binding_id": "00_title_01",
+          "font_size": 57.55076873315362,
+          "line_count": 3,
+          "overflow": false,
+          "presentation": "masthead",
+          "headline_cap": 128.0,
+          "preferred_line_count": null,
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "01_statistic_01",
+          "font_size": 72.0,
+          "line_count": 2,
+          "overflow": false,
+          "presentation": "editorial_statement",
+          "immutable_value": 1.87,
+          "immutable_unit": "in",
+          "display_unit": "in",
+          "label_authority": "openai_llm",
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "03_supporting_fact_01",
+          "font_size": 25,
+          "line_count": 3,
+          "overflow": false,
+          "presentation": "editorial_caption",
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "04_action_panel_01",
+          "font_size": 42.0,
+          "line_count": 6,
+          "overflow": false,
+          "presentation": "editorial_notes",
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "05_action_panel_02",
+          "font_size": 42.0,
+          "line_count": 6,
+          "overflow": false,
+          "presentation": "editorial_notes",
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "06_action_panel_03",
+          "font_size": 17.0,
+          "line_count": 2,
+          "overflow": false,
+          "presentation": "editorial_notes",
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        },
+        {
+          "binding_id": "07_source_01",
+          "font_size": 16.0,
+          "line_count": 1,
+          "overflow": false,
+          "surface_safe_area_applied": false,
+          "within_surface_safe_area": true
+        }
+      ],
+      "method": "renderer_exact_text_fit_with_surface_safe_areas_v2"
+    },
+    "creative_layout_audit": {
+      "status": "pass",
+      "strategy": "narrative_spine",
+      "template_relationship": "controlled",
+      "hierarchy_rationale": "Preserves the scaffold’s two-lane reading order and successful open editorial treatment. The headline remains the hook, while the opposing-bar chart receives primary evidence emphasis and an unframed surface that supports larger, less-orn10",
+      "changed_region_count": 0,
+      "controlled_noop_accepted": true,
+      "controlled_noop_uses_base_compatibility_gate": true,
+      "mutable_region_count": 7,
+      "mean_iou_with_base_layout": 1.0,
+      "maximum_allowed_edge_shift": 0.125,
+      "maximum_observed_edge_shift": 0.0,
+      "maximum_allowed_center_shift": 0.05,
+      "maximum_observed_center_shift": 0.0,
+      "maximum_allowed_dimension_change": 0.15,
+      "maximum_observed_dimension_change": 0.0,
+      "source_edge_distance_enforced": true,
+      "structural_reference_mode": false,
+      "controlled_layout_mode": true,
+      "source_spatial_relationships_preserved": true,
+      "topology_audit": {
+        "status": "pass",
+        "relationship_count": 18,
+        "relationships": [
+          {
+            "first": "00_title_01",
+            "relation": "above",
+            "second": "02_data_visual_01",
+            "base_gap": 0.155201,
+            "required_gap": 0.008,
+            "render_gap": 0.155201,
+            "passed": true
+          },
+          {
+            "first": "00_title_01",
+            "relation": "above",
+            "second": "03_supporting_fact_01",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "04_action_panel_01",
+            "relation": "left_of",
+            "second": "00_title_01",
+            "base_gap": 0.008,
+            "required_gap": 0.008,
+            "render_gap": 0.008,
+            "passed": true
+          },
+          {
+            "first": "00_title_01",
+            "relation": "above",
+            "second": "06_action_panel_03",
+            "base_gap": 0.507072,
+            "required_gap": 0.008,
+            "render_gap": 0.507072,
+            "passed": true
+          },
+          {
+            "first": "00_title_01",
+            "relation": "above",
+            "second": "07_source_01",
+            "base_gap": 0.660008,
+            "required_gap": 0.008,
+            "render_gap": 0.660008,
+            "passed": true
+          },
+          {
+            "first": "01_statistic_01",
+            "relation": "above",
+            "second": "04_action_panel_01",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "01_statistic_01",
+            "relation": "above",
+            "second": "05_action_panel_02",
+            "base_gap": 0.402,
+            "required_gap": 0.008,
+            "render_gap": 0.402,
+            "passed": true
+          },
+          {
+            "first": "03_supporting_fact_01",
+            "relation": "above",
+            "second": "02_data_visual_01",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "04_action_panel_01",
+            "relation": "left_of",
+            "second": "02_data_visual_01",
+            "base_gap": 0.008,
+            "required_gap": 0.008,
+            "render_gap": 0.008,
+            "passed": true
+          },
+          {
+            "first": "05_action_panel_02",
+            "relation": "left_of",
+            "second": "02_data_visual_01",
+            "base_gap": 0.008,
+            "required_gap": 0.008,
+            "render_gap": 0.008,
+            "passed": true
+          },
+          {
+            "first": "02_data_visual_01",
+            "relation": "above",
+            "second": "06_action_panel_03",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "02_data_visual_01",
+            "relation": "above",
+            "second": "07_source_01",
+            "base_gap": 0.166936,
+            "required_gap": 0.008,
+            "render_gap": 0.166936,
+            "passed": true
+          },
+          {
+            "first": "04_action_panel_01",
+            "relation": "left_of",
+            "second": "03_supporting_fact_01",
+            "base_gap": 0.008,
+            "required_gap": 0.008,
+            "render_gap": 0.008,
+            "passed": true
+          },
+          {
+            "first": "03_supporting_fact_01",
+            "relation": "above",
+            "second": "06_action_panel_03",
+            "base_gap": 0.365871,
+            "required_gap": 0.008,
+            "render_gap": 0.365871,
+            "passed": true
+          },
+          {
+            "first": "03_supporting_fact_01",
+            "relation": "above",
+            "second": "07_source_01",
+            "base_gap": 0.518807,
+            "required_gap": 0.008,
+            "render_gap": 0.518807,
+            "passed": true
+          },
+          {
+            "first": "04_action_panel_01",
+            "relation": "above",
+            "second": "05_action_panel_02",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "05_action_panel_02",
+            "relation": "left_of",
+            "second": "06_action_panel_03",
+            "base_gap": 0.008,
+            "required_gap": 0.008,
+            "render_gap": 0.008,
+            "passed": true
+          },
+          {
+            "first": "06_action_panel_03",
+            "relation": "above",
+            "second": "07_source_01",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          }
+        ],
+        "failures": [],
+        "minimum_orthogonal_overlap_fraction": 0.2,
+        "maximum_center_shift": 0.05,
+        "maximum_dimension_change": 0.15
+      },
+      "geometry_frozen_after_validation": true,
+      "decorative_whitespace_delegated_to_design_plate": false,
+      "reserved_image_region_protected": true,
+      "locked_binding_ids": [
+        "07_source_01"
+      ],
+      "region_treatments": {
+        "00_title_01": {
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "hero"
+        },
+        "01_statistic_01": {
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "02_data_visual_01": {
+          "surface": "open",
+          "accent_role": "highlight",
+          "emphasis": "primary"
+        },
+        "03_supporting_fact_01": {
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "04_action_panel_01": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "05_action_panel_02": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "06_action_panel_03": {
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "quiet"
+        }
+      },
+      "source_layout_mode": "template_elastic",
+      "source_layout_document_id": "410_wildfire-travel-speed-252801"
+    },
+    "canvas_compaction": {
+      "status": "not_applied",
+      "reason": "unused_tail_below_threshold",
+      "unused_tail_fraction": 0.014,
+      "removable_height_fraction": 0.0,
+      "minimum_required_fraction": 0.12,
+      "original_height": 1200
+    },
+    "aesthetic_suitability_audit": {
+      "schema": "clearvis_phase4_aesthetic_suitability_v2",
+      "method": "importance_aware_semantic_density_and_transform_legibility_v2",
+      "status": "pass",
+      "layout_id": "410_wildfire-travel-speed-252801",
+      "canvas_width": 742,
+      "canvas_height": 1200,
+      "target_display_width": 960,
+      "final_display_scale": 1.29380054,
+      "design_to_display_scale": 0.8,
+      "effective_font_equation": "F_effective = F_declared * S_element * S_local_groups * S_root_to_native * (W_delivery / W_canvas)",
+      "regions": [
+        {
+          "binding_id": "00_title_01",
+          "block_type": "headline",
+          "region_role": "title",
+          "hierarchy_role": "hero",
+          "importance": "important_supporting",
+          "bbox_norm": {
+            "x1": 0.506652,
+            "y1": 0.145667,
+            "x2": 0.965,
+            "y2": 0.261659,
+            "width": 0.458348,
+            "height": 0.115992
+          },
+          "area_fraction": 0.053165,
+          "major_region": false,
+          "font_size_declared_units": 57.551,
+          "font_size_design_units": 57.551,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 35.586,
+          "effective_font_size_px": 46.041,
+          "hard_minimum_effective_font_size_px": null,
+          "recommended_effective_font_size_px": 28.0,
+          "minimum_effective_font_size_px": 28.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 97081.361,
+          "usable_region_area_design": 123812.134,
+          "regional_density": 0.784102,
+          "minimum_regional_density": 0.05,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "01_statistic_01",
+          "block_type": "kpi",
+          "region_role": "primary_message",
+          "hierarchy_role": "hero",
+          "importance": "critical",
+          "bbox_norm": {
+            "x1": 0.059299,
+            "y1": 0.039167,
+            "x2": 0.574124,
+            "y2": 0.131667,
+            "width": 0.514825,
+            "height": 0.0925
+          },
+          "area_fraction": 0.047621,
+          "major_region": false,
+          "font_size_declared_units": 72.0,
+          "font_size_design_units": 72.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 44.52,
+          "effective_font_size_px": 57.6,
+          "hard_minimum_effective_font_size_px": 12.0,
+          "recommended_effective_font_size_px": 16.0,
+          "minimum_effective_font_size_px": 16.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 110902.464,
+          "usable_region_area_design": 110902.464,
+          "regional_density": 1.0,
+          "minimum_regional_density": 0.14,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "02_data_visual_01",
+          "block_type": "chart",
+          "region_role": "hero",
+          "hierarchy_role": "hero",
+          "importance": "important_supporting",
+          "bbox_norm": {
+            "x1": 0.506652,
+            "y1": 0.41686,
+            "x2": 0.965,
+            "y2": 0.754731,
+            "width": 0.458348,
+            "height": 0.337871
+          },
+          "area_fraction": 0.154862,
+          "major_region": true,
+          "font_size_declared_units": null,
+          "font_size_design_units": null,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": null,
+          "effective_font_size_px": null,
+          "hard_minimum_effective_font_size_px": null,
+          "recommended_effective_font_size_px": 11.5,
+          "minimum_effective_font_size_px": 11.5,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 324585.115,
+          "usable_region_area_design": 360650.128,
+          "regional_density": 0.9,
+          "minimum_regional_density": 0.35,
+          "density_gate_applies": true,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "03_supporting_fact_01",
+          "block_type": "annotation",
+          "region_role": "primary_message",
+          "hierarchy_role": "primary",
+          "importance": "important_supporting",
+          "bbox_norm": {
+            "x1": 0.506652,
+            "y1": 0.275659,
+            "x2": 0.965,
+            "y2": 0.40286,
+            "width": 0.458348,
+            "height": 0.127201
+          },
+          "area_fraction": 0.058302,
+          "major_region": false,
+          "font_size_declared_units": 25.0,
+          "font_size_design_units": 25.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 15.458,
+          "effective_font_size_px": 20.0,
+          "hard_minimum_effective_font_size_px": null,
+          "recommended_effective_font_size_px": 16.0,
+          "minimum_effective_font_size_px": 16.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 43807.5,
+          "usable_region_area_design": 135776.841,
+          "regional_density": 0.322643,
+          "minimum_regional_density": 0.14,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "04_action_panel_01",
+          "block_type": "action_text",
+          "region_role": "actions",
+          "hierarchy_role": "primary",
+          "importance": "critical",
+          "bbox_norm": {
+            "x1": 0.053908,
+            "y1": 0.145667,
+            "x2": 0.498652,
+            "y2": 0.519667,
+            "width": 0.444744,
+            "height": 0.374
+          },
+          "area_fraction": 0.166334,
+          "major_region": true,
+          "font_size_declared_units": 42.0,
+          "font_size_design_units": 42.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 25.97,
+          "effective_font_size_px": 33.6,
+          "hard_minimum_effective_font_size_px": 12.0,
+          "recommended_effective_font_size_px": 14.0,
+          "minimum_effective_font_size_px": 14.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 105081.682,
+          "usable_region_area_design": 387366.03,
+          "regional_density": 0.271272,
+          "minimum_regional_density": 0.12,
+          "density_gate_applies": true,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "05_action_panel_02",
+          "block_type": "action_text",
+          "region_role": "actions",
+          "hierarchy_role": "primary",
+          "importance": "critical",
+          "bbox_norm": {
+            "x1": 0.053908,
+            "y1": 0.533667,
+            "x2": 0.498652,
+            "y2": 0.907667,
+            "width": 0.444744,
+            "height": 0.374
+          },
+          "area_fraction": 0.166334,
+          "major_region": true,
+          "font_size_declared_units": 42.0,
+          "font_size_design_units": 42.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 25.97,
+          "effective_font_size_px": 33.6,
+          "hard_minimum_effective_font_size_px": 12.0,
+          "recommended_effective_font_size_px": 14.0,
+          "minimum_effective_font_size_px": 14.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 120971.592,
+          "usable_region_area_design": 387366.03,
+          "regional_density": 0.312293,
+          "minimum_regional_density": 0.12,
+          "density_gate_applies": true,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "06_action_panel_03",
+          "block_type": "action_text",
+          "region_role": "actions",
+          "hierarchy_role": "primary",
+          "importance": "critical",
+          "bbox_norm": {
+            "x1": 0.506652,
+            "y1": 0.768731,
+            "x2": 0.965,
+            "y2": 0.907667,
+            "width": 0.458348,
+            "height": 0.138936
+          },
+          "area_fraction": 0.063681,
+          "major_region": false,
+          "font_size_declared_units": 17.0,
+          "font_size_design_units": 17.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 10.512,
+          "effective_font_size_px": 13.6,
+          "hard_minimum_effective_font_size_px": 12.0,
+          "recommended_effective_font_size_px": 14.0,
+          "minimum_effective_font_size_px": 14.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": true,
+          "estimated_meaningful_area_design": 21602.634,
+          "usable_region_area_design": 148303.01,
+          "regional_density": 0.145666,
+          "minimum_regional_density": 0.12,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "warning",
+          "failures": [],
+          "warnings": [
+            "effective_font_below_recommended"
+          ]
+        },
+        {
+          "binding_id": "07_source_01",
+          "block_type": "footer",
+          "region_role": "source",
+          "hierarchy_role": "tertiary",
+          "importance": "tertiary",
+          "bbox_norm": {
+            "x1": 0.703,
+            "y1": 0.921667,
+            "x2": 0.965,
+            "y2": 0.985,
+            "width": 0.262,
+            "height": 0.063333
+          },
+          "area_fraction": 0.016593,
+          "major_region": false,
+          "font_size_declared_units": 16.0,
+          "font_size_design_units": 16.0,
+          "element_transform_scale": 1.0,
+          "local_group_transform_scale": 1.0,
+          "root_to_native_scale": 0.61833333,
+          "font_size_native_px": 9.893,
+          "effective_font_size_px": 12.8,
+          "hard_minimum_effective_font_size_px": 6.5,
+          "recommended_effective_font_size_px": 8.0,
+          "minimum_effective_font_size_px": 8.0,
+          "effective_font_gate_passed": true,
+          "effective_font_warning": false,
+          "estimated_meaningful_area_design": 5579.72,
+          "usable_region_area_design": 38643.031,
+          "regional_density": 0.144391,
+          "minimum_regional_density": 0.0,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "pass",
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "binding_id": "__largest_unused_region__",
+          "block_type": "unused",
+          "region_role": "unused",
+          "hierarchy_role": "none",
+          "importance": "tertiary",
+          "bbox_norm": {
+            "x1": 0.574124,
+            "y1": 0.039167,
+            "x2": 0.965,
+            "y2": 0.145667,
+            "width": 0.390876,
+            "height": 0.1065
+          },
+          "area_fraction": 0.041628,
+          "major_region": false,
+          "regional_density": 0.0,
+          "minimum_regional_density": 0.0,
+          "density_gate_applies": false,
+          "regional_density_gate_passed": true,
+          "status": "diagnostic",
+          "failures": []
+        }
+      ],
+      "effective_font_sizes": {
+        "00_title_01": 46.041,
+        "01_statistic_01": 57.6,
+        "02_data_visual_01": null,
+        "03_supporting_fact_01": 20.0,
+        "04_action_panel_01": 33.6,
+        "05_action_panel_02": 33.6,
+        "06_action_panel_03": 13.6,
+        "07_source_01": 12.8
+      },
+      "regional_density": {
+        "00_title_01": 0.784102,
+        "01_statistic_01": 1.0,
+        "02_data_visual_01": 0.9,
+        "03_supporting_fact_01": 0.322643,
+        "04_action_panel_01": 0.271272,
+        "05_action_panel_02": 0.312293,
+        "06_action_panel_03": 0.145666,
+        "07_source_01": 0.144391
+      },
+      "image_area_ratio": 0.0,
+      "text_area_ratio": 0.216858,
+      "foreground_retained": false,
+      "foreground_status": "not_requested",
+      "foreground_layer_count": 0,
+      "foreground_attempt_count": 0,
+      "foreground_repair_applied": false,
+      "foreground_rejection_reason": null,
+      "foreground_rejection_log": [],
+      "hierarchy": {
+        "title_effective_font_size_px": 46.041,
+        "action_effective_font_size_px": 13.6,
+        "title_to_action_font_ratio": 3.385339,
+        "maximum_title_to_action_font_ratio": 3.0,
+        "hard_maximum_title_to_critical_font_ratio": 4.5,
+        "passed": true,
+        "recommended_passed": false,
+        "warning": true
+      },
+      "thresholds": {
+        "minimum_effective_font_size_px": {
+          "title": 28.0,
+          "primary_message": 16.0,
+          "supporting_text": 14.0,
+          "actions": 14.0,
+          "source": 8.0
+        },
+        "minimum_regional_density": {
+          "hero": 0.35,
+          "title": 0.05,
+          "primary_message": 0.14,
+          "supporting_text": 0.08,
+          "actions": 0.12,
+          "image": 0.65,
+          "source": 0.0,
+          "decorative": 0.0,
+          "unused": 0.0
+        },
+        "major_region_area_fraction": 0.08,
+        "major_unused_area_fraction": 0.16,
+        "severe_unused_area_fraction": 0.3,
+        "severe_density_ratio": 0.35
+      },
+      "font_calibration_profile": {
+        "profile": "v3c_provisional_delivery_scale_v1",
+        "status": "provisional_pending_per_region_human_labels",
+        "critical": {
+          "hard_minimum_px": 12.0,
+          "recommended_minimum_px": 14.0
+        },
+        "important_supporting": {
+          "hard_minimum_px": null,
+          "recommended_minimum_px": 11.5
+        },
+        "tertiary": {
+          "hard_minimum_px": 6.5,
+          "recommended_minimum_px": 8.0
+        }
+      },
+      "acceptance_policy": {
+        "technical_validity": "handled_by_phase4_compatibility_gate",
+        "critical_legibility": "hard_failure",
+        "important_supporting_legibility": "warning",
+        "tertiary_legibility": "hard_only_below_unreadable_minimum",
+        "regional_density": "warning_unless_severely_underfilled_required_region",
+        "hierarchy": "warning_unless_critical_content_is_visually_tertiary"
+      },
+      "blocking_reasons": [],
+      "hard_failures": [],
+      "warnings": [
+        "06_action_panel_03 (actions, critical) effective font 13.60px is below the provisional recommended size 14.00px",
+        "title-to-action effective font ratio 3.385 exceeds the recommended 3.000"
+      ],
+      "manual_rating": null,
+      "scope_note": "This deterministic gate measures displayed text scale, semantic-region occupancy, and hierarchy. It does not replace human visual judgment."
+    }
+  },
+  "canvas_compaction_audit": {
+    "status": "not_applied",
+    "reason": "unused_tail_below_threshold",
+    "unused_tail_fraction": 0.014,
+    "removable_height_fraction": 0.0,
+    "minimum_required_fraction": 0.12,
+    "original_height": 1200
+  },
+  "aesthetic_suitability_audit": {
+    "schema": "clearvis_phase4_aesthetic_suitability_v2",
+    "method": "importance_aware_semantic_density_and_transform_legibility_v2",
+    "status": "pass",
+    "layout_id": "410_wildfire-travel-speed-252801",
+    "canvas_width": 742,
+    "canvas_height": 1200,
+    "target_display_width": 960,
+    "final_display_scale": 1.29380054,
+    "design_to_display_scale": 0.8,
+    "effective_font_equation": "F_effective = F_declared * S_element * S_local_groups * S_root_to_native * (W_delivery / W_canvas)",
+    "regions": [
+      {
+        "binding_id": "00_title_01",
+        "block_type": "headline",
+        "region_role": "title",
+        "hierarchy_role": "hero",
+        "importance": "important_supporting",
+        "bbox_norm": {
+          "x1": 0.506652,
+          "y1": 0.145667,
+          "x2": 0.965,
+          "y2": 0.261659,
+          "width": 0.458348,
+          "height": 0.115992
+        },
+        "area_fraction": 0.053165,
+        "major_region": false,
+        "font_size_declared_units": 57.551,
+        "font_size_design_units": 57.551,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 35.586,
+        "effective_font_size_px": 46.041,
+        "hard_minimum_effective_font_size_px": null,
+        "recommended_effective_font_size_px": 28.0,
+        "minimum_effective_font_size_px": 28.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 97081.361,
+        "usable_region_area_design": 123812.134,
+        "regional_density": 0.784102,
+        "minimum_regional_density": 0.05,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "01_statistic_01",
+        "block_type": "kpi",
+        "region_role": "primary_message",
+        "hierarchy_role": "hero",
+        "importance": "critical",
+        "bbox_norm": {
+          "x1": 0.059299,
+          "y1": 0.039167,
+          "x2": 0.574124,
+          "y2": 0.131667,
+          "width": 0.514825,
+          "height": 0.0925
+        },
+        "area_fraction": 0.047621,
+        "major_region": false,
+        "font_size_declared_units": 72.0,
+        "font_size_design_units": 72.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 44.52,
+        "effective_font_size_px": 57.6,
+        "hard_minimum_effective_font_size_px": 12.0,
+        "recommended_effective_font_size_px": 16.0,
+        "minimum_effective_font_size_px": 16.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 110902.464,
+        "usable_region_area_design": 110902.464,
+        "regional_density": 1.0,
+        "minimum_regional_density": 0.14,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "02_data_visual_01",
+        "block_type": "chart",
+        "region_role": "hero",
+        "hierarchy_role": "hero",
+        "importance": "important_supporting",
+        "bbox_norm": {
+          "x1": 0.506652,
+          "y1": 0.41686,
+          "x2": 0.965,
+          "y2": 0.754731,
+          "width": 0.458348,
+          "height": 0.337871
+        },
+        "area_fraction": 0.154862,
+        "major_region": true,
+        "font_size_declared_units": null,
+        "font_size_design_units": null,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": null,
+        "effective_font_size_px": null,
+        "hard_minimum_effective_font_size_px": null,
+        "recommended_effective_font_size_px": 11.5,
+        "minimum_effective_font_size_px": 11.5,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 324585.115,
+        "usable_region_area_design": 360650.128,
+        "regional_density": 0.9,
+        "minimum_regional_density": 0.35,
+        "density_gate_applies": true,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "03_supporting_fact_01",
+        "block_type": "annotation",
+        "region_role": "primary_message",
+        "hierarchy_role": "primary",
+        "importance": "important_supporting",
+        "bbox_norm": {
+          "x1": 0.506652,
+          "y1": 0.275659,
+          "x2": 0.965,
+          "y2": 0.40286,
+          "width": 0.458348,
+          "height": 0.127201
+        },
+        "area_fraction": 0.058302,
+        "major_region": false,
+        "font_size_declared_units": 25.0,
+        "font_size_design_units": 25.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 15.458,
+        "effective_font_size_px": 20.0,
+        "hard_minimum_effective_font_size_px": null,
+        "recommended_effective_font_size_px": 16.0,
+        "minimum_effective_font_size_px": 16.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 43807.5,
+        "usable_region_area_design": 135776.841,
+        "regional_density": 0.322643,
+        "minimum_regional_density": 0.14,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "04_action_panel_01",
+        "block_type": "action_text",
+        "region_role": "actions",
+        "hierarchy_role": "primary",
+        "importance": "critical",
+        "bbox_norm": {
+          "x1": 0.053908,
+          "y1": 0.145667,
+          "x2": 0.498652,
+          "y2": 0.519667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "area_fraction": 0.166334,
+        "major_region": true,
+        "font_size_declared_units": 42.0,
+        "font_size_design_units": 42.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 25.97,
+        "effective_font_size_px": 33.6,
+        "hard_minimum_effective_font_size_px": 12.0,
+        "recommended_effective_font_size_px": 14.0,
+        "minimum_effective_font_size_px": 14.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 105081.682,
+        "usable_region_area_design": 387366.03,
+        "regional_density": 0.271272,
+        "minimum_regional_density": 0.12,
+        "density_gate_applies": true,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "05_action_panel_02",
+        "block_type": "action_text",
+        "region_role": "actions",
+        "hierarchy_role": "primary",
+        "importance": "critical",
+        "bbox_norm": {
+          "x1": 0.053908,
+          "y1": 0.533667,
+          "x2": 0.498652,
+          "y2": 0.907667,
+          "width": 0.444744,
+          "height": 0.374
+        },
+        "area_fraction": 0.166334,
+        "major_region": true,
+        "font_size_declared_units": 42.0,
+        "font_size_design_units": 42.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 25.97,
+        "effective_font_size_px": 33.6,
+        "hard_minimum_effective_font_size_px": 12.0,
+        "recommended_effective_font_size_px": 14.0,
+        "minimum_effective_font_size_px": 14.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 120971.592,
+        "usable_region_area_design": 387366.03,
+        "regional_density": 0.312293,
+        "minimum_regional_density": 0.12,
+        "density_gate_applies": true,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "06_action_panel_03",
+        "block_type": "action_text",
+        "region_role": "actions",
+        "hierarchy_role": "primary",
+        "importance": "critical",
+        "bbox_norm": {
+          "x1": 0.506652,
+          "y1": 0.768731,
+          "x2": 0.965,
+          "y2": 0.907667,
+          "width": 0.458348,
+          "height": 0.138936
+        },
+        "area_fraction": 0.063681,
+        "major_region": false,
+        "font_size_declared_units": 17.0,
+        "font_size_design_units": 17.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 10.512,
+        "effective_font_size_px": 13.6,
+        "hard_minimum_effective_font_size_px": 12.0,
+        "recommended_effective_font_size_px": 14.0,
+        "minimum_effective_font_size_px": 14.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": true,
+        "estimated_meaningful_area_design": 21602.634,
+        "usable_region_area_design": 148303.01,
+        "regional_density": 0.145666,
+        "minimum_regional_density": 0.12,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "warning",
+        "failures": [],
+        "warnings": [
+          "effective_font_below_recommended"
+        ]
+      },
+      {
+        "binding_id": "07_source_01",
+        "block_type": "footer",
+        "region_role": "source",
+        "hierarchy_role": "tertiary",
+        "importance": "tertiary",
+        "bbox_norm": {
+          "x1": 0.703,
+          "y1": 0.921667,
+          "x2": 0.965,
+          "y2": 0.985,
+          "width": 0.262,
+          "height": 0.063333
+        },
+        "area_fraction": 0.016593,
+        "major_region": false,
+        "font_size_declared_units": 16.0,
+        "font_size_design_units": 16.0,
+        "element_transform_scale": 1.0,
+        "local_group_transform_scale": 1.0,
+        "root_to_native_scale": 0.61833333,
+        "font_size_native_px": 9.893,
+        "effective_font_size_px": 12.8,
+        "hard_minimum_effective_font_size_px": 6.5,
+        "recommended_effective_font_size_px": 8.0,
+        "minimum_effective_font_size_px": 8.0,
+        "effective_font_gate_passed": true,
+        "effective_font_warning": false,
+        "estimated_meaningful_area_design": 5579.72,
+        "usable_region_area_design": 38643.031,
+        "regional_density": 0.144391,
+        "minimum_regional_density": 0.0,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "pass",
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "binding_id": "__largest_unused_region__",
+        "block_type": "unused",
+        "region_role": "unused",
+        "hierarchy_role": "none",
+        "importance": "tertiary",
+        "bbox_norm": {
+          "x1": 0.574124,
+          "y1": 0.039167,
+          "x2": 0.965,
+          "y2": 0.145667,
+          "width": 0.390876,
+          "height": 0.1065
+        },
+        "area_fraction": 0.041628,
+        "major_region": false,
+        "regional_density": 0.0,
+        "minimum_regional_density": 0.0,
+        "density_gate_applies": false,
+        "regional_density_gate_passed": true,
+        "status": "diagnostic",
+        "failures": []
+      }
+    ],
+    "effective_font_sizes": {
+      "00_title_01": 46.041,
+      "01_statistic_01": 57.6,
+      "02_data_visual_01": null,
+      "03_supporting_fact_01": 20.0,
+      "04_action_panel_01": 33.6,
+      "05_action_panel_02": 33.6,
+      "06_action_panel_03": 13.6,
+      "07_source_01": 12.8
+    },
+    "regional_density": {
+      "00_title_01": 0.784102,
+      "01_statistic_01": 1.0,
+      "02_data_visual_01": 0.9,
+      "03_supporting_fact_01": 0.322643,
+      "04_action_panel_01": 0.271272,
+      "05_action_panel_02": 0.312293,
+      "06_action_panel_03": 0.145666,
+      "07_source_01": 0.144391
+    },
+    "image_area_ratio": 0.0,
+    "text_area_ratio": 0.216858,
+    "foreground_retained": false,
+    "foreground_status": "not_requested",
+    "foreground_layer_count": 0,
+    "foreground_attempt_count": 0,
+    "foreground_repair_applied": false,
+    "foreground_rejection_reason": null,
+    "foreground_rejection_log": [],
+    "hierarchy": {
+      "title_effective_font_size_px": 46.041,
+      "action_effective_font_size_px": 13.6,
+      "title_to_action_font_ratio": 3.385339,
+      "maximum_title_to_action_font_ratio": 3.0,
+      "hard_maximum_title_to_critical_font_ratio": 4.5,
+      "passed": true,
+      "recommended_passed": false,
+      "warning": true
+    },
+    "thresholds": {
+      "minimum_effective_font_size_px": {
+        "title": 28.0,
+        "primary_message": 16.0,
+        "supporting_text": 14.0,
+        "actions": 14.0,
+        "source": 8.0
+      },
+      "minimum_regional_density": {
+        "hero": 0.35,
+        "title": 0.05,
+        "primary_message": 0.14,
+        "supporting_text": 0.08,
+        "actions": 0.12,
+        "image": 0.65,
+        "source": 0.0,
+        "decorative": 0.0,
+        "unused": 0.0
+      },
+      "major_region_area_fraction": 0.08,
+      "major_unused_area_fraction": 0.16,
+      "severe_unused_area_fraction": 0.3,
+      "severe_density_ratio": 0.35
+    },
+    "font_calibration_profile": {
+      "profile": "v3c_provisional_delivery_scale_v1",
+      "status": "provisional_pending_per_region_human_labels",
+      "critical": {
+        "hard_minimum_px": 12.0,
+        "recommended_minimum_px": 14.0
+      },
+      "important_supporting": {
+        "hard_minimum_px": null,
+        "recommended_minimum_px": 11.5
+      },
+      "tertiary": {
+        "hard_minimum_px": 6.5,
+        "recommended_minimum_px": 8.0
+      }
+    },
+    "acceptance_policy": {
+      "technical_validity": "handled_by_phase4_compatibility_gate",
+      "critical_legibility": "hard_failure",
+      "important_supporting_legibility": "warning",
+      "tertiary_legibility": "hard_only_below_unreadable_minimum",
+      "regional_density": "warning_unless_severely_underfilled_required_region",
+      "hierarchy": "warning_unless_critical_content_is_visually_tertiary"
+    },
+    "blocking_reasons": [],
+    "hard_failures": [],
+    "warnings": [
+      "06_action_panel_03 (actions, critical) effective font 13.60px is below the provisional recommended size 14.00px",
+      "title-to-action effective font ratio 3.385 exceeds the recommended 3.000"
+    ],
+    "manual_rating": null,
+    "scope_note": "This deterministic gate measures displayed text scale, semantic-region occupancy, and hierarchy. It does not replace human visual judgment."
+  },
+  "map_provider_contract": {
+    "provider": "google_static",
+    "status": "not_required",
+    "requested_binding_count": 0,
+    "generated_binding_count": 0,
+    "fallback_binding_count": 0,
+    "coordinates_authority": "immutable_retrieved_records",
+    "selected_layout_document_unchanged": true,
+    "native_canvas_unchanged": true,
+    "contracts": {}
+  },
+  "typography_audit": [
+    {
+      "binding_id": "00_title_01",
+      "font_size": 57.55076873315362,
+      "line_count": 3,
+      "overflow": false,
+      "presentation": "masthead",
+      "headline_cap": 128.0,
+      "preferred_line_count": null,
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "font_size": 72.0,
+      "line_count": 2,
+      "overflow": false,
+      "presentation": "editorial_statement",
+      "immutable_value": 1.87,
+      "immutable_unit": "in",
+      "display_unit": "in",
+      "label_authority": "openai_llm",
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "03_supporting_fact_01",
+      "font_size": 25,
+      "line_count": 3,
+      "overflow": false,
+      "presentation": "editorial_caption",
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "04_action_panel_01",
+      "font_size": 42.0,
+      "line_count": 6,
+      "overflow": false,
+      "presentation": "editorial_notes",
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "font_size": 42.0,
+      "line_count": 6,
+      "overflow": false,
+      "presentation": "editorial_notes",
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "06_action_panel_03",
+      "font_size": 17.0,
+      "line_count": 2,
+      "overflow": false,
+      "presentation": "editorial_notes",
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    },
+    {
+      "binding_id": "07_source_01",
+      "font_size": 16.0,
+      "line_count": 1,
+      "overflow": false,
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    }
+  ],
+  "visualization_audit": [
+    {
+      "binding_id": "02_data_visual_01",
+      "renderer": "pyramid_chart",
+      "requested_subtype": "Pyramid Chart",
+      "target_id": "precipitation_history",
+      "record_count": 24,
+      "internal_fit_passed": true,
+      "style_tokens": {
+        "plot_surface": "tinted",
+        "plot_corner_radius": 10.0,
+        "frame_accent": "none",
+        "grid_mode": "minimal",
+        "grid_weight": "hairline",
+        "axis_emphasis": "quiet",
+        "line_weight": "standard",
+        "line_marker": "none",
+        "series_label_mode": "direct",
+        "marker_scale": "small",
+        "mark_opacity": 0.92,
+        "value_label_emphasis": "strong",
+        "treemap_spacing": "balanced",
+        "bubble_outline": "surface",
+        "map_marker": "ring"
+      },
+      "encoding_semantics": {
+        "title": "Baldwin vs Madison precipitation",
+        "mark": "Opposing bars compare immutable group values by category.",
+        "category": {
+          "field": "category"
+        },
+        "value": {
+          "field": "precipitation_in"
+        },
+        "group": {
+          "field": "series"
+        },
+        "reference": {
+          "field": "average"
+        },
+        "endpoint_label_collision_policy": "centered_by_endpoint",
+        "series_label_placement": "axis_ends",
+        "connector_color_role": "endpoint_span",
+        "endpoint_decimal_places": null
+      },
+      "surface_safe_area_applied": false,
+      "within_surface_safe_area": true
+    }
+  ],
+  "quality_checks": {
+    "required_bindings_present": true,
+    "atom_integrity_preserved": true,
+    "bounded_repair_preserved_immutable_content": true,
+    "atom_allocation_preserved_immutable_content": true,
+    "immutable_registry_hashed": true,
+    "llm_decoration_generated": true,
+    "llm_decoration_validated": true,
+    "llm_decoration_fact_safe_semantics_only": true,
+    "narrative_plan_verified": true,
+    "narrative_numeric_grounding_verified": true,
+    "narrative_raw_records_withheld": true,
+    "llm_chart_style_generated": true,
+    "llm_chart_style_validated": true,
+    "llm_chart_style_is_presentation_only": true,
+    "llm_chart_style_tokens_applied": true,
+    "llm_editorial_surface_generated": true,
+    "llm_editorial_surface_tokens_applied": true,
+    "llm_layout_composition_generated": true,
+    "llm_layout_composition_validated": true,
+    "llm_layout_composition_applied": true,
+    "creative_layout_safe_fallback_applied": false,
+    "creative_layout_fallback_preserved_content": true,
+    "controlled_layout_topology_preserved": true,
+    "controlled_layout_bounded_adaptation": true,
+    "generated_vector_scene_status": "not_requested",
+    "generated_vector_scene_records_withheld": true,
+    "generated_vector_scene_fact_safe_semantics_only": true,
+    "decoration_and_vector_scene_semantic_briefs_match": true,
+    "generated_vector_scene_text_free": true,
+    "generated_vector_scene_surface_coverage_passed": true,
+    "generated_vector_scene_selective_surface_policy_passed": true,
+    "integrated_editorial_scene_renderer_applied": true,
+    "generated_vector_scene_legibility_passed": true,
+    "generated_vector_scene_below_exact_foreground": true,
+    "generated_vector_scene_safe_foreground_requested": true,
+    "generated_vector_scene_foreground_accent_layer_present": true,
+    "generated_vector_scene_foreground_illustration_present": true,
+    "generated_vector_scene_foreground_aesthetic_passed": true,
+    "generated_vector_scene_foreground_clip_applied": true,
+    "generated_vector_scene_foreground_protected_geometry_complete": true,
+    "three_layer_composition_applied": true,
+    "structural_reference_reflow_applied": true,
+    "generated_design_plate_status": "generated",
+    "background_focal_patch_status": "applied",
+    "background_focal_patch_outside_pixel_invariant": true,
+    "generated_design_plate_is_mutable": true,
+    "generated_design_plate_records_withheld": true,
+    "generated_design_plate_below_exact_foreground": true,
+    "generated_design_plate_guide_is_fact_free": true,
+    "generated_design_plate_panel_geometry_renderer_owned": true,
+    "generated_design_plate_no_detected_text": true,
+    "generated_design_plate_legibility_passed": true,
+    "generated_design_plate_fallback_preserves_svg_art": true,
+    "generated_design_plate_replaces_generic_surface_stack": true,
+    "generated_design_plate_exact_fit_surfaces_applied": true,
+    "generated_design_plate_boundary_neutralizers_applied": true,
+    "multi_agent_review_applied": false,
+    "generated_image_status": "not_required",
+    "required_layoutbank_image_slot_fulfilled": true,
+    "generated_image_is_mutable": true,
+    "generated_image_uses_unbound_layoutbank_slot": true,
+    "generated_image_does_not_replace_chart_or_map": true,
+    "generated_image_is_dedicated_panel": true,
+    "generated_image_has_no_text_overlay": true,
+    "generated_image_fallback_preserves_renderer": true,
+    "map_provider_status": "not_required",
+    "map_coordinates_from_retrieval": true,
+    "map_api_key_not_persisted": true,
+    "map_attribution_preserved": true,
+    "map_fallback_available": true,
+    "hand_authored_style_presets": false,
+    "bounded_typography_style_repair_preserved_immutable_content": true,
+    "no_text_truncation": true,
+    "text_within_surface_safe_area": true,
+    "visual_content_within_surface_safe_area": true,
+    "layout_overlap_free": true,
+    "layout_fit_preflight_passed": true,
+    "aesthetic_suitability_measured": true,
+    "aesthetic_suitability_passed": true,
+    "aesthetic_suitability_enforced": false,
+    "typography_fit_preflight_passed": true,
+    "chart_records_from_retrieval": true,
+    "chart_internal_fit_passed": true,
+    "visual_encodings_explained": true,
+    "native_layout_canvas_applied": true,
+    "canvas_matches_selected_layout": true
+  },
+  "input_file_integrity": {
+    "step5": {
+      "path": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/step5_scaffold_binding.json",
+      "sha256_before": "c1d1a4b0c20797f2b3ea9a440179511afbd40153d17990b946d7a446660ac146",
+      "sha256_after": "c1d1a4b0c20797f2b3ea9a440179511afbd40153d17990b946d7a446660ac146",
+      "unchanged": true
+    },
+    "step2": {
+      "path": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/step2_story_spec.json",
+      "sha256_before": "bca73a7e5f9f33b5060c6c230ed2beaa76cd873fc0096ed51fc3daceb19674f2",
+      "sha256_after": "bca73a7e5f9f33b5060c6c230ed2beaa76cd873fc0096ed51fc3daceb19674f2",
+      "unchanged": true
+    },
+    "base_design_plate": {
+      "path": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase4/generated_design_plate.png",
+      "sha256_before": "d9284fa31e4e9a14669bd3e2462ad1c8e6f57e0de4631c349e62ae7898cef455",
+      "sha256_after": "d9284fa31e4e9a14669bd3e2462ad1c8e6f57e0de4631c349e62ae7898cef455",
+      "unchanged": true
+    },
+    "base_design_plate_contract": {
+      "path": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase4/generated_design_plate_contract.json",
+      "sha256_before": "9380d202bf73eb676025fe987db3f562968cc3a02d69265b906fb8bb349de6b5",
+      "sha256_after": "9380d202bf73eb676025fe987db3f562968cc3a02d69265b906fb8bb349de6b5",
+      "unchanged": true
+    },
+    "base_generated_image_contract": {
+      "path": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase4/generated_image_contract.json",
+      "sha256_before": "dcd1d073f5136594ad863d68afc1e5af9f69dd287eaed39ba7ffc8e9a50372f2",
+      "sha256_after": "dcd1d073f5136594ad863d68afc1e5af9f69dd287eaed39ba7ffc8e9a50372f2",
+      "unchanged": true
+    }
+  },
+  "outputs": {
+    "svg": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/infographic.svg",
+    "immutable_registry": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/immutable_registry.json",
+    "llm_decoration_plan": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/llm_decoration_plan.json",
+    "generated_vector_scene_contract": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/generated_vector_scene_contract.json",
+    "generated_design_plate_contract": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/generated_design_plate_contract.json",
+    "generated_image_contract": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/generated_image_contract.json",
+    "map_provider_contract": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/map_provider_contract.json",
+    "manifest": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/render_manifest.json",
+    "aesthetic_suitability_audit": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/aesthetic_suitability_audit.json",
+    "generated_design_plate": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/generated_design_plate.png",
+    "background_focal_patch_mask": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/background_focal_patch_mask.png",
+    "background_focal_patch_candidate": "outputs/chart30_dark_mixed_agentic_v1/cases/req_023/phase5/round_1/background_focal_patch_candidate.png"
+  }
+}

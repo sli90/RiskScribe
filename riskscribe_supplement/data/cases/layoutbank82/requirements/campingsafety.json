@@ -1,0 +1,40 @@
+{
+  "source_file": "campingsafety.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Provide camping safety instructions for preparing for hazardous weather.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Camping Safety"
+    },
+    {
+      "reading_order": 2,
+      "text": "PREPARING FOR WEATHER"
+    },
+    {
+      "reading_order": 3,
+      "text": "KNOW YOUR WEATHER FORECAST"
+    },
+    {
+      "reading_order": 4,
+      "text": "NOTIFY FAMILY/FRIENDS OF YOUR PLANS"
+    },
+    {
+      "reading_order": 5,
+      "text": "HAVE AN EVACUATION PLAN, KNOW WHERE\nAND HOW FAST YOU CAN FIND SHELTER"
+    },
+    {
+      "reading_order": 6,
+      "text": "PACK A SAFETY KIT AND WEATHER RADIO"
+    },
+    {
+      "reading_order": 7,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 8,
+      "text": "weather.gov/lightning"
+    }
+  ],
+  "full_text": "Camping Safety\n\nPREPARING FOR WEATHER\n\nKNOW YOUR WEATHER FORECAST\n\nNOTIFY FAMILY/FRIENDS OF YOUR PLANS\n\nHAVE AN EVACUATION PLAN, KNOW WHERE\nAND HOW FAST YOU CAN FIND SHELTER\n\nPACK A SAFETY KIT AND WEATHER RADIO\n\nNOAA\n\nweather.gov/lightning"
+}

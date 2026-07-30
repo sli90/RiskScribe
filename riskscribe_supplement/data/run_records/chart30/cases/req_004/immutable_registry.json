@@ -1,0 +1,561 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Rainfall in Madison and Montgomery Counties, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Rainfall in Madison and Montgomery Counties, AL",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "request_scope",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.type",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded precipitation represented",
+        "value": 713.31,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 8,
+        "fact_ids": [
+          "request.type",
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"request.type\", \"hero.value\"], \"label\": \"Recorded precipitation represented\", \"provenance_class\": \"A\", \"record_count\": 8, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Stacked Bar",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Stacked Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this composition",
+      "block_type": "action_text",
+      "content_payload": [
+        "Each bar represents one county and is divided into seasonal segments."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Each bar represents one county and is divided into seasonal segments.\"]",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this composition",
+      "block_type": "action_text",
+      "content_payload": [
+        "Segment length encodes that county-season share of the combined retrieved total."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Segment length encodes that county-season share of the combined retrieved total.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_03",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_03",
+      "story_role_id": 4,
+      "heading": "About this composition",
+      "block_type": "action_text",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "group": "Madison",
+          "category": "Winter",
+          "percent": 14.819643633202956,
+          "raw_amount": 105.71
+        },
+        {
+          "group": "Madison",
+          "category": "Spring",
+          "percent": 15.73509413859332,
+          "raw_amount": 112.24
+        },
+        {
+          "group": "Madison",
+          "category": "Summer",
+          "percent": 11.68075591257658,
+          "raw_amount": 83.32
+        },
+        {
+          "group": "Madison",
+          "category": "Fall",
+          "percent": 8.2544756136883,
+          "raw_amount": 58.879999999999995
+        },
+        {
+          "group": "Montgomery",
+          "category": "Winter",
+          "percent": 11.804124433976813,
+          "raw_amount": 84.2
+        },
+        {
+          "group": "Montgomery",
+          "category": "Spring",
+          "percent": 14.30654273737926,
+          "raw_amount": 102.05
+        },
+        {
+          "group": "Montgomery",
+          "category": "Summer",
+          "percent": 14.61916978592758,
+          "raw_amount": 104.28000000000002
+        },
+        {
+          "group": "Montgomery",
+          "category": "Fall",
+          "percent": 8.7801937446552,
+          "raw_amount": 62.63
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01089",
+        "county": "Madison",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 811.451811001236,
+        "centroid_latitude": 34.76254371198812,
+        "centroid_longitude": -86.55161078600217
+      },
+      "summary": {
+        "record_count": 8,
+        "evaluation_profile": "precipitation_season_share_grouped"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "18df98cf08fdc1391175931d67fe787b03981f9446f858e1779775cf5740d221",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Madison",
+            "type": "county",
+            "name": "Madison",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Montgomery",
+            "type": "county",
+            "name": "Montgomery",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Madison and Montgomery Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Recorded precipitation represented",
+        "value": 713.31,
+        "unit": "in",
+        "display": "Recorded precipitation represented: 713.31 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "713.3",
+          "713.31"
+        ],
+        "numeric_tokens": [
+          "713.3",
+          "713.31"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "256e8a81f662dccc56cb5e46b42e56afdc5b07cacfbeec366d28136846e01e9b"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0c3e2c8af755553f006a6ac35e8f30819e9f46e172e205f672",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 6.783,
+    "usage": {
+      "input_tokens": 4182,
+      "output_tokens": 234,
+      "total_tokens": 4416
+    },
+    "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+    "prompt_context_sha256": "57d80f2a0906923580dbcb7d9a5313c976420d65bb0b2ffd444ba1c94601f8f3",
+    "plan": {
+      "angle": "Rainfall in Madison and Montgomery Counties, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Rainfall in Madison and Montgomery Counties, AL",
+        "fact_ids": [
+          "request.topic",
+          "request.location"
+        ],
+        "claim_tags": [
+          "topic",
+          "location"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Recorded precipitation represented",
+        "fact_ids": [
+          "request.type",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "request_scope",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "ee8f5feea2d3e3d4f9528124bf0907c6de09631f317779c934990156bf9ec907",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

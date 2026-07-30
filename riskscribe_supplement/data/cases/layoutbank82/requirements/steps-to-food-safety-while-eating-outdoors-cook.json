@@ -1,0 +1,188 @@
+{
+  "source_file": "steps-to-food-safety-while-eating-outdoors-cook.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain safe outdoor food handling by providing recommended internal cooking temperatures or doneness cues for common meats, poultry, ham, and seafood, and summarize basic steps for preventing food poisoning.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "EATING OUTDOORS"
+    },
+    {
+      "reading_order": 2,
+      "text": "HANDLING FOOD SAFELY"
+    },
+    {
+      "reading_order": 3,
+      "text": "COOK"
+    },
+    {
+      "reading_order": 4,
+      "text": "COOK TO THE RIGHT TEMPERATURE"
+    },
+    {
+      "reading_order": 5,
+      "text": "Food Type"
+    },
+    {
+      "reading_order": 6,
+      "text": "Internal Temperature"
+    },
+    {
+      "reading_order": 7,
+      "text": "Ground Meat & Meat Mixtures"
+    },
+    {
+      "reading_order": 8,
+      "text": "Beef, Pork, Veal, Lamb"
+    },
+    {
+      "reading_order": 9,
+      "text": "160°F"
+    },
+    {
+      "reading_order": 10,
+      "text": "Turkey, Chicken"
+    },
+    {
+      "reading_order": 11,
+      "text": "165°F"
+    },
+    {
+      "reading_order": 12,
+      "text": "Fresh Beef, Pork, Veal, & Lamb"
+    },
+    {
+      "reading_order": 13,
+      "text": "145°F\nwith a 3 minute rest time"
+    },
+    {
+      "reading_order": 14,
+      "text": "Poultry"
+    },
+    {
+      "reading_order": 15,
+      "text": "Chicken & Turkey, Whole"
+    },
+    {
+      "reading_order": 16,
+      "text": "165°F"
+    },
+    {
+      "reading_order": 17,
+      "text": "Poultry Parts"
+    },
+    {
+      "reading_order": 18,
+      "text": "165°F"
+    },
+    {
+      "reading_order": 19,
+      "text": "Duck & Goose"
+    },
+    {
+      "reading_order": 20,
+      "text": "165°F"
+    },
+    {
+      "reading_order": 21,
+      "text": "Ham"
+    },
+    {
+      "reading_order": 22,
+      "text": "Fresh (raw)"
+    },
+    {
+      "reading_order": 23,
+      "text": "145°F\nwith a 3 minute rest time"
+    },
+    {
+      "reading_order": 24,
+      "text": "Seafood"
+    },
+    {
+      "reading_order": 25,
+      "text": "Fin Fish"
+    },
+    {
+      "reading_order": 26,
+      "text": "145°F or flesh is opaque &\nseparates easily with fork"
+    },
+    {
+      "reading_order": 27,
+      "text": "Shrimp, Lobster, & Crabs"
+    },
+    {
+      "reading_order": 28,
+      "text": "Flesh pearly & opaque"
+    },
+    {
+      "reading_order": 29,
+      "text": "Clams, Oysters & Mussels"
+    },
+    {
+      "reading_order": 30,
+      "text": "Shells open\nduring cooking"
+    },
+    {
+      "reading_order": 31,
+      "text": "Scallops"
+    },
+    {
+      "reading_order": 32,
+      "text": "Milky white or\nopaque & firm"
+    },
+    {
+      "reading_order": 33,
+      "text": "KEEP YOUR FAMILY SAFER FROM FOOD POISONING"
+    },
+    {
+      "reading_order": 34,
+      "text": "CLEAN"
+    },
+    {
+      "reading_order": 35,
+      "text": "WASH HANDS AND\nSURFACES OFTEN"
+    },
+    {
+      "reading_order": 36,
+      "text": "SEPARATE"
+    },
+    {
+      "reading_order": 37,
+      "text": "SEPARATE RAW MEAT\nFROM OTHER FOODS"
+    },
+    {
+      "reading_order": 38,
+      "text": "COOK"
+    },
+    {
+      "reading_order": 39,
+      "text": "COOK TO THE RIGHT\nTEMPERATURE"
+    },
+    {
+      "reading_order": 40,
+      "text": "CHILL"
+    },
+    {
+      "reading_order": 41,
+      "text": "REFRIGERATE FOOD\nPROMPTLY"
+    },
+    {
+      "reading_order": 42,
+      "text": "Check your steps at FoodSafety.gov"
+    },
+    {
+      "reading_order": 43,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 44,
+      "text": "FDA"
+    },
+    {
+      "reading_order": 45,
+      "text": "U.S. FOOD & DRUG\nADMINISTRATION"
+    }
+  ],
+  "full_text": "EATING OUTDOORS\n\nHANDLING FOOD SAFELY\n\nCOOK\n\nCOOK TO THE RIGHT TEMPERATURE\n\nFood Type\n\nInternal Temperature\n\nGround Meat & Meat Mixtures\n\nBeef, Pork, Veal, Lamb\n\n160°F\n\nTurkey, Chicken\n\n165°F\n\nFresh Beef, Pork, Veal, & Lamb\n\n145°F\nwith a 3 minute rest time\n\nPoultry\n\nChicken & Turkey, Whole\n\n165°F\n\nPoultry Parts\n\n165°F\n\nDuck & Goose\n\n165°F\n\nHam\n\nFresh (raw)\n\n145°F\nwith a 3 minute rest time\n\nSeafood\n\nFin Fish\n\n145°F or flesh is opaque &\nseparates easily with fork\n\nShrimp, Lobster, & Crabs\n\nFlesh pearly & opaque\n\nClams, Oysters & Mussels\n\nShells open\nduring cooking\n\nScallops\n\nMilky white or\nopaque & firm\n\nKEEP YOUR FAMILY SAFER FROM FOOD POISONING\n\nCLEAN\n\nWASH HANDS AND\nSURFACES OFTEN\n\nSEPARATE\n\nSEPARATE RAW MEAT\nFROM OTHER FOODS\n\nCOOK\n\nCOOK TO THE RIGHT\nTEMPERATURE\n\nCHILL\n\nREFRIGERATE FOOD\nPROMPTLY\n\nCheck your steps at FoodSafety.gov\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nFDA\n\nU.S. FOOD & DRUG\nADMINISTRATION"
+}

@@ -1,0 +1,36 @@
+{
+  "source_file": "tornadoes-escalate-quickly.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people that severe weather and tornadoes can escalate quickly, and instruct them how to receive warnings and seek safe shelter.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Severe Weather can escalate quickly."
+    },
+    {
+      "reading_order": 2,
+      "text": "While the possibility of tornadoes can be forecast\nahead of time, they can form in minutes, day or night.\nWill you be prepared?"
+    },
+    {
+      "reading_order": 3,
+      "text": "Set up a way to get weather\nwarnings any time of day"
+    },
+    {
+      "reading_order": 4,
+      "text": "When alerted to a tornado, quickly\nget to a storm shelter or basement"
+    },
+    {
+      "reading_order": 5,
+      "text": "If underground shelter isn’t\navailable, get to an interior hall\naway from windows"
+    },
+    {
+      "reading_order": 6,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 7,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "Severe Weather can escalate quickly.\n\nWhile the possibility of tornadoes can be forecast\nahead of time, they can form in minutes, day or night.\nWill you be prepared?\n\nSet up a way to get weather\nwarnings any time of day\n\nWhen alerted to a tornado, quickly\nget to a storm shelter or basement\n\nIf underground shelter isn’t\navailable, get to an interior hall\naway from windows\n\nNOAA\n\nweather.gov"
+}

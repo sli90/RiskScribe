@@ -1,0 +1,620 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "historical_scope"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "observation.period"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Blount tops rainfall in Blount, Calhoun, Cherokee, Coffee, Escambia and Geneva Counties, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Blount tops rainfall in Blount, Calhoun, Cherokee, Coffee, Escambia and Geneva Counties, AL",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Highest county total",
+        "value": 55.31,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 6,
+        "focus_county": "Blount",
+        "comparison_scope": "retrieved_county_totals",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"comparison_scope\": \"retrieved_county_totals\", \"fact_ids\": [\"hero.value\"], \"focus_county\": \"Blount\", \"label\": \"Highest county total\", \"provenance_class\": \"A\", \"record_count\": 6, \"source_target\": \"precipitation_histor...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Dot Chart",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Dot Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "historical_scope",
+        "freshness"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "observation.period"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Annual record for 2025.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Annual record for 2025.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Each point represents one county's recorded precipitation total for the selected year.",
+        "Position on the common axis supports comparison across all listed counties."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Each point represents one county's recorded precipitation total for the selected year.\", \"Position on the common axis supports comparison across all listed counties.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "06_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "story_order_index": 6,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "category": "Blount",
+          "year": 2025,
+          "precipitation_in": 55.309999999999995
+        },
+        {
+          "category": "Calhoun",
+          "year": 2025,
+          "precipitation_in": 54.059999999999995
+        },
+        {
+          "category": "Cherokee",
+          "year": 2025,
+          "precipitation_in": 49.190000000000005
+        },
+        {
+          "category": "Coffee",
+          "year": 2025,
+          "precipitation_in": 50.38999999999999
+        },
+        {
+          "category": "Escambia",
+          "year": 2025,
+          "precipitation_in": 48.71000000000001
+        },
+        {
+          "category": "Geneva",
+          "year": 2025,
+          "precipitation_in": 49.11000000000001
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01009",
+        "county": "Blount",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 640.648477654762,
+        "centroid_latitude": 33.98524573374549,
+        "centroid_longitude": -86.56994236702684
+      },
+      "summary": {
+        "record_count": 6,
+        "evaluation_profile": "precipitation_county_totals"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "be086032b22418ad365d68fbd3e561a212cea72d5b701f6f45984608ac5ca1a8",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Blount",
+            "type": "county",
+            "name": "Blount",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Calhoun",
+            "type": "county",
+            "name": "Calhoun",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Cherokee",
+            "type": "county",
+            "name": "Cherokee",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Coffee",
+            "type": "county",
+            "name": "Coffee",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Escambia",
+            "type": "county",
+            "name": "Escambia",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Geneva",
+            "type": "county",
+            "name": "Geneva",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Blount, Calhoun, Cherokee, Coffee, Escambia and Geneva Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": "2025",
+        "unit": null,
+        "display": "Annual record for 2025",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2025"
+        ],
+        "numeric_tokens": [
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Highest recorded county precipitation total: Blount",
+        "value": 55.31,
+        "unit": "in",
+        "display": "Highest recorded county precipitation total: Blount: 55.31 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "55.3",
+          "55.31"
+        ],
+        "numeric_tokens": [
+          "55.3",
+          "55.31"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 6,
+        "unit": "records",
+        "display": "6 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "6"
+        ],
+        "numeric_tokens": [
+          "6"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "fbdd5f9c37c7e3b09d36b8e0c4d6664f69e47a99b3bbe5f636865813c4735573"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "2025",
+      "observation_period_value": "2025",
+      "observation_period_display": "Annual record for 2025",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "776f9cacf177622025334b792a6d1311f108f3ae85290d3d0746d25b331be7f5"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0b614b360bd2da3a006a6acae8681c81a2b532451af69dcf10",
+    "attempt_count": 5,
+    "generation_elapsed_seconds": 10.252,
+    "usage": {
+      "input_tokens": 12163,
+      "output_tokens": 865,
+      "total_tokens": 13028
+    },
+    "fact_packet_sha256": "776f9cacf177622025334b792a6d1311f108f3ae85290d3d0746d25b331be7f5",
+    "prompt_context_sha256": "282529cbabb5d662af7fdafe47d65da3313cfb5aae851d66dda1fe59b3122026",
+    "plan": {
+      "angle": "Blount County has the highest 2025 rainfall total among the listed Alabama counties.",
+      "headline": {
+        "role": "headline",
+        "text": "Blount tops rainfall in Blount, Calhoun, Cherokee, Coffee, Escambia and Geneva Counties, AL",
+        "fact_ids": [
+          "request.location",
+          "hero.value",
+          "observation.period"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value",
+          "historical_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Highest county total",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual record for 2025.",
+          "fact_ids": [
+            "observation.period"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.topic",
+        "request.type"
+      ]
+    },
+    "plan_sha256": "ec0daaf35b13159223f7baf2a136cd9e2a2a3c03687a4b07489bfdaeecb6bb10",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "776f9cacf177622025334b792a6d1311f108f3ae85290d3d0746d25b331be7f5",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

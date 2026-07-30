@@ -1,0 +1,468 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:33:45+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "de4282a045c78390c1da27ee72c57bb27a3d5d861ed32775d0c8b3dfd8102ae6",
+  "narrative_plan_sha256": "a0eb9b89cce29abc5b340f09901f8a302bcf880ccaedf13cd82624509ab7c205",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "411_wildfires-escalate-quickly",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "e9af0a6bb81c36b7dd950815ea17244d41c715a1ca2d653b47b2bcfdec59b26c",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 294,
+      "total_text_characters": 294,
+      "critical_characters": 231,
+      "average_action_length": 77.0,
+      "maximum_atom_length": 91,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 37,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 231,
+      "source_characters": 26,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "e9af0a6bb81c36b7dd950815ea17244d41c715a1ca2d653b47b2bcfdec59b26c"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Forest leads Etowah County land cover",
+      "content_payload": "Forest leads Etowah County land cover",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value",
+        "request.topic"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value",
+        "top_category",
+        "topic"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "411_wildfires-escalate-quickly",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.027142857142857142,
+          "y1": 0.18424396442185514,
+          "x2": 0.4664285714285714,
+          "y2": 0.2731893265565438,
+          "cx": 0.24678571428571427,
+          "cy": 0.22871664548919948,
+          "width": 0.4392857142857143,
+          "height": 0.08894536213468868,
+          "aspect_ratio": 4.938826530612245
+        },
+        "area_fraction": 0.03907242693773824,
+        "primary_cell": "top_left",
+        "detector_score": 0.9771,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "119cf5ba584616a6f725437fe76c53ba5151cf85009b389d2a15a0640cc1af98",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "119cf5ba584616a6f725437fe76c53ba5151cf85009b389d2a15a0640cc1af98"
+      },
+      "atom_source_block_snapshot_sha256": "fefb21e08ddb1c3eb9cdc60473c645c0b11af1829cc3551830f3d3f0031623a4",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"focus_category\": null, \"label\": \"Largest land cover\", \"provenance_class\": \"A\", \"source_target\": \"land_cover_distribution\", \"status\": \"bound\", \"unit\": \"%\", \"value\": 47.21}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Largest land cover",
+        "value": 47.21,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "focus_category": null,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "land_cover_distribution",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "top_category"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "411_wildfires-escalate-quickly",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.02857142857142857,
+          "y1": 0.052096569250317665,
+          "x2": 0.7028571428571428,
+          "y2": 0.156289707750953,
+          "cx": 0.3657142857142857,
+          "cy": 0.10419313850063533,
+          "width": 0.6742857142857143,
+          "height": 0.10419313850063533,
+          "aspect_ratio": 6.471498257839721
+        },
+        "area_fraction": 0.07025594481757125,
+        "primary_cell": "top_left",
+        "detector_score": 0.9697,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "7f164d4e8807c0b8bbe2fa32c3dccc5bb3ca358099599ca711d8b9b1b399890d",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "7f164d4e8807c0b8bbe2fa32c3dccc5bb3ca358099599ca711d8b9b1b399890d"
+      },
+      "atom_source_block_snapshot_sha256": "7c2f4f0caf30be883ed5e54639139fb6ef4cbc99a29f01b25b7af74e1f1f8df9",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Proportional Area\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"land_cover_distribution\"]}",
+      "content_payload": {
+        "chart_subtype": "Proportional Area",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "land_cover_distribution"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "411_wildfires-escalate-quickly",
+        "page_index": 0,
+        "block_index": 12,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.5021428571428571,
+          "y1": 0.1855146124523507,
+          "x2": 0.9764285714285714,
+          "y2": 0.96569250317662,
+          "cx": 0.7392857142857143,
+          "cy": 0.5756035578144854,
+          "width": 0.4742857142857143,
+          "height": 0.7801778907242694,
+          "aspect_ratio": 0.607919962773383
+        },
+        "area_fraction": 0.37002722817208206,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9818,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "1e8387205add73b28d0cd5f965431518a7250f713008950cf9f565414b38d78c",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "1e8387205add73b28d0cd5f965431518a7250f713008950cf9f565414b38d78c"
+      },
+      "atom_source_block_snapshot_sha256": "1cdabd99f58566fa775e2e1aeadab30137c14e98565f9428b72ce56e52cbcdb3",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Land-cover shares provide context for local risk planning.\", \"Developed, wetland, forest, and water categories describe different parts of the landscape.\", \"Static land-cover context does not replace current hazard...",
+      "content_payload": [
+        "Land-cover shares provide context for local risk planning.",
+        "Developed, wetland, forest, and water categories describe different parts of the landscape.",
+        "Static land-cover context does not replace current hazard or exposure information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Planning context",
+      "region": {
+        "document_id": "411_wildfires-escalate-quickly",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.16714285714285715,
+          "y1": 0.3303684879288437,
+          "x2": 0.45071428571428573,
+          "y2": 0.4193138500635324,
+          "cx": 0.30892857142857144,
+          "cy": 0.374841168996188,
+          "width": 0.2835714285714286,
+          "height": 0.08894536213468868,
+          "aspect_ratio": 3.1881530612244906
+        },
+        "area_fraction": 0.02522236340533672,
+        "primary_cell": "middle_left",
+        "detector_score": 0.8979,
+        "assignment_score": 0.597467,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "79b48c571fc20105870387357e58753cfe24650368c282321e651fa21be9dd43",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "79b48c571fc20105870387357e58753cfe24650368c282321e651fa21be9dd43",
+        "action_02": "dcf40cf5147a7b9e91397f1fce4f706de0593d21084d2c6b9c1d20f262f271db",
+        "action_03": "de49e7ffc16e318b2cfccb1dafd4a59f7c9af93a050b497d4e5d4da5512f672c"
+      },
+      "atom_source_block_snapshot_sha256": "e8184890f1caad99c2f64e01c9f89580951af8a1dc4627b800cbd877c76a66d2",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tbllandcover",
+      "content_payload": "Sources: flai.tbllandcover",
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "411_wildfires-escalate-quickly",
+        "page_index": 0,
+        "block_index": 13,
+        "layout_type": "footer",
+        "bbox_norm": {
+          "x1": 0.08071428571428571,
+          "y1": 0.9135959339263025,
+          "x2": 0.18142857142857144,
+          "y2": 0.9542566709021602,
+          "cx": 0.13107142857142856,
+          "cy": 0.9339263024142312,
+          "width": 0.10071428571428573,
+          "height": 0.0406607369758577,
+          "aspect_ratio": 2.4769419642857136
+        },
+        "area_fraction": 0.004095117081139955,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.5379,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c"
+      },
+      "atom_source_block_snapshot_sha256": "1261e4a8927623fcf445deeea109cdc1fcd6ed649d7fae0f407cfae4ab14ff62",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "e9af0a6bb81c36b7dd950815ea17244d41c715a1ca2d653b47b2bcfdec59b26c",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 8,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "411_wildfires-escalate-quickly",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

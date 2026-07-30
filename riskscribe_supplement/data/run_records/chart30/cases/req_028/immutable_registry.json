@@ -1,0 +1,654 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Morgan County flooding recorded 38 events",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Morgan County flooding recorded 38 events",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "topic",
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Flood events documented",
+        "value": 38,
+        "unit": "events",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "request.topic",
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"request.topic\", \"hero.value\"], \"label\": \"Flood events documented\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"events\", \"value\": 38}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Heatmap",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Heatmap\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "historical_scope",
+        "freshness"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "observation.period"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Annual records cover 2020 to 2025.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Annual records cover 2020 to 2025.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "general",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Recommended actions",
+      "block_type": "action_text",
+      "content_payload": [
+        "Move to higher ground if flooding begins."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Move to higher ground if flooding begins.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "general",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_02",
+      "story_role_id": 4,
+      "heading": "Recommended actions",
+      "block_type": "action_text",
+      "content_payload": [
+        "Never drive through floodwater."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Never drive through floodwater.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "general",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_03",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "06_action_panel_03",
+      "story_role_id": 4,
+      "heading": "Recommended actions",
+      "block_type": "action_text",
+      "content_payload": [
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Follow local emergency alerts and evacuation instructions.\"]",
+      "story_order_index": 6,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "flood_history": {
+      "status": "ok",
+      "target_id": "flood_history",
+      "records": [
+        {
+          "event_type": "Flash Flood",
+          "event_year": "2021",
+          "year": 2021,
+          "event_count": 9,
+          "source": "Flash Flood",
+          "target": "2021",
+          "value": 9
+        },
+        {
+          "event_type": "Flash Flood",
+          "event_year": "2020",
+          "year": 2020,
+          "event_count": 8,
+          "source": "Flash Flood",
+          "target": "2020",
+          "value": 8
+        },
+        {
+          "event_type": "Flash Flood",
+          "event_year": "2025",
+          "year": 2025,
+          "event_count": 8,
+          "source": "Flash Flood",
+          "target": "2025",
+          "value": 8
+        },
+        {
+          "event_type": "Flood",
+          "event_year": "2023",
+          "year": 2023,
+          "event_count": 4,
+          "source": "Flood",
+          "target": "2023",
+          "value": 4
+        },
+        {
+          "event_type": "Flood",
+          "event_year": "2020",
+          "year": 2020,
+          "event_count": 3,
+          "source": "Flood",
+          "target": "2020",
+          "value": 3
+        },
+        {
+          "event_type": "Flood",
+          "event_year": "2021",
+          "year": 2021,
+          "event_count": 3,
+          "source": "Flood",
+          "target": "2021",
+          "value": 3
+        },
+        {
+          "event_type": "Flood",
+          "event_year": "2022",
+          "year": 2022,
+          "event_count": 3,
+          "source": "Flood",
+          "target": "2022",
+          "value": 3
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblfloodevents",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01103",
+        "county": "Morgan",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 605.291134369692,
+        "centroid_latitude": 34.45381095282167,
+        "centroid_longitude": -86.85234283234608
+      },
+      "summary": {
+        "record_count": 7,
+        "evaluation_profile": "flood_flow_matrix"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "9645470fbccb10ca27132cddad0ed9871fa3f756c6a4925905701b586b6f20e6",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "flooding",
+        "unit": null,
+        "display": "Flooding",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Compare Morgan County, Alabama",
+          "type": "county",
+          "name": "Morgan",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Morgan County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2020-2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "-2025",
+          "2020"
+        ]
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start_year": 2020,
+          "end_year": 2025
+        },
+        "unit": null,
+        "display": "Annual records from 2020 to 2025",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2020",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "2020",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Recorded flood events",
+        "value": 38,
+        "unit": "events",
+        "display": "Recorded flood events: 38 events",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "38"
+        ],
+        "numeric_tokens": [
+          "38"
+        ]
+      },
+      {
+        "fact_id": "source.flood_history",
+        "kind": "source",
+        "label": "Source for flood_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblfloodevents",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblfloodevents",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.flood_history.count",
+        "kind": "record_count",
+        "label": "Retrieved flood_history record count",
+        "value": 7,
+        "unit": "records",
+        "display": "7 retrieved records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "7"
+        ],
+        "numeric_tokens": [
+          "7"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "flood_history": "889c67680c3051de3068cf1383084bbc606c3004f9fda08986f43a99a9455bda"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start_year': 2020, 'end_year': 2025}",
+      "observation_period_value": {
+        "start_year": 2020,
+        "end_year": 2025
+      },
+      "observation_period_display": "Annual records from 2020 to 2025",
+      "target_id": "flood_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_017504ce503f6aef006a6ad5259cc081a1a2fbb274dd9bf32b",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 2.185,
+    "usage": {
+      "input_tokens": 2078,
+      "output_tokens": 173,
+      "total_tokens": 2251
+    },
+    "fact_packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2",
+    "prompt_context_sha256": "d62e4d617a83f7627cb5d234422354b94a2611d35b23004cf62c7ca91f62afe4",
+    "plan": {
+      "angle": "Flooding records in Morgan County, AL, 2020 to 2025",
+      "headline": {
+        "role": "headline",
+        "text": "Morgan County flooding recorded 38 events",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Flood events documented",
+        "fact_ids": [
+          "request.topic",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "topic",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual records cover 2020 to 2025.",
+          "fact_ids": [
+            "observation.period"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "3437828902f7891021d6459ed65a3c51eb3af47407069ac7c317d8676aaabe52",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "version": "clearvis_step1_catalog_v1",
+  "description": "Allowed retrieval targets for the standalone ClearVis Step 1 intake router.",
+  "targets": [
+    {
+      "id": "precipitation_history",
+      "label": "Precipitation History",
+      "description": "Observed precipitation totals over past dates, months, or years.",
+      "retrieval_kind": "historical_observation",
+      "action_triggers": ["rain", "rainfall", "precipitation", "observed", "history", "historical", "recent", "trend", "wettest", "accumulation"],
+      "time_triggers": ["past", "historical", "recent"],
+      "fields": ["date", "year", "month", "precipitation_in"],
+      "shape": {
+        "temporal": true,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": false,
+        "single_value": false
+      }
+    },
+    {
+      "id": "land_cover_distribution",
+      "label": "Land Cover Distribution",
+      "description": "Land cover or land use categories and their area share.",
+      "retrieval_kind": "categorical_distribution",
+      "action_triggers": ["land cover", "land use", "urban", "wetland", "forest", "impervious", "distribution", "share", "percent"],
+      "time_triggers": ["current", "historical"],
+      "fields": ["category", "area_sqmi", "percent_area"],
+      "shape": {
+        "temporal": false,
+        "part_to_whole": true,
+        "n_series": 1,
+        "n_categories": "many",
+        "reference_cmp": false,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": false,
+        "single_value": false
+      }
+    },
+    {
+      "id": "county_elevation",
+      "label": "County Elevation",
+      "description": "Elevation, terrain, slope, and low-lying area context for a county.",
+      "retrieval_kind": "terrain_context",
+      "action_triggers": ["elevation", "terrain", "slope", "high ground", "low-lying", "low lying", "topography"],
+      "time_triggers": ["static"],
+      "fields": ["latitude", "longitude", "elevation_ft", "slope"],
+      "shape": {
+        "temporal": false,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": true,
+        "single_value": false
+      }
+    },
+    {
+      "id": "precipitation_prediction",
+      "label": "Precipitation Prediction",
+      "description": "Forecast or predicted precipitation over the next hours or days.",
+      "retrieval_kind": "forecast",
+      "action_triggers": ["forecast", "prediction", "predict", "expected", "projected", "future", "next", "tomorrow", "rain", "rainfall", "precipitation"],
+      "time_triggers": ["future", "forecast"],
+      "fields": ["forecast_time", "lead_time_hours", "predicted_precipitation_in", "confidence"],
+      "shape": {
+        "temporal": true,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": false,
+        "single_value": false
+      }
+    },
+    {
+      "id": "flood_history",
+      "label": "Flood History",
+      "description": "Historical flood events, counts, types, and dates.",
+      "retrieval_kind": "historical_event_record",
+      "action_triggers": ["flood", "flooding", "flood history", "historical flood", "past flood", "event", "events", "damage", "incident"],
+      "time_triggers": ["past", "historical", "recent"],
+      "fields": ["event_date", "event_type", "event_count", "warning_zone", "latitude", "longitude"],
+      "shape": {
+        "temporal": true,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": true,
+        "single_value": false
+      }
+    },
+    {
+      "id": "flood_inundation_noaa",
+      "label": "Flood Inundation (NOAA)",
+      "description": "NOAA-style flood extent, depth, or inundation stage information.",
+      "retrieval_kind": "spatial_hazard_layer",
+      "action_triggers": ["inundation", "flood extent", "extent", "depth", "noaa", "flood map", "flooded area", "stage"],
+      "time_triggers": ["current", "future", "forecast"],
+      "fields": ["geometry", "latitude", "longitude", "depth_ft", "stage_ft", "scenario"],
+      "shape": {
+        "temporal": false,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": true,
+        "single_value": false
+      }
+    },
+    {
+      "id": "river_gauge_history",
+      "label": "River Gauge History",
+      "description": "Annual historical river gauge observations such as stage, streamflow, or discharge.",
+      "retrieval_kind": "historical_sensor_series",
+      "action_triggers": ["gauge history", "river history", "streamflow history", "discharge history", "stage history", "river level history"],
+      "time_triggers": ["past", "historical", "recent"],
+      "fields": ["observation_period", "year", "gauge_id", "stage_ft", "discharge_cfs"],
+      "shape": {
+        "temporal": true,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": true,
+        "two_quantitative": true,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": false,
+        "single_value": false
+      }
+    },
+    {
+      "id": "river_gauge_status",
+      "label": "River Gauge Status",
+      "description": "Timestamped NOAA/NWPS river stage and official flood categories when available, with a clearly labeled annual historical fallback.",
+      "retrieval_kind": "current_sensor_status",
+      "action_triggers": ["gauge", "river gauge", "river level", "stage", "streamflow", "discharge", "status", "current", "now", "today", "threshold", "alert"],
+      "time_triggers": ["current", "recent"],
+      "fields": ["observed_at", "observation_period", "gauge_id", "stage_ft", "official_thresholds", "flood_category", "freshness_status"],
+      "shape": {
+        "temporal": false,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "few",
+        "reference_cmp": false,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": false,
+        "spatial": false,
+        "single_value": true
+      }
+    },
+    {
+      "id": "social_vulnerability_historical",
+      "label": "Social Vulnerability (Historical)",
+      "description": "CDC/ATSDR SVI or related vulnerability indicators by release year.",
+      "retrieval_kind": "historical_social_index",
+      "action_triggers": ["social vulnerability", "svi", "vulnerable", "vulnerability", "demographic", "population", "equity", "household", "poverty", "vehicle"],
+      "time_triggers": ["historical", "current"],
+      "fields": ["release_year", "indicator", "percentile", "theme"],
+      "shape": {
+        "temporal": true,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "many",
+        "reference_cmp": true,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": true,
+        "spatial": false,
+        "single_value": false
+      }
+    },
+    {
+      "id": "critical_infrastructure",
+      "label": "Critical Infrastructure",
+      "description": "Hospitals, shelters, schools, roads, utilities, or other critical assets.",
+      "retrieval_kind": "spatial_asset_inventory",
+      "action_triggers": ["critical infrastructure", "infrastructure", "hospital", "school", "shelter", "road", "bridge", "power", "utility", "assets", "facility"],
+      "time_triggers": ["static", "current"],
+      "fields": ["asset_type", "name", "latitude", "longitude", "status"],
+      "shape": {
+        "temporal": false,
+        "part_to_whole": false,
+        "n_series": 1,
+        "n_categories": "many",
+        "reference_cmp": false,
+        "two_quantitative": false,
+        "flow": false,
+        "hierarchical": true,
+        "spatial": true,
+        "single_value": false
+      }
+    }
+  ]
+}

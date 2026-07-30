@@ -1,0 +1,52 @@
+{
+  "source_file": "2-asthma-in-kids-infographic-prevalence.jpeg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize the prevalence of childhood asthma in the U.S., including disparities associated with poverty, sex and age, and race, and direct readers to a resource for more information.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "An estimated 5 million children\nin the U.S. have asthma."
+    },
+    {
+      "reading_order": 2,
+      "text": "Among all U.S. children, asthma affects about:"
+    },
+    {
+      "reading_order": 3,
+      "text": "11% of all children living in poverty"
+    },
+    {
+      "reading_order": 4,
+      "text": "11% of all boys ages 5-14"
+    },
+    {
+      "reading_order": 5,
+      "text": "14% of all Black children"
+    },
+    {
+      "reading_order": 6,
+      "text": "nhlbi.nih.gov/breathebetter"
+    },
+    {
+      "reading_order": 7,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 8,
+      "text": "NIH"
+    },
+    {
+      "reading_order": 9,
+      "text": "National Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 10,
+      "text": "LEARN MORE"
+    },
+    {
+      "reading_order": 11,
+      "text": "BREATHE BETTER®"
+    }
+  ],
+  "full_text": "An estimated 5 million children\nin the U.S. have asthma.\n\nAmong all U.S. children, asthma affects about:\n\n11% of all children living in poverty\n\n11% of all boys ages 5-14\n\n14% of all Black children\n\nnhlbi.nih.gov/breathebetter\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\n\nNational Heart, Lung,\nand Blood Institute\n\nLEARN MORE\n\nBREATHE BETTER®"
+}

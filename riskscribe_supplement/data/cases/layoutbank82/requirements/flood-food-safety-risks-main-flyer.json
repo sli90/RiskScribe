@@ -1,0 +1,216 @@
+{
+  "source_file": "flood-food-safety-risks-main-flyer.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn food suppliers and vendors about food-safety risks after floods, and instruct them how to assess and discard potentially contaminated food, keep preparation areas clean and safe, inform staff and customers, and cooperate with food inspectors.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Floods:\n4 Tips to Reduce\nFood Safety Risks"
+    },
+    {
+      "reading_order": 2,
+      "text": "For food suppliers and vendors"
+    },
+    {
+      "reading_order": 3,
+      "text": "SUPERMARKET"
+    },
+    {
+      "reading_order": 4,
+      "text": "OPEN"
+    },
+    {
+      "reading_order": 5,
+      "text": "24"
+    },
+    {
+      "reading_order": 6,
+      "text": "Food that has been in contact with flood-water may have become unsafe for human consumption. Food\nsuppliers and vendors can reduce food safety risks by following these simple tips."
+    },
+    {
+      "reading_order": 7,
+      "text": "TIP 1"
+    },
+    {
+      "reading_order": 8,
+      "text": "Assess food and raw ingredients, and discard\nfood that you suspect is contaminated."
+    },
+    {
+      "reading_order": 9,
+      "text": "Assess the safety of food that has been in contact with\nflood-water. If food or raw ingredients smell bad or look\ndifferent (for example, slimy or mouldy), they are not safe for\nhuman consumption. This can include:"
+    },
+    {
+      "reading_order": 10,
+      "text": "Meats, fruits, vegetables and rice that have been in contact\nwith flood-water."
+    },
+    {
+      "reading_order": 11,
+      "text": "Food stored in permeable packaging such as cardboard,\nplastic wrap, foil, screw-topped jars and bottles that have\nbeen in contact with flood-water, even if the contents\nseem dry."
+    },
+    {
+      "reading_order": 12,
+      "text": "Items that cannot be effectively cleaned such as cardboard\njuice or milk boxes and food containers with screw tops,\nsnap lids, pull tops or crimped caps."
+    },
+    {
+      "reading_order": 13,
+      "text": "Contamination may occur without visible signs.\nWhen in doubt, throw it out."
+    },
+    {
+      "reading_order": 14,
+      "text": "Discard contaminated food."
+    },
+    {
+      "reading_order": 15,
+      "text": "Contaminated food must be thrown away."
+    },
+    {
+      "reading_order": 16,
+      "text": "Ensure that contaminated food is made\ninaccessible to the public."
+    },
+    {
+      "reading_order": 17,
+      "text": "Document the location of disposed food and\nkeep a record of it."
+    },
+    {
+      "reading_order": 18,
+      "text": "Purchase and use only safe food and raw\ningredients from reliable and trusted sources."
+    },
+    {
+      "reading_order": 19,
+      "text": "Be alert for signs that the food has been exposed\nto flood-water or other sources of contamination."
+    },
+    {
+      "reading_order": 20,
+      "text": "For more information, please visit The Five Keys to Safer Food Programme recommended by\nthe World Health Organization: https://www.who.int/activities/promoting-safe-food-handling"
+    },
+    {
+      "reading_order": 21,
+      "text": "World Health\nOrganization\nWestern Pacific Region"
+    },
+    {
+      "reading_order": 22,
+      "text": "TIP 2"
+    },
+    {
+      "reading_order": 23,
+      "text": "Keep food preparation areas clean and safe."
+    },
+    {
+      "reading_order": 24,
+      "text": "Sanitize recovered food, food preparation facilities and cookware."
+    },
+    {
+      "reading_order": 25,
+      "text": "1"
+    },
+    {
+      "reading_order": 26,
+      "text": "Purify water for drinking and food preparation. Boil or use\npurifying tablets or a solution of four drops of non-scented\nhousehold bleach with no additives (5% hydrochloric acid) per\nlitre of water. Wait at least 30 minutes before using or serving\nboiled or purified water."
+    },
+    {
+      "reading_order": 27,
+      "text": "2"
+    },
+    {
+      "reading_order": 28,
+      "text": "Clean recovered food, including undamaged and unopened\ncanned and bottled goods, with sterilized or chlorinated water.\nSanitize food preparation facilities and cookware."
+    },
+    {
+      "reading_order": 29,
+      "text": "Keep safe food protected. All food and drinks must be stored in cool\nand dry places, away from high humidity, moisture and direct\nsunlight."
+    },
+    {
+      "reading_order": 30,
+      "text": "Ensure that staff and customers have access to toilets, clean water\nand soap. Food preparation and consumption must take place in a\nclean environment."
+    },
+    {
+      "reading_order": 31,
+      "text": "TIP 3"
+    },
+    {
+      "reading_order": 32,
+      "text": "Inform staff and customers."
+    },
+    {
+      "reading_order": 33,
+      "text": "Inform staff and customers about the five keys to safer food."
+    },
+    {
+      "reading_order": 34,
+      "text": "1"
+    },
+    {
+      "reading_order": 35,
+      "text": "Keep clean"
+    },
+    {
+      "reading_order": 36,
+      "text": "2"
+    },
+    {
+      "reading_order": 37,
+      "text": "Separate raw and cooked food"
+    },
+    {
+      "reading_order": 38,
+      "text": "3"
+    },
+    {
+      "reading_order": 39,
+      "text": "Cook thoroughly"
+    },
+    {
+      "reading_order": 40,
+      "text": "4"
+    },
+    {
+      "reading_order": 41,
+      "text": "Keep food at safe temperatures"
+    },
+    {
+      "reading_order": 42,
+      "text": "5"
+    },
+    {
+      "reading_order": 43,
+      "text": "Use safe water and raw ingredients"
+    },
+    {
+      "reading_order": 44,
+      "text": "If selling or marketing recovered food: Clean recovered food\ncarefully and label it accordingly."
+    },
+    {
+      "reading_order": 45,
+      "text": "TIP 4"
+    },
+    {
+      "reading_order": 46,
+      "text": "Cooperate with food inspectors."
+    },
+    {
+      "reading_order": 47,
+      "text": "Comply with food inspection procedures and guidelines. Only resume\nactivities after the necessary conditions for safe food preparation are met."
+    },
+    {
+      "reading_order": 48,
+      "text": "For more information, please visit The Five Keys to Safer Food Programme recommended by\nthe World Health Organization: https://www.who.int/activities/promoting-safe-food-handling"
+    },
+    {
+      "reading_order": 49,
+      "text": "WPR/2024/DSE/004"
+    },
+    {
+      "reading_order": 50,
+      "text": "© World Health Organization 2024"
+    },
+    {
+      "reading_order": 51,
+      "text": "Some rights reserved. This document is available under the CC BY-NC-SA 3.0 IGO license."
+    },
+    {
+      "reading_order": 52,
+      "text": "World Health\nOrganization\nWestern Pacific Region"
+    }
+  ],
+  "full_text": "Floods:\n4 Tips to Reduce\nFood Safety Risks\n\nFor food suppliers and vendors\n\nSUPERMARKET\n\nOPEN\n\n24\n\nFood that has been in contact with flood-water may have become unsafe for human consumption. Food\nsuppliers and vendors can reduce food safety risks by following these simple tips.\n\nTIP 1\n\nAssess food and raw ingredients, and discard\nfood that you suspect is contaminated.\n\nAssess the safety of food that has been in contact with\nflood-water. If food or raw ingredients smell bad or look\ndifferent (for example, slimy or mouldy), they are not safe for\nhuman consumption. This can include:\n\nMeats, fruits, vegetables and rice that have been in contact\nwith flood-water.\n\nFood stored in permeable packaging such as cardboard,\nplastic wrap, foil, screw-topped jars and bottles that have\nbeen in contact with flood-water, even if the contents\nseem dry.\n\nItems that cannot be effectively cleaned such as cardboard\njuice or milk boxes and food containers with screw tops,\nsnap lids, pull tops or crimped caps.\n\nContamination may occur without visible signs.\nWhen in doubt, throw it out.\n\nDiscard contaminated food.\n\nContaminated food must be thrown away.\n\nEnsure that contaminated food is made\ninaccessible to the public.\n\nDocument the location of disposed food and\nkeep a record of it.\n\nPurchase and use only safe food and raw\ningredients from reliable and trusted sources.\n\nBe alert for signs that the food has been exposed\nto flood-water or other sources of contamination.\n\nFor more information, please visit The Five Keys to Safer Food Programme recommended by\nthe World Health Organization: https://www.who.int/activities/promoting-safe-food-handling\n\nWorld Health\nOrganization\nWestern Pacific Region\n\nTIP 2\n\nKeep food preparation areas clean and safe.\n\nSanitize recovered food, food preparation facilities and cookware.\n\n1\n\nPurify water for drinking and food preparation. Boil or use\npurifying tablets or a solution of four drops of non-scented\nhousehold bleach with no additives (5% hydrochloric acid) per\nlitre of water. Wait at least 30 minutes before using or serving\nboiled or purified water.\n\n2\n\nClean recovered food, including undamaged and unopened\ncanned and bottled goods, with sterilized or chlorinated water.\nSanitize food preparation facilities and cookware.\n\nKeep safe food protected. All food and drinks must be stored in cool\nand dry places, away from high humidity, moisture and direct\nsunlight.\n\nEnsure that staff and customers have access to toilets, clean water\nand soap. Food preparation and consumption must take place in a\nclean environment.\n\nTIP 3\n\nInform staff and customers.\n\nInform staff and customers about the five keys to safer food.\n\n1\n\nKeep clean\n\n2\n\nSeparate raw and cooked food\n\n3\n\nCook thoroughly\n\n4\n\nKeep food at safe temperatures\n\n5\n\nUse safe water and raw ingredients\n\nIf selling or marketing recovered food: Clean recovered food\ncarefully and label it accordingly.\n\nTIP 4\n\nCooperate with food inspectors.\n\nComply with food inspection procedures and guidelines. Only resume\nactivities after the necessary conditions for safe food preparation are met.\n\nFor more information, please visit The Five Keys to Safer Food Programme recommended by\nthe World Health Organization: https://www.who.int/activities/promoting-safe-food-handling\n\nWPR/2024/DSE/004\n\n© World Health Organization 2024\n\nSome rights reserved. This document is available under the CC BY-NC-SA 3.0 IGO license.\n\nWorld Health\nOrganization\nWestern Pacific Region"
+}

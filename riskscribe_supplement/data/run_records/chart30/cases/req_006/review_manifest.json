@@ -1,0 +1,1867 @@
+{
+  "pipeline": "clearvis_phase5_background_media_aware_review",
+  "version": "0.7.0",
+  "generated_at": "2026-07-30T03:33:41+00:00",
+  "mode": "review-and-revise",
+  "status": "revised_approved",
+  "official_phase4_profile": "illustrated_background_only",
+  "inputs": {
+    "phase3_case_dir": "data/run_records/chart30\\cases\\req_006",
+    "initial_render_dir": "data/run_records/chart30\\cases\\req_006\\phase4",
+    "input_lock": "input_lock.json"
+  },
+  "agent_topology": {
+    "deterministic_checker": "local_hard_gates_and_diagnostics",
+    "semantic_reviewer": {
+      "provider": "google",
+      "model": "gemini-3.1-pro-preview",
+      "receives_image": false
+    },
+    "visual_reviewer": {
+      "provider": "anthropic",
+      "model": "claude-fable-5",
+      "receives_semantic_review": false,
+      "image_policy": "native_aspect_ratio_long_edge_limited"
+    },
+    "coordinator": {
+      "authority": "deterministic_policy",
+      "model": null,
+      "metric_policy": "phase5_simple_metric_policy_v6_safe_focal_and_text_aesthetic_promotion"
+    },
+    "openai": {
+      "role": "bounded_phase4_mutable_fixer_only",
+      "used_for_review": false
+    }
+  },
+  "cost_control": {
+    "default_mode": "review-only",
+    "review_attempt_limit": 1,
+    "revision_round_limit": 2,
+    "design_plate_attempt_limit_per_revision": 1,
+    "text_aesthetic_policy_version": "phase5_text_aesthetic_review_v2_color_roles",
+    "actionable_minor_text_aesthetics_promoted": true,
+    "agent_proposed_safe_minor_focal_patches_promoted": true,
+    "openai_revision_authorized": true,
+    "actual_calls": {
+      "gemini": 1,
+      "claude": 3,
+      "openai_revision_rounds": 2
+    },
+    "review_cache_enabled": true,
+    "review_cache_hits": {
+      "gemini": false,
+      "claude": false
+    },
+    "policy": "Gemini and Claude provide independent evidence. The coordinator is deterministic. OpenAI is called only after explicit review-and-revise authorization and only for an allowlisted mutable Phase 4 rerender. Semantic findings block approval but do not block an independently validated mutable draft."
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "directory": "data/run_records/chart30\\cases\\req_006\\phase5\\round_0",
+      "deterministic_checks": {
+        "schema": "clearvis_phase5_deterministic_checks_v2",
+        "status": "pass",
+        "hard_gates": [
+          {
+            "gate_id": "phase4_handoff",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "checks": {
+                "saved_registry_matches_current_inputs": true,
+                "manifest_registry_hash_matches_current_inputs": true,
+                "selected_layout_document_matches_step5": true,
+                "canvas_matches_selected_layout": true,
+                "phase4_render_completed": true
+              },
+              "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb"
+            }
+          },
+          {
+            "gate_id": "official_background_only_profile",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "illustrated_background_only"
+          },
+          {
+            "gate_id": "no_foreground_vector_scene",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "vector_scene": false,
+              "layered_vector_scene": false,
+              "integrated_editorial_scene": false,
+              "contract_status": "not_requested"
+            }
+          },
+          {
+            "gate_id": "background_fact_isolation",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "retrieved_records_received": false,
+              "content_payloads_received": false,
+              "immutable_values_received": false
+            }
+          },
+          {
+            "gate_id": "background_below_immutable_content",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "below_all_verified_text_data_marks_legends_and_sources"
+          },
+          {
+            "gate_id": "background_contains_no_detected_text",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "passed": true,
+              "detected_tokens": [],
+              "method": "tesseract_dual_psm_consensus_v3",
+              "candidate_token_count": 1
+            }
+          },
+          {
+            "gate_id": "renderer_owns_reading_surfaces",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "panel_geometry_renderer_owned": true,
+              "exact_fit_surfaces_applied": true
+            }
+          },
+          {
+            "gate_id": "immutable_content_fit",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "no_text_truncation": true,
+              "text_within_surface_safe_area": true,
+              "visual_content_within_surface_safe_area": true
+            }
+          },
+          {
+            "gate_id": "layout_overlap_free",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "layout_overlap_free": true,
+              "layout_fit_preflight_passed": true
+            }
+          },
+          {
+            "gate_id": "chart_and_map_regions_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "required_bindings_present": true,
+              "chart_internal_fit_passed": true,
+              "visual_encodings_explained": true
+            }
+          },
+          {
+            "gate_id": "focal_media_ownership",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "not_required",
+              "slot": null,
+              "required_slot_fulfilled": true,
+              "does_not_replace_chart_or_map": true
+            }
+          },
+          {
+            "gate_id": "native_aspect_ratio_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "canvas_aspect_ratio": 1.7789072426937738,
+              "png_aspect_ratio": 1.77890724,
+              "png_size": [
+                1400,
+                787
+              ]
+            }
+          }
+        ],
+        "failed_hard_gate_ids": [],
+        "diagnostics": {
+          "background_plate_status": "generated",
+          "focal_media_status": "not_required",
+          "vertical_void_audit": {
+            "status": "pass",
+            "maximum_allowed_gap": 0.2,
+            "largest_interior_gap": 0.014,
+            "interior_gaps": [
+              {
+                "y1": 0.15629,
+                "y2": 0.17029,
+                "height": 0.014
+              }
+            ],
+            "footer_excluded": true,
+            "interpretation": "A gap is measured only when no non-footer content region occupies that vertical band anywhere across the page."
+          },
+          "empty_region_audit": {
+            "status": "pass",
+            "maximum_allowed_fraction": 0.28,
+            "largest_empty_fraction": 0.05353,
+            "largest_empty_rectangle": {
+              "x1": 0.617143,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.17029,
+              "width": 0.347857,
+              "height": 0.115652
+            },
+            "content_envelope": {
+              "x1": 0.035,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.862747,
+              "width": 0.93,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "The largest axis-aligned region containing no non-footer binding is measured relative to the occupied content envelope."
+          },
+          "page_utilization_audit": {
+            "status": "pass",
+            "minimum_required_vertical_coverage": 0.45,
+            "non_footer_vertical_coverage": 0.868935,
+            "non_footer_content_envelope": {
+              "top": 0.054638,
+              "bottom": 0.862747,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "Coverage is the non-footer content span divided by the usable page height. It prevents a large footer or decorative source region from masking an otherwise mostly unused native canvas."
+          },
+          "canvas_compaction_audit": {
+            "status": "not_applied",
+            "reason": "unused_tail_below_threshold",
+            "unused_tail_fraction": 0.014,
+            "removable_height_fraction": 0.0,
+            "minimum_required_fraction": 0.12,
+            "original_height": 787
+          },
+          "background_focal_patch_policy": {
+            "policy_version": "phase5_background_focal_patch_authorization_v2",
+            "status": "ready",
+            "geometry_basis": "generated_design_plate_contract.protected_regions after content-fit reading-surface adjustment",
+            "thresholds": {
+              "minimum_area_fraction": 0.06,
+              "maximum_area_fraction": 0.45,
+              "minimum_width_fraction": 0.18,
+              "minimum_height_fraction": 0.18,
+              "protected_region_gutter_fraction": 0.002,
+              "maximum_protected_overlap_area": 0.0
+            },
+            "protected_region_count": 5,
+            "contract_protected_region_count": 5,
+            "protected_regions": [
+              {
+                "binding_id": "00_title_01",
+                "block_type": "headline",
+                "bbox": [
+                  0.035,
+                  0.1703,
+                  0.4679,
+                  0.3551
+                ]
+              },
+              {
+                "binding_id": "01_statistic_01",
+                "block_type": "kpi",
+                "bbox": [
+                  0.035,
+                  0.0546,
+                  0.6171,
+                  0.1563
+                ]
+              },
+              {
+                "binding_id": "02_data_visual_01",
+                "block_type": "chart",
+                "bbox": [
+                  0.4893,
+                  0.1703,
+                  0.965,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "03_action_panel_01",
+                "block_type": "action_text",
+                "bbox": [
+                  0.035,
+                  0.5222,
+                  0.4679,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "06_source_01",
+                "block_type": "footer",
+                "bbox": [
+                  0.035,
+                  0.8767,
+                  0.231,
+                  0.9682
+                ]
+              }
+            ],
+            "execution_scope": "one fact-neutral background illustration inside the authorized box; no text, data marks, chart, map, panel, or immutable-content changes",
+            "safe_minor_agent_proposals_are_promoted": true,
+            "promotion_requires_deterministic_authorization": true
+          },
+          "whitespace_candidate_for_visual_review": false,
+          "whitespace_interpretation": "This is a diagnostic signal only. The visual reviewer must distinguish intentional negative space from a content-canvas mismatch.",
+          "content_stretch_audit": {
+            "status": "pass",
+            "risk": "none",
+            "canvas_height_to_width_ratio": 0.562143,
+            "extreme_portrait": false,
+            "allocated_area_expansion_factor": 1.361426,
+            "underfilled_text_regions": [],
+            "visual_region_stretch_candidates": [],
+            "thresholds": {
+              "allocated_area_expansion_factor": 2.2,
+              "text_height_reduction_fraction": 0.5,
+              "extreme_portrait_height_to_width": 2.0,
+              "tall_map_max_physical_aspect_ratio": 0.35
+            },
+            "interpretation": "Occupied layout boxes can still contain sparse or vertically stretched content. This diagnostic asks the visual reviewer whether bounded rebalancing is enough or a content-aware Phase 4 canvas shortening pass is required. It is not an automatic publication gate."
+          }
+        },
+        "layer_inventory": {
+          "profile": "illustrated_background_only",
+          "background_plate": {
+            "ownership": "mutable_image_model",
+            "status": "generated",
+            "path": "generated_design_plate.png",
+            "render_layer": "below_all_verified_text_data_marks_legends_and_sources",
+            "protected_region_count": 5,
+            "retrieved_records_received": false,
+            "content_payloads_received": false,
+            "immutable_values_received": false
+          },
+          "focal_media": {
+            "ownership": "mutable_image_model",
+            "status": "not_required",
+            "path": null,
+            "slot": null,
+            "chart_or_map_replacement_authority": false,
+            "immutable_content_change_authority": false
+          },
+          "reading_surfaces": {
+            "ownership": "deterministic_svg_renderer",
+            "mutable_scope": "bounded contrast and surface tokens",
+            "mode": "content_fit_contextual_surfaces_v2"
+          },
+          "immutable_content": {
+            "ownership": "deterministic_svg_renderer",
+            "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb",
+            "chart_or_map_binding_ids": [
+              "02_data_visual_01"
+            ]
+          },
+          "foreground_vector_scene": {
+            "allowed": false,
+            "status": "not_requested",
+            "requested": false
+          }
+        }
+      },
+      "semantic_review": {
+        "authority": "google_gemini_independent_reviewer",
+        "role": "semantic_reviewer",
+        "provider": "google",
+        "model": "gemini-3.1-pro-preview",
+        "prompt_version": "phase5_gemini_semantic_v2_fact_locked",
+        "response_id": "ZcVqaoD8HcWJqtsP4eLHyAI",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 15.914,
+        "usage": {
+          "input_tokens": 4792,
+          "output_tokens": 77,
+          "total_tokens": 6660
+        },
+        "context_sha256": "a14e8444bba13329f79ce54ef78a2b9555c2988d009438297673cc72de0aa7d2",
+        "independent_input": true,
+        "received_image": false,
+        "review": {
+          "verdict": "pass",
+          "summary": "The rendered infographic accurately represents the requested Barbour County land-cover data using the specified organic weighted-area composition (Voronoi Treemap). All data points, labels, and narrative elements are fully supported by the fact packet, and no unauthorized claims are made.",
+          "findings": []
+        }
+      },
+      "visual_review": {
+        "authority": "anthropic_claude_independent_reviewer",
+        "role": "visual_reviewer",
+        "provider": "anthropic",
+        "model": "claude-fable-5",
+        "prompt_version": "phase5_claude_visual_v9_concise_safe_focal_and_text_color_direction",
+        "response_id": "msg_011CdXY1t3E7pQoA6M3sZQoX",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 31.873,
+        "usage": {
+          "input_tokens": 14088,
+          "output_tokens": 2026,
+          "total_tokens": 16114
+        },
+        "context_sha256": "92cb84434bc02819f83f57b101ff2387dab07743e4e5fccd85d3c32638276ea2",
+        "image_sha256": "fac25f72a80a44e5d371eebb60a1bea672b489dea5de5ce3d2446cb966563157",
+        "independent_input": true,
+        "received_semantic_review": false,
+        "review": {
+          "verdict": "issues_found",
+          "summary": "Strong, coherent dark editorial design: Constantia/Corbel pairing, warm orange display role, and organic wash surfaces give clear hierarchy, so the text-aesthetic pass succeeds. Remaining defects are minor: the Forest cell label sits flush against its cell edge, the source footer shows a doubled/offset surface, and the Barren sliver is nearly invisible (inherent to its 0.2% area).",
+          "findings": [
+            {
+              "finding_id": "VIS-001",
+              "scope": "visual",
+              "category": "chart_readability",
+              "severity": "minor",
+              "evidence": "In the treemap, the 'Forest' category label and its '50.8' value start flush at the cell's left boundary, with the F nearly touching the cell edge, unlike the more comfortably inset labels in other cells.",
+              "bbox": [
+                0.53,
+                0.28,
+                0.63,
+                0.36
+              ],
+              "layer_target": "chart_style",
+              "recommended_action": "chart_style_token_patch",
+              "layer_or_region_id": "02_data_visual_01",
+              "instruction": "Increase internal label padding/inset tokens for treemap cell labels so category names and values keep a consistent margin from cell borders; do not alter data values, cell areas, or colors."
+            },
+            {
+              "finding_id": "VIS-002",
+              "scope": "visual",
+              "category": "text_aesthetics",
+              "severity": "minor",
+              "evidence": "The sources footer at bottom-left renders as two visibly offset stacked rounded rectangles, producing a doubled, detached box that breaks from the page's otherwise organic wash surface language.",
+              "bbox": [
+                0.02,
+                0.86,
+                0.24,
+                0.99
+              ],
+              "layer_target": "reading_surface",
+              "recommended_action": "reading_surface_patch",
+              "layer_or_region_id": "06_source_01",
+              "instruction": "Consolidate the source footer to a single subtle wash or open treatment consistent with the other panels, removing the duplicated/offset rectangle behind it; keep the source text unchanged."
+            },
+            {
+              "finding_id": "VIS-003",
+              "scope": "visual",
+              "category": "chart_readability",
+              "severity": "info",
+              "evidence": "The Barren category (0.2%) appears only as a hairline purple sliver right of the Water cell and is effectively unreadable in the plot; the legend entry still communicates it.",
+              "bbox": [
+                0.915,
+                0.675,
+                0.932,
+                0.745
+              ],
+              "layer_target": "none",
+              "recommended_action": "report_only",
+              "layer_or_region_id": "02_data_visual_01",
+              "instruction": "No action possible without changing the locked area encoding; the legend already documents Barren 0.2%. Recording for awareness only."
+            }
+          ]
+        }
+      },
+      "decision": {
+        "authority": "deterministic_policy",
+        "role": "review_coordinator",
+        "version": "phase5_deterministic_coordinator_v8_safe_focal_routing",
+        "model": null,
+        "llm_call_used": false,
+        "input_sha256": "e8574e39721f1d45dbc2d8ba0e9b7ecdd7c0176811bbcfe69be550fe1a9dd014",
+        "decision": {
+          "summary": "The five-metric scorecard is fail. Deterministic routing selected 1 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+          "status": "mutable_revision_recommended",
+          "mutable_revision_required": true,
+          "upstream_revision_required": false,
+          "phase4_compaction_required": false,
+          "human_review_required": false,
+          "hard_gate_failure_ids": [],
+          "mutable_finding_ids": [
+            "VIS-002"
+          ],
+          "upstream_finding_ids": [],
+          "canvas_compaction_finding_ids": [],
+          "human_finding_ids": [],
+          "deferred_minor_finding_ids": [
+            "VIS-001"
+          ],
+          "promoted_text_aesthetic_finding_ids": [
+            "VIS-002"
+          ],
+          "promoted_safe_focal_finding_ids": [],
+          "deferred_semantic_info_finding_ids": [],
+          "background_focal_authorizations": [],
+          "bounded_mutable_revision_allowed_with_upstream_findings": false,
+          "upstream_findings_block_final_approval": false,
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "instructions": [
+            {
+              "finding_ids": [
+                "VIS-002"
+              ],
+              "target": "decoration",
+              "instruction": "Consolidate the source footer to a single subtle wash or open treatment consistent with the other panels, removing the duplicated/offset rectangle behind it; keep the source text unchanged."
+            }
+          ],
+          "repair_operations": [
+            {
+              "finding_id": "VIS-002",
+              "operation": "reading_surface_patch",
+              "layer": "reading_surface",
+              "layer_or_region_id": "06_source_01",
+              "bbox": [
+                0.02,
+                0.86,
+                0.24,
+                0.99
+              ],
+              "phase4_target": "decoration",
+              "instruction": "Consolidate the source footer to a single subtle wash or open treatment consistent with the other panels, removing the duplicated/offset rectangle behind it; keep the source text unchanged."
+            }
+          ],
+          "phase4_action_requests": []
+        },
+        "validation_report": {
+          "schema": "clearvis_phase5_simple_validation_report_v1",
+          "policy_version": "phase5_simple_metric_policy_v6_safe_focal_and_text_aesthetic_promotion",
+          "status": "fail",
+          "acceptance_rule": "Pass only when all five issue-count metrics are less than or equal to zero. Actionable minor text-aesthetic findings are promoted to bounded styling failures, and safe agent-proposed minor focal patches are promoted after deterministic authorization; other minor visual findings remain recommendations. Semantic defects remain zero-tolerance.",
+          "visual_severity_floor": "major_plus_actionable_text_aesthetic_and_safe_focal_minor",
+          "promoted_minor_focal_finding_ids": [],
+          "metrics": [
+            {
+              "metric_id": "immutable_safety",
+              "label": "Immutable and render safety",
+              "definition": "Failed deterministic ownership, clipping, overlap, aspect-ratio, or immutable-content gates.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "reject_handoff"
+            },
+            {
+              "metric_id": "semantic_accuracy",
+              "label": "Semantic accuracy",
+              "definition": "Gemini semantic findings at minor severity or above. Every reported semantic defect must be resolved.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "upstream_regeneration"
+            },
+            {
+              "metric_id": "visual_readability",
+              "label": "Visual readability",
+              "definition": "Claude legibility, contrast, overlap, chart-readability, or map-readability findings at the configured visual severity floor.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            },
+            {
+              "metric_id": "layout_efficiency",
+              "label": "Layout efficiency",
+              "definition": "Claude layout, whitespace, or hierarchy findings at the configured visual severity floor, plus deterministic high content-stretch risk.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_layout_repair_or_phase4_shortening"
+            },
+            {
+              "metric_id": "aesthetic_integration",
+              "label": "Aesthetic integration",
+              "definition": "Claude background, theme, color, focal-media, or generated-media findings at the configured visual severity floor. Actionable minor text-aesthetic findings are included when the dedicated text-aesthetic policy is enabled; agent-proposed minor focal patches are included only after deterministic authorization.",
+              "value": 1,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "fail",
+              "evidence_ids": [
+                "VIS-002"
+              ],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            }
+          ],
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "warning_signals": []
+        },
+        "repair_prompt": {
+          "schema": "clearvis_phase5_repair_prompt_v1",
+          "status": "ready_for_mutable_revision",
+          "target": "openai_phase4_mutable_fixer",
+          "automatic_execution_allowed": true,
+          "bounded_mutable_execution_allowed": true,
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "feedback": "Failed metrics: aesthetic_integration. Revise only the allowlisted mutable presentation targets. Keep all text, values, labels, sources, chart subtype, data encodings, mark coordinates, LayoutBank identity, region order, and canvas unchanged. - VIS-002: Consolidate the source footer to a single subtle wash or open treatment consistent with the other panels, removing the duplicated/offset rectangle behind it; keep the source text unchanged.",
+          "prompt": "You are repairing a validated ClearVis infographic draft.\nRevise only the allowlisted mutable presentation targets. Keep all text, values, labels, sources, chart subtype, data encodings, mark coordinates, LayoutBank identity, region order, and canvas unchanged.\n\nFailed metrics:\n- aesthetic_integration: 1 issue(s), threshold <= 0; evidence VIS-002.\n\nRequired corrections:\n- VIS-002: Consolidate the source footer to a single subtle wash or open treatment consistent with the other panels, removing the duplicated/offset rectangle behind it; keep the source text unchanged.\n\nReturn a complete candidate for deterministic revalidation."
+        }
+      }
+    },
+    {
+      "round": 1,
+      "directory": "data/run_records/chart30\\cases\\req_006\\phase5\\round_1",
+      "deterministic_checks": {
+        "schema": "clearvis_phase5_deterministic_checks_v2",
+        "status": "pass",
+        "hard_gates": [
+          {
+            "gate_id": "phase4_handoff",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "checks": {
+                "saved_registry_matches_current_inputs": true,
+                "manifest_registry_hash_matches_current_inputs": true,
+                "selected_layout_document_matches_step5": true,
+                "canvas_matches_selected_layout": true,
+                "phase4_render_completed": true
+              },
+              "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb"
+            }
+          },
+          {
+            "gate_id": "official_background_only_profile",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "illustrated_background_only"
+          },
+          {
+            "gate_id": "no_foreground_vector_scene",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "vector_scene": false,
+              "layered_vector_scene": false,
+              "integrated_editorial_scene": false,
+              "contract_status": "not_requested"
+            }
+          },
+          {
+            "gate_id": "background_fact_isolation",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "retrieved_records_received": false,
+              "content_payloads_received": false,
+              "immutable_values_received": false
+            }
+          },
+          {
+            "gate_id": "background_below_immutable_content",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "below_all_verified_text_data_marks_legends_and_sources"
+          },
+          {
+            "gate_id": "background_contains_no_detected_text",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "passed": true,
+              "detected_tokens": [],
+              "method": "tesseract_dual_psm_consensus_v3",
+              "candidate_token_count": 1
+            }
+          },
+          {
+            "gate_id": "renderer_owns_reading_surfaces",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "panel_geometry_renderer_owned": true,
+              "exact_fit_surfaces_applied": true
+            }
+          },
+          {
+            "gate_id": "immutable_content_fit",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "no_text_truncation": true,
+              "text_within_surface_safe_area": true,
+              "visual_content_within_surface_safe_area": true
+            }
+          },
+          {
+            "gate_id": "layout_overlap_free",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "layout_overlap_free": true,
+              "layout_fit_preflight_passed": true
+            }
+          },
+          {
+            "gate_id": "chart_and_map_regions_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "required_bindings_present": true,
+              "chart_internal_fit_passed": true,
+              "visual_encodings_explained": true
+            }
+          },
+          {
+            "gate_id": "focal_media_ownership",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "not_required",
+              "slot": null,
+              "required_slot_fulfilled": true,
+              "does_not_replace_chart_or_map": true
+            }
+          },
+          {
+            "gate_id": "native_aspect_ratio_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "canvas_aspect_ratio": 1.7789072426937738,
+              "png_aspect_ratio": 1.77890724,
+              "png_size": [
+                1400,
+                787
+              ]
+            }
+          }
+        ],
+        "failed_hard_gate_ids": [],
+        "diagnostics": {
+          "background_plate_status": "generated",
+          "focal_media_status": "not_required",
+          "vertical_void_audit": {
+            "status": "pass",
+            "maximum_allowed_gap": 0.2,
+            "largest_interior_gap": 0.014,
+            "interior_gaps": [
+              {
+                "y1": 0.15629,
+                "y2": 0.17029,
+                "height": 0.014
+              }
+            ],
+            "footer_excluded": true,
+            "interpretation": "A gap is measured only when no non-footer content region occupies that vertical band anywhere across the page."
+          },
+          "empty_region_audit": {
+            "status": "pass",
+            "maximum_allowed_fraction": 0.28,
+            "largest_empty_fraction": 0.05353,
+            "largest_empty_rectangle": {
+              "x1": 0.617143,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.17029,
+              "width": 0.347857,
+              "height": 0.115652
+            },
+            "content_envelope": {
+              "x1": 0.035,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.862747,
+              "width": 0.93,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "The largest axis-aligned region containing no non-footer binding is measured relative to the occupied content envelope."
+          },
+          "page_utilization_audit": {
+            "status": "pass",
+            "minimum_required_vertical_coverage": 0.45,
+            "non_footer_vertical_coverage": 0.868935,
+            "non_footer_content_envelope": {
+              "top": 0.054638,
+              "bottom": 0.862747,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "Coverage is the non-footer content span divided by the usable page height. It prevents a large footer or decorative source region from masking an otherwise mostly unused native canvas."
+          },
+          "canvas_compaction_audit": {
+            "status": "not_applied",
+            "reason": "unused_tail_below_threshold",
+            "unused_tail_fraction": 0.014,
+            "removable_height_fraction": 0.0,
+            "minimum_required_fraction": 0.12,
+            "original_height": 787
+          },
+          "background_focal_patch_policy": {
+            "policy_version": "phase5_background_focal_patch_authorization_v2",
+            "status": "ready",
+            "geometry_basis": "generated_design_plate_contract.protected_regions after content-fit reading-surface adjustment",
+            "thresholds": {
+              "minimum_area_fraction": 0.06,
+              "maximum_area_fraction": 0.45,
+              "minimum_width_fraction": 0.18,
+              "minimum_height_fraction": 0.18,
+              "protected_region_gutter_fraction": 0.002,
+              "maximum_protected_overlap_area": 0.0
+            },
+            "protected_region_count": 5,
+            "contract_protected_region_count": 5,
+            "protected_regions": [
+              {
+                "binding_id": "00_title_01",
+                "block_type": "headline",
+                "bbox": [
+                  0.035,
+                  0.1703,
+                  0.4679,
+                  0.3551
+                ]
+              },
+              {
+                "binding_id": "01_statistic_01",
+                "block_type": "kpi",
+                "bbox": [
+                  0.035,
+                  0.0546,
+                  0.6171,
+                  0.1563
+                ]
+              },
+              {
+                "binding_id": "02_data_visual_01",
+                "block_type": "chart",
+                "bbox": [
+                  0.4893,
+                  0.1703,
+                  0.965,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "03_action_panel_01",
+                "block_type": "action_text",
+                "bbox": [
+                  0.035,
+                  0.5222,
+                  0.4679,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "06_source_01",
+                "block_type": "footer",
+                "bbox": [
+                  0.035,
+                  0.8767,
+                  0.231,
+                  0.9682
+                ]
+              }
+            ],
+            "execution_scope": "one fact-neutral background illustration inside the authorized box; no text, data marks, chart, map, panel, or immutable-content changes",
+            "safe_minor_agent_proposals_are_promoted": true,
+            "promotion_requires_deterministic_authorization": true
+          },
+          "whitespace_candidate_for_visual_review": false,
+          "whitespace_interpretation": "This is a diagnostic signal only. The visual reviewer must distinguish intentional negative space from a content-canvas mismatch.",
+          "content_stretch_audit": {
+            "status": "pass",
+            "risk": "none",
+            "canvas_height_to_width_ratio": 0.562143,
+            "extreme_portrait": false,
+            "allocated_area_expansion_factor": 1.361426,
+            "underfilled_text_regions": [],
+            "visual_region_stretch_candidates": [],
+            "thresholds": {
+              "allocated_area_expansion_factor": 2.2,
+              "text_height_reduction_fraction": 0.5,
+              "extreme_portrait_height_to_width": 2.0,
+              "tall_map_max_physical_aspect_ratio": 0.35
+            },
+            "interpretation": "Occupied layout boxes can still contain sparse or vertically stretched content. This diagnostic asks the visual reviewer whether bounded rebalancing is enough or a content-aware Phase 4 canvas shortening pass is required. It is not an automatic publication gate."
+          }
+        },
+        "layer_inventory": {
+          "profile": "illustrated_background_only",
+          "background_plate": {
+            "ownership": "mutable_image_model",
+            "status": "generated",
+            "path": "generated_design_plate.png",
+            "render_layer": "below_all_verified_text_data_marks_legends_and_sources",
+            "protected_region_count": 5,
+            "retrieved_records_received": false,
+            "content_payloads_received": false,
+            "immutable_values_received": false
+          },
+          "focal_media": {
+            "ownership": "mutable_image_model",
+            "status": "not_required",
+            "path": null,
+            "slot": null,
+            "chart_or_map_replacement_authority": false,
+            "immutable_content_change_authority": false
+          },
+          "reading_surfaces": {
+            "ownership": "deterministic_svg_renderer",
+            "mutable_scope": "bounded contrast and surface tokens",
+            "mode": "content_fit_contextual_surfaces_v2"
+          },
+          "immutable_content": {
+            "ownership": "deterministic_svg_renderer",
+            "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb",
+            "chart_or_map_binding_ids": [
+              "02_data_visual_01"
+            ]
+          },
+          "foreground_vector_scene": {
+            "allowed": false,
+            "status": "not_requested",
+            "requested": false
+          }
+        }
+      },
+      "semantic_review": {
+        "authority": "google_gemini_independent_reviewer",
+        "role": "semantic_review_reused_immutable_content",
+        "provider": "google",
+        "model": "gemini-3.1-pro-preview",
+        "prompt_version": "phase5_gemini_semantic_v2_fact_locked",
+        "response_id": "ZcVqaoD8HcWJqtsP4eLHyAI",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 15.914,
+        "usage": {
+          "input_tokens": 4792,
+          "output_tokens": 77,
+          "total_tokens": 6660
+        },
+        "context_sha256": "a14e8444bba13329f79ce54ef78a2b9555c2988d009438297673cc72de0aa7d2",
+        "independent_input": true,
+        "received_image": false,
+        "review": {
+          "verdict": "pass",
+          "summary": "The rendered infographic accurately represents the requested Barbour County land-cover data using the specified organic weighted-area composition (Voronoi Treemap). All data points, labels, and narrative elements are fully supported by the fact packet, and no unauthorized claims are made.",
+          "findings": []
+        }
+      },
+      "visual_review": {
+        "authority": "anthropic_claude_independent_reviewer",
+        "role": "visual_reviewer",
+        "provider": "anthropic",
+        "model": "claude-fable-5",
+        "prompt_version": "phase5_claude_visual_v9_concise_safe_focal_and_text_color_direction",
+        "response_id": "msg_011CdXY6dwnzeYZ69A4HuAh9",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 35.297,
+        "usage": {
+          "input_tokens": 14101,
+          "output_tokens": 1728,
+          "total_tokens": 15829
+        },
+        "context_sha256": "4bed581c8a809c888f5104fcc0244ed20470539ed191299a62971e0985d15e61",
+        "image_sha256": "fac25f72a80a44e5d371eebb60a1bea672b489dea5de5ce3d2446cb966563157",
+        "independent_input": true,
+        "received_semantic_review": false,
+        "review": {
+          "verdict": "issues_found",
+          "summary": "Strong dark editorial composition: serif orange display over botanical dark-green plate, clear hierarchy, no clipping or overlap, and a readable treemap. The text-aesthetic pass succeeded and needs no repair. Two minor items remain: the near-invisible Barren sliver in the treemap and a detached double-box artifact around the sources footer.",
+          "findings": [
+            {
+              "finding_id": "VIS-001",
+              "scope": "visual",
+              "category": "chart_readability",
+              "severity": "minor",
+              "evidence": "The Barren 0.2% category renders as a hairline purple sliver at the right edge of the treemap beside the Water cell; it is effectively invisible in the mosaic and only discoverable via the legend entry.",
+              "bbox": [
+                0.915,
+                0.68,
+                0.935,
+                0.745
+              ],
+              "layer_target": "chart_style",
+              "recommended_action": "report_only",
+              "layer_or_region_id": "02_data_visual_01",
+              "instruction": "The sliver reflects the true 0.2% area weight and the encoding is immutable; no safe presentation-only fix exists. Report for awareness — the legend already carries the label, so the chart remains interpretable."
+            },
+            {
+              "finding_id": "VIS-002",
+              "scope": "visual",
+              "category": "text_aesthetics",
+              "severity": "minor",
+              "evidence": "The sources footer sits on a rounded dark rectangle, but a second detached dark block extends below and left of it toward the page corner, reading as an accidental duplicate surface rather than intentional design.",
+              "bbox": [
+                0.0,
+                0.87,
+                0.24,
+                1.0
+              ],
+              "layer_target": "reading_surface",
+              "recommended_action": "reading_surface_patch",
+              "layer_or_region_id": "06_source_01",
+              "instruction": "Consolidate the sources footer onto a single quiet surface: replace the stacked/detached dark rectangles with one open or lightly tinted wash treatment consistent with the page's organic panel language. Do not move, rewrite, or resize the source text."
+            }
+          ]
+        }
+      },
+      "decision": {
+        "authority": "deterministic_policy",
+        "role": "review_coordinator",
+        "version": "phase5_deterministic_coordinator_v8_safe_focal_routing",
+        "model": null,
+        "llm_call_used": false,
+        "input_sha256": "6809c1a1391a47848b6ac18a797ee5457190442039cca5cbd097b6e297c8b612",
+        "decision": {
+          "summary": "The five-metric scorecard is fail. Deterministic routing selected 1 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+          "status": "mutable_revision_recommended",
+          "mutable_revision_required": true,
+          "upstream_revision_required": false,
+          "phase4_compaction_required": false,
+          "human_review_required": false,
+          "hard_gate_failure_ids": [],
+          "mutable_finding_ids": [
+            "VIS-002"
+          ],
+          "upstream_finding_ids": [],
+          "canvas_compaction_finding_ids": [],
+          "human_finding_ids": [],
+          "deferred_minor_finding_ids": [
+            "VIS-001"
+          ],
+          "promoted_text_aesthetic_finding_ids": [
+            "VIS-002"
+          ],
+          "promoted_safe_focal_finding_ids": [],
+          "deferred_semantic_info_finding_ids": [],
+          "background_focal_authorizations": [],
+          "bounded_mutable_revision_allowed_with_upstream_findings": false,
+          "upstream_findings_block_final_approval": false,
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "instructions": [
+            {
+              "finding_ids": [
+                "VIS-002"
+              ],
+              "target": "decoration",
+              "instruction": "Consolidate the sources footer onto a single quiet surface: replace the stacked/detached dark rectangles with one open or lightly tinted wash treatment consistent with the page's organic panel language. Do not move, rewrite, or resize the source text."
+            }
+          ],
+          "repair_operations": [
+            {
+              "finding_id": "VIS-002",
+              "operation": "reading_surface_patch",
+              "layer": "reading_surface",
+              "layer_or_region_id": "06_source_01",
+              "bbox": [
+                0.0,
+                0.87,
+                0.24,
+                1.0
+              ],
+              "phase4_target": "decoration",
+              "instruction": "Consolidate the sources footer onto a single quiet surface: replace the stacked/detached dark rectangles with one open or lightly tinted wash treatment consistent with the page's organic panel language. Do not move, rewrite, or resize the source text."
+            }
+          ],
+          "phase4_action_requests": []
+        },
+        "validation_report": {
+          "schema": "clearvis_phase5_simple_validation_report_v1",
+          "policy_version": "phase5_simple_metric_policy_v6_safe_focal_and_text_aesthetic_promotion",
+          "status": "fail",
+          "acceptance_rule": "Pass only when all five issue-count metrics are less than or equal to zero. Actionable minor text-aesthetic findings are promoted to bounded styling failures, and safe agent-proposed minor focal patches are promoted after deterministic authorization; other minor visual findings remain recommendations. Semantic defects remain zero-tolerance.",
+          "visual_severity_floor": "major_plus_actionable_text_aesthetic_and_safe_focal_minor",
+          "promoted_minor_focal_finding_ids": [],
+          "metrics": [
+            {
+              "metric_id": "immutable_safety",
+              "label": "Immutable and render safety",
+              "definition": "Failed deterministic ownership, clipping, overlap, aspect-ratio, or immutable-content gates.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "reject_handoff"
+            },
+            {
+              "metric_id": "semantic_accuracy",
+              "label": "Semantic accuracy",
+              "definition": "Gemini semantic findings at minor severity or above. Every reported semantic defect must be resolved.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "upstream_regeneration"
+            },
+            {
+              "metric_id": "visual_readability",
+              "label": "Visual readability",
+              "definition": "Claude legibility, contrast, overlap, chart-readability, or map-readability findings at the configured visual severity floor.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            },
+            {
+              "metric_id": "layout_efficiency",
+              "label": "Layout efficiency",
+              "definition": "Claude layout, whitespace, or hierarchy findings at the configured visual severity floor, plus deterministic high content-stretch risk.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_layout_repair_or_phase4_shortening"
+            },
+            {
+              "metric_id": "aesthetic_integration",
+              "label": "Aesthetic integration",
+              "definition": "Claude background, theme, color, focal-media, or generated-media findings at the configured visual severity floor. Actionable minor text-aesthetic findings are included when the dedicated text-aesthetic policy is enabled; agent-proposed minor focal patches are included only after deterministic authorization.",
+              "value": 1,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "fail",
+              "evidence_ids": [
+                "VIS-002"
+              ],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            }
+          ],
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "warning_signals": []
+        },
+        "repair_prompt": {
+          "schema": "clearvis_phase5_repair_prompt_v1",
+          "status": "ready_for_mutable_revision",
+          "target": "openai_phase4_mutable_fixer",
+          "automatic_execution_allowed": true,
+          "bounded_mutable_execution_allowed": true,
+          "failed_metric_ids": [
+            "aesthetic_integration"
+          ],
+          "feedback": "Failed metrics: aesthetic_integration. Revise only the allowlisted mutable presentation targets. Keep all text, values, labels, sources, chart subtype, data encodings, mark coordinates, LayoutBank identity, region order, and canvas unchanged. - VIS-002: Consolidate the sources footer onto a single quiet surface: replace the stacked/detached dark rectangles with one open or lightly tinted wash treatment consistent with the page's organic panel language. Do not move, rewrite, or resize the source text.",
+          "prompt": "You are repairing a validated ClearVis infographic draft.\nRevise only the allowlisted mutable presentation targets. Keep all text, values, labels, sources, chart subtype, data encodings, mark coordinates, LayoutBank identity, region order, and canvas unchanged.\n\nFailed metrics:\n- aesthetic_integration: 1 issue(s), threshold <= 0; evidence VIS-002.\n\nRequired corrections:\n- VIS-002: Consolidate the sources footer onto a single quiet surface: replace the stacked/detached dark rectangles with one open or lightly tinted wash treatment consistent with the page's organic panel language. Do not move, rewrite, or resize the source text.\n\nReturn a complete candidate for deterministic revalidation."
+        }
+      },
+      "immutable_lock_validation": {
+        "status": "pass",
+        "checks": {
+          "immutable_registry_document_unchanged": true,
+          "immutable_registry_sha256_unchanged": true,
+          "initial_manifest_registry_hash_valid": true,
+          "revised_manifest_registry_hash_valid": true,
+          "selected_layout_document_unchanged": true,
+          "native_canvas_unchanged": true,
+          "visualization_semantics_unchanged": true,
+          "map_provider_unchanged": true,
+          "revision_input_files_unchanged": true
+        },
+        "initial_registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb",
+        "revised_registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb"
+      },
+      "background_focal_patch_audit": null
+    },
+    {
+      "round": 2,
+      "directory": "data/run_records/chart30\\cases\\req_006\\phase5\\round_2",
+      "deterministic_checks": {
+        "schema": "clearvis_phase5_deterministic_checks_v2",
+        "status": "pass",
+        "hard_gates": [
+          {
+            "gate_id": "phase4_handoff",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "checks": {
+                "saved_registry_matches_current_inputs": true,
+                "manifest_registry_hash_matches_current_inputs": true,
+                "selected_layout_document_matches_step5": true,
+                "canvas_matches_selected_layout": true,
+                "phase4_render_completed": true
+              },
+              "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb"
+            }
+          },
+          {
+            "gate_id": "official_background_only_profile",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "illustrated_background_only"
+          },
+          {
+            "gate_id": "no_foreground_vector_scene",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "vector_scene": false,
+              "layered_vector_scene": false,
+              "integrated_editorial_scene": false,
+              "contract_status": "not_requested"
+            }
+          },
+          {
+            "gate_id": "background_fact_isolation",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "retrieved_records_received": false,
+              "content_payloads_received": false,
+              "immutable_values_received": false
+            }
+          },
+          {
+            "gate_id": "background_below_immutable_content",
+            "severity": "hard",
+            "passed": true,
+            "evidence": "below_all_verified_text_data_marks_legends_and_sources"
+          },
+          {
+            "gate_id": "background_contains_no_detected_text",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "pass",
+              "passed": true,
+              "detected_tokens": [],
+              "method": "tesseract_dual_psm_consensus_v3",
+              "candidate_token_count": 1
+            }
+          },
+          {
+            "gate_id": "renderer_owns_reading_surfaces",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "panel_geometry_renderer_owned": true,
+              "exact_fit_surfaces_applied": true
+            }
+          },
+          {
+            "gate_id": "immutable_content_fit",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "no_text_truncation": true,
+              "text_within_surface_safe_area": true,
+              "visual_content_within_surface_safe_area": true
+            }
+          },
+          {
+            "gate_id": "layout_overlap_free",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "layout_overlap_free": true,
+              "layout_fit_preflight_passed": true
+            }
+          },
+          {
+            "gate_id": "chart_and_map_regions_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "required_bindings_present": true,
+              "chart_internal_fit_passed": true,
+              "visual_encodings_explained": true
+            }
+          },
+          {
+            "gate_id": "focal_media_ownership",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "status": "not_required",
+              "slot": null,
+              "required_slot_fulfilled": true,
+              "does_not_replace_chart_or_map": true
+            }
+          },
+          {
+            "gate_id": "native_aspect_ratio_preserved",
+            "severity": "hard",
+            "passed": true,
+            "evidence": {
+              "canvas_aspect_ratio": 1.7789072426937738,
+              "png_aspect_ratio": 1.77890724,
+              "png_size": [
+                1400,
+                787
+              ]
+            }
+          }
+        ],
+        "failed_hard_gate_ids": [],
+        "diagnostics": {
+          "background_plate_status": "generated",
+          "focal_media_status": "not_required",
+          "vertical_void_audit": {
+            "status": "pass",
+            "maximum_allowed_gap": 0.2,
+            "largest_interior_gap": 0.014,
+            "interior_gaps": [
+              {
+                "y1": 0.15629,
+                "y2": 0.17029,
+                "height": 0.014
+              }
+            ],
+            "footer_excluded": true,
+            "interpretation": "A gap is measured only when no non-footer content region occupies that vertical band anywhere across the page."
+          },
+          "empty_region_audit": {
+            "status": "pass",
+            "maximum_allowed_fraction": 0.28,
+            "largest_empty_fraction": 0.05353,
+            "largest_empty_rectangle": {
+              "x1": 0.617143,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.17029,
+              "width": 0.347857,
+              "height": 0.115652
+            },
+            "content_envelope": {
+              "x1": 0.035,
+              "y1": 0.054638,
+              "x2": 0.965,
+              "y2": 0.862747,
+              "width": 0.93,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "The largest axis-aligned region containing no non-footer binding is measured relative to the occupied content envelope."
+          },
+          "page_utilization_audit": {
+            "status": "pass",
+            "minimum_required_vertical_coverage": 0.45,
+            "non_footer_vertical_coverage": 0.868935,
+            "non_footer_content_envelope": {
+              "top": 0.054638,
+              "bottom": 0.862747,
+              "height": 0.808109
+            },
+            "footer_excluded": true,
+            "interpretation": "Coverage is the non-footer content span divided by the usable page height. It prevents a large footer or decorative source region from masking an otherwise mostly unused native canvas."
+          },
+          "canvas_compaction_audit": {
+            "status": "not_applied",
+            "reason": "unused_tail_below_threshold",
+            "unused_tail_fraction": 0.014,
+            "removable_height_fraction": 0.0,
+            "minimum_required_fraction": 0.12,
+            "original_height": 787
+          },
+          "background_focal_patch_policy": {
+            "policy_version": "phase5_background_focal_patch_authorization_v2",
+            "status": "ready",
+            "geometry_basis": "generated_design_plate_contract.protected_regions after content-fit reading-surface adjustment",
+            "thresholds": {
+              "minimum_area_fraction": 0.06,
+              "maximum_area_fraction": 0.45,
+              "minimum_width_fraction": 0.18,
+              "minimum_height_fraction": 0.18,
+              "protected_region_gutter_fraction": 0.002,
+              "maximum_protected_overlap_area": 0.0
+            },
+            "protected_region_count": 5,
+            "contract_protected_region_count": 5,
+            "protected_regions": [
+              {
+                "binding_id": "00_title_01",
+                "block_type": "headline",
+                "bbox": [
+                  0.035,
+                  0.1703,
+                  0.4679,
+                  0.3551
+                ]
+              },
+              {
+                "binding_id": "01_statistic_01",
+                "block_type": "kpi",
+                "bbox": [
+                  0.035,
+                  0.0546,
+                  0.6171,
+                  0.1563
+                ]
+              },
+              {
+                "binding_id": "02_data_visual_01",
+                "block_type": "chart",
+                "bbox": [
+                  0.4893,
+                  0.1703,
+                  0.965,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "03_action_panel_01",
+                "block_type": "action_text",
+                "bbox": [
+                  0.035,
+                  0.5222,
+                  0.4679,
+                  0.8627
+                ]
+              },
+              {
+                "binding_id": "06_source_01",
+                "block_type": "footer",
+                "bbox": [
+                  0.035,
+                  0.8767,
+                  0.231,
+                  0.9682
+                ]
+              }
+            ],
+            "execution_scope": "one fact-neutral background illustration inside the authorized box; no text, data marks, chart, map, panel, or immutable-content changes",
+            "safe_minor_agent_proposals_are_promoted": true,
+            "promotion_requires_deterministic_authorization": true
+          },
+          "whitespace_candidate_for_visual_review": false,
+          "whitespace_interpretation": "This is a diagnostic signal only. The visual reviewer must distinguish intentional negative space from a content-canvas mismatch.",
+          "content_stretch_audit": {
+            "status": "pass",
+            "risk": "none",
+            "canvas_height_to_width_ratio": 0.562143,
+            "extreme_portrait": false,
+            "allocated_area_expansion_factor": 1.361426,
+            "underfilled_text_regions": [],
+            "visual_region_stretch_candidates": [],
+            "thresholds": {
+              "allocated_area_expansion_factor": 2.2,
+              "text_height_reduction_fraction": 0.5,
+              "extreme_portrait_height_to_width": 2.0,
+              "tall_map_max_physical_aspect_ratio": 0.35
+            },
+            "interpretation": "Occupied layout boxes can still contain sparse or vertically stretched content. This diagnostic asks the visual reviewer whether bounded rebalancing is enough or a content-aware Phase 4 canvas shortening pass is required. It is not an automatic publication gate."
+          }
+        },
+        "layer_inventory": {
+          "profile": "illustrated_background_only",
+          "background_plate": {
+            "ownership": "mutable_image_model",
+            "status": "generated",
+            "path": "generated_design_plate.png",
+            "render_layer": "below_all_verified_text_data_marks_legends_and_sources",
+            "protected_region_count": 5,
+            "retrieved_records_received": false,
+            "content_payloads_received": false,
+            "immutable_values_received": false
+          },
+          "focal_media": {
+            "ownership": "mutable_image_model",
+            "status": "not_required",
+            "path": null,
+            "slot": null,
+            "chart_or_map_replacement_authority": false,
+            "immutable_content_change_authority": false
+          },
+          "reading_surfaces": {
+            "ownership": "deterministic_svg_renderer",
+            "mutable_scope": "bounded contrast and surface tokens",
+            "mode": "content_fit_contextual_surfaces_v2"
+          },
+          "immutable_content": {
+            "ownership": "deterministic_svg_renderer",
+            "registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb",
+            "chart_or_map_binding_ids": [
+              "02_data_visual_01"
+            ]
+          },
+          "foreground_vector_scene": {
+            "allowed": false,
+            "status": "not_requested",
+            "requested": false
+          }
+        }
+      },
+      "semantic_review": {
+        "authority": "google_gemini_independent_reviewer",
+        "role": "semantic_review_reused_immutable_content",
+        "provider": "google",
+        "model": "gemini-3.1-pro-preview",
+        "prompt_version": "phase5_gemini_semantic_v2_fact_locked",
+        "response_id": "ZcVqaoD8HcWJqtsP4eLHyAI",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 15.914,
+        "usage": {
+          "input_tokens": 4792,
+          "output_tokens": 77,
+          "total_tokens": 6660
+        },
+        "context_sha256": "a14e8444bba13329f79ce54ef78a2b9555c2988d009438297673cc72de0aa7d2",
+        "independent_input": true,
+        "received_image": false,
+        "review": {
+          "verdict": "pass",
+          "summary": "The rendered infographic accurately represents the requested Barbour County land-cover data using the specified organic weighted-area composition (Voronoi Treemap). All data points, labels, and narrative elements are fully supported by the fact packet, and no unauthorized claims are made.",
+          "findings": []
+        }
+      },
+      "visual_review": {
+        "authority": "anthropic_claude_independent_reviewer",
+        "role": "visual_reviewer",
+        "provider": "anthropic",
+        "model": "claude-fable-5",
+        "prompt_version": "phase5_claude_visual_v9_concise_safe_focal_and_text_color_direction",
+        "response_id": "msg_011CdXYB9i4SEMZga4EdX6mg",
+        "attempt_count": 1,
+        "generation_elapsed_seconds": 33.322,
+        "usage": {
+          "input_tokens": 14101,
+          "output_tokens": 1963,
+          "total_tokens": 16064
+        },
+        "context_sha256": "635f5b71a4de50af4245ca111d6f3abf2b0909d150b8febed641edb1ba711b38",
+        "image_sha256": "fac25f72a80a44e5d371eebb60a1bea672b489dea5de5ce3d2446cb966563157",
+        "independent_input": true,
+        "received_semantic_review": false,
+        "review": {
+          "verdict": "issues_found",
+          "summary": "The composition is cohesive: the dark forest plate integrates well with the warm serif display type, teal section heading, and organic accents. The text-aesthetic pass succeeded; hierarchy and color roles feel intentionally art-directed. Only low-severity chart-label observations remain; no layout, contrast, or canvas defects require repair.",
+          "findings": [
+            {
+              "finding_id": "VIS-001",
+              "scope": "visual",
+              "category": "chart_readability",
+              "severity": "minor",
+              "evidence": "The 'Forest' category label in the largest treemap cell sits at the very top edge of its cell, with the letterforms visually touching the cell/frame boundary rather than resting inside a comfortable inset like the other cell labels.",
+              "bbox": [
+                0.53,
+                0.29,
+                0.62,
+                0.35
+              ],
+              "layer_target": "chart_style",
+              "recommended_action": "report_only",
+              "layer_or_region_id": "02_data_visual_01",
+              "instruction": "Label geometry is renderer-owned inside the immutable chart; no safe token-level operation adjusts individual label insets. Report only: if a future rerender occurs, the Forest label should receive the same interior padding as the other cell labels."
+            },
+            {
+              "finding_id": "VIS-002",
+              "scope": "visual",
+              "category": "chart_readability",
+              "severity": "info",
+              "evidence": "The Barren category (0.2%) renders as a nearly invisible purple sliver at the right edge beside the Water cell; it is only identifiable via the legend entry 'Barren 0.2%'.",
+              "bbox": [
+                0.915,
+                0.68,
+                0.93,
+                0.74
+              ],
+              "layer_target": "none",
+              "recommended_action": "report_only",
+              "layer_or_region_id": "02_data_visual_01",
+              "instruction": "This is a faithful area encoding of a very small value and the legend correctly identifies it; no change is requested. Recorded for awareness only."
+            }
+          ]
+        }
+      },
+      "decision": {
+        "authority": "deterministic_policy",
+        "role": "review_coordinator",
+        "version": "phase5_deterministic_coordinator_v8_safe_focal_routing",
+        "model": null,
+        "llm_call_used": false,
+        "input_sha256": "4c63bfe62dee364b86d80c083101f9815444d78e55fdfd929052ac0ec5023bb1",
+        "decision": {
+          "summary": "The five-metric scorecard is pass. Deterministic routing selected 0 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+          "status": "approved",
+          "mutable_revision_required": false,
+          "upstream_revision_required": false,
+          "phase4_compaction_required": false,
+          "human_review_required": false,
+          "hard_gate_failure_ids": [],
+          "mutable_finding_ids": [],
+          "upstream_finding_ids": [],
+          "canvas_compaction_finding_ids": [],
+          "human_finding_ids": [],
+          "deferred_minor_finding_ids": [
+            "VIS-001"
+          ],
+          "promoted_text_aesthetic_finding_ids": [],
+          "promoted_safe_focal_finding_ids": [],
+          "deferred_semantic_info_finding_ids": [],
+          "background_focal_authorizations": [],
+          "bounded_mutable_revision_allowed_with_upstream_findings": false,
+          "upstream_findings_block_final_approval": false,
+          "failed_metric_ids": [],
+          "instructions": [],
+          "repair_operations": [],
+          "phase4_action_requests": []
+        },
+        "validation_report": {
+          "schema": "clearvis_phase5_simple_validation_report_v1",
+          "policy_version": "phase5_simple_metric_policy_v6_safe_focal_and_text_aesthetic_promotion",
+          "status": "pass",
+          "acceptance_rule": "Pass only when all five issue-count metrics are less than or equal to zero. Actionable minor text-aesthetic findings are promoted to bounded styling failures, and safe agent-proposed minor focal patches are promoted after deterministic authorization; other minor visual findings remain recommendations. Semantic defects remain zero-tolerance.",
+          "visual_severity_floor": "major_plus_actionable_text_aesthetic_and_safe_focal_minor",
+          "promoted_minor_focal_finding_ids": [],
+          "metrics": [
+            {
+              "metric_id": "immutable_safety",
+              "label": "Immutable and render safety",
+              "definition": "Failed deterministic ownership, clipping, overlap, aspect-ratio, or immutable-content gates.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "reject_handoff"
+            },
+            {
+              "metric_id": "semantic_accuracy",
+              "label": "Semantic accuracy",
+              "definition": "Gemini semantic findings at minor severity or above. Every reported semantic defect must be resolved.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "upstream_regeneration"
+            },
+            {
+              "metric_id": "visual_readability",
+              "label": "Visual readability",
+              "definition": "Claude legibility, contrast, overlap, chart-readability, or map-readability findings at the configured visual severity floor.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            },
+            {
+              "metric_id": "layout_efficiency",
+              "label": "Layout efficiency",
+              "definition": "Claude layout, whitespace, or hierarchy findings at the configured visual severity floor, plus deterministic high content-stretch risk.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_layout_repair_or_phase4_shortening"
+            },
+            {
+              "metric_id": "aesthetic_integration",
+              "label": "Aesthetic integration",
+              "definition": "Claude background, theme, color, focal-media, or generated-media findings at the configured visual severity floor. Actionable minor text-aesthetic findings are included when the dedicated text-aesthetic policy is enabled; agent-proposed minor focal patches are included only after deterministic authorization.",
+              "value": 0,
+              "unit": "issues",
+              "operator": "<=",
+              "threshold": 0,
+              "status": "pass",
+              "evidence_ids": [],
+              "route_on_fail": "bounded_mutable_repair_or_human"
+            }
+          ],
+          "failed_metric_ids": [],
+          "warning_signals": []
+        },
+        "repair_prompt": {
+          "schema": "clearvis_phase5_repair_prompt_v1",
+          "status": "not_required",
+          "target": null,
+          "automatic_execution_allowed": false,
+          "bounded_mutable_execution_allowed": false,
+          "failed_metric_ids": [],
+          "prompt": null
+        }
+      },
+      "immutable_lock_validation": {
+        "status": "pass",
+        "checks": {
+          "immutable_registry_document_unchanged": true,
+          "immutable_registry_sha256_unchanged": true,
+          "initial_manifest_registry_hash_valid": true,
+          "revised_manifest_registry_hash_valid": true,
+          "selected_layout_document_unchanged": true,
+          "native_canvas_unchanged": true,
+          "visualization_semantics_unchanged": true,
+          "map_provider_unchanged": true,
+          "revision_input_files_unchanged": true
+        },
+        "initial_registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb",
+        "revised_registry_sha256": "b1bfa0dca1911f971ec1ac89108e0c7aa30006af167f2ef090296dc6682528bb"
+      },
+      "background_focal_patch_audit": null
+    }
+  ],
+  "repair_failures": [],
+  "final_decision": {
+    "authority": "deterministic_policy",
+    "role": "review_coordinator",
+    "version": "phase5_deterministic_coordinator_v8_safe_focal_routing",
+    "model": null,
+    "llm_call_used": false,
+    "input_sha256": "4c63bfe62dee364b86d80c083101f9815444d78e55fdfd929052ac0ec5023bb1",
+    "decision": {
+      "summary": "The five-metric scorecard is pass. Deterministic routing selected 0 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+      "status": "approved",
+      "mutable_revision_required": false,
+      "upstream_revision_required": false,
+      "phase4_compaction_required": false,
+      "human_review_required": false,
+      "hard_gate_failure_ids": [],
+      "mutable_finding_ids": [],
+      "upstream_finding_ids": [],
+      "canvas_compaction_finding_ids": [],
+      "human_finding_ids": [],
+      "deferred_minor_finding_ids": [
+        "VIS-001"
+      ],
+      "promoted_text_aesthetic_finding_ids": [],
+      "promoted_safe_focal_finding_ids": [],
+      "deferred_semantic_info_finding_ids": [],
+      "background_focal_authorizations": [],
+      "bounded_mutable_revision_allowed_with_upstream_findings": false,
+      "upstream_findings_block_final_approval": false,
+      "failed_metric_ids": [],
+      "instructions": [],
+      "repair_operations": [],
+      "phase4_action_requests": []
+    },
+    "validation_report": {
+      "schema": "clearvis_phase5_simple_validation_report_v1",
+      "policy_version": "phase5_simple_metric_policy_v6_safe_focal_and_text_aesthetic_promotion",
+      "status": "pass",
+      "acceptance_rule": "Pass only when all five issue-count metrics are less than or equal to zero. Actionable minor text-aesthetic findings are promoted to bounded styling failures, and safe agent-proposed minor focal patches are promoted after deterministic authorization; other minor visual findings remain recommendations. Semantic defects remain zero-tolerance.",
+      "visual_severity_floor": "major_plus_actionable_text_aesthetic_and_safe_focal_minor",
+      "promoted_minor_focal_finding_ids": [],
+      "metrics": [
+        {
+          "metric_id": "immutable_safety",
+          "label": "Immutable and render safety",
+          "definition": "Failed deterministic ownership, clipping, overlap, aspect-ratio, or immutable-content gates.",
+          "value": 0,
+          "unit": "issues",
+          "operator": "<=",
+          "threshold": 0,
+          "status": "pass",
+          "evidence_ids": [],
+          "route_on_fail": "reject_handoff"
+        },
+        {
+          "metric_id": "semantic_accuracy",
+          "label": "Semantic accuracy",
+          "definition": "Gemini semantic findings at minor severity or above. Every reported semantic defect must be resolved.",
+          "value": 0,
+          "unit": "issues",
+          "operator": "<=",
+          "threshold": 0,
+          "status": "pass",
+          "evidence_ids": [],
+          "route_on_fail": "upstream_regeneration"
+        },
+        {
+          "metric_id": "visual_readability",
+          "label": "Visual readability",
+          "definition": "Claude legibility, contrast, overlap, chart-readability, or map-readability findings at the configured visual severity floor.",
+          "value": 0,
+          "unit": "issues",
+          "operator": "<=",
+          "threshold": 0,
+          "status": "pass",
+          "evidence_ids": [],
+          "route_on_fail": "bounded_mutable_repair_or_human"
+        },
+        {
+          "metric_id": "layout_efficiency",
+          "label": "Layout efficiency",
+          "definition": "Claude layout, whitespace, or hierarchy findings at the configured visual severity floor, plus deterministic high content-stretch risk.",
+          "value": 0,
+          "unit": "issues",
+          "operator": "<=",
+          "threshold": 0,
+          "status": "pass",
+          "evidence_ids": [],
+          "route_on_fail": "bounded_layout_repair_or_phase4_shortening"
+        },
+        {
+          "metric_id": "aesthetic_integration",
+          "label": "Aesthetic integration",
+          "definition": "Claude background, theme, color, focal-media, or generated-media findings at the configured visual severity floor. Actionable minor text-aesthetic findings are included when the dedicated text-aesthetic policy is enabled; agent-proposed minor focal patches are included only after deterministic authorization.",
+          "value": 0,
+          "unit": "issues",
+          "operator": "<=",
+          "threshold": 0,
+          "status": "pass",
+          "evidence_ids": [],
+          "route_on_fail": "bounded_mutable_repair_or_human"
+        }
+      ],
+      "failed_metric_ids": [],
+      "warning_signals": []
+    },
+    "repair_prompt": {
+      "schema": "clearvis_phase5_repair_prompt_v1",
+      "status": "not_required",
+      "target": null,
+      "automatic_execution_allowed": false,
+      "bounded_mutable_execution_allowed": false,
+      "failed_metric_ids": [],
+      "prompt": null
+    }
+  },
+  "selection": {
+    "round": 2,
+    "directory": "selected",
+    "source_directory": "data/run_records/chart30\\cases\\req_006\\phase5\\round_2",
+    "initial_artifact_preserved": true
+  },
+  "outputs": {
+    "input_lock": "input_lock.json",
+    "summary": "REVIEW_SUMMARY.md",
+    "validation_report": "VALIDATION_REPORT.md",
+    "validation_report_json": "validation_report.json",
+    "repair_prompt": "REPAIR_PROMPT.md",
+    "repair_prompt_json": "repair_prompt.json",
+    "selected": "selected"
+  }
+}

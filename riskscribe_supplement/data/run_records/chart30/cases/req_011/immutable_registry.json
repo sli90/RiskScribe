@@ -1,0 +1,728 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "comparison",
+        "location",
+        "request_scope",
+        "series_comparison",
+        "series_summary"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "request.type",
+        "comparison.series_summary"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Elmore's rainfall total tops Autauga",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Elmore's rainfall total tops Autauga",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value",
+        "comparison"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Period precipitation gap",
+        "value": 18.24,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 8,
+        "comparison_metric": "total_difference",
+        "comparison_intent": "series_comparison",
+        "higher_series": "Elmore",
+        "series_statistics": [
+          {
+            "series": "Autauga",
+            "record_count": 4,
+            "total": 344.92,
+            "minimum": 55.02,
+            "maximum": 107.82,
+            "range": 52.8
+          },
+          {
+            "series": "Elmore",
+            "record_count": 4,
+            "total": 363.16,
+            "minimum": 65.06,
+            "maximum": 106.53,
+            "range": 41.47
+          }
+        ],
+        "comparison_analysis": {
+          "left_series": "Autauga",
+          "right_series": "Elmore",
+          "matched_period_count": 4,
+          "left_higher_period_count": 2,
+          "right_higher_period_count": 2,
+          "tied_period_count": 0,
+          "largest_gap": {
+            "date": "Summer",
+            "difference_in": 11.62,
+            "higher_series": "Elmore"
+          },
+          "month_to_month_changes": {
+            "Autauga": {
+              "largest_rise": {
+                "from_date": "Fall",
+                "to_date": "Spring",
+                "change": 52.8
+              },
+              "largest_fall": {
+                "from_date": "Spring",
+                "to_date": "Summer",
+                "change": -19.54
+              }
+            },
+            "Elmore": {
+              "largest_rise": {
+                "from_date": "Fall",
+                "to_date": "Spring",
+                "change": 41.47
+              },
+              "largest_fall": {
+                "from_date": "Summer",
+                "to_date": "Winter",
+                "change": -8.23
+              }
+            }
+          }
+        },
+        "comparison_summary_display": "Autauga: 344.92 in total; seasonal total range 55.02 to 107.82 in; Elmore: 363.16 in total; seasonal total range 65.06 to 106.53 in.",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"comparison_analysis\": {\"largest_gap\": {\"date\": \"Summer\", \"difference_in\": 11.62, \"higher_series\": \"Elmore\"}, \"left_higher_period_count\": 2, \"left_series\": \"Autauga\", \"matched_period_count\": 4, \"month_to_month_change...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Grouped Bar",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_title": "Autauga vs Elmore precipitation",
+        "chart_subtitle": "Seasonal precipitation totals (in); adjacent bars compare counties within each season.",
+        "comparison_mode": "series_comparison",
+        "series_labels": [
+          "Autauga",
+          "Elmore"
+        ],
+        "mark_semantics": "Each bar is one county-season precipitation total; grouped bars compare the two counties."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtitle\": \"Seasonal precipitation totals (in); adjacent bars compare counties within each season.\", \"chart_subtype\": \"Grouped Bar\", \"chart_title\": \"Autauga vs Elmore precipitation\", \"comparison_mode\": \"series...",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "comparison",
+        "series_summary",
+        "series_comparison"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "comparison.series_summary"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Autauga recorded 344.92 in total with a 55.02 to 107.82 in seasonal total range; Elmore recorded 363.16 in total with a 65.06 to 106.53 in range.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Autauga recorded 344.92 in total with a 55.02 to 107.82 in seasonal total range; Elmore recorded 363.16 in total with a 65.06 to 106.53 in range.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Seasonal totals aggregate the available monthly observations into Winter, Spring, Summer, and Fall.",
+        "Adjacent bars compare the two counties within each season."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Seasonal totals aggregate the available monthly observations into Winter, Spring, Summer, and Fall.\", \"Adjacent bars compare the two counties within each season.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "06_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this comparison",
+      "block_type": "action_text",
+      "content_payload": [
+        "Historical seasonal totals do not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Historical seasonal totals do not represent a current forecast.\"]",
+      "story_order_index": 6,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "series": "Autauga",
+          "category": "Winter",
+          "precipitation_in": 93.8
+        },
+        {
+          "series": "Elmore",
+          "category": "Winter",
+          "precipitation_in": 91.66999999999997
+        },
+        {
+          "series": "Autauga",
+          "category": "Spring",
+          "precipitation_in": 107.82000000000001
+        },
+        {
+          "series": "Elmore",
+          "category": "Spring",
+          "precipitation_in": 106.53000000000002
+        },
+        {
+          "series": "Autauga",
+          "category": "Summer",
+          "precipitation_in": 88.28
+        },
+        {
+          "series": "Elmore",
+          "category": "Summer",
+          "precipitation_in": 99.90000000000002
+        },
+        {
+          "series": "Autauga",
+          "category": "Fall",
+          "precipitation_in": 55.02000000000001
+        },
+        {
+          "series": "Elmore",
+          "category": "Fall",
+          "precipitation_in": 65.05999999999999
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01001",
+        "county": "Autauga",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 603.257383598316,
+        "centroid_latitude": 32.536193221593045,
+        "centroid_longitude": -86.64118899284315
+      },
+      "summary": {
+        "record_count": 8,
+        "evaluation_profile": "precipitation_season_grouped"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "03b38477c773d22c35f0dcc56d88ae270b35302d21e4b73b4d1b7c9a3ee03089",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Autauga",
+            "type": "county",
+            "name": "Autauga",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Elmore",
+            "type": "county",
+            "name": "Elmore",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Autauga and Elmore Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Difference in period precipitation totals",
+        "value": 18.24,
+        "unit": "in",
+        "display": "Difference in period precipitation totals: 18.24 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "comparison"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "18.2",
+          "18.24"
+        ],
+        "numeric_tokens": [
+          "18.2",
+          "18.24"
+        ]
+      },
+      {
+        "fact_id": "comparison.series_summary",
+        "kind": "series_comparison_summary",
+        "label": "County precipitation comparison",
+        "value": {
+          "intent": "series_comparison",
+          "series_statistics": [
+            {
+              "series": "Autauga",
+              "record_count": 4,
+              "total": 344.92,
+              "minimum": 55.02,
+              "maximum": 107.82,
+              "range": 52.8
+            },
+            {
+              "series": "Elmore",
+              "record_count": 4,
+              "total": 363.16,
+              "minimum": 65.06,
+              "maximum": 106.53,
+              "range": 41.47
+            }
+          ]
+        },
+        "unit": "in",
+        "display": "Autauga: 344.92 in total; seasonal total range 55.02 to 107.82 in; Elmore: 363.16 in total; seasonal total range 65.06 to 106.53 in.",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "comparison",
+          "series_summary",
+          "series_comparison"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history"
+        ],
+        "value_numeric_tokens": [
+          "106.5",
+          "106.53",
+          "107.8",
+          "107.82",
+          "344.9",
+          "344.92",
+          "363.16",
+          "363.2",
+          "4",
+          "41.47",
+          "41.5",
+          "52.8",
+          "55",
+          "55.02",
+          "65.06",
+          "65.1"
+        ],
+        "numeric_tokens": [
+          "106.5",
+          "106.53",
+          "107.8",
+          "107.82",
+          "344.9",
+          "344.92",
+          "363.16",
+          "363.2",
+          "4",
+          "41.47",
+          "41.5",
+          "52.8",
+          "55",
+          "55.02",
+          "65.06",
+          "65.1"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "fc51dd163e13c50b3c46d1069dc585fc246d25c23c4390ff61b34d9591faed02"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "comparison",
+      "location",
+      "observation_value",
+      "request_scope",
+      "series_comparison",
+      "series_summary",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "ee5d1463c5a16fcc1843203cbfce6ddf84a25be173de64098b8395722e181e5b"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_072752b359c04393006a6ac8110e2c81a38eb2232f9ed0b069",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 2.428,
+    "usage": {
+      "input_tokens": 2232,
+      "output_tokens": 209,
+      "total_tokens": 2441
+    },
+    "fact_packet_sha256": "ee5d1463c5a16fcc1843203cbfce6ddf84a25be173de64098b8395722e181e5b",
+    "prompt_context_sha256": "a7bd4907393e99514280600ca7abde164a21d50319adbb57ee66d0eaf5d5c27d",
+    "plan": {
+      "angle": "Autauga and Elmore Counties rainfall comparison",
+      "headline": {
+        "role": "headline",
+        "text": "Elmore's rainfall total tops Autauga",
+        "fact_ids": [
+          "request.location",
+          "request.type",
+          "comparison.series_summary"
+        ],
+        "claim_tags": [
+          "comparison",
+          "location",
+          "request_scope",
+          "series_comparison",
+          "series_summary"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Period precipitation gap",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "comparison"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Autauga recorded 344.92 in total with a 55.02 to 107.82 in seasonal total range; Elmore recorded 363.16 in total with a 65.06 to 106.53 in range.",
+          "fact_ids": [
+            "comparison.series_summary"
+          ],
+          "claim_tags": [
+            "comparison",
+            "series_summary",
+            "series_comparison"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.topic"
+      ]
+    },
+    "plan_sha256": "857c2f0da5d8556eb1745c706a2f39d05801710feb4bd99e4836b51028941805",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "ee5d1463c5a16fcc1843203cbfce6ddf84a25be173de64098b8395722e181e5b",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "comparison.series_summary",
+        "hero.value",
+        "request.location",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

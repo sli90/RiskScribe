@@ -1,0 +1,320 @@
+{
+  "source_file": "fema_oea_infographic_fwc-2026-safety_05122026.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain FEMA’s support for U.S. host cities during the FIFA World Cup and summarize funding allocations by state and host city for security, cybersecurity, emergency response, and counter-unmanned aircraft system protection.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "How FEMA is Keeping You\nSafe at the Big Match"
+    },
+    {
+      "reading_order": 2,
+      "text": "FEMA is supporting the USA’s host cities by enhancing\nsecurity and emergency response for all 78 matches."
+    },
+    {
+      "reading_order": 3,
+      "text": "$625\nMILLION"
+    },
+    {
+      "reading_order": 4,
+      "text": "for security,\ncybersecurity and\nemergency response."
+    },
+    {
+      "reading_order": 5,
+      "text": "$221\nMILLION"
+    },
+    {
+      "reading_order": 6,
+      "text": "for Counter-Unmanned\nAircraft Systems (C-UAS)\nand drone protection."
+    },
+    {
+      "reading_order": 7,
+      "text": "Seattle, WA"
+    },
+    {
+      "reading_order": 8,
+      "text": "Kansas City, MO*"
+    },
+    {
+      "reading_order": 9,
+      "text": "New York/\nNew Jersey, NJ**"
+    },
+    {
+      "reading_order": 10,
+      "text": "Boston, MA"
+    },
+    {
+      "reading_order": 11,
+      "text": "Philadelphia, PA"
+    },
+    {
+      "reading_order": 12,
+      "text": "Atlanta, GA"
+    },
+    {
+      "reading_order": 13,
+      "text": "Los Angeles, CA"
+    },
+    {
+      "reading_order": 14,
+      "text": "San Francisco, CA"
+    },
+    {
+      "reading_order": 15,
+      "text": "Houston, TX"
+    },
+    {
+      "reading_order": 16,
+      "text": "Dallas, TX"
+    },
+    {
+      "reading_order": 17,
+      "text": "Miami, FL"
+    },
+    {
+      "reading_order": 18,
+      "text": "* on behalf of Kansas & Missouri\n** on behalf of New York & New Jersey"
+    },
+    {
+      "reading_order": 19,
+      "text": "State"
+    },
+    {
+      "reading_order": 20,
+      "text": "Host City"
+    },
+    {
+      "reading_order": 21,
+      "text": "C-UAS &\nDrone"
+    },
+    {
+      "reading_order": 22,
+      "text": "Security\nAllocation"
+    },
+    {
+      "reading_order": 23,
+      "text": "California"
+    },
+    {
+      "reading_order": 24,
+      "text": "Los Angeles\nSan Francisco"
+    },
+    {
+      "reading_order": 25,
+      "text": "$34.6M"
+    },
+    {
+      "reading_order": 26,
+      "text": "$57.9M\n$61.2M"
+    },
+    {
+      "reading_order": 27,
+      "text": "Florida"
+    },
+    {
+      "reading_order": 28,
+      "text": "Miami"
+    },
+    {
+      "reading_order": 29,
+      "text": "$23.6M"
+    },
+    {
+      "reading_order": 30,
+      "text": "$73.7M"
+    },
+    {
+      "reading_order": 31,
+      "text": "Georgia"
+    },
+    {
+      "reading_order": 32,
+      "text": "Atlanta"
+    },
+    {
+      "reading_order": 33,
+      "text": "$20.3M"
+    },
+    {
+      "reading_order": 34,
+      "text": "$73.4M"
+    },
+    {
+      "reading_order": 35,
+      "text": "Massachusetts"
+    },
+    {
+      "reading_order": 36,
+      "text": "Boston"
+    },
+    {
+      "reading_order": 37,
+      "text": "$21.9M"
+    },
+    {
+      "reading_order": 38,
+      "text": "$46.1M"
+    },
+    {
+      "reading_order": 39,
+      "text": "Missouri*\nKansas"
+    },
+    {
+      "reading_order": 40,
+      "text": "Kansas City"
+    },
+    {
+      "reading_order": 41,
+      "text": "$14.2M\n$5.3M"
+    },
+    {
+      "reading_order": 42,
+      "text": "$59.5M"
+    },
+    {
+      "reading_order": 43,
+      "text": "New York\nNew Jersey**"
+    },
+    {
+      "reading_order": 44,
+      "text": "New York/\nNew Jersey"
+    },
+    {
+      "reading_order": 45,
+      "text": "$21.8M\n$17.7M"
+    },
+    {
+      "reading_order": 46,
+      "text": "$66.2M"
+    },
+    {
+      "reading_order": 47,
+      "text": "Pennsylvania"
+    },
+    {
+      "reading_order": 48,
+      "text": "Philadelphia"
+    },
+    {
+      "reading_order": 49,
+      "text": "$12.5M"
+    },
+    {
+      "reading_order": 50,
+      "text": "$48.5M"
+    },
+    {
+      "reading_order": 51,
+      "text": "Texas"
+    },
+    {
+      "reading_order": 52,
+      "text": "Dallas\nHouston"
+    },
+    {
+      "reading_order": 53,
+      "text": "$30.3M"
+    },
+    {
+      "reading_order": 54,
+      "text": "$51.6M\n$64.7M"
+    },
+    {
+      "reading_order": 55,
+      "text": "Washington"
+    },
+    {
+      "reading_order": 56,
+      "text": "Seattle"
+    },
+    {
+      "reading_order": 57,
+      "text": "$19.5M"
+    },
+    {
+      "reading_order": 58,
+      "text": "$22.3M"
+    },
+    {
+      "reading_order": 59,
+      "text": "Total"
+    },
+    {
+      "reading_order": 60,
+      "text": "$221M"
+    },
+    {
+      "reading_order": 61,
+      "text": "$625M"
+    },
+    {
+      "reading_order": 62,
+      "text": "Security"
+    },
+    {
+      "reading_order": 63,
+      "text": "• Law enforcement & venue\nsecurity"
+    },
+    {
+      "reading_order": 64,
+      "text": "• Crowd management"
+    },
+    {
+      "reading_order": 65,
+      "text": "• Safety infrastructure"
+    },
+    {
+      "reading_order": 66,
+      "text": "Cybersecurity"
+    },
+    {
+      "reading_order": 67,
+      "text": "• Protecting digital\nsystems"
+    },
+    {
+      "reading_order": 68,
+      "text": "• Communications"
+    },
+    {
+      "reading_order": 69,
+      "text": "• Event technology"
+    },
+    {
+      "reading_order": 70,
+      "text": "Emergency Response"
+    },
+    {
+      "reading_order": 71,
+      "text": "• Medical services"
+    },
+    {
+      "reading_order": 72,
+      "text": "• Emergency management"
+    },
+    {
+      "reading_order": 73,
+      "text": "• Disaster preparedness"
+    },
+    {
+      "reading_order": 74,
+      "text": "C-UAS/Drone Protection"
+    },
+    {
+      "reading_order": 75,
+      "text": "• Technology and training to\ndetect, track and mitigate\nunauthorized drones"
+    },
+    {
+      "reading_order": 76,
+      "text": "LEARN MORE ABOUT FEMA’S SUPPORT\nAT FEMA.GOV/FIFAWORLDCUP26"
+    },
+    {
+      "reading_order": 77,
+      "text": "U.S. DEPARTMENT OF\nHOMELAND SECURITY"
+    },
+    {
+      "reading_order": 78,
+      "text": "FEMA"
+    }
+  ],
+  "full_text": "How FEMA is Keeping You\nSafe at the Big Match\n\nFEMA is supporting the USA’s host cities by enhancing\nsecurity and emergency response for all 78 matches.\n\n$625\nMILLION\n\nfor security,\ncybersecurity and\nemergency response.\n\n$221\nMILLION\n\nfor Counter-Unmanned\nAircraft Systems (C-UAS)\nand drone protection.\n\nSeattle, WA\n\nKansas City, MO*\n\nNew York/\nNew Jersey, NJ**\n\nBoston, MA\n\nPhiladelphia, PA\n\nAtlanta, GA\n\nLos Angeles, CA\n\nSan Francisco, CA\n\nHouston, TX\n\nDallas, TX\n\nMiami, FL\n\n* on behalf of Kansas & Missouri\n** on behalf of New York & New Jersey\n\nState\n\nHost City\n\nC-UAS &\nDrone\n\nSecurity\nAllocation\n\nCalifornia\n\nLos Angeles\nSan Francisco\n\n$34.6M\n\n$57.9M\n$61.2M\n\nFlorida\n\nMiami\n\n$23.6M\n\n$73.7M\n\nGeorgia\n\nAtlanta\n\n$20.3M\n\n$73.4M\n\nMassachusetts\n\nBoston\n\n$21.9M\n\n$46.1M\n\nMissouri*\nKansas\n\nKansas City\n\n$14.2M\n$5.3M\n\n$59.5M\n\nNew York\nNew Jersey**\n\nNew York/\nNew Jersey\n\n$21.8M\n$17.7M\n\n$66.2M\n\nPennsylvania\n\nPhiladelphia\n\n$12.5M\n\n$48.5M\n\nTexas\n\nDallas\nHouston\n\n$30.3M\n\n$51.6M\n$64.7M\n\nWashington\n\nSeattle\n\n$19.5M\n\n$22.3M\n\nTotal\n\n$221M\n\n$625M\n\nSecurity\n\n• Law enforcement & venue\nsecurity\n\n• Crowd management\n\n• Safety infrastructure\n\nCybersecurity\n\n• Protecting digital\nsystems\n\n• Communications\n\n• Event technology\n\nEmergency Response\n\n• Medical services\n\n• Emergency management\n\n• Disaster preparedness\n\nC-UAS/Drone Protection\n\n• Technology and training to\ndetect, track and mitigate\nunauthorized drones\n\nLEARN MORE ABOUT FEMA’S SUPPORT\nAT FEMA.GOV/FIFAWORLDCUP26\n\nU.S. DEPARTMENT OF\nHOMELAND SECURITY\n\nFEMA"
+}

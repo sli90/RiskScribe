@@ -1,0 +1,72 @@
+{
+  "source_file": "keep-your-lungs-healthy-infographics-for-twitter-final-smoke.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how quitting smoking helps keep lungs healthy by reducing respiratory health risks, advise avoiding secondhand smoke, and provide a resource for more information.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Keep Your Lungs Healthy"
+    },
+    {
+      "reading_order": 2,
+      "text": "DON’T SMOKE"
+    },
+    {
+      "reading_order": 3,
+      "text": "Quit smoking to reduce:"
+    },
+    {
+      "reading_order": 4,
+      "text": "•  The risk of COPD and\n   other conditions"
+    },
+    {
+      "reading_order": 5,
+      "text": "•  Lung infections"
+    },
+    {
+      "reading_order": 6,
+      "text": "•  Asthma symptoms"
+    },
+    {
+      "reading_order": 7,
+      "text": "•  Breathing problems"
+    },
+    {
+      "reading_order": 8,
+      "text": "Avoid secondhand\nsmoke"
+    },
+    {
+      "reading_order": 9,
+      "text": "Steer clear of areas\nwhere smoking is\nallowed."
+    },
+    {
+      "reading_order": 10,
+      "text": "Learn more at"
+    },
+    {
+      "reading_order": 11,
+      "text": "nhlbi.nih.gov/breathebetter"
+    },
+    {
+      "reading_order": 12,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 13,
+      "text": "NIH"
+    },
+    {
+      "reading_order": 14,
+      "text": "National Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 15,
+      "text": "LEARN MORE"
+    },
+    {
+      "reading_order": 16,
+      "text": "BREATHE BETTER®"
+    }
+  ],
+  "full_text": "Keep Your Lungs Healthy\n\nDON’T SMOKE\n\nQuit smoking to reduce:\n\n•  The risk of COPD and\n   other conditions\n\n•  Lung infections\n\n•  Asthma symptoms\n\n•  Breathing problems\n\nAvoid secondhand\nsmoke\n\nSteer clear of areas\nwhere smoking is\nallowed.\n\nLearn more at\n\nnhlbi.nih.gov/breathebetter\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\n\nNational Heart, Lung,\nand Blood Institute\n\nLEARN MORE\n\nBREATHE BETTER®"
+}

@@ -1,0 +1,48 @@
+{
+  "source_file": "nhlbi-infographics-asthma-in-hispanic-latino-mini-infographic-spanish.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the disproportionate burden of asthma among Hispanic/Latino children, especially Puerto Rican children, and encourage asthma management through symptom-control measures and consultation with a pediatrician about an asthma action plan.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "El asma no tiene que\ninterponerse en su camino."
+    },
+    {
+      "reading_order": 2,
+      "text": "Los niños hispanos/latinos padecen una elevada carga de\nasma, incluso tienen más probabilidades que los niños blancos\nde ser hospitalizados por esta afección. La carga del asma es\nespecialmente grande para los niños puertorriqueños, que\ntienen tres veces más probabilidades de padecer asma que\nlos niños blancos."
+    },
+    {
+      "reading_order": 3,
+      "text": "¿LAS BUENAS NOTICIAS?"
+    },
+    {
+      "reading_order": 4,
+      "text": "Las personas con asma\npueden tomar medidas para\ncontrolar los síntomas y llevar\nuna vida plena y activa."
+    },
+    {
+      "reading_order": 5,
+      "text": "Hable con su pediatra para establecer\nun plan de acción contra el asma."
+    },
+    {
+      "reading_order": 6,
+      "text": "nhlbi.nih.gov/breathebetter"
+    },
+    {
+      "reading_order": 7,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 8,
+      "text": "NIH"
+    },
+    {
+      "reading_order": 9,
+      "text": "National Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 10,
+      "text": "LEARN MORE\nBREATHE BETTER®"
+    }
+  ],
+  "full_text": "El asma no tiene que\ninterponerse en su camino.\n\nLos niños hispanos/latinos padecen una elevada carga de\nasma, incluso tienen más probabilidades que los niños blancos\nde ser hospitalizados por esta afección. La carga del asma es\nespecialmente grande para los niños puertorriqueños, que\ntienen tres veces más probabilidades de padecer asma que\nlos niños blancos.\n\n¿LAS BUENAS NOTICIAS?\n\nLas personas con asma\npueden tomar medidas para\ncontrolar los síntomas y llevar\nuna vida plena y activa.\n\nHable con su pediatra para establecer\nun plan de acción contra el asma.\n\nnhlbi.nih.gov/breathebetter\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\n\nNational Heart, Lung,\nand Blood Institute\n\nLEARN MORE\nBREATHE BETTER®"
+}

@@ -1,0 +1,48 @@
+{
+  "source_file": "fire-safety.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Provide wildfire safety guidance explaining how to prevent fires and when to evacuate.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "WILDFIRE SAFETY"
+    },
+    {
+      "reading_order": 2,
+      "text": "Properly discard cigarettes."
+    },
+    {
+      "reading_order": 3,
+      "text": "Keep vehicles off of dry grass."
+    },
+    {
+      "reading_order": 4,
+      "text": "Avoid activities with open flames or sparks."
+    },
+    {
+      "reading_order": 5,
+      "text": "Avoid power equipment that creates sparks ."
+    },
+    {
+      "reading_order": 6,
+      "text": "Obey burn bans."
+    },
+    {
+      "reading_order": 7,
+      "text": "Evacuate if fire/smoke is heading your way."
+    },
+    {
+      "reading_order": 8,
+      "text": "Evacuate if ordered to do so by local officials."
+    },
+    {
+      "reading_order": 9,
+      "text": "weather.gov/fire"
+    },
+    {
+      "reading_order": 10,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE"
+    }
+  ],
+  "full_text": "WILDFIRE SAFETY\n\nProperly discard cigarettes.\n\nKeep vehicles off of dry grass.\n\nAvoid activities with open flames or sparks.\n\nAvoid power equipment that creates sparks .\n\nObey burn bans.\n\nEvacuate if fire/smoke is heading your way.\n\nEvacuate if ordered to do so by local officials.\n\nweather.gov/fire\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE"
+}

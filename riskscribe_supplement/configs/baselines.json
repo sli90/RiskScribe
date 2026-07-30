@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "image_generation": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "high"
+  },
+  "code_interpreter": {
+    "model": "gpt-5.4",
+    "max_output_tokens": 4000
+  }
+}

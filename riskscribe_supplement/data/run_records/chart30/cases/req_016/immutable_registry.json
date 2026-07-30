@@ -1,0 +1,625 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location",
+        "request_scope"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "request.type"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Madison County, AL rainfall history",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Madison County, AL rainfall history",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Selected period precipitation total",
+        "value": 53.71,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 12,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Selected period precipitation total\", \"provenance_class\": \"A\", \"record_count\": 12, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value\": 53.71}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Line Graph",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtype\": \"Line Graph\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "historical_scope",
+        "freshness"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "observation.period"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "03_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Jan 2025 to Dec 2025.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Jan 2025 to Dec 2025.",
+      "story_order_index": 3,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "04_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About this record",
+      "block_type": "action_text",
+      "content_payload": [
+        "Each value is paired with its recorded date and precipitation unit.",
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Each value is paired with its recorded date and precipitation unit.\", \"The selected period is historical and does not represent a current forecast.\"]",
+      "story_order_index": 4,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "06_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About this record",
+      "block_type": "action_text",
+      "content_payload": [
+        "Change is interpreted within observations from the same source."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Change is interpreted within observations from the same source.\"]",
+      "story_order_index": 6,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "07_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "story_order_index": 7,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "date": "2025-01-01",
+          "series": "Madison",
+          "precipitation_in": 4.24
+        },
+        {
+          "date": "2025-02-01",
+          "series": "Madison",
+          "precipitation_in": 5.639999999999999
+        },
+        {
+          "date": "2025-03-01",
+          "series": "Madison",
+          "precipitation_in": 6.089999999999999
+        },
+        {
+          "date": "2025-04-01",
+          "series": "Madison",
+          "precipitation_in": 6.219999999999999
+        },
+        {
+          "date": "2025-05-01",
+          "series": "Madison",
+          "precipitation_in": 9.74
+        },
+        {
+          "date": "2025-06-01",
+          "series": "Madison",
+          "precipitation_in": 5.27
+        },
+        {
+          "date": "2025-07-01",
+          "series": "Madison",
+          "precipitation_in": 2.53
+        },
+        {
+          "date": "2025-08-01",
+          "series": "Madison",
+          "precipitation_in": 2.0499999999999994
+        },
+        {
+          "date": "2025-09-01",
+          "series": "Madison",
+          "precipitation_in": 3.8199999999999994
+        },
+        {
+          "date": "2025-10-01",
+          "series": "Madison",
+          "precipitation_in": 3.49
+        },
+        {
+          "date": "2025-11-01",
+          "series": "Madison",
+          "precipitation_in": 2.4399999999999995
+        },
+        {
+          "date": "2025-12-01",
+          "series": "Madison",
+          "precipitation_in": 2.18
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01089",
+        "county": "Madison",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 811.451811001236,
+        "centroid_latitude": 34.76254371198812,
+        "centroid_longitude": -86.55161078600217
+      },
+      "summary": {
+        "record_count": 12,
+        "evaluation_profile": "precipitation_single_series"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "24614ef0b9d9be97ac88f4c39e2d8c918ba02dc4d68bcce00ca473cab304fe5b",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Show Madison County, Alabama",
+          "type": "county",
+          "name": "Madison",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Madison County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "history_report",
+        "unit": null,
+        "display": "history report",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start": "2025-01-01",
+          "end": "2025-12-01"
+        },
+        "unit": null,
+        "display": "Jan 2025 to Dec 2025",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Precipitation total over selected period",
+        "value": 53.71,
+        "unit": "in",
+        "display": "Precipitation total over selected period: 53.71 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "53.7",
+          "53.71"
+        ],
+        "numeric_tokens": [
+          "53.7",
+          "53.71"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "dae89abc4f2d2066fc5ba67a72c9e73b9e020965faa1b506f4e07ee48d1c404b"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start': '2025-01-01', 'end': '2025-12-01'}",
+      "observation_period_value": {
+        "start": "2025-01-01",
+        "end": "2025-12-01"
+      },
+      "observation_period_display": "Jan 2025 to Dec 2025",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2025)",
+      "date": null,
+      "years": [
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "f8b9e820f613545e8bca409e3103a2f83ae8a250fb26ee0aaf48af0744511e9f"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_055d8b692046ae61006a6acbb7a19081a2acf23db705574de3",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 1.926,
+    "usage": {
+      "input_tokens": 2120,
+      "output_tokens": 155,
+      "total_tokens": 2275
+    },
+    "fact_packet_sha256": "f8b9e820f613545e8bca409e3103a2f83ae8a250fb26ee0aaf48af0744511e9f",
+    "prompt_context_sha256": "2c76c046ded35e9203818ce42002e4a07d68f7cf6174466989a7cebe4ba26c3c",
+    "plan": {
+      "angle": "Madison County, AL rainfall history",
+      "headline": {
+        "role": "headline",
+        "text": "Madison County, AL rainfall history",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "request.type"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "request_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Selected period precipitation total",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Jan 2025 to Dec 2025.",
+          "fact_ids": [
+            "observation.period"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "e080f61a0c0d9ec17d416d878bec07bfccdc4e1c35c1f62088254ea6c639277b",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "f8b9e820f613545e8bca409e3103a2f83ae8a250fb26ee0aaf48af0744511e9f",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

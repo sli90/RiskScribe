@@ -1,0 +1,36 @@
+{
+  "source_file": "hr-november-18-1867.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the historical earthquake and tsunami in the U.S. Virgin Islands, including its impact on the USS Monongahela along the St. Croix shoreline.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Today in\nTsunami History"
+    },
+    {
+      "reading_order": 2,
+      "text": "November 18, 1867"
+    },
+    {
+      "reading_order": 3,
+      "text": "U.S. Virgin Islands Earthquake and Tsunami"
+    },
+    {
+      "reading_order": 4,
+      "text": "Pictured: The tsunami grounded the USS\nMonongahela on the Frederiksted, St. Croix, shoreline"
+    },
+    {
+      "reading_order": 5,
+      "text": "Photo credit: Naval History and Heritage Command"
+    },
+    {
+      "reading_order": 6,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE"
+    },
+    {
+      "reading_order": 7,
+      "text": "weather.gov/tsunamisafety"
+    }
+  ],
+  "full_text": "Today in\nTsunami History\n\nNovember 18, 1867\n\nU.S. Virgin Islands Earthquake and Tsunami\n\nPictured: The tsunami grounded the USS\nMonongahela on the Frederiksted, St. Croix, shoreline\n\nPhoto credit: Naval History and Heritage Command\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE\n\nweather.gov/tsunamisafety"
+}

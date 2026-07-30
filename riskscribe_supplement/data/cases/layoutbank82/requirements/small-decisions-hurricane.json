@@ -1,0 +1,40 @@
+{
+  "source_file": "small-decisions-hurricane.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Provide hurricane preparedness guidance by explaining how small decisions can improve safety and instructing people to keep fuel available, know their evacuation zone, and operate generators at a safe distance.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "HURRICANES"
+    },
+    {
+      "reading_order": 2,
+      "text": "Small Decisions can have a\nBIG IMPACT."
+    },
+    {
+      "reading_order": 3,
+      "text": "• Keep your gas tank full"
+    },
+    {
+      "reading_order": 4,
+      "text": "• Find out your evacuation zone"
+    },
+    {
+      "reading_order": 5,
+      "text": "• Have a long extension cord to keep your\ngenerator at a safe distance"
+    },
+    {
+      "reading_order": 6,
+      "text": "Don’t let a bad decision be your last."
+    },
+    {
+      "reading_order": 7,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 8,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "HURRICANES\n\nSmall Decisions can have a\nBIG IMPACT.\n\n• Keep your gas tank full\n\n• Find out your evacuation zone\n\n• Have a long extension cord to keep your\ngenerator at a safe distance\n\nDon’t let a bad decision be your last.\n\nNOAA\n\nweather.gov"
+}

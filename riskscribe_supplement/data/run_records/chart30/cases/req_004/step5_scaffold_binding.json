@@ -1,0 +1,584 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:22:08+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "f1a7fb9a920fadeb9d82bd3c4b3a30aa9d6ccce49cfa33c7bcc5b2a214b3b553",
+  "narrative_plan_sha256": "ee8f5feea2d3e3d4f9528124bf0907c6de09631f317779c934990156bf9ec907",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "2",
+    "variant_id_within_framework": "0",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 2 - text-dominant",
+    "document_id": "020_7-2024-red-flag-warning",
+    "layout_candidate_score": 0.741877
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "dc01ce61b3a19b199c61add217e969a522783b196a18830bf5efa959fb297b0c",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 309,
+      "total_text_characters": 309,
+      "critical_characters": 225,
+      "average_action_length": 75.0,
+      "maximum_atom_length": 80,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 47,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 225,
+      "source_characters": 37,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "dc01ce61b3a19b199c61add217e969a522783b196a18830bf5efa959fb297b0c"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Rainfall in Madison and Montgomery Counties, AL",
+      "content_payload": "Rainfall in Madison and Montgomery Counties, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location"
+      ],
+      "claim_tags": [
+        "topic",
+        "location"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.604375,
+          "y1": 0.232427366447985,
+          "x2": 0.88875,
+          "y2": 0.3139643861293346,
+          "cx": 0.7465625,
+          "cy": 0.2731958762886598,
+          "width": 0.28437500000000004,
+          "height": 0.08153701968134958,
+          "aspect_ratio": 3.48767959770115
+        },
+        "area_fraction": 0.02318708997188379,
+        "primary_cell": "top_right",
+        "detector_score": 0.5281,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "dd91998b0613f86026c52a93448b27fc1f5037f7d27b81f4e00dc21b5a9dfa10",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "dd91998b0613f86026c52a93448b27fc1f5037f7d27b81f4e00dc21b5a9dfa10"
+      },
+      "atom_source_block_snapshot_sha256": "942ff028f376ba5692dbcea355c88110baa91ce3fdb437ff6bdb35d19aa112d2",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"request.type\", \"hero.value\"], \"label\": \"Recorded precipitation represented\", \"provenance_class\": \"A\", \"record_count\": 8, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded precipitation represented",
+        "value": 713.31,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 8,
+        "fact_ids": [
+          "request.type",
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.type",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "request_scope",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.036875,
+          "y1": 0.04592314901593252,
+          "x2": 0.958125,
+          "y2": 0.14339268978444236,
+          "cx": 0.4975,
+          "cy": 0.09465791940018745,
+          "width": 0.92125,
+          "height": 0.09746954076850983,
+          "aspect_ratio": 9.451670673076924
+        },
+        "area_fraction": 0.08979381443298969,
+        "primary_cell": "top_left",
+        "detector_score": 0.7703,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "c81bd4859babb57e410b92d1f29426bc72e204e8e8db614717f9424b2bf6d9e0",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "c81bd4859babb57e410b92d1f29426bc72e204e8e8db614717f9424b2bf6d9e0"
+      },
+      "atom_source_block_snapshot_sha256": "8855adcd2f72717f0557413c8fd437ac2c51758e0e5caf8879ec37547205bf92",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Stacked Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Stacked Bar",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.03125,
+          "y1": 0.8116213683223993,
+          "x2": 0.466875,
+          "y2": 0.9540768509840675,
+          "cx": 0.2490625,
+          "cy": 0.8828491096532334,
+          "width": 0.435625,
+          "height": 0.1424554826616682,
+          "aspect_ratio": 3.057972861842106
+        },
+        "area_fraction": 0.0620571696344892,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.5417,
+        "assignment_score": 0.634954,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "9cde3181be70aacfb60d3cccc5069bbd92bbc6e5339f36e98ab22eaa6fe00025",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "9cde3181be70aacfb60d3cccc5069bbd92bbc6e5339f36e98ab22eaa6fe00025"
+      },
+      "atom_source_block_snapshot_sha256": "eac16ac2bf9b2242fe50371588c3d30af4f334d9a737f853804d1f5486a93058",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Each bar represents one county and is divided into seasonal segments.\"]",
+      "content_payload": [
+        "Each bar represents one county and is divided into seasonal segments."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this composition",
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.034375,
+          "y1": 0.42642924086223055,
+          "x2": 0.46875,
+          "y2": 0.619493908153702,
+          "cx": 0.2515625,
+          "cy": 0.5229615745079663,
+          "width": 0.434375,
+          "height": 0.19306466729147143,
+          "aspect_ratio": 2.2498938106796116
+        },
+        "area_fraction": 0.08386246485473291,
+        "primary_cell": "middle_left",
+        "detector_score": 0.971,
+        "assignment_score": 0.84226,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "9c6c7d86286d382a98eab31cfa76f3801bb6d652a924cd23fa1ad92f29961248",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "9c6c7d86286d382a98eab31cfa76f3801bb6d652a924cd23fa1ad92f29961248"
+      },
+      "atom_source_block_snapshot_sha256": "638a125053ca3fbb5807644c190bf466187586a9bf28bef8687897d4527aa4a3",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_02",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Segment length encodes that county-season share of the combined retrieved total.\"]",
+      "content_payload": [
+        "Segment length encodes that county-season share of the combined retrieved total."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this composition",
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.03375,
+          "y1": 0.6560449859418932,
+          "x2": 0.461875,
+          "y2": 0.7919400187441424,
+          "cx": 0.2478125,
+          "cy": 0.7239925023430178,
+          "width": 0.428125,
+          "height": 0.13589503280224924,
+          "aspect_ratio": 3.1504094827586218
+        },
+        "area_fraction": 0.05818006091846295,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9253,
+        "assignment_score": 0.804064,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "3940d6f670ef9c64d8faf4e9bd518a63be315a151b626d11c5a4d921dec201d3",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_02": "3940d6f670ef9c64d8faf4e9bd518a63be315a151b626d11c5a4d921dec201d3"
+      },
+      "atom_source_block_snapshot_sha256": "638a125053ca3fbb5807644c190bf466187586a9bf28bef8687897d4527aa4a3",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_03",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_03",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this composition",
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5825,
+          "y1": 0.6654170571696345,
+          "x2": 0.92625,
+          "y2": 0.7478912839737581,
+          "cx": 0.754375,
+          "cy": 0.7066541705716963,
+          "width": 0.34375,
+          "height": 0.08247422680412364,
+          "aspect_ratio": 4.1679687500000036
+        },
+        "area_fraction": 0.0283505154639175,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9533,
+        "assignment_score": 0.660882,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_03",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8"
+      },
+      "atom_source_block_snapshot_sha256": "638a125053ca3fbb5807644c190bf466187586a9bf28bef8687897d4527aa4a3",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "020_7-2024-red-flag-warning",
+        "page_index": 0,
+        "block_index": 11,
+        "layout_type": "footer",
+        "bbox_norm": {
+          "x1": 0.788125,
+          "y1": 0.9559512652296157,
+          "x2": 0.898125,
+          "y2": 0.9878163074039362,
+          "cx": 0.8431249999999999,
+          "cy": 0.971883786316776,
+          "width": 0.10999999999999999,
+          "height": 0.03186504217432051,
+          "aspect_ratio": 3.4520588235294127
+        },
+        "area_fraction": 0.003505154639175256,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.7951,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d"
+      },
+      "atom_source_block_snapshot_sha256": "0d838bb9b0275ab2e940b907c2bf6948619e4b6cb2f49034571691c23de46477",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "dc01ce61b3a19b199c61add217e969a522783b196a18830bf5efa959fb297b0c",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 3,
+        "groups": [
+          [
+            "action_01"
+          ],
+          [
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 2,
+    "action_atom_count": 3,
+    "action_panel_count": 3,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "020_7-2024-red-flag-warning",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 7,
+    "bound_slot_count": 7,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

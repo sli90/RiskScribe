@@ -1,0 +1,56 @@
+{
+  "source_file": "PHE_2018.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize annual personal health care spending in the U.S. over the period presented, highlighting the latest total and its year-over-year increase.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Personal health care spending"
+    },
+    {
+      "reading_order": 2,
+      "text": "In 2018, personal health care spending\nin the U.S. totaled $3.08 trillion—a 4.1%\nincrease from 2017."
+    },
+    {
+      "reading_order": 3,
+      "text": "#HealthUS"
+    },
+    {
+      "reading_order": 4,
+      "text": "Personal health care spending,\nin trillions"
+    },
+    {
+      "reading_order": 5,
+      "text": "$2.71"
+    },
+    {
+      "reading_order": 6,
+      "text": "2015"
+    },
+    {
+      "reading_order": 7,
+      "text": "$2.84"
+    },
+    {
+      "reading_order": 8,
+      "text": "2016"
+    },
+    {
+      "reading_order": 9,
+      "text": "$2.95"
+    },
+    {
+      "reading_order": 10,
+      "text": "2017"
+    },
+    {
+      "reading_order": 11,
+      "text": "$3.08"
+    },
+    {
+      "reading_order": 12,
+      "text": "2018"
+    }
+  ],
+  "full_text": "Personal health care spending\n\nIn 2018, personal health care spending\nin the U.S. totaled $3.08 trillion—a 4.1%\nincrease from 2017.\n\n#HealthUS\n\nPersonal health care spending,\nin trillions\n\n$2.71\n\n2015\n\n$2.84\n\n2016\n\n$2.95\n\n2017\n\n$3.08\n\n2018"
+}

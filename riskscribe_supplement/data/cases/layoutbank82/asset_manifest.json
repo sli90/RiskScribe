@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "evaluation": "layoutbank82_filename_matched",
+  "requirements": {
+    "count": 82,
+    "bytes": 311004,
+    "tree_sha256": "5243ddcf967598cf2a39466209a494b185b50f5fb156de121fea3d3ccd61ce7e"
+  },
+  "catalog": {
+    "path": "clearvis/resources/layoutbank/layoutbank_catalog.csv",
+    "bytes": 139735,
+    "sha256": "f4ae434426d6233c9cc482bf450f86fd2324dda3819564d078da7dc0e889a680"
+  },
+  "required_originals": {
+    "count": 82,
+    "bytes": 97181246,
+    "tree_sha256": "b93f837ac491336f9dd76821bc3df15a89638036948a8789265b2aeb081d7e70"
+  }
+}

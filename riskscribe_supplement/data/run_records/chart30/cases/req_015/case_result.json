@@ -1,0 +1,209 @@
+{
+  "case_id": "req_015",
+  "cohort": "standard_20",
+  "implementation_version": "1.0.0",
+  "status": "completed",
+  "requirement": "Compare 2025 recorded precipitation totals in Blount, Calhoun, Cherokee, Coffee, Escambia, and Geneva Counties, Alabama.",
+  "topic": "precipitation",
+  "locations": [
+    "Blount",
+    "Calhoun",
+    "Cherokee",
+    "Coffee",
+    "Escambia",
+    "Geneva"
+  ],
+  "data_profile": "precipitation_county_totals",
+  "source_target_ids": [
+    "precipitation_history"
+  ],
+  "target_subtype": "Dot Chart",
+  "selected_subtype": "Dot Chart",
+  "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+  "expected_category": "categorical_comparison",
+  "elected_category": "categorical_comparison",
+  "layout": {
+    "framework_id": "0",
+    "variant_label": "figure-dominant",
+    "document_id": "376_tropical-storms-2023"
+  },
+  "layout_assignment": {
+    "document_id": "376_tropical-storms-2023",
+    "compatibility_rank": 16,
+    "compatibility_score": 0.856914,
+    "framework_variant": "Framework 0 - figure-dominant",
+    "canvas": {
+      "width": 1921.0,
+      "height": 1080.0,
+      "aspect_ratio": 1.778703703703704,
+      "orientation": "landscape"
+    },
+    "chart_slot": {
+      "preference": "wide",
+      "preferred_band_passed": true,
+      "target_aspect_ratio": 1.6,
+      "primary_slot_aspect_ratio": 1.153281,
+      "log_aspect_distance": 0.327393,
+      "visual_slot_count": 1,
+      "visual_slots": [
+        {
+          "block_id": "data_visual_01",
+          "block_type": "chart",
+          "area_fraction": 0.236975,
+          "physical_aspect_ratio": 1.153281
+        }
+      ]
+    },
+    "final_acceptance_eligible": true
+  },
+  "pipeline_status": "revised_approved",
+  "review": {
+    "status": "revised_approved",
+    "selected_round": 1,
+    "rounds_executed": 2,
+    "final_decision": {
+      "summary": "The five-metric scorecard is pass. Deterministic routing selected 0 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+      "status": "approved",
+      "mutable_revision_required": false,
+      "upstream_revision_required": false,
+      "phase4_compaction_required": false,
+      "human_review_required": false,
+      "hard_gate_failure_ids": [],
+      "mutable_finding_ids": [],
+      "upstream_finding_ids": [],
+      "canvas_compaction_finding_ids": [],
+      "human_finding_ids": [],
+      "deferred_minor_finding_ids": [
+        "VIS-001",
+        "VIS-002"
+      ],
+      "promoted_text_aesthetic_finding_ids": [],
+      "promoted_safe_focal_finding_ids": [],
+      "deferred_semantic_info_finding_ids": [],
+      "background_focal_authorizations": [],
+      "bounded_mutable_revision_allowed_with_upstream_findings": false,
+      "upstream_findings_block_final_approval": false,
+      "failed_metric_ids": [],
+      "instructions": [],
+      "repair_operations": [],
+      "phase4_action_requests": []
+    },
+    "actual_calls": {
+      "gemini": 1,
+      "claude": 2,
+      "openai_revision_rounds": 1
+    },
+    "revision_round_limit": 2
+  },
+  "duration_seconds": 433.42,
+  "usecase_sha256": "1a5363e1c4ebc720a5614452068dfc5ed88d95f2f4dc3428d5b0b3a107a6ae80",
+  "layout_assignment_sha256": "24cacde6a019c37fd3bb6761f1ea8ce639af0b532618fc96e3a1ffe751487bb9",
+  "immutable_input_sha256": "f07a2f71be5f3b3f02cc9c80cbe00b0452b11f9e370f48fd62d1d33b7a94006c",
+  "execution": {
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "layout_selection_mode": "atom_compatible",
+    "layout_candidate_limit": 12,
+    "aesthetic_batch_context_sha256": "1204857b0c3ec6785e8396a154bd865e16ba7811b096a1a7a0fb3599ab6c6a72",
+    "tonal_mode": "dark"
+  },
+  "artifacts": {
+    "final_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/final.png",
+    "initial_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/initial.png",
+    "review_manifest": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/phase5/review_manifest.json",
+    "step2": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/step2_story_spec.json",
+    "step5": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/step5_scaffold_binding.json",
+    "layout_choice": "outputs/chart30_dark_mixed_agentic_v1/cases/req_015/layout_option_choice.json"
+  },
+  "selection_evidence": {
+    "eligible": true,
+    "eligible_subtypes": [
+      "Grouped Bar",
+      "Vertical Bar",
+      "Dot Chart",
+      "Horizontal Bar",
+      "Pictorial Chart",
+      "Radar Chart"
+    ],
+    "eligible_option_count": 6,
+    "independent_top_1": "Grouped Bar",
+    "selected_rank": 3,
+    "selection_source": "validated_user_or_evaluation_choice",
+    "option_basis": "ranked_eligible_subtype",
+    "elected_category": "categorical_comparison"
+  },
+  "tonal_agentic_evaluation": {
+    "status": "pass",
+    "expected_tonal_mode": "dark",
+    "requested_mode_preserved": true,
+    "tonal_audit": {
+      "status": "pass",
+      "passed": true,
+      "requested_mode": "dark",
+      "background_relative_luminance": {
+        "paper": 0.0079,
+        "surface": 0.0161,
+        "plot": 0.0132
+      },
+      "foreground_relative_luminance": {
+        "ink": 0.8939,
+        "muted": 0.6014
+      },
+      "background_luminance_spread": 0.0082,
+      "failures": [],
+      "method": "wcag_relative_luminance_tonal_regime_v1"
+    },
+    "palette": {
+      "paper": "#101719",
+      "surface": "#192427",
+      "plot": "#142025",
+      "ink": "#F4F3EC",
+      "muted": "#C4CECA",
+      "primary": "#F0785A",
+      "secondary": "#67C6A3",
+      "highlight": "#F4C95D",
+      "line": "#738186",
+      "grid": "#46565B",
+      "chart_colors": [
+        "#F0785A",
+        "#F4C95D",
+        "#67C6A3",
+        "#72B7E3",
+        "#E69AC6",
+        "#B6D66A",
+        "#F0A35E",
+        "#9FA8F2"
+      ]
+    },
+    "primary_hue_degrees": 12.0,
+    "immutable_registry_equal_phase4_to_selected": true,
+    "quality_pass": true,
+    "quality_checks": {
+      "atom_integrity_preserved": true,
+      "no_text_truncation": true,
+      "text_within_surface_safe_area": true,
+      "layout_overlap_free": true,
+      "chart_internal_fit_passed": true,
+      "visual_encodings_explained": true,
+      "aesthetic_suitability_passed": true
+    },
+    "review": {
+      "status": "revised_approved",
+      "rounds_executed": 2,
+      "selected_round": 1,
+      "calls": {
+        "gemini": 1,
+        "claude": 2,
+        "openai_revision_rounds": 1
+      },
+      "text_aesthetic_findings": 0,
+      "text_aesthetic_finding_ids": [],
+      "repair_operations": [],
+      "failed_metric_ids": [],
+      "repair_feedback": null,
+      "mutable_revision_required": false
+    },
+    "review_approved": true,
+    "selected_artifact_source": "selected"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "case_id": "req_016",
+  "cohort": "standard_20",
+  "implementation_version": "1.0.0",
+  "status": "completed",
+  "requirement": "Show Madison County, Alabama's monthly precipitation history during 2025.",
+  "topic": "precipitation",
+  "locations": [
+    "Madison"
+  ],
+  "data_profile": "precipitation_single_series",
+  "source_target_ids": [
+    "precipitation_history"
+  ],
+  "target_subtype": "Line Graph",
+  "selected_subtype": "Line Graph",
+  "chart_option_role": "evaluation_selected_from_deterministically_eligible_subtypes",
+  "expected_category": "trend_evolution",
+  "elected_category": "trend_evolution",
+  "layout": {
+    "framework_id": "3",
+    "variant_label": "text-dominant",
+    "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son"
+  },
+  "layout_assignment": {
+    "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+    "compatibility_rank": 145,
+    "compatibility_score": 0.672083,
+    "framework_variant": "Framework 3 - text-dominant",
+    "canvas": {
+      "width": 3300.0,
+      "height": 2550.0,
+      "aspect_ratio": 1.294117647058824,
+      "orientation": "landscape"
+    },
+    "chart_slot": {
+      "preference": "wide",
+      "preferred_band_passed": true,
+      "target_aspect_ratio": 1.6,
+      "primary_slot_aspect_ratio": 1.408621,
+      "log_aspect_distance": 0.127392,
+      "visual_slot_count": 1,
+      "visual_slots": [
+        {
+          "block_id": "data_visual_01",
+          "block_type": "chart",
+          "area_fraction": 0.056311,
+          "physical_aspect_ratio": 1.408621
+        }
+      ]
+    },
+    "final_acceptance_eligible": true
+  },
+  "pipeline_status": "revision_incomplete",
+  "review": {
+    "status": "revision_incomplete",
+    "selected_round": 0,
+    "rounds_executed": 3,
+    "final_decision": {
+      "summary": "The five-metric scorecard is fail. Deterministic routing selected 1 mutable repair(s), 0 canvas-compaction request(s), 0 upstream issue(s), and 0 human-only issue(s).",
+      "status": "mutable_revision_recommended",
+      "mutable_revision_required": true,
+      "upstream_revision_required": false,
+      "phase4_compaction_required": false,
+      "human_review_required": false,
+      "hard_gate_failure_ids": [],
+      "mutable_finding_ids": [
+        "VIS-003"
+      ],
+      "upstream_finding_ids": [],
+      "canvas_compaction_finding_ids": [],
+      "human_finding_ids": [],
+      "deferred_minor_finding_ids": [
+        "VIS-001",
+        "VIS-002"
+      ],
+      "promoted_text_aesthetic_finding_ids": [
+        "VIS-003"
+      ],
+      "promoted_safe_focal_finding_ids": [],
+      "deferred_semantic_info_finding_ids": [],
+      "background_focal_authorizations": [],
+      "bounded_mutable_revision_allowed_with_upstream_findings": false,
+      "upstream_findings_block_final_approval": false,
+      "failed_metric_ids": [
+        "aesthetic_integration"
+      ],
+      "instructions": [
+        {
+          "finding_ids": [
+            "VIS-003"
+          ],
+          "target": "decoration",
+          "instruction": "Trim the gold accent rule on the supporting caption surface so its height matches the panel silhouette, aligning its top and bottom with the panel bounds as done for the headline and chart accents. Do not move the panel or alter the caption text."
+        }
+      ],
+      "repair_operations": [
+        {
+          "finding_id": "VIS-003",
+          "operation": "reading_surface_patch",
+          "layer": "reading_surface",
+          "layer_or_region_id": "03_supporting_fact_01",
+          "bbox": [
+            0.305,
+            0.575,
+            0.325,
+            0.67
+          ],
+          "phase4_target": "decoration",
+          "instruction": "Trim the gold accent rule on the supporting caption surface so its height matches the panel silhouette, aligning its top and bottom with the panel bounds as done for the headline and chart accents. Do not move the panel or alter the caption text."
+        }
+      ],
+      "phase4_action_requests": []
+    },
+    "actual_calls": {
+      "gemini": 1,
+      "claude": 3,
+      "openai_revision_rounds": 2
+    },
+    "revision_round_limit": 2
+  },
+  "duration_seconds": 1024.7,
+  "usecase_sha256": "4c15715bf25d4781e4b5228851237b15cf3ac5b1f1aca121957475d833d89975",
+  "layout_assignment_sha256": "5d38d61756b2b2ff9ef2331f394b127da167821f456fd6f01f16ce01cede512b",
+  "immutable_input_sha256": "ae8188774694759e1c0e697c04176adafbafe6e5a99d21548d44a7509d7493d1",
+  "execution": {
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "layout_selection_mode": "atom_compatible",
+    "layout_candidate_limit": 12,
+    "aesthetic_batch_context_sha256": "bbb89b7ea7c2cf6e91a05e945b7256bb4d38a292c8a810646a725a705e716ec2",
+    "tonal_mode": "mixed"
+  },
+  "artifacts": {
+    "final_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/final.png",
+    "initial_png": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/initial.png",
+    "review_manifest": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/phase5/review_manifest.json",
+    "step2": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/step2_story_spec.json",
+    "step5": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/step5_scaffold_binding.json",
+    "layout_choice": "outputs/chart30_dark_mixed_agentic_v1/cases/req_016/layout_option_choice.json"
+  },
+  "selection_evidence": {
+    "eligible": true,
+    "eligible_subtypes": [
+      "Line Graph",
+      "Area Chart",
+      "Stepped Line"
+    ],
+    "eligible_option_count": 3,
+    "independent_top_1": "Line Graph",
+    "selected_rank": 1,
+    "selection_source": "validated_user_or_evaluation_choice",
+    "option_basis": "ranked_eligible_subtype",
+    "elected_category": "trend_evolution"
+  },
+  "tonal_agentic_evaluation": {
+    "status": "fail",
+    "expected_tonal_mode": "mixed",
+    "requested_mode_preserved": true,
+    "tonal_audit": {
+      "status": "pass",
+      "passed": true,
+      "requested_mode": "mixed",
+      "background_relative_luminance": {
+        "paper": 0.0076,
+        "surface": 0.0327,
+        "plot": 0.072
+      },
+      "foreground_relative_luminance": {
+        "ink": 0.9486,
+        "muted": 0.613
+      },
+      "background_luminance_spread": 0.0644,
+      "failures": [],
+      "method": "wcag_relative_luminance_tonal_regime_v1"
+    },
+    "palette": {
+      "paper": "#0E161D",
+      "surface": "#223541",
+      "plot": "#31505E",
+      "ink": "#F7FAF7",
+      "muted": "#C1D0D6",
+      "primary": "#FF946E",
+      "secondary": "#54D8E0",
+      "highlight": "#FFD166",
+      "line": "#78909B",
+      "grid": "#607B87",
+      "chart_colors": [
+        "#FF9B7A",
+        "#62E1E5",
+        "#FFD66B",
+        "#B4E582",
+        "#F5A5C9",
+        "#8AC9FF",
+        "#D0B1FF",
+        "#FFB861"
+      ]
+    },
+    "primary_hue_degrees": 15.72,
+    "immutable_registry_equal_phase4_to_selected": true,
+    "quality_pass": true,
+    "quality_checks": {
+      "atom_integrity_preserved": true,
+      "no_text_truncation": true,
+      "text_within_surface_safe_area": true,
+      "layout_overlap_free": true,
+      "chart_internal_fit_passed": true,
+      "visual_encodings_explained": true,
+      "aesthetic_suitability_passed": false
+    },
+    "review": {
+      "status": "revision_incomplete",
+      "rounds_executed": 3,
+      "selected_round": 0,
+      "calls": {
+        "gemini": 1,
+        "claude": 3,
+        "openai_revision_rounds": 2
+      },
+      "text_aesthetic_findings": 1,
+      "text_aesthetic_finding_ids": [
+        "VIS-003"
+      ],
+      "repair_operations": [
+        {
+          "finding_id": "VIS-003",
+          "operation": "reading_surface_patch",
+          "layer": "reading_surface",
+          "layer_or_region_id": "03_supporting_fact_01",
+          "bbox": [
+            0.305,
+            0.575,
+            0.325,
+            0.67
+          ],
+          "phase4_target": "decoration",
+          "instruction": "Trim the gold accent rule on the supporting caption surface so its height matches the panel silhouette, aligning its top and bottom with the panel bounds as done for the headline and chart accents. Do not move the panel or alter the caption text."
+        }
+      ],
+      "failed_metric_ids": [
+        "aesthetic_integration"
+      ],
+      "repair_feedback": "Failed metrics: aesthetic_integration. Revise only the allowlisted mutable presentation targets. Keep all text, values, labels, sources, chart subtype, data encodings, mark coordinates, LayoutBank identity, region order, and canvas unchanged. - VIS-003: Trim the gold accent rule on the supporting caption surface so its height matches the panel silhouette, aligning its top and bottom with the panel bounds as done for the headline and chart accents. Do not move the panel or alter the caption text.",
+      "mutable_revision_required": true
+    },
+    "review_approved": false,
+    "selected_artifact_source": "selected"
+  }
+}

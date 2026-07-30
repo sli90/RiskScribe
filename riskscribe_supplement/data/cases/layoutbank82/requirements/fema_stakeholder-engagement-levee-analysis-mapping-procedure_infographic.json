@@ -1,0 +1,504 @@
+{
+  "source_file": "fema_stakeholder-engagement-levee-analysis-mapping-procedure_infographic.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain FEMA’s stakeholder-engagement process in the United States for analyzing and mapping flood hazards associated with non-accredited levee systems, including stakeholder responsibilities, project stages, community actions, and ways to reduce residual flood risk.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Stakeholder Engagement for FEMA Levee Analysis and\nMapping Procedures of Non-Accredited Levee Systems"
+    },
+    {
+      "reading_order": 2,
+      "text": "U.S. DEPARTMENT OF\nHOMELAND SECURITY"
+    },
+    {
+      "reading_order": 3,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 4,
+      "text": "Tens of thousands of miles of levee systems\nexist in the U.S., near where millions of\nAmericans live and work. The Federal\nEmergency Management Agency (FEMA)\nworks with federal and state partners,\nlocal communities, and other stakeholders\nto identify and communicate flood risks in\nlevee-impacted areas."
+    },
+    {
+      "reading_order": 5,
+      "text": "ANATOMY OF AN EARTHEN LEVEE"
+    },
+    {
+      "reading_order": 6,
+      "text": "Flooding Source\n(Water) Side"
+    },
+    {
+      "reading_order": 7,
+      "text": "Crown"
+    },
+    {
+      "reading_order": 8,
+      "text": "Toe"
+    },
+    {
+      "reading_order": 9,
+      "text": "Embankment"
+    },
+    {
+      "reading_order": 10,
+      "text": "Toe"
+    },
+    {
+      "reading_order": 11,
+      "text": "Landward Side\n(Levee-Impacted Area)"
+    },
+    {
+      "reading_order": 12,
+      "text": "ROLES: SHARED RESPONSIBILITIES & LEVEE FLOOD RISK COMMUNICATIONS"
+    },
+    {
+      "reading_order": 13,
+      "text": "While all parties share responsibility for flood risk communications, each has specific roles with regard to various levee systems:"
+    },
+    {
+      "reading_order": 14,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 15,
+      "text": "U.S. ARMY\nCORPS OF ENGINEERS\n(for certain levee systems)"
+    },
+    {
+      "reading_order": 16,
+      "text": "LOCAL LEVEE SYSTEMS\nOWNER/COMMUNITY"
+    },
+    {
+      "reading_order": 17,
+      "text": "Levee Inspection"
+    },
+    {
+      "reading_order": 18,
+      "text": "X"
+    },
+    {
+      "reading_order": 19,
+      "text": "X"
+    },
+    {
+      "reading_order": 20,
+      "text": "Operations & Maintenance"
+    },
+    {
+      "reading_order": 21,
+      "text": "X"
+    },
+    {
+      "reading_order": 22,
+      "text": "X"
+    },
+    {
+      "reading_order": 23,
+      "text": "Flood Fighting"
+    },
+    {
+      "reading_order": 24,
+      "text": "X"
+    },
+    {
+      "reading_order": 25,
+      "text": "X"
+    },
+    {
+      "reading_order": 26,
+      "text": "Levee System Evaluations"
+    },
+    {
+      "reading_order": 27,
+      "text": "X"
+    },
+    {
+      "reading_order": 28,
+      "text": "X"
+    },
+    {
+      "reading_order": 29,
+      "text": "Levee Accreditation (submission of information)"
+    },
+    {
+      "reading_order": 30,
+      "text": "X"
+    },
+    {
+      "reading_order": 31,
+      "text": "X"
+    },
+    {
+      "reading_order": 32,
+      "text": "Levee Accreditation (approval of information)"
+    },
+    {
+      "reading_order": 33,
+      "text": "X"
+    },
+    {
+      "reading_order": 34,
+      "text": "Levee System Identification on FIRM"
+    },
+    {
+      "reading_order": 35,
+      "text": "X"
+    },
+    {
+      "reading_order": 36,
+      "text": "Flood Insurance"
+    },
+    {
+      "reading_order": 37,
+      "text": "X"
+    },
+    {
+      "reading_order": 38,
+      "text": "X"
+    },
+    {
+      "reading_order": 39,
+      "text": "Mitigation & Flood Risk Management"
+    },
+    {
+      "reading_order": 40,
+      "text": "X"
+    },
+    {
+      "reading_order": 41,
+      "text": "X"
+    },
+    {
+      "reading_order": 42,
+      "text": "X"
+    },
+    {
+      "reading_order": 43,
+      "text": "Emergency Preparedness"
+    },
+    {
+      "reading_order": 44,
+      "text": "X"
+    },
+    {
+      "reading_order": 45,
+      "text": "X"
+    },
+    {
+      "reading_order": 46,
+      "text": "X"
+    },
+    {
+      "reading_order": 47,
+      "text": "Sharing/managing data in the National Levee Database"
+    },
+    {
+      "reading_order": 48,
+      "text": "X"
+    },
+    {
+      "reading_order": 49,
+      "text": "X"
+    },
+    {
+      "reading_order": 50,
+      "text": "X"
+    },
+    {
+      "reading_order": 51,
+      "text": "1"
+    },
+    {
+      "reading_order": 52,
+      "text": "INITIAL COMMUNITY\nINFORMATION\nCOORDINATION"
+    },
+    {
+      "reading_order": 53,
+      "text": "FEMA works with\ncommunities, state\npartners, federal partners\n(including the U.S. Army\nCorps of Engineers\n(USACE)), and local\nstakeholders to collect\ndata needed for levee\nrisk identification and\nflood hazard mapping."
+    },
+    {
+      "reading_order": 54,
+      "text": "Congressional Stakeholders"
+    },
+    {
+      "reading_order": 55,
+      "text": "Local Stakeholders"
+    },
+    {
+      "reading_order": 56,
+      "text": "PROJECT TEAM"
+    },
+    {
+      "reading_order": 57,
+      "text": "U.S. DEPARTMENT OF\nHOMELAND SECURITY"
+    },
+    {
+      "reading_order": 58,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 59,
+      "text": "and any\nmapping partners"
+    },
+    {
+      "reading_order": 60,
+      "text": "Federal Partners"
+    },
+    {
+      "reading_order": 61,
+      "text": "State Partners"
+    },
+    {
+      "reading_order": 62,
+      "text": "Civic & Industry Organizations"
+    },
+    {
+      "reading_order": 63,
+      "text": "EXAMPLES OF\nFEDERAL PARTNERS:"
+    },
+    {
+      "reading_order": 64,
+      "text": "USDA"
+    },
+    {
+      "reading_order": 65,
+      "text": "United States Department of Agriculture"
+    },
+    {
+      "reading_order": 66,
+      "text": "Natural Resource Conservation Service"
+    },
+    {
+      "reading_order": 67,
+      "text": "®"
+    },
+    {
+      "reading_order": 68,
+      "text": "US Army Corps of Engineers\nBUILDING STRONG®"
+    },
+    {
+      "reading_order": 69,
+      "text": "U.S. DEPARTMENT OF THE INTERIOR\nBUREAU OF RECLAMATION"
+    },
+    {
+      "reading_order": 70,
+      "text": "USGS"
+    },
+    {
+      "reading_order": 71,
+      "text": "YEAR\n1*"
+    },
+    {
+      "reading_order": 72,
+      "text": "2"
+    },
+    {
+      "reading_order": 73,
+      "text": "KICKOFF MEETING"
+    },
+    {
+      "reading_order": 74,
+      "text": "FEMA meets with the levee sponsor, community\nofficials, and other stakeholders to review the levee\nanalysis and mapping project goals, the role of the\nLocal Levee Partnership Team (LLPT), the data\ncollected to date, and to collect additional local inputs\nand discuss the risk of flooding in levee-impacted areas."
+    },
+    {
+      "reading_order": 75,
+      "text": "COMMUNITY\nACTION: Is there\nadditional data FEMA\nshould be considering\nat this point?"
+    },
+    {
+      "reading_order": 76,
+      "text": "3"
+    },
+    {
+      "reading_order": 77,
+      "text": "LLPT FORMATION"
+    },
+    {
+      "reading_order": 78,
+      "text": "The LLPT is essential to the project’s success. It provides\nlocal information and feedback and allows FEMA to\nmake better-informed decisions. FEMA works with the\nlocal levee sponsor and impacted communities to\nidentify LLPT participants. LLPT members will work with\nFEMA to review the flood risk and hazards and determine\nhow to communicate and mitigate that risk and hazard."
+    },
+    {
+      "reading_order": 79,
+      "text": "COMMUNITY ACTION:\nThe levee sponsor and/or community should\nhelp identify who should be on the LLPT."
+    },
+    {
+      "reading_order": 80,
+      "text": "4"
+    },
+    {
+      "reading_order": 81,
+      "text": "FIRST LLPT MEETING"
+    },
+    {
+      "reading_order": 82,
+      "text": "This meeting sets the stage for the\nmapping project and emphasizes two-way\nengagement and collaboration among the\nLLPT and FEMA. During this meeting, the\nLLPT has an opportunity to review the FEMA\nlevee analysis and mapping procedures,\nprovide feedback on what procedures are\nrelevant to the levee, and clarify what data\nis required from the community and/or\nlevee sponsor. It is also a chance to review\nthe effective Flood Insurance Rate Map\n(FIRM) and discuss the project timeline."
+    },
+    {
+      "reading_order": 83,
+      "text": "The various levee\nanalysis procedures that\nwill be reviewed include\nthe following:\n\n▪ Sound Reach\n▪ Freeboard Deficient\n▪ Overtopping\n▪ Structural-Based\n  Inundation\n▪ Natural Valley"
+    },
+    {
+      "reading_order": 84,
+      "text": "COMMUNITY ACTION:\nThere are several goals of the initial LLPT meeting:\n\n1. The ultimate goals of this meeting are for the community and\n   FEMA to identify the most appropriate way to analyze and map\n   the flood hazards for the levee-impacted areas, to determine\n   whether the procedures chosen require additional data, and\n   identify the timeline by which that data could be provided to FEMA.\n\n2. Identify other community information, resources, or feedback\n   to be considered in the project, such as new development\n   in the community, any local hydraulic studies, and current\n   mitigation projects already underway.\n\n3. Based on the flood risk information known to date,\n   identify what steps local officials could take to\n   appropriately inform the public."
+    },
+    {
+      "reading_order": 85,
+      "text": "YEAR\n2*"
+    },
+    {
+      "reading_order": 86,
+      "text": "5"
+    },
+    {
+      "reading_order": 87,
+      "text": "DATA COLLECTION AND ANALYSIS"
+    },
+    {
+      "reading_order": 88,
+      "text": "After the first LLPT meeting, FEMA develops a plan that outlines the\nlevee analysis and mapping procedures selected with input from the\nLLPT. The levee analysis and mapping plan addresses how flood hazards\nwill be analyzed and mapped in levee-impacted areas, based on existing\ndocumentation and information. FEMA then performs the actual\nmapping analysis in accordance with the plan to produce draft maps."
+    },
+    {
+      "reading_order": 89,
+      "text": "ADDITIONAL\nDATA\nCOLLECTION"
+    },
+    {
+      "reading_order": 90,
+      "text": "6"
+    },
+    {
+      "reading_order": 91,
+      "text": "DISCUSS RESULTS OF LEVEE ANALYSIS AND MAPPING PLAN"
+    },
+    {
+      "reading_order": 92,
+      "text": "During this step, FEMA shares draft work maps showing flood\nhazards in levee-impacted areas with the LLPT and solicits input\nand feedback. This step can be a separate meeting with the LLPT\nand is also commonly referred to as a “Flood Risk Review Meeting.”\nWith support from FEMA and USACE, levee sponsors and community\nstakeholders can begin planning outreach to citizens to convey\nimportant risk and mitigation information, including:\n• Flood hazards in levee-impacted areas and resulting flood\n  insurance requirements;\n• How residual risk may affect property owners and how they\n  may reduce their risk; and\n• What property owners need to know about existing\n  emergency preparedness/action plans."
+    },
+    {
+      "reading_order": 93,
+      "text": "All levee-impacted areas have “residual risk,”\nwhich can include:\n• Floodwater exceeding the levee’s designed level\n  of flood hazard reduction\n• The levee failing to perform as expected\n• Inadequate interior drainage systems that result\n  in flooding on the landward side of the levee\n• Other interior flooding sources that may result\n  in flood hazards in the levee-impacted area"
+    },
+    {
+      "reading_order": 94,
+      "text": "COMMUNITY ACTION:\nProvide feedback on the draft maps and determine\nwhat flood risk information should be conveyed\nto the community, based on the flood hazard\ninformation shown on the maps."
+    },
+    {
+      "reading_order": 95,
+      "text": "YEAR\n3-5*"
+    },
+    {
+      "reading_order": 96,
+      "text": "7"
+    },
+    {
+      "reading_order": 97,
+      "text": "PRELIMINARY MAPS, FLOOD INSURANCE RATE MAP, AND THE REGULATORY PROCESS"
+    },
+    {
+      "reading_order": 98,
+      "text": "Once complete, the levee analysis is integrated into a preliminary FIRM, which will go through\nthe standard regulatory review adoption process. During this time, local engagement\nremains critical to helping citizens understand the flood risk and requirements they will\nface when the updated FIRM becomes effective. The regulatory process includes:"
+    },
+    {
+      "reading_order": 99,
+      "text": "COMMUNITY ACTION:\nLead communications\noutreach to property owners."
+    },
+    {
+      "reading_order": 100,
+      "text": "Review of the\npreliminary\nFIRM with community\nofficials and property\nowners;"
+    },
+    {
+      "reading_order": 101,
+      "text": "Appeals Process"
+    },
+    {
+      "reading_order": 102,
+      "text": "RESOLVE\nAPPEALS AND\nADDRESS\nCOMMENTS\nAS NEEDED;"
+    },
+    {
+      "reading_order": 103,
+      "text": "Letter of Final\nDetermination\nkicking off the 6-month\nadoption and\ncompliance period for\nthe community to adopt\ntheir FIRM; and"
+    },
+    {
+      "reading_order": 104,
+      "text": "FINAL"
+    },
+    {
+      "reading_order": 105,
+      "text": "Updated effective FIRM\nissued showing appropriate\nflood hazards in\nlevee-impacted areas."
+    },
+    {
+      "reading_order": 106,
+      "text": "8"
+    },
+    {
+      "reading_order": 107,
+      "text": "BUILDING RESILIENCY"
+    },
+    {
+      "reading_order": 108,
+      "text": "The updated FIRM helps communities\nbetter understand flood risks in levee-\nimpacted areas and the resulting regulatory\nrequirements for property owners in\nhigh-hazard areas. But, flood risks also\nexist in moderate- and minimal-hazard\nareas, and it is important to take action\nto mitigate these risks as well. FEMA and\nother stakeholders will work with the\ncommunity to identify appropriate mitigation\nactions and communicate risk to the public."
+    },
+    {
+      "reading_order": 109,
+      "text": "FLOOD RISK MANAGEMENT: BUYING DOWN RISK"
+    },
+    {
+      "reading_order": 110,
+      "text": "ALL STAKEHOLDERS CONTRIBUTE TO REDUCING RISK  (STEPS ARE NOT PRESENTED IN SPECIFIC SEQUENCE)"
+    },
+    {
+      "reading_order": 111,
+      "text": "INITIAL FLOOD RISK"
+    },
+    {
+      "reading_order": 112,
+      "text": "RISK"
+    },
+    {
+      "reading_order": 113,
+      "text": "BUY OUTS AND RELOCATION"
+    },
+    {
+      "reading_order": 114,
+      "text": "ZONING AND BUILDING CODES"
+    },
+    {
+      "reading_order": 115,
+      "text": "OUTREACH AND EDUCATION"
+    },
+    {
+      "reading_order": 116,
+      "text": "RESPONSE AND EVACUATION PLANS"
+    },
+    {
+      "reading_order": 117,
+      "text": "FLOOD INSURANCE"
+    },
+    {
+      "reading_order": 118,
+      "text": "LEVEES, RESERVOIRS, ETC."
+    },
+    {
+      "reading_order": 119,
+      "text": "RESIDUAL\nFLOOD RISK"
+    },
+    {
+      "reading_order": 120,
+      "text": "RISK REDUCTION/RISK TRANSFER TOOLS"
+    },
+    {
+      "reading_order": 121,
+      "text": "This graphic shows different actions that can be taken to reduce your community’s risk. As each action is taken\nand the more steps you take to reduce your risk, the better off your community will be. However, residual risk\nalways remains, so it is important to understand your full risk and always be prepared for a flood."
+    },
+    {
+      "reading_order": 122,
+      "text": "* All times are approximate."
+    },
+    {
+      "reading_order": 123,
+      "text": "RiskMAP"
+    },
+    {
+      "reading_order": 124,
+      "text": "Increasing Resilience Together"
+    }
+  ],
+  "full_text": "Stakeholder Engagement for FEMA Levee Analysis and\nMapping Procedures of Non-Accredited Levee Systems\n\nU.S. DEPARTMENT OF\nHOMELAND SECURITY\n\nFEMA\n\nTens of thousands of miles of levee systems\nexist in the U.S., near where millions of\nAmericans live and work. The Federal\nEmergency Management Agency (FEMA)\nworks with federal and state partners,\nlocal communities, and other stakeholders\nto identify and communicate flood risks in\nlevee-impacted areas.\n\nANATOMY OF AN EARTHEN LEVEE\n\nFlooding Source\n(Water) Side\n\nCrown\n\nToe\n\nEmbankment\n\nToe\n\nLandward Side\n(Levee-Impacted Area)\n\nROLES: SHARED RESPONSIBILITIES & LEVEE FLOOD RISK COMMUNICATIONS\n\nWhile all parties share responsibility for flood risk communications, each has specific roles with regard to various levee systems:\n\nFEMA\n\nU.S. ARMY\nCORPS OF ENGINEERS\n(for certain levee systems)\n\nLOCAL LEVEE SYSTEMS\nOWNER/COMMUNITY\n\nLevee Inspection\n\nX\n\nX\n\nOperations & Maintenance\n\nX\n\nX\n\nFlood Fighting\n\nX\n\nX\n\nLevee System Evaluations\n\nX\n\nX\n\nLevee Accreditation (submission of information)\n\nX\n\nX\n\nLevee Accreditation (approval of information)\n\nX\n\nLevee System Identification on FIRM\n\nX\n\nFlood Insurance\n\nX\n\nX\n\nMitigation & Flood Risk Management\n\nX\n\nX\n\nX\n\nEmergency Preparedness\n\nX\n\nX\n\nX\n\nSharing/managing data in the National Levee Database\n\nX\n\nX\n\nX\n\n1\n\nINITIAL COMMUNITY\nINFORMATION\nCOORDINATION\n\nFEMA works with\ncommunities, state\npartners, federal partners\n(including the U.S. Army\nCorps of Engineers\n(USACE)), and local\nstakeholders to collect\ndata needed for levee\nrisk identification and\nflood hazard mapping.\n\nCongressional Stakeholders\n\nLocal Stakeholders\n\nPROJECT TEAM\n\nU.S. DEPARTMENT OF\nHOMELAND SECURITY\n\nFEMA\n\nand any\nmapping partners\n\nFederal Partners\n\nState Partners\n\nCivic & Industry Organizations\n\nEXAMPLES OF\nFEDERAL PARTNERS:\n\nUSDA\n\nUnited States Department of Agriculture\n\nNatural Resource Conservation Service\n\n®\n\nUS Army Corps of Engineers\nBUILDING STRONG®\n\nU.S. DEPARTMENT OF THE INTERIOR\nBUREAU OF RECLAMATION\n\nUSGS\n\nYEAR\n1*\n\n2\n\nKICKOFF MEETING\n\nFEMA meets with the levee sponsor, community\nofficials, and other stakeholders to review the levee\nanalysis and mapping project goals, the role of the\nLocal Levee Partnership Team (LLPT), the data\ncollected to date, and to collect additional local inputs\nand discuss the risk of flooding in levee-impacted areas.\n\nCOMMUNITY\nACTION: Is there\nadditional data FEMA\nshould be considering\nat this point?\n\n3\n\nLLPT FORMATION\n\nThe LLPT is essential to the project’s success. It provides\nlocal information and feedback and allows FEMA to\nmake better-informed decisions. FEMA works with the\nlocal levee sponsor and impacted communities to\nidentify LLPT participants. LLPT members will work with\nFEMA to review the flood risk and hazards and determine\nhow to communicate and mitigate that risk and hazard.\n\nCOMMUNITY ACTION:\nThe levee sponsor and/or community should\nhelp identify who should be on the LLPT.\n\n4\n\nFIRST LLPT MEETING\n\nThis meeting sets the stage for the\nmapping project and emphasizes two-way\nengagement and collaboration among the\nLLPT and FEMA. During this meeting, the\nLLPT has an opportunity to review the FEMA\nlevee analysis and mapping procedures,\nprovide feedback on what procedures are\nrelevant to the levee, and clarify what data\nis required from the community and/or\nlevee sponsor. It is also a chance to review\nthe effective Flood Insurance Rate Map\n(FIRM) and discuss the project timeline.\n\nThe various levee\nanalysis procedures that\nwill be reviewed include\nthe following:\n\n▪ Sound Reach\n▪ Freeboard Deficient\n▪ Overtopping\n▪ Structural-Based\n  Inundation\n▪ Natural Valley\n\nCOMMUNITY ACTION:\nThere are several goals of the initial LLPT meeting:\n\n1. The ultimate goals of this meeting are for the community and\n   FEMA to identify the most appropriate way to analyze and map\n   the flood hazards for the levee-impacted areas, to determine\n   whether the procedures chosen require additional data, and\n   identify the timeline by which that data could be provided to FEMA.\n\n2. Identify other community information, resources, or feedback\n   to be considered in the project, such as new development\n   in the community, any local hydraulic studies, and current\n   mitigation projects already underway.\n\n3. Based on the flood risk information known to date,\n   identify what steps local officials could take to\n   appropriately inform the public.\n\nYEAR\n2*\n\n5\n\nDATA COLLECTION AND ANALYSIS\n\nAfter the first LLPT meeting, FEMA develops a plan that outlines the\nlevee analysis and mapping procedures selected with input from the\nLLPT. The levee analysis and mapping plan addresses how flood hazards\nwill be analyzed and mapped in levee-impacted areas, based on existing\ndocumentation and information. FEMA then performs the actual\nmapping analysis in accordance with the plan to produce draft maps.\n\nADDITIONAL\nDATA\nCOLLECTION\n\n6\n\nDISCUSS RESULTS OF LEVEE ANALYSIS AND MAPPING PLAN\n\nDuring this step, FEMA shares draft work maps showing flood\nhazards in levee-impacted areas with the LLPT and solicits input\nand feedback. This step can be a separate meeting with the LLPT\nand is also commonly referred to as a “Flood Risk Review Meeting.”\nWith support from FEMA and USACE, levee sponsors and community\nstakeholders can begin planning outreach to citizens to convey\nimportant risk and mitigation information, including:\n• Flood hazards in levee-impacted areas and resulting flood\n  insurance requirements;\n• How residual risk may affect property owners and how they\n  may reduce their risk; and\n• What property owners need to know about existing\n  emergency preparedness/action plans.\n\nAll levee-impacted areas have “residual risk,”\nwhich can include:\n• Floodwater exceeding the levee’s designed level\n  of flood hazard reduction\n• The levee failing to perform as expected\n• Inadequate interior drainage systems that result\n  in flooding on the landward side of the levee\n• Other interior flooding sources that may result\n  in flood hazards in the levee-impacted area\n\nCOMMUNITY ACTION:\nProvide feedback on the draft maps and determine\nwhat flood risk information should be conveyed\nto the community, based on the flood hazard\ninformation shown on the maps.\n\nYEAR\n3-5*\n\n7\n\nPRELIMINARY MAPS, FLOOD INSURANCE RATE MAP, AND THE REGULATORY PROCESS\n\nOnce complete, the levee analysis is integrated into a preliminary FIRM, which will go through\nthe standard regulatory review adoption process. During this time, local engagement\nremains critical to helping citizens understand the flood risk and requirements they will\nface when the updated FIRM becomes effective. The regulatory process includes:\n\nCOMMUNITY ACTION:\nLead communications\noutreach to property owners.\n\nReview of the\npreliminary\nFIRM with community\nofficials and property\nowners;\n\nAppeals Process\n\nRESOLVE\nAPPEALS AND\nADDRESS\nCOMMENTS\nAS NEEDED;\n\nLetter of Final\nDetermination\nkicking off the 6-month\nadoption and\ncompliance period for\nthe community to adopt\ntheir FIRM; and\n\nFINAL\n\nUpdated effective FIRM\nissued showing appropriate\nflood hazards in\nlevee-impacted areas.\n\n8\n\nBUILDING RESILIENCY\n\nThe updated FIRM helps communities\nbetter understand flood risks in levee-\nimpacted areas and the resulting regulatory\nrequirements for property owners in\nhigh-hazard areas. But, flood risks also\nexist in moderate- and minimal-hazard\nareas, and it is important to take action\nto mitigate these risks as well. FEMA and\nother stakeholders will work with the\ncommunity to identify appropriate mitigation\nactions and communicate risk to the public.\n\nFLOOD RISK MANAGEMENT: BUYING DOWN RISK\n\nALL STAKEHOLDERS CONTRIBUTE TO REDUCING RISK  (STEPS ARE NOT PRESENTED IN SPECIFIC SEQUENCE)\n\nINITIAL FLOOD RISK\n\nRISK\n\nBUY OUTS AND RELOCATION\n\nZONING AND BUILDING CODES\n\nOUTREACH AND EDUCATION\n\nRESPONSE AND EVACUATION PLANS\n\nFLOOD INSURANCE\n\nLEVEES, RESERVOIRS, ETC.\n\nRESIDUAL\nFLOOD RISK\n\nRISK REDUCTION/RISK TRANSFER TOOLS\n\nThis graphic shows different actions that can be taken to reduce your community’s risk. As each action is taken\nand the more steps you take to reduce your risk, the better off your community will be. However, residual risk\nalways remains, so it is important to understand your full risk and always be prepared for a flood.\n\n* All times are approximate.\n\nRiskMAP\n\nIncreasing Resilience Together"
+}

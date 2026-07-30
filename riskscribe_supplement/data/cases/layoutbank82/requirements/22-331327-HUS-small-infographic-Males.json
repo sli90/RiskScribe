@@ -1,0 +1,68 @@
+{
+  "source_file": "22-331327-HUS-small-infographic-Males.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Compare substance use between males and females, focusing on heavy alcohol use, smoking, and illicit drug use.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Substance use is more common in males"
+    },
+    {
+      "reading_order": 2,
+      "text": "HEAVY ALCOHOL USE"
+    },
+    {
+      "reading_order": 3,
+      "text": "2x as likely"
+    },
+    {
+      "reading_order": 4,
+      "text": "in males as females\nfrom 2015 to 2019"
+    },
+    {
+      "reading_order": 5,
+      "text": "SMOKING"
+    },
+    {
+      "reading_order": 6,
+      "text": "15.5% of men"
+    },
+    {
+      "reading_order": 7,
+      "text": "compared with 13.0%\nof women in 2019"
+    },
+    {
+      "reading_order": 8,
+      "text": "ILLICIT DRUG USE"
+    },
+    {
+      "reading_order": 9,
+      "text": "1.5x as likely"
+    },
+    {
+      "reading_order": 10,
+      "text": "in males as females\nfrom 2015 to 2019"
+    },
+    {
+      "reading_order": 11,
+      "text": "Health, United States, 2020–2021: Annual Perspective"
+    },
+    {
+      "reading_order": 12,
+      "text": "www.cdc.gov/nchs/hus/report.htm"
+    },
+    {
+      "reading_order": 13,
+      "text": "CS331327"
+    },
+    {
+      "reading_order": 14,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 15,
+      "text": "CDC"
+    }
+  ],
+  "full_text": "Substance use is more common in males\n\nHEAVY ALCOHOL USE\n\n2x as likely\n\nin males as females\nfrom 2015 to 2019\n\nSMOKING\n\n15.5% of men\n\ncompared with 13.0%\nof women in 2019\n\nILLICIT DRUG USE\n\n1.5x as likely\n\nin males as females\nfrom 2015 to 2019\n\nHealth, United States, 2020–2021: Annual Perspective\n\nwww.cdc.gov/nchs/hus/report.htm\n\nCS331327\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nCDC"
+}

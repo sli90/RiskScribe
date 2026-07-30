@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "request_id": "example_land_cover",
+  "requirement": "Show the land-cover distribution in Mobile County, Alabama.",
+  "options": {
+    "retrieve_data": true,
+    "retrieval_limit": 50,
+    "use_llm_step1": false,
+    "require_gazetteer": true,
+    "use_llm_narrative": true,
+    "allow_narrative_fallback": false,
+    "chart_subtype_choice": null,
+    "layout_selection_mode": "phase3_variant",
+    "layout_document_choice": null,
+    "layout_candidate_limit": 3,
+    "aesthetic_policy": "report",
+    "map_provider": "google_static",
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2
+  },
+  "models": {}
+}

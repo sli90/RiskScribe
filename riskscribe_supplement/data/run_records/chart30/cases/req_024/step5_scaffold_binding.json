@@ -1,0 +1,535 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:29:44+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "b254494815b543bb90979a8082f629285395e2084fc70e1a9db19c968cadaec7",
+  "narrative_plan_sha256": "b35217a02f168a6444301e090937ab5f009023e434524a163312377c62f982ea",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "1",
+    "variant_id_within_framework": "1",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 1 - figure-dominant",
+    "document_id": "090_caregivers-infographic-stats",
+    "layout_candidate_score": 0.8498
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "0ff789a62147625c5d6999b030114919dc40eb79c5c58968fb7662fa4a93e792",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 293,
+      "total_text_characters": 293,
+      "critical_characters": 228,
+      "average_action_length": 76.0,
+      "maximum_atom_length": 84,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 45,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 228,
+      "source_characters": 20,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "0ff789a62147625c5d6999b030114919dc40eb79c5c58968fb7662fa4a93e792"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Dallas and Shelby Counties' Socioeconomic Gap",
+      "content_payload": "Dallas and Shelby Counties' Socioeconomic Gap",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "request.type",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "location",
+        "request_scope",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.4564198687910028,
+          "y1": 0.23711340206185566,
+          "x2": 0.8819119025304593,
+          "y2": 0.29615745079662603,
+          "cx": 0.669165885660731,
+          "cy": 0.2666354264292409,
+          "width": 0.42549203373945643,
+          "height": 0.05904404873477037,
+          "aspect_ratio": 7.206349206349208
+        },
+        "area_fraction": 0.025122772376369024,
+        "primary_cell": "top_right",
+        "detector_score": 0.936,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "8be91c6a27002cce0e7843c83b877c8f5e109eb78f3a4c3cb844b5e9161b22a9",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "8be91c6a27002cce0e7843c83b877c8f5e109eb78f3a4c3cb844b5e9161b22a9"
+      },
+      "atom_source_block_snapshot_sha256": "d8ef5abf3bf04d897de94f7176f9c7e2a12cce668bc6e7dbe3705b047b9eb1d5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"comparison_groups\": [\"Dallas\", \"Shelby\"], \"fact_ids\": [\"hero.value\"], \"focus_category\": \"Socioeconomic Status\", \"label\": \"Largest county percentile gap\", \"provenance_class\": \"A\", \"source_target\": \"social_vulnerabili...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Largest county percentile gap",
+        "value": 86.36,
+        "unit": "percentage points",
+        "source_target": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "focus_category": "Socioeconomic Status",
+        "comparison_groups": [
+          "Dallas",
+          "Shelby"
+        ],
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.045454545454545456,
+          "y1": 0.04498594189315839,
+          "x2": 0.9231490159325211,
+          "y2": 0.1836925960637301,
+          "cx": 0.48430178069353325,
+          "cy": 0.11433926897844424,
+          "width": 0.8776944704779757,
+          "height": 0.1387066541705717,
+          "aspect_ratio": 6.327702702702703
+        },
+        "area_fraction": 0.12174206338401163,
+        "primary_cell": "top_left",
+        "detector_score": 0.9206,
+        "assignment_score": 0.8272,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "ac4dd8c8c094c85e13624de1c4d3c32331f6ee3247a16e92890bf47d3097642b",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "ac4dd8c8c094c85e13624de1c4d3c32331f6ee3247a16e92890bf47d3097642b"
+      },
+      "atom_source_block_snapshot_sha256": "8dbb7e40cc7253856e7c85139f4d4c696674bd71b147d5371b38408993e6bbcf",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtitle\": \"Dallas vs Shelby County social-vulnerability theme percentiles.\", \"chart_subtype\": \"Dumbbell Plot\", \"mark_semantics\": \"Each connected pair shows the two county percentiles for one vulnerability the...",
+      "content_payload": {
+        "chart_subtype": "Dumbbell Plot",
+        "source_targets": [
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_subtitle": "Dallas vs Shelby County social-vulnerability theme percentiles.",
+        "series_labels": [
+          "Dallas",
+          "Shelby"
+        ],
+        "mark_semantics": "Each connected pair shows the two county percentiles for one vulnerability theme."
+      },
+      "source": [
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.00937207122774133,
+          "y1": 0.18556701030927836,
+          "x2": 0.4147141518275539,
+          "y2": 0.788191190253046,
+          "cx": 0.2120431115276476,
+          "cy": 0.48687910028116216,
+          "width": 0.4053420805998126,
+          "height": 0.6026241799437676,
+          "aspect_ratio": 0.6726283048211509
+        },
+        "area_fraction": 0.24426893891816262,
+        "primary_cell": "middle_left",
+        "detector_score": 0.8445,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "c35f4c1255675b0e330dddd1acab4b28b70bc7854b65557e178ce26a667232e2",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "c35f4c1255675b0e330dddd1acab4b28b70bc7854b65557e178ce26a667232e2"
+      },
+      "atom_source_block_snapshot_sha256": "950e244e32835cbf3256c25bde73f936706903e0b27efe376292ffa4c9bda889",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"SVI percentiles provide comparative context, not predictions of individual outcomes.\", \"Theme and indicator values describe complementary dimensions of vulnerability.\"]",
+      "content_payload": [
+        "SVI percentiles provide comparative context, not predictions of individual outcomes.",
+        "Theme and indicator values describe complementary dimensions of vulnerability."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.5487347703842549,
+          "y1": 0.3402061855670103,
+          "x2": 0.8814432989690721,
+          "y2": 0.4967197750702905,
+          "cx": 0.7150890346766635,
+          "cy": 0.4184629803186504,
+          "width": 0.33270852858481725,
+          "height": 0.1565135895032802,
+          "aspect_ratio": 2.1257485029940124
+        },
+        "area_fraction": 0.05207340606716446,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9693,
+        "assignment_score": 0.774752,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "b021109b6acafe763b99b0f05be128675e83b070ba3ca47f93b43b05cdb0b41a",
+        "action_02": "c8960b1e1478e978d288eba98df1d725bec3a1a67a6bb71fa4b0bed26f489cbc"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The historical release does not replace current local information.\"]",
+      "content_payload": [
+        "The historical release does not replace current local information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Interpretation note",
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.4395501405810684,
+          "y1": 0.5407685098406748,
+          "x2": 0.8767572633552015,
+          "y2": 0.6607310215557638,
+          "cx": 0.6581537019681349,
+          "cy": 0.6007497656982193,
+          "width": 0.43720712277413315,
+          "height": 0.11996251171508898,
+          "aspect_ratio": 3.644531250000002
+        },
+        "area_fraction": 0.052448464587712296,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9697,
+        "assignment_score": 0.776553,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "59d6f4d4bbcd179fd4be8b0ae008bf2b17664e693024bbfb0b7dfda414887af2"
+      },
+      "atom_source_block_snapshot_sha256": "a129f26286f8fd04e90b8911917d6da9464e8b0627260dc64b84ea0dcaa70b66",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblsvi",
+      "content_payload": "Sources: flai.tblsvi",
+      "source": [
+        "flai.tblsvi"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "090_caregivers-infographic-stats",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.037019681349578254,
+          "y1": 0.8388003748828491,
+          "x2": 0.24835988753514526,
+          "y2": 0.9447047797563262,
+          "cx": 0.14268978444236174,
+          "cy": 0.8917525773195876,
+          "width": 0.211340206185567,
+          "height": 0.10590440487347708,
+          "aspect_ratio": 1.9955752212389373
+        },
+        "area_fraction": 0.022381858761920413,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.7823,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "2785a5cbdf5973ed2f988faf88e2adbb09f4467997175de3b6cd9d0c1812f82e"
+      },
+      "atom_source_block_snapshot_sha256": "cc281bd8d8dd445a54c9e92e9f7ceffd09c7dd7fcec25a8e3bb8dd38ba9d54e0",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "0ff789a62147625c5d6999b030114919dc40eb79c5c58968fb7662fa4a93e792",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 4,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "090_caregivers-infographic-stats",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

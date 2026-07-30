@@ -1,0 +1,92 @@
+{
+  "source_file": "Screenshot 2026-05-21 at 10.26.06.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn about spring flooding risks from heavy rain and snowmelt, explain how flood insurance can help repair homes and replace belongings, and direct people to FloodSmart.gov for more information.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "IMAGE"
+    },
+    {
+      "reading_order": 2,
+      "text": "POST COPY"
+    },
+    {
+      "reading_order": 3,
+      "text": "GET PREPARED"
+    },
+    {
+      "reading_order": 4,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 5,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 6,
+      "text": "visit floodsmart.gov"
+    },
+    {
+      "reading_order": 7,
+      "text": "Warmer spring weather often brings heavy\nrain and thunderstorms. Lakes and rivers\ncan overflow, putting your home at serious\nrisk. Don’t be surprised by\n#SpringFlooding—be prepared with\n#FloodInsurance!"
+    },
+    {
+      "reading_order": 8,
+      "text": "Visit floodsmart.gov to learn more."
+    },
+    {
+      "reading_order": 9,
+      "text": "#Floodsmart"
+    },
+    {
+      "reading_order": 10,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 11,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 12,
+      "text": "Winter flurries bring spring\nworries. Get covered with\nflood insurance."
+    },
+    {
+      "reading_order": 13,
+      "text": "Did you know? If the ground is frozen or\noversaturated from #snowmelt, excess\nrunoff can cause flooding. Protect your\nhome and belongings with\n#FloodInsurance before the snow melts."
+    },
+    {
+      "reading_order": 14,
+      "text": "Visit floodsmart.gov to learn more."
+    },
+    {
+      "reading_order": 15,
+      "text": "#Floodsmart"
+    },
+    {
+      "reading_order": 16,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 17,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 18,
+      "text": "Flood insurance helps you\nget back to your routine."
+    },
+    {
+      "reading_order": 19,
+      "text": "A #FloodInsurance policy helps cover the\ncost of repairing your home and replacing\nyour belongings after a flood so you can\nget back to doing the things you love."
+    },
+    {
+      "reading_order": 20,
+      "text": "Call your insurance agent or visit\nfloodsmart.gov to learn more."
+    },
+    {
+      "reading_order": 21,
+      "text": "#Floodsmart #SpringFlooding"
+    }
+  ],
+  "full_text": "IMAGE\n\nPOST COPY\n\nGET PREPARED\n\nFEMA\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\nvisit floodsmart.gov\n\nWarmer spring weather often brings heavy\nrain and thunderstorms. Lakes and rivers\ncan overflow, putting your home at serious\nrisk. Don’t be surprised by\n#SpringFlooding—be prepared with\n#FloodInsurance!\n\nVisit floodsmart.gov to learn more.\n\n#Floodsmart\n\nFEMA\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\nWinter flurries bring spring\nworries. Get covered with\nflood insurance.\n\nDid you know? If the ground is frozen or\noversaturated from #snowmelt, excess\nrunoff can cause flooding. Protect your\nhome and belongings with\n#FloodInsurance before the snow melts.\n\nVisit floodsmart.gov to learn more.\n\n#Floodsmart\n\nFEMA\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\nFlood insurance helps you\nget back to your routine.\n\nA #FloodInsurance policy helps cover the\ncost of repairing your home and replacing\nyour belongings after a flood so you can\nget back to doing the things you love.\n\nCall your insurance agent or visit\nfloodsmart.gov to learn more.\n\n#Floodsmart #SpringFlooding"
+}

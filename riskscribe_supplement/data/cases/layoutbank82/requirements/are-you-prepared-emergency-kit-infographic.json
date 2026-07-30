@@ -1,0 +1,96 @@
+{
+  "source_file": "are-you-prepared-emergency-kit-infographic.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize emergency-preparedness gaps among U.S. adults and instruct them to assemble supplies for people and pets, keep copies of essential documents, and maintain access to emergency alerts at home, work, and in vehicles.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Are you\nPrepared?"
+    },
+    {
+      "reading_order": 2,
+      "text": "Nearly half of U.S. adults do NOT have the resources\nand plans in place in the event of an emergency."
+    },
+    {
+      "reading_order": 3,
+      "text": "BEANS"
+    },
+    {
+      "reading_order": 4,
+      "text": "Store a 3-day\nsupply of water:\none gallon per\nperson, per day."
+    },
+    {
+      "reading_order": 5,
+      "text": "Store at least\na 3-day supply\nof non perishable,\neasy to prepare\nfood."
+    },
+    {
+      "reading_order": 6,
+      "text": "SOUP"
+    },
+    {
+      "reading_order": 7,
+      "text": "[ILLEGIBLE]"
+    },
+    {
+      "reading_order": 8,
+      "text": "44%\nof Americans\ndo NOT have\nfirst aid kits."
+    },
+    {
+      "reading_order": 9,
+      "text": "48%\nof Americans\ndo NOT have\nemergency\nsupplies."
+    },
+    {
+      "reading_order": 10,
+      "text": "ROCKY\nROAD ATLAS"
+    },
+    {
+      "reading_order": 11,
+      "text": "20%\nof Americans get emergency\ninfo from mobile apps. Keep\na charger handy in an\nemergency."
+    },
+    {
+      "reading_order": 12,
+      "text": "CONTACTS"
+    },
+    {
+      "reading_order": 13,
+      "text": "20%\nof Americans use social\nmedia for alerts and\nwarnings. Make sure\nto keep a charger handy\nin an emergency."
+    },
+    {
+      "reading_order": 14,
+      "text": "SOLAR CHARGER"
+    },
+    {
+      "reading_order": 15,
+      "text": "Don’t forget your\npets! You need a\n3-day supply of\nfood and water\nper pet."
+    },
+    {
+      "reading_order": 16,
+      "text": "52%\nof Americans do NOT have\ncopies of crucial personal\ndocuments."
+    },
+    {
+      "reading_order": 17,
+      "text": "DRIVER’S LICENSE"
+    },
+    {
+      "reading_order": 18,
+      "text": "Prepare supplies for home, work, and vehicles.\nEmergencies can happen anywhere."
+    },
+    {
+      "reading_order": 19,
+      "text": "For more information visit: emergency.cdc.gov"
+    },
+    {
+      "reading_order": 20,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 21,
+      "text": "CDC™"
+    },
+    {
+      "reading_order": 22,
+      "text": "U.S. Department of\nHealth and Human Services\nCenters for Disease\nControl and Prevention"
+    }
+  ],
+  "full_text": "Are you\nPrepared?\n\nNearly half of U.S. adults do NOT have the resources\nand plans in place in the event of an emergency.\n\nBEANS\n\nStore a 3-day\nsupply of water:\none gallon per\nperson, per day.\n\nStore at least\na 3-day supply\nof non perishable,\neasy to prepare\nfood.\n\nSOUP\n\n[ILLEGIBLE]\n\n44%\nof Americans\ndo NOT have\nfirst aid kits.\n\n48%\nof Americans\ndo NOT have\nemergency\nsupplies.\n\nROCKY\nROAD ATLAS\n\n20%\nof Americans get emergency\ninfo from mobile apps. Keep\na charger handy in an\nemergency.\n\nCONTACTS\n\n20%\nof Americans use social\nmedia for alerts and\nwarnings. Make sure\nto keep a charger handy\nin an emergency.\n\nSOLAR CHARGER\n\nDon’t forget your\npets! You need a\n3-day supply of\nfood and water\nper pet.\n\n52%\nof Americans do NOT have\ncopies of crucial personal\ndocuments.\n\nDRIVER’S LICENSE\n\nPrepare supplies for home, work, and vehicles.\nEmergencies can happen anywhere.\n\nFor more information visit: emergency.cdc.gov\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nCDC™\n\nU.S. Department of\nHealth and Human Services\nCenters for Disease\nControl and Prevention"
+}

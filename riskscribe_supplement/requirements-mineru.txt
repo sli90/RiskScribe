@@ -1,0 +1,2 @@
+# Optional preprocessing dependency. Install only to rerun raw layout detection.
+mineru[pipeline]

@@ -1,0 +1,1648 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-07-30T04:37:59+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Compare Morgan County, Alabama flood-event counts across event types and years from 2020 through 2025 as a matrix.",
+  "step1_record": {
+    "topic": "flooding",
+    "location": {
+      "raw": "Compare Morgan County, Alabama",
+      "type": "county",
+      "name": "Morgan",
+      "state_abbr": "AL"
+    },
+    "request_type": "comparison"
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "override_used": true,
+    "source_payload_sha256": "7a93f3dc16cdd25411db6729a77a230a8e98ea350f6063df49e00902e140a8e2",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "explicit_year_range",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical record (2020-2025)",
+        "date": null,
+        "years": [
+          2020,
+          2025
+        ],
+        "source": "explicit_year"
+      },
+      "source_payload_sha256": "7a93f3dc16cdd25411db6729a77a230a8e98ea350f6063df49e00902e140a8e2",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "flood_history": {
+          "policy": "explicit_year_range",
+          "applied": true,
+          "reason": "Selected records from 2020 through 2025.",
+          "original_record_count": 7,
+          "selected_record_count": 7,
+          "original_period": {
+            "start": "2020-01-01",
+            "end": "2025-01-01"
+          },
+          "selected_period": {
+            "start": "2020-01-01",
+            "end": "2025-01-01"
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "payload": {
+      "pipeline": "clearvis_step1_intake_router",
+      "version": "0.2.0-chart30-diverse-replay",
+      "user_requirement": "Compare Morgan County, Alabama flood-event counts across event types and years from 2020 through 2025 as a matrix.",
+      "action_words": [
+        "flood history"
+      ],
+      "time_context": {
+        "bucket": "historical",
+        "signals": [
+          "frozen_live_retrieval_evaluation"
+        ]
+      },
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Morgan",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "retrieval_plan": [
+        {
+          "target_id": "flood_history",
+          "priority": 1,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        }
+      ],
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "flood_history": {
+            "status": "ok",
+            "target_id": "flood_history",
+            "records": [
+              {
+                "event_type": "Flash Flood",
+                "event_year": "2021",
+                "year": 2021,
+                "event_count": 9,
+                "source": "Flash Flood",
+                "target": "2021",
+                "value": 9
+              },
+              {
+                "event_type": "Flash Flood",
+                "event_year": "2020",
+                "year": 2020,
+                "event_count": 8,
+                "source": "Flash Flood",
+                "target": "2020",
+                "value": 8
+              },
+              {
+                "event_type": "Flash Flood",
+                "event_year": "2025",
+                "year": 2025,
+                "event_count": 8,
+                "source": "Flash Flood",
+                "target": "2025",
+                "value": 8
+              },
+              {
+                "event_type": "Flood",
+                "event_year": "2023",
+                "year": 2023,
+                "event_count": 4,
+                "source": "Flood",
+                "target": "2023",
+                "value": 4
+              },
+              {
+                "event_type": "Flood",
+                "event_year": "2020",
+                "year": 2020,
+                "event_count": 3,
+                "source": "Flood",
+                "target": "2020",
+                "value": 3
+              },
+              {
+                "event_type": "Flood",
+                "event_year": "2021",
+                "year": 2021,
+                "event_count": 3,
+                "source": "Flood",
+                "target": "2021",
+                "value": 3
+              },
+              {
+                "event_type": "Flood",
+                "event_year": "2022",
+                "year": 2022,
+                "event_count": 3,
+                "source": "Flood",
+                "target": "2022",
+                "value": 3
+              }
+            ],
+            "summary": {
+              "record_count": 7,
+              "evaluation_profile": "flood_flow_matrix"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblfloodevents",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01103",
+              "county": "Morgan",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 605.291134369692,
+              "centroid_latitude": 34.45381095282167,
+              "centroid_longitude": -86.85234283234608
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01103",
+                "county": "Morgan",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 605.291134369692,
+                "centroid_latitude": 34.45381095282167,
+                "centroid_longitude": -86.85234283234608
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "flood_flow_matrix",
+              "operations": [
+                "derive event year from immutable event_date",
+                "count immutable event records by event_type and event_year pair",
+                "copy event_year to the standard year alias without changing it",
+                "add source-target-value aliases for the flow-shape contract"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_028:Morgan",
+              "source_records_sha256": "515af651caf63d2727673fd7f634c1ba8ff25ed0190ec822f43f684b29359135",
+              "derived_records_sha256": "a90e905bbac5b9e707d10aa6f317e8d960421d7e06e54bcf8481834b99b55cdf",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "explicit_year_range",
+              "applied": true,
+              "reason": "Selected records from 2020 through 2025.",
+              "original_record_count": 7,
+              "selected_record_count": 7,
+              "original_period": {
+                "start": "2020-01-01",
+                "end": "2025-01-01"
+              },
+              "selected_period": {
+                "start": "2020-01-01",
+                "end": "2025-01-01"
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "data_profile": "flood_flow_matrix",
+        "locations": [
+          "Morgan"
+        ],
+        "chart_option_policy": "evaluation_selected_from_deterministically_eligible_subtypes",
+        "immutable_after_step2": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "flood_history"
+          ]
+        }
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "explicit_year_range",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical record (2020-2025)",
+          "date": null,
+          "years": [
+            2020,
+            2025
+          ],
+          "source": "explicit_year"
+        },
+        "source_payload_sha256": "7a93f3dc16cdd25411db6729a77a230a8e98ea350f6063df49e00902e140a8e2",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "flood_history": {
+            "policy": "explicit_year_range",
+            "applied": true,
+            "reason": "Selected records from 2020 through 2025.",
+            "original_record_count": 7,
+            "selected_record_count": 7,
+            "original_period": {
+              "start": "2020-01-01",
+              "end": "2025-01-01"
+            },
+            "selected_period": {
+              "start": "2020-01-01",
+              "end": "2025-01-01"
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": true,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 1,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": 1,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": 1,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "few",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": "few",
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": "few",
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "few",
+                "retrieved_value": "few",
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": true,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": true,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": true,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": true,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 7
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "flood_history",
+                "value": false,
+                "fields": [
+                  "event_date",
+                  "event_type",
+                  "event_count",
+                  "warning_zone",
+                  "latitude",
+                  "longitude"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "flood_history",
+                "value": false,
+                "record_count": 7,
+                "record_fields": [
+                  "event_count",
+                  "event_type",
+                  "event_year",
+                  "source",
+                  "target",
+                  "value",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "flood_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 7
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": true,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "few",
+          "reference_cmp": true,
+          "two_quantitative": true,
+          "flow": true,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "record_evidence": {
+          "flood_history": {
+            "temporal": true,
+            "spatial": false,
+            "two_quantitative": true,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "few",
+            "n_series": 1,
+            "reference_cmp": true,
+            "hierarchical": false,
+            "flow": true,
+            "record_count": 7,
+            "record_fields": [
+              "event_count",
+              "event_type",
+              "event_year",
+              "source",
+              "target",
+              "value",
+              "year"
+            ],
+            "numeric_fields": [
+              "event_count",
+              "event_year",
+              "target",
+              "value",
+              "year"
+            ],
+            "relationship_numeric_fields": [
+              "event_count",
+              "event_year",
+              "value"
+            ],
+            "categorical_fields": [
+              "event_type",
+              "source"
+            ],
+            "temporal_distinct_counts": {
+              "year": 5
+            }
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "flood_history"
+        ],
+        "chart_shape_signature": {
+          "temporal": true,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "few",
+          "reference_cmp": true,
+          "two_quantitative": true,
+          "flow": true,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": true,
+            "matched": true,
+            "category_id": "correlation_flow"
+          }
+        ],
+        "elected_category": {
+          "category_id": "correlation_flow",
+          "category_number": 5,
+          "label": "Correlation & Flow",
+          "signature_rule": "two_quantitative = yes or flow = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "flow",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": true
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 1: flow == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "correlation_flow",
+            "category_number": 5,
+            "label": "Correlation & Flow",
+            "signature_rule": "two_quantitative = yes or flow = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "flow",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 1
+              },
+              {
+                "field": "n_categories",
+                "value": "few"
+              },
+              {
+                "field": "part_to_whole",
+                "value": false
+              },
+              {
+                "field": "temporal",
+                "value": true
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 1: flow == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Alluvial Diagram",
+            "score": 98,
+            "reason": "flow is true, so source-to-target movement is the primary structure.",
+            "catalog_fit": "Flows or transfers between categories or stages.",
+            "rank": 1
+          },
+          {
+            "subtype": "Bubble Chart",
+            "score": 92,
+            "reason": "two quantitative variables are available for relationship encoding.",
+            "catalog_fit": "Two quantitative variables plus an optional size encoding.",
+            "rank": 2
+          },
+          {
+            "subtype": "Heatmap",
+            "score": 64,
+            "reason": "works if records can form two categorical dimensions plus one value.",
+            "catalog_fit": "A value across two categorical dimensions, color-encoded.",
+            "rank": 3
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Bubble Chart",
+            "fit": "Two quantitative variables plus an optional size encoding."
+          },
+          {
+            "name": "Heatmap",
+            "fit": "A value across two categorical dimensions, color-encoded."
+          },
+          {
+            "name": "Alluvial Diagram",
+            "fit": "Flows or transfers between categories or stages."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Bubble Chart",
+            "fit": "Two quantitative variables plus an optional size encoding."
+          },
+          {
+            "name": "Heatmap",
+            "fit": "A value across two categorical dimensions, color-encoded."
+          },
+          {
+            "name": "Alluvial Diagram",
+            "fit": "Flows or transfers between categories or stages."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        },
+        "selected_subtype": {
+          "subtype": "Heatmap",
+          "score": 64,
+          "reason": "works if records can form two categorical dimensions plus one value.",
+          "catalog_fit": "A value across two categorical dimensions, color-encoded.",
+          "rank": 3,
+          "selection_source": "validated_user_or_evaluation_choice",
+          "elected_category_unchanged": true
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "historical_time_series",
+          "scatter_or_bubble_relationship",
+          "comparison_or_threshold_view",
+          "flow_or_stage_diagram"
+        ],
+        "elected_chart_category": {
+          "category_id": "correlation_flow",
+          "category_number": 5,
+          "label": "Correlation & Flow",
+          "signature_rule": "two_quantitative = yes or flow = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "flow",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": true
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 1: flow == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Alluvial Diagram",
+            "score": 98,
+            "reason": "flow is true, so source-to-target movement is the primary structure.",
+            "catalog_fit": "Flows or transfers between categories or stages.",
+            "rank": 1
+          },
+          {
+            "subtype": "Bubble Chart",
+            "score": 92,
+            "reason": "two quantitative variables are available for relationship encoding.",
+            "catalog_fit": "Two quantitative variables plus an optional size encoding.",
+            "rank": 2
+          },
+          {
+            "subtype": "Heatmap",
+            "score": 64,
+            "reason": "works if records can form two categorical dimensions plus one value.",
+            "catalog_fit": "A value across two categorical dimensions, color-encoded.",
+            "rank": 3
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B curated knowledge is KG-only; this standalone run records empty KG if no node exists.",
+      "C": "Class C guidance uses approved templates when KG guidance is empty."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "9645470fbccb10ca27132cddad0ed9871fa3f756c6a4925905701b586b6f20e6",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "flooding",
+        "unit": null,
+        "display": "Flooding",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Compare Morgan County, Alabama",
+          "type": "county",
+          "name": "Morgan",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Morgan County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2020-2025)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "-2025",
+          "2020"
+        ]
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start_year": 2020,
+          "end_year": 2025
+        },
+        "unit": null,
+        "display": "Annual records from 2020 to 2025",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2020",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "2020",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Recorded flood events",
+        "value": 38,
+        "unit": "events",
+        "display": "Recorded flood events: 38 events",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "38"
+        ],
+        "numeric_tokens": [
+          "38"
+        ]
+      },
+      {
+        "fact_id": "source.flood_history",
+        "kind": "source",
+        "label": "Source for flood_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblfloodevents",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblfloodevents",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.flood_history.count",
+        "kind": "record_count",
+        "label": "Retrieved flood_history record count",
+        "value": 7,
+        "unit": "records",
+        "display": "7 retrieved records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "7"
+        ],
+        "numeric_tokens": [
+          "7"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "flood_history": "889c67680c3051de3068cf1383084bbc606c3004f9fda08986f43a99a9455bda"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start_year': 2020, 'end_year': 2025}",
+      "observation_period_value": {
+        "start_year": 2020,
+        "end_year": 2025
+      },
+      "observation_period_display": "Annual records from 2020 to 2025",
+      "target_id": "flood_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_017504ce503f6aef006a6ad5259cc081a1a2fbb274dd9bf32b",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 2.185,
+    "usage": {
+      "input_tokens": 2078,
+      "output_tokens": 173,
+      "total_tokens": 2251
+    },
+    "fact_packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2",
+    "prompt_context_sha256": "d62e4d617a83f7627cb5d234422354b94a2611d35b23004cf62c7ca91f62afe4",
+    "plan": {
+      "angle": "Flooding records in Morgan County, AL, 2020 to 2025",
+      "headline": {
+        "role": "headline",
+        "text": "Morgan County flooding recorded 38 events",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Flood events documented",
+        "fact_ids": [
+          "request.topic",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "topic",
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual records cover 2020 to 2025.",
+          "fact_ids": [
+            "observation.period"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "3437828902f7891021d6459ed65a3c51eb3af47407069ac7c317d8676aaabe52",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Morgan County flooding recorded 38 events",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.topic",
+              "request.location",
+              "hero.value"
+            ],
+            "claim_tags": [
+              "topic",
+              "location",
+              "observation_value"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Flood events documented",
+              "value": 38,
+              "unit": "events",
+              "source_target": "flood_history",
+              "provenance_class": "A",
+              "fact_ids": [
+                "request.topic",
+                "hero.value"
+              ]
+            },
+            "source": "flood_history",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.topic",
+              "hero.value"
+            ],
+            "claim_tags": [
+              "topic",
+              "observation_value"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Heatmap",
+            "source_targets": [
+              "flood_history"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified narrative context and official reference comparison when available",
+        "blocks": [
+          {
+            "block_id": "context_narrative_1",
+            "block_type": "annotation",
+            "content": "Annual records cover 2020 to 2025.",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "observation.period"
+            ],
+            "claim_tags": [
+              "historical_scope",
+              "freshness"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "KG guidance or approved Class C template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Move to higher ground if flooding begins.",
+              "Never drive through floodwater.",
+              "Follow local emergency alerts and evacuation instructions."
+            ],
+            "heading": "Recommended actions",
+            "guidance_mode": "general",
+            "source": "approved_template_library",
+            "template_id": "TPL-FLD-03",
+            "template_label": "Turn Around Don't Drown guidance set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tblfloodevents",
+            "source_tables": [
+              "flai.tblfloodevents"
+            ],
+            "provenance_class": "A",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2020-2025)",
+      "date": null,
+      "years": [
+        2020,
+        2025
+      ],
+      "source": "explicit_year"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "empty",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "reason": "No curated KG guidance node is configured for this standalone Step 2 run."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-FLD-03",
+        "guidance_mode": "general",
+        "selection_reason": "Topic-based approved template selection."
+      }
+    },
+    "fact_packet_sha256": "176563bac41c81723ef8488c48ac2828eceb225fd224f21ebcc8e95cac3787b2",
+    "narrative_plan_sha256": "3437828902f7891021d6459ed65a3c51eb3af47407069ac7c317d8676aaabe52",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 2,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 1.0,
+        "z": 1.686658077011506,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Recorded flood events",
+      "value": 38,
+      "unit": "events",
+      "source_target": "flood_history",
+      "provenance_class": "A"
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

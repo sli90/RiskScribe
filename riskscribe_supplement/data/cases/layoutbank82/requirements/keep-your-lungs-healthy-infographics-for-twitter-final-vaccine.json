@@ -1,0 +1,68 @@
+{
+  "source_file": "keep-your-lungs-healthy-infographics-for-twitter-final-vaccine.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Encourage people to keep their lungs healthy by getting regular check-ups, staying current on vaccines, and discussing breathing problems, smoking cessation, symptoms, and recommended vaccines with a healthcare provider. Direct readers to the NHLBI Breathe Better resource for more information.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Keep Your Lungs Healthy"
+    },
+    {
+      "reading_order": 2,
+      "text": "GET REGULAR CHECK-UPS &\nSTAY UP TO DATE ON VACCINES"
+    },
+    {
+      "reading_order": 3,
+      "text": "Talk to your healthcare provider about:"
+    },
+    {
+      "reading_order": 4,
+      "text": "•  Breathing problems"
+    },
+    {
+      "reading_order": 5,
+      "text": "•  Tips for quitting smoking"
+    },
+    {
+      "reading_order": 6,
+      "text": "•  Any symptoms you notice"
+    },
+    {
+      "reading_order": 7,
+      "text": "•  Vaccines for flu, pneumonia,\n   and COVID-19"
+    },
+    {
+      "reading_order": 8,
+      "text": "VACCINATED"
+    },
+    {
+      "reading_order": 9,
+      "text": "Learn more at"
+    },
+    {
+      "reading_order": 10,
+      "text": "nhlbi.nih.gov/breathebetter"
+    },
+    {
+      "reading_order": 11,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 12,
+      "text": "NIH"
+    },
+    {
+      "reading_order": 13,
+      "text": "National Heart, Lung,\nand Blood Institute"
+    },
+    {
+      "reading_order": 14,
+      "text": "LEARN MORE"
+    },
+    {
+      "reading_order": 15,
+      "text": "BREATHE BETTER®"
+    }
+  ],
+  "full_text": "Keep Your Lungs Healthy\n\nGET REGULAR CHECK-UPS &\nSTAY UP TO DATE ON VACCINES\n\nTalk to your healthcare provider about:\n\n•  Breathing problems\n\n•  Tips for quitting smoking\n\n•  Any symptoms you notice\n\n•  Vaccines for flu, pneumonia,\n   and COVID-19\n\nVACCINATED\n\nLearn more at\n\nnhlbi.nih.gov/breathebetter\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nNIH\n\nNational Heart, Lung,\nand Blood Institute\n\nLEARN MORE\n\nBREATHE BETTER®"
+}

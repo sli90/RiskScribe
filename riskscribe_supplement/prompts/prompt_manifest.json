@@ -1,0 +1,264 @@
+{
+  "schema": "riskscribe_prompt_manifest_v1",
+  "source_root": "src/clearvis",
+  "literal_prompt_count": 19,
+  "dynamic_builder_count": 13,
+  "records": [
+    {
+      "kind": "literal",
+      "name": "SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase3_narrative_llm.py",
+      "source_line": 41,
+      "export_file": "exported/phase3_narrative_llm__system_prompt.txt",
+      "sha256": "4b6fe4bc5d99debbd91705645fcc28a2b1f0fc246b3496cb15f28284ce1fdbbb"
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "narrative_prompt_context",
+      "source_file": "src/clearvis/phase3_narrative_llm.py",
+      "source_line": 158,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "phase3_llm_system_prompt",
+      "source_file": "src/clearvis/phase3_step1_entities.py",
+      "source_line": 573,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "_clean_prompt_text",
+      "source_file": "src/clearvis/phase4_background_generation.py",
+      "source_line": 74,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "build_background_prompt",
+      "source_file": "src/clearvis/phase4_background_generation.py",
+      "source_line": 186,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "literal",
+      "name": "LAYOUT_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_decoration_llm.py",
+      "source_line": 334,
+      "export_file": "exported/phase4_decoration_llm__layout_system_prompt.txt",
+      "sha256": "cb9cf2773aaad34df6d3744555b2f5c64f74c60021daf4193b40cdf8ae887168"
+    },
+    {
+      "kind": "literal",
+      "name": "SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_decoration_llm.py",
+      "source_line": 394,
+      "export_file": "exported/phase4_decoration_llm__system_prompt.txt",
+      "sha256": "8bd2b0986280279c4b1a4e57f2844eeed1783af28ad4cf563b4f932be0bd281a"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_LAYOUT_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_decoration_llm.py",
+      "source_line": 547,
+      "export_file": "exported/phase4_decoration_llm__compact_layout_system_prompt.txt",
+      "sha256": "cc25a615903ba088891d6a17a0827d87b6998090e5868ed401681dc5a48d3bfd"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_decoration_llm.py",
+      "source_line": 578,
+      "export_file": "exported/phase4_decoration_llm__compact_system_prompt.txt",
+      "sha256": "ed69a17043040bc65d381b0827b0e928273c572d31d1cd4981aeee82d0201694"
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "_clean_prompt_text",
+      "source_file": "src/clearvis/phase4_design_plate.py",
+      "source_line": 80,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "design_plate_prompt_version",
+      "source_file": "src/clearvis/phase4_design_plate.py",
+      "source_line": 93,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "build_design_plate_prompt",
+      "source_file": "src/clearvis/phase4_design_plate.py",
+      "source_line": 591,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "_background_focal_patch_prompt",
+      "source_file": "src/clearvis/phase4_design_plate.py",
+      "source_line": 1206,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "build_image_prompt",
+      "source_file": "src/clearvis/phase4_image_generation.py",
+      "source_line": 172,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "literal",
+      "name": "VECTOR_SCENE_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 101,
+      "export_file": "exported/phase4_vector_scene__vector_scene_system_prompt.txt",
+      "sha256": "f58254f67a6a53e081ec9e119a662ccade23ac71947652f5f9c2e8d8bbb122c5"
+    },
+    {
+      "kind": "literal",
+      "name": "SAFE_FOREGROUND_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 166,
+      "export_file": "exported/phase4_vector_scene__safe_foreground_system_prompt.txt",
+      "sha256": "0b872fe60550e901a57cebab7952692a8598fdb472dcfa1426d240d1b00039de"
+    },
+    {
+      "kind": "literal",
+      "name": "INTEGRATED_EDITORIAL_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 180,
+      "export_file": "exported/phase4_vector_scene__integrated_editorial_system_prompt.txt",
+      "sha256": "ec2c7c94f63e73af7b0ddf1e2307f701deb9e5d9935009e35325829f9365862e"
+    },
+    {
+      "kind": "literal",
+      "name": "AESTHETIC_FOREGROUND_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 195,
+      "export_file": "exported/phase4_vector_scene__aesthetic_foreground_system_prompt.txt",
+      "sha256": "3fb6a5b9214cea5c4677de61ac58b908303321d5d6cc1a71320958eb7bf824a7"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_VECTOR_SCENE_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 217,
+      "export_file": "exported/phase4_vector_scene__compact_vector_scene_system_prompt.txt",
+      "sha256": "f72e35f0e6c8bfd87f67434ac6188d0f516dacb5d89dfe07753dccf5b7e391b9"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_INTEGRATED_EDITORIAL_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 245,
+      "export_file": "exported/phase4_vector_scene__compact_integrated_editorial_system_prompt.txt",
+      "sha256": "cb6cca4c7c2fd8adbe776636d879f75ccd53a94b8a46e1bf4ab70bb7908834e1"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_SAFE_FOREGROUND_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 252,
+      "export_file": "exported/phase4_vector_scene__compact_safe_foreground_system_prompt.txt",
+      "sha256": "5c214fd50a198150f3b498f017d72391c490676bc07350548ad6bfea20fc4a51"
+    },
+    {
+      "kind": "literal",
+      "name": "COMPACT_AESTHETIC_FOREGROUND_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 261,
+      "export_file": "exported/phase4_vector_scene__compact_aesthetic_foreground_system_prompt.txt",
+      "sha256": "c334666331a8f3492108f1dc6aa2506d297fa57851ff7add0c18b19872787a0b"
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "vector_scene_system_prompt",
+      "source_file": "src/clearvis/phase4_vector_scene.py",
+      "source_line": 271,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "literal",
+      "name": "SEMANTIC_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_background_media_review.py",
+      "source_line": 184,
+      "export_file": "exported/phase5_background_media_review__semantic_system_prompt.txt",
+      "sha256": "912515837c941c49e901723a1f9c43756f63a28ac0d8e297930eda2583d93fa3"
+    },
+    {
+      "kind": "literal",
+      "name": "VISUAL_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_background_media_review.py",
+      "source_line": 201,
+      "export_file": "exported/phase5_background_media_review__visual_system_prompt.txt",
+      "sha256": "2ecdbf09df4735c42a19e4c3127f40290530db93ec931d278cc58dc1450edfed"
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "build_repair_prompt",
+      "source_file": "src/clearvis/phase5_background_media_review.py",
+      "source_line": 1530,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "_repair_prompt_markdown",
+      "source_file": "src/clearvis/phase5_background_media_review.py",
+      "source_line": 2202,
+      "export_file": null,
+      "sha256": null
+    },
+    {
+      "kind": "literal",
+      "name": "SEMANTIC_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_multi_agent_revision.py",
+      "source_line": 165,
+      "export_file": "exported/phase5_multi_agent_revision__semantic_system_prompt.txt",
+      "sha256": "8100aa18cee913da967059d6d5afacb3491cf1a15b9a9d5fd946a534f9002981"
+    },
+    {
+      "kind": "literal",
+      "name": "VISUAL_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_multi_agent_revision.py",
+      "source_line": 184,
+      "export_file": "exported/phase5_multi_agent_revision__visual_system_prompt.txt",
+      "sha256": "47ae3ba17610821c51c13951dac70f4f68d6d6a451dded6710296b9186eceab3"
+    },
+    {
+      "kind": "literal",
+      "name": "SYNTHESIS_SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_multi_agent_revision.py",
+      "source_line": 206,
+      "export_file": "exported/phase5_multi_agent_revision__synthesis_system_prompt.txt",
+      "sha256": "32752031b6fbb7ecdd9cc04d5588fea7f9763db86b8ec68655c9f949158e9875"
+    },
+    {
+      "kind": "literal",
+      "name": "SYSTEM_PROMPT",
+      "source_file": "src/clearvis/phase5_typography_patch.py",
+      "source_line": 60,
+      "export_file": "exported/phase5_typography_patch__system_prompt.txt",
+      "sha256": "c84bc599dd7e731fb376fc05e885ba0f5166e2f93ff63eb7c6a63ae670bda425"
+    },
+    {
+      "kind": "dynamic_builder",
+      "name": "llm_system_prompt",
+      "source_file": "src/clearvis/step1_pipeline.py",
+      "source_line": 717,
+      "export_file": null,
+      "sha256": null
+    }
+  ]
+}

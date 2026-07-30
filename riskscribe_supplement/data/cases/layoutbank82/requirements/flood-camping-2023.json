@@ -1,0 +1,36 @@
+{
+  "source_file": "flood-camping-2023.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn campers about flash flooding during heavy rain and instruct them how to stay informed and respond safely.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "BEWARE OF FLOODS\nWHEN CAMPING"
+    },
+    {
+      "reading_order": 2,
+      "text": "Heavy rain can quickly cause flash\nflooding. Use caution if camping near\na stream, river, or in a low-lying area."
+    },
+    {
+      "reading_order": 3,
+      "text": "Stay informed. Be able to get the forecast\nonline or with a NOAA Weather Radio."
+    },
+    {
+      "reading_order": 4,
+      "text": "Get to higher ground immediately\nif alerted to flooding."
+    },
+    {
+      "reading_order": 5,
+      "text": "Never walk or drive through floodwater.\nIt only takes 6 inches to knock you over\nand only 12 inches to sweep a car way."
+    },
+    {
+      "reading_order": 6,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 7,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "BEWARE OF FLOODS\nWHEN CAMPING\n\nHeavy rain can quickly cause flash\nflooding. Use caution if camping near\na stream, river, or in a low-lying area.\n\nStay informed. Be able to get the forecast\nonline or with a NOAA Weather Radio.\n\nGet to higher ground immediately\nif alerted to flooding.\n\nNever walk or drive through floodwater.\nIt only takes 6 inches to knock you over\nand only 12 inches to sweep a car way.\n\nweather.gov\n\nNOAA"
+}

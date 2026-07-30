@@ -1,0 +1,56 @@
+{
+  "source_file": "lightning-do-and-dont.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain lightning safety by outlining what to do and what to avoid when thunder or lightning is present.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Lightning"
+    },
+    {
+      "reading_order": 2,
+      "text": "Do's and Don'ts"
+    },
+    {
+      "reading_order": 3,
+      "text": "Do"
+    },
+    {
+      "reading_order": 4,
+      "text": "Go Inside When You\nHear Thunder or See\nLightning!"
+    },
+    {
+      "reading_order": 5,
+      "text": "Find a Sturdy House,\nBuilding, Car With A\nHard-Top Roof"
+    },
+    {
+      "reading_order": 6,
+      "text": "Stay Indoors For at\nLeast 30 Minutes\nAfter You Last\nHear Thunder"
+    },
+    {
+      "reading_order": 7,
+      "text": "Don't"
+    },
+    {
+      "reading_order": 8,
+      "text": "Retreat to Dugouts,\nSheds, Pavilions, Picnic\nShelters or Other\nSmall Structures"
+    },
+    {
+      "reading_order": 9,
+      "text": "Use or Touch\nElectronics, Outlets,\nor Corded Phones"
+    },
+    {
+      "reading_order": 10,
+      "text": "Go Under or Near Tall\nTrees, Swim or Be Near\nWater, Be Near Metal\nObjects or Windows"
+    },
+    {
+      "reading_order": 11,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE"
+    },
+    {
+      "reading_order": 12,
+      "text": "weather.gov/lightning"
+    }
+  ],
+  "full_text": "Lightning\n\nDo's and Don'ts\n\nDo\n\nGo Inside When You\nHear Thunder or See\nLightning!\n\nFind a Sturdy House,\nBuilding, Car With A\nHard-Top Roof\n\nStay Indoors For at\nLeast 30 Minutes\nAfter You Last\nHear Thunder\n\nDon't\n\nRetreat to Dugouts,\nSheds, Pavilions, Picnic\nShelters or Other\nSmall Structures\n\nUse or Touch\nElectronics, Outlets,\nor Corded Phones\n\nGo Under or Near Tall\nTrees, Swim or Be Near\nWater, Be Near Metal\nObjects or Windows\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE\n\nweather.gov/lightning"
+}

@@ -1,0 +1,523 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:32:07+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "4938656e2006bf59b0f014d448e39cbccca86be21b3fbb75013ff70625441b1c",
+  "narrative_plan_sha256": "985dc663d6ae3433d16e3d1d268e1c775edf781e5e4bac45d8abc77f9f54f08e",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "2",
+    "variant_id_within_framework": "1",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 2 - figure-dominant",
+    "document_id": "332_secure-your-home-spanish",
+    "layout_candidate_score": 0.858496
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "7f4c62ec276c452c72fdb5b34fbf77072743d14fbbcc99aa05a942783aaca896",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 280,
+      "total_text_characters": 280,
+      "critical_characters": 213,
+      "average_action_length": 71.0,
+      "maximum_atom_length": 77,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 30,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 213,
+      "source_characters": 37,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "7f4c62ec276c452c72fdb5b34fbf77072743d14fbbcc99aa05a942783aaca896"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Rainfall in Houston County, AL",
+      "content_payload": "Rainfall in Houston County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location"
+      ],
+      "claim_tags": [
+        "topic",
+        "location"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.4725,
+          "y1": 0.3022222222222222,
+          "x2": 0.9158333333333334,
+          "y2": 0.4414814814814815,
+          "cx": 0.6941666666666667,
+          "cy": 0.3718518518518519,
+          "width": 0.4433333333333334,
+          "height": 0.13925925925925925,
+          "aspect_ratio": 3.1835106382978733
+        },
+        "area_fraction": 0.06173827160493828,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9582,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "cedbaedda72b1e4cf34dde895479c9dc0043624de20ff266bb86c4221933e9c7",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "cedbaedda72b1e4cf34dde895479c9dc0043624de20ff266bb86c4221933e9c7"
+      },
+      "atom_source_block_snapshot_sha256": "24274d2951224b7982c11a0e0e913b01a73b44bd7ba5fd8863d41fcb5ef90a54",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Recorded precipitation represented\", \"provenance_class\": \"A\", \"record_count\": 4, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value\": 334.36}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded precipitation represented",
+        "value": 334.36,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 4,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.4741666666666667,
+          "y1": 0.16,
+          "x2": 0.8733333333333333,
+          "y2": 0.24592592592592594,
+          "cx": 0.67375,
+          "cy": 0.20296296296296296,
+          "width": 0.3991666666666666,
+          "height": 0.08592592592592593,
+          "aspect_ratio": 4.645474137931034
+        },
+        "area_fraction": 0.03429876543209876,
+        "primary_cell": "top_right",
+        "detector_score": 0.5663,
+        "assignment_score": 0.844593,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "cb51631e09f9d2ac8ddba08b3fa04c4392c954ca80a56b0720b868abf8ed5ea2",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "cb51631e09f9d2ac8ddba08b3fa04c4392c954ca80a56b0720b868abf8ed5ea2"
+      },
+      "atom_source_block_snapshot_sha256": "6e137330a53bf01ce017888c3775d88e8fd18d902377b1a07e50e1ba00584fa7",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Waffle Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Waffle Chart",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.025833333333333333,
+          "y1": 0.034074074074074076,
+          "x2": 0.4166666666666667,
+          "y2": 0.9688888888888889,
+          "cx": 0.22125,
+          "cy": 0.5014814814814815,
+          "width": 0.39083333333333337,
+          "height": 0.9348148148148149,
+          "aspect_ratio": 0.4180863708399366
+        },
+        "area_fraction": 0.36535679012345684,
+        "primary_cell": "middle_left",
+        "detector_score": 0.7793,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "2869c98e98df2053ff332ebd35049231de2e78db6891f10d7963d56a6eec647d",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "2869c98e98df2053ff332ebd35049231de2e78db6891f10d7963d56a6eec647d"
+      },
+      "atom_source_block_snapshot_sha256": "51f8da361d70a1cbb7ce3f9293a0aaaed6f5a0703e6dfaa433759b3f020b7716",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Winter, Spring, Summer, and Fall partition the retrieved precipitation total.\", \"Each unit or segment encodes a season's share of that total.\"]",
+      "content_payload": [
+        "Winter, Spring, Summer, and Fall partition the retrieved precipitation total.",
+        "Each unit or segment encodes a season's share of that total."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this composition",
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.475,
+          "y1": 0.5792592592592593,
+          "x2": 0.875,
+          "y2": 0.7066666666666667,
+          "cx": 0.675,
+          "cy": 0.642962962962963,
+          "width": 0.4,
+          "height": 0.1274074074074074,
+          "aspect_ratio": 3.13953488372093
+        },
+        "area_fraction": 0.05096296296296297,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9681,
+        "assignment_score": 0.769422,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "4d656c3eecfc5c676496d868a09261a6668dacadfb8772fb920dedb934422392",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "4d656c3eecfc5c676496d868a09261a6668dacadfb8772fb920dedb934422392",
+        "action_02": "1595971b3a2674747dc23c946e4d6df467cd7872d8983b5daedad06f01d72a3f"
+      },
+      "atom_source_block_snapshot_sha256": "749086328c10bbd6f6ba280db8434e7129ee54d00bf21d9ff6b86e17af61e02a",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_02",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"The selected period is historical and does not represent a current forecast.\"]",
+      "content_payload": [
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this composition",
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 6,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.475,
+          "y1": 0.7155555555555555,
+          "x2": 0.94,
+          "y2": 0.8444444444444444,
+          "cx": 0.7075,
+          "cy": 0.78,
+          "width": 0.46499999999999997,
+          "height": 0.12888888888888894,
+          "aspect_ratio": 3.6077586206896535
+        },
+        "area_fraction": 0.05993333333333335,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9687,
+        "assignment_score": 0.81248,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8"
+      },
+      "atom_source_block_snapshot_sha256": "749086328c10bbd6f6ba280db8434e7129ee54d00bf21d9ff6b86e17af61e02a",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "332_secure-your-home-spanish",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "number",
+        "bbox_norm": {
+          "x1": 0.8866666666666667,
+          "y1": 0.9037037037037037,
+          "x2": 0.9008333333333334,
+          "y2": 0.9274074074074075,
+          "cx": 0.89375,
+          "cy": 0.9155555555555556,
+          "width": 0.01416666666666666,
+          "height": 0.023703703703703782,
+          "aspect_ratio": 0.5976562499999978
+        },
+        "area_fraction": 0.00033580246913580345,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.6039,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d"
+      },
+      "atom_source_block_snapshot_sha256": "0d838bb9b0275ab2e940b907c2bf6948619e4b6cb2f49034571691c23de46477",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "7f4c62ec276c452c72fdb5b34fbf77072743d14fbbcc99aa05a942783aaca896",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 1,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "332_secure-your-home-spanish",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 6,
+    "bound_slot_count": 6,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

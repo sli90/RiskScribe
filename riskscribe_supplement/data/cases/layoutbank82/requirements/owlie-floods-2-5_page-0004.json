@@ -1,0 +1,40 @@
+{
+  "source_file": "owlie-floods-2-5_page-0004.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people in vehicles about flash-flood hazards and instruct them how to respond to flooded roads, sudden washouts, and flash-flood warnings.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "In a Car or Truck"
+    },
+    {
+      "reading_order": 2,
+      "text": "•  Watch for flooding on bridges and low points in the road."
+    },
+    {
+      "reading_order": 3,
+      "text": "•  Stay off bridges or roads under water.  All of a sudden the bridge\n    or the road could be washed out.  They may not even be there\n    under the water."
+    },
+    {
+      "reading_order": 4,
+      "text": "•  If you are in a car, truck or other vehicle and become washed\n    away by water, get out and swim to higher ground if you can."
+    },
+    {
+      "reading_order": 5,
+      "text": "•  If you’re riding in a car at night, be specially careful.  If you drive\n    into deep water, get out of your car.  Climb to higher ground."
+    },
+    {
+      "reading_order": 6,
+      "text": "•  If you’re driving through canyon country along a stream and hear\n    a Flash Flood Warning, leave your car and climb to higher ground.\n    Don’t try to outrun the flash flood."
+    },
+    {
+      "reading_order": 7,
+      "text": "In areas with\nfrequent flash\nfloods, keep a\nbattery oper-\nated radio with you. Tune\nto a local station or stay tuned\nto NOAA Weather Radio. The flood may get\nworse. Keep away from streams and rivers."
+    },
+    {
+      "reading_order": 8,
+      "text": "21"
+    }
+  ],
+  "full_text": "In a Car or Truck\n\n•  Watch for flooding on bridges and low points in the road.\n\n•  Stay off bridges or roads under water.  All of a sudden the bridge\n    or the road could be washed out.  They may not even be there\n    under the water.\n\n•  If you are in a car, truck or other vehicle and become washed\n    away by water, get out and swim to higher ground if you can.\n\n•  If you’re riding in a car at night, be specially careful.  If you drive\n    into deep water, get out of your car.  Climb to higher ground.\n\n•  If you’re driving through canyon country along a stream and hear\n    a Flash Flood Warning, leave your car and climb to higher ground.\n    Don’t try to outrun the flash flood.\n\nIn areas with\nfrequent flash\nfloods, keep a\nbattery oper-\nated radio with you. Tune\nto a local station or stay tuned\nto NOAA Weather Radio. The flood may get\nworse. Keep away from streams and rivers.\n\n21"
+}

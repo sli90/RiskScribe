@@ -1,0 +1,1645 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "map_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "topic",
+        "location",
+        "request_scope"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "request.type"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Marshall County, AL rainfall history",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Marshall County, AL rainfall history",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Precipitation total over selected period",
+        "value": 55.12,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 12,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Precipitation total over selected period\", \"provenance_class\": \"A\", \"record_count\": 12, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value\": 55.12}",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Multi-panel",
+        "source_targets": [
+          "precipitation_history",
+          "land_cover_distribution",
+          "flood_history",
+          "social_vulnerability_historical"
+        ],
+        "reason": "Phase 2 requested a multi-panel assembly for several distinct data targets.",
+        "chart_title": "Multi-source risk evidence",
+        "chart_subtitle": "Each panel uses one requested retrieved dataset and its own labeled encoding.",
+        "panel_targets": [
+          "precipitation_history",
+          "land_cover_distribution",
+          "flood_history",
+          "social_vulnerability_historical"
+        ],
+        "panel_count": 4
+      },
+      "source": [
+        "precipitation_history",
+        "land_cover_distribution",
+        "flood_history",
+        "social_vulnerability_historical"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtitle\": \"Each panel uses one requested retrieved dataset and its own labeled encoding.\", \"chart_subtype\": \"Multi-panel\", \"chart_title\": \"Multi-source risk evidence\", \"panel_count\": 4, \"panel_targets\": [\"pre...",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "map_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "03_map_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "map",
+      "content_payload": {
+        "source_targets": [
+          "precipitation_history",
+          "land_cover_distribution",
+          "flood_history",
+          "social_vulnerability_historical",
+          "critical_infrastructure"
+        ],
+        "reason": "Spatial records or map-slot routing are available."
+      },
+      "source": [
+        "precipitation_history",
+        "land_cover_distribution",
+        "flood_history",
+        "social_vulnerability_historical",
+        "critical_infrastructure"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"reason\": \"Spatial records or map-slot routing are available.\", \"source_targets\": [\"precipitation_history\", \"land_cover_distribution\", \"flood_history\", \"social_vulnerability_historical\", \"critical_infrastructure\"]}",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [
+        "historical_scope",
+        "freshness",
+        "multi_source_summary",
+        "retrieval_scope"
+      ],
+      "required": false,
+      "guidance_mode": null,
+      "communicative_job": "how unusual is this",
+      "fact_ids": [
+        "observation.period",
+        "multi_source.summary"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "supporting_fact_01",
+      "status": "bound",
+      "story_role": "context",
+      "binding_id": "04_supporting_fact_01",
+      "story_role_id": 3,
+      "heading": null,
+      "block_type": "annotation",
+      "content_payload": "Jan 2025 to Dec 2025, with 55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Jan 2025 to Dec 2025, with 55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+      "story_order_index": 4,
+      "presentation": "caption"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "05_action_panel_01",
+      "story_role_id": 4,
+      "heading": "About the evidence",
+      "block_type": "action_text",
+      "content_payload": [
+        "Each panel retains its own label, unit, and source period.",
+        "Rainfall, flood events, vulnerability, and land cover provide complementary context."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Each panel retains its own label, unit, and source period.\", \"Rainfall, flood events, vulnerability, and land cover provide complementary context.\"]",
+      "story_order_index": 5,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_02",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "07_action_panel_02",
+      "story_role_id": 4,
+      "heading": "About the evidence",
+      "block_type": "action_text",
+      "content_payload": [
+        "Co-occurrence across these datasets does not establish causation."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Co-occurrence across these datasets does not establish causation.\"]",
+      "story_order_index": 7,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "08_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation, flai.tbllandcover, flai.tblfloodevents, flai.tblsvi, flai.tblinfrastructure",
+      "source": [
+        "flai.tblmonthlyprecipitation",
+        "flai.tbllandcover",
+        "flai.tblfloodevents",
+        "flai.tblsvi",
+        "flai.tblinfrastructure"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation, flai.tbllandcover, flai.tblfloodevents, flai.tblsvi, flai.tblinfrastructure",
+      "story_order_index": 8,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "critical_infrastructure": {
+      "status": "ok",
+      "target_id": "critical_infrastructure",
+      "records": [
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "College",
+          "name": "NEW BEGINNING COLLEGE OF COSMETOLOGY",
+          "address": "421 MARTLING ROAD",
+          "city": "ALBERTVILLE",
+          "latitude": 34.27872505100004,
+          "longitude": -86.196992051
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "College",
+          "name": "SNEAD STATE COMMUNITY COLLEGE",
+          "address": "102 ELDER STREET",
+          "city": "BOAZ",
+          "latitude": 34.20149486500003,
+          "longitude": -86.169897354
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Albertville Fire Department Station 1",
+          "address": "212 South Broad Street",
+          "city": "Albertville",
+          "latitude": 34.266115474,
+          "longitude": -86.209314754
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Albertville Fire Department Station 2",
+          "address": "590 Medlock Road",
+          "city": "Albertville",
+          "latitude": 34.243363471,
+          "longitude": -86.18115474499996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Albertville Fire Department Station 3",
+          "address": "402 Mitchell Avenue",
+          "city": "Albertville",
+          "latitude": 34.287378389000025,
+          "longitude": -86.23150908399998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Alder Springs Volunteer Fire Department",
+          "address": "5915 Hustleville Road",
+          "city": "Albertville",
+          "latitude": 34.34497949200005,
+          "longitude": -86.219224612
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Arab Fire Department",
+          "address": "653 4th Avenue Northwest",
+          "city": "Arab",
+          "latitude": 34.321142473,
+          "longitude": -86.50484184099997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Asbury Volunteer Fire Department",
+          "address": "4104 Martling Gap Road",
+          "city": "Albertville",
+          "latitude": 34.364611497000055,
+          "longitude": -86.14317374
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Beulah Volunteer Fire Department",
+          "address": "2686 Beulah Road",
+          "city": "Boaz",
+          "latitude": 34.243598984000016,
+          "longitude": -86.145989553
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Boaz Fire Department",
+          "address": "201 Brown Street",
+          "city": "Boaz",
+          "latitude": 34.20007853000004,
+          "longitude": -86.16370553999997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Brindlee Mountain Volunteer Fire Department Station 3",
+          "address": "12302 US Highway 231",
+          "city": "Union Grove",
+          "latitude": 34.41991839800005,
+          "longitude": -86.53563955199996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Brindlee Mountain Volunteer Fire Department Station 4 Substation",
+          "address": "15410 US Highway 231",
+          "city": "Union Grove",
+          "latitude": 34.461796857000024,
+          "longitude": -86.555171406
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Douglas Volunteer Fire Department",
+          "address": "135 State Highway 168",
+          "city": "Horton",
+          "latitude": 34.17397945000005,
+          "longitude": -86.32093178099996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Four - C Volunteer Fire Department",
+          "address": "3921 Brashiers Chapel Road",
+          "city": "Arab",
+          "latitude": 34.31914547600002,
+          "longitude": -86.43303582099998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Georgia Mountain Volunteer Fire Department Station 1",
+          "address": "2485 Georgia Mountain Road",
+          "city": "Guntersville",
+          "latitude": 34.38881894900004,
+          "longitude": -86.37077216199998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Georgia Mountain Volunteer Fire Department Station 2",
+          "address": "Waterworks Road",
+          "city": "Guntersville",
+          "latitude": 34.362475070000016,
+          "longitude": -86.35233196899998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Grant Fire and Rescue",
+          "address": "4770 Main Avenue",
+          "city": "Grant",
+          "latitude": 34.51852552400004,
+          "longitude": -86.25457178199997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Guntersville Fire and Rescue Station 1",
+          "address": "1745 Blount Avenue",
+          "city": "Guntersville",
+          "latitude": 34.34024348500003,
+          "longitude": -86.30786478699997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Guntersville Fire and Rescue Station 2",
+          "address": "12901 US Highway 431 South",
+          "city": "Guntersville",
+          "latitude": 34.30749596600003,
+          "longitude": -86.2956059
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Guntersville Fire and Rescue Station 3",
+          "address": "311 Buck Island Drive",
+          "city": "Guntersville",
+          "latitude": 34.39500349800005,
+          "longitude": -86.269612779
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Hebron Volunteer Fire Department",
+          "address": "90 Hebron School Road",
+          "city": "Grant",
+          "latitude": 34.48669251200005,
+          "longitude": -86.37994881599997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Mount Hebron Volunteer Fire Department",
+          "address": "3038 Mount Hebron Road",
+          "city": "Boaz",
+          "latitude": 34.144156278000025,
+          "longitude": -86.28364053499996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Nixon Chapel Volunteer Fire Department",
+          "address": "7925 Nixon Chapel Road",
+          "city": "Horton",
+          "latitude": 34.20307110300001,
+          "longitude": -86.38538480899996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Pleasant Grove Volunteer Fire Department",
+          "address": "7275 Section Line Road",
+          "city": "Albertville",
+          "latitude": 34.25749346700002,
+          "longitude": -86.33313878899997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Ruth Volunteer Fire Department",
+          "address": "3075 Matt Morrow Road",
+          "city": "Arab",
+          "latitude": 34.366453748000026,
+          "longitude": -86.55472346599998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "South Sauty Volunteer Fire Department",
+          "address": "122 Murphy Hill Drive",
+          "city": "Langston",
+          "latitude": 34.51492352900004,
+          "longitude": -86.11401174099996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Swearengin Volunteer Fire Department",
+          "address": "5120 Swearengin Road",
+          "city": "Scottsboro",
+          "latitude": 34.56623547800001,
+          "longitude": -86.18375509499998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Union Grove Volunteer Fire Department",
+          "address": "3680 Union Grove Road",
+          "city": "Union Grove",
+          "latitude": 34.40065771000002,
+          "longitude": -86.44586062499997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Wakefield Volunteer Fire Department",
+          "address": "777 South Sauty Road",
+          "city": "Langston",
+          "latitude": 34.45202150600005,
+          "longitude": -86.17557165299996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Fire/EMS",
+          "name": "Waterfront Fire Department",
+          "address": "5515 Scottsboro Highway",
+          "city": "Scottsboro",
+          "latitude": 34.48807152,
+          "longitude": -86.20307176399996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Hospital",
+          "name": "MARSHALL MEDICAL CENTERS NORTH CAMPUS",
+          "address": "8000 ALABAMA HIGHWAY 69",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.36491335000005,
+          "longitude": -86.42135152999998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Hospital",
+          "name": "MARSHALL MEDICAL CENTERS SOUTH CAMPUS",
+          "address": "2505 US HIGHWAY 431 SOUTH, PO DRAWER 758",
+          "city": "BOAZ",
+          "latitude": 34.221465850000016,
+          "longitude": -86.16062817
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "ALABAMA MARINE POLICE DISTRICT 1",
+          "address": "4242 AUBREY CARR SCENIC DRIVE",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.400768682000034,
+          "longitude": -86.20732348799999
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "ALBERTVILLE POLICE DEPARTMENT",
+          "address": "201 SOUTH BROAD STREET",
+          "city": "ALBERTVILLE",
+          "latitude": 34.26680710000005,
+          "longitude": -86.209748
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "ARAB POLICE DEPARTMENT / ARAB JAIL",
+          "address": "740 NORTH MAIN STREET, CITY HALL",
+          "city": "ARAB",
+          "latitude": 34.32796250000001,
+          "longitude": -86.4972224
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "BOAZ POLICE DEPARTMENT / BOAZ JAIL",
+          "address": "101 LINE AVENUE",
+          "city": "BOAZ",
+          "latitude": 34.19568450000003,
+          "longitude": -86.16472089999996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "CATHEDRAL CAVERNS STATE PARK CONSERVATION OFFICER",
+          "address": "637 CAVE ROAD",
+          "city": "WOODVILLE",
+          "latitude": 34.5738417,
+          "longitude": -86.22109259999996
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "CITY OF ALBERTVILLE FIRE MARSHAL - DEPUTY AND ASSISTANT CHIEF",
+          "address": "212 SOUTH BROAD STREET, ALBERTVILLE FIRE DEPARTMENT STATION 1",
+          "city": "ALBERTVILLE",
+          "latitude": 34.266152600000055,
+          "longitude": -86.20930929999997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "DOUGLAS POLICE DEPARTMENT",
+          "address": "55 STATE HIGHWAY 168, TOWN HALL",
+          "city": "HORTON",
+          "latitude": 34.173941300000024,
+          "longitude": -86.3225079
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "GRANT POLICE DEPARTMENT",
+          "address": "4766 MAIN AVENUE, TOWN HALL",
+          "city": "GRANT",
+          "latitude": 34.5180593,
+          "longitude": -86.2549932
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "GUNTERSVILLE POLICE DEPARTMENT",
+          "address": "340 BLOUNT AVENUE",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.36052345000002,
+          "longitude": -86.292509789
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "LAKE GUNTERSVILLE STATE PARK RANGER",
+          "address": "7966 STATE HIGHWAY 227, GUNTERSVILLE STATE PARK OFFICE",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.384731,
+          "longitude": -86.198114
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "MARSHALL COUNTY SHERIFFS DEPARTMENT / MARSHALL COUNTY JAIL",
+          "address": "423 BLOUNT AVENUE",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.35827350000005,
+          "longitude": -86.29298549999999
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Police",
+          "name": "MARSHALL COUNTY TASK UNIT",
+          "address": "424 BLOUNT AVENUE",
+          "city": "GUNTERSVILLE",
+          "latitude": 34.35875950000002,
+          "longitude": -86.29334469999998
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Private School",
+          "name": "MARSHALL CHRISTIAN SCHOOL",
+          "address": "1631 BRASHERS CHAPEL RD",
+          "city": "ALBERTVILLE",
+          "latitude": 34.31143,
+          "longitude": -86.238151
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Public School",
+          "name": "ALBERTVILLE ELEMENTARY SCHOOL",
+          "address": "145 WEST END DRIVE",
+          "city": "ALBERTVILLE",
+          "latitude": 34.25324305000004,
+          "longitude": -86.22182574299995
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Public School",
+          "name": "ALBERTVILLE HIGH SCHOOL",
+          "address": "402 E MCCORD AVE",
+          "city": "ALBERTVILLE",
+          "latitude": 34.262251083000024,
+          "longitude": -86.20485136999997
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Public School",
+          "name": "ALBERTVILLE INTERMEDIATE SCHOOL",
+          "address": "901 W MCKINNEY AVE",
+          "city": "ALBERTVILLE",
+          "latitude": 34.27332937600005,
+          "longitude": -86.220177735
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Public School",
+          "name": "ALBERTVILLE KINDERGARTEN AND PREK",
+          "address": "257 COUNTRY CLUB RD",
+          "city": "ALBERTVILLE",
+          "latitude": 34.28987088400004,
+          "longitude": -86.19324415099999
+        },
+        {
+          "fips_county_code": "01095",
+          "county": "Marshall",
+          "state_abbr": "AL",
+          "asset_type": "Public School",
+          "name": "ALBERTVILLE MIDDLE SCHOOL",
+          "address": "600 E ALABAMA AVE",
+          "city": "ALBERTVILLE",
+          "latitude": 34.26021465300005,
+          "longitude": -86.206138125
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblinfrastructure",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01095",
+        "county": "Marshall",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 632.7004166053,
+        "centroid_latitude": 34.36807881241144,
+        "centroid_longitude": -86.30694528690387
+      },
+      "summary": {
+        "record_count": 50,
+        "evaluation_profile": "multi_source_with_infrastructure"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    },
+    "flood_history": {
+      "status": "ok",
+      "target_id": "flood_history",
+      "records": [
+        {
+          "event_type": "Flash Flood",
+          "event_count": 18
+        },
+        {
+          "event_type": "Flood",
+          "event_count": 1
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblfloodevents",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01095",
+        "county": "Marshall",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 632.7004166053,
+        "centroid_latitude": 34.36807881241144,
+        "centroid_longitude": -86.30694528690387
+      },
+      "summary": {
+        "record_count": 2,
+        "evaluation_profile": "flood_type_counts_few"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    },
+    "land_cover_distribution": {
+      "status": "ok",
+      "target_id": "land_cover_distribution",
+      "records": [
+        {
+          "category": "Forest",
+          "raw_amount": 689068.0,
+          "percent_area": 37.84
+        },
+        {
+          "category": "Agriculture",
+          "raw_amount": 665672.0,
+          "percent_area": 36.56
+        },
+        {
+          "category": "Developed",
+          "raw_amount": 251537.0,
+          "percent_area": 13.81
+        },
+        {
+          "category": "Water",
+          "raw_amount": 159146.0,
+          "percent_area": 8.74
+        },
+        {
+          "category": "Wetland",
+          "raw_amount": 27206.0,
+          "percent_area": 1.49
+        },
+        {
+          "category": "Grassland",
+          "raw_amount": 15282.0,
+          "percent_area": 0.84
+        },
+        {
+          "category": "Shrub",
+          "raw_amount": 10337.0,
+          "percent_area": 0.57
+        },
+        {
+          "category": "Barren",
+          "raw_amount": 2568.0,
+          "percent_area": 0.14
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tbllandcover",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01095",
+        "county": "Marshall",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 632.7004166053,
+        "centroid_latitude": 34.36807881241144,
+        "centroid_longitude": -86.30694528690387
+      },
+      "summary": {
+        "record_count": 8,
+        "evaluation_profile": "composition_many"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    },
+    "precipitation_history": {
+      "status": "ok",
+      "target_id": "precipitation_history",
+      "records": [
+        {
+          "date": "2025-01-01",
+          "series": "Marshall",
+          "precipitation_in": 3.72
+        },
+        {
+          "date": "2025-02-01",
+          "series": "Marshall",
+          "precipitation_in": 5.37
+        },
+        {
+          "date": "2025-03-01",
+          "series": "Marshall",
+          "precipitation_in": 5.45
+        },
+        {
+          "date": "2025-04-01",
+          "series": "Marshall",
+          "precipitation_in": 7.709999999999999
+        },
+        {
+          "date": "2025-05-01",
+          "series": "Marshall",
+          "precipitation_in": 9.98
+        },
+        {
+          "date": "2025-06-01",
+          "series": "Marshall",
+          "precipitation_in": 5.519999999999999
+        },
+        {
+          "date": "2025-07-01",
+          "series": "Marshall",
+          "precipitation_in": 2.58
+        },
+        {
+          "date": "2025-08-01",
+          "series": "Marshall",
+          "precipitation_in": 3.35
+        },
+        {
+          "date": "2025-09-01",
+          "series": "Marshall",
+          "precipitation_in": 2.5699999999999994
+        },
+        {
+          "date": "2025-10-01",
+          "series": "Marshall",
+          "precipitation_in": 4.98
+        },
+        {
+          "date": "2025-11-01",
+          "series": "Marshall",
+          "precipitation_in": 1.96
+        },
+        {
+          "date": "2025-12-01",
+          "series": "Marshall",
+          "precipitation_in": 1.93
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblmonthlyprecipitation",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01095",
+        "county": "Marshall",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 632.7004166053,
+        "centroid_latitude": 34.36807881241144,
+        "centroid_longitude": -86.30694528690387
+      },
+      "summary": {
+        "record_count": 12,
+        "evaluation_profile": "multi_source_with_infrastructure"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    },
+    "social_vulnerability_historical": {
+      "status": "ok",
+      "target_id": "social_vulnerability_historical",
+      "records": [
+        {
+          "category": "Household Characteristics",
+          "group": "Marshall County",
+          "percentile": 84.85000000000001
+        },
+        {
+          "category": "Housing Type & Transportation",
+          "group": "Marshall County",
+          "percentile": 10.61
+        },
+        {
+          "category": "Racial & Ethnic Minority Status",
+          "group": "Marshall County",
+          "percentile": 24.240000000000002
+        },
+        {
+          "category": "Socioeconomic Status",
+          "group": "Marshall County",
+          "percentile": 34.849999999999994
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tblsvi",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01095",
+        "county": "Marshall",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 632.7004166053,
+        "centroid_latitude": 34.36807881241144,
+        "centroid_longitude": -86.30694528690387
+      },
+      "summary": {
+        "record_count": 4,
+        "evaluation_profile": "svi_theme_profile"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "d68d1a52ad3b36552fc2c56989a21c699e1e2150aefd71a6025df3a533f95322",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Marshall County, Alabama",
+          "type": "county",
+          "name": "Marshall",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Marshall County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "history_report",
+        "unit": null,
+        "display": "history report",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start": "2025-01-01",
+          "end": "2025-12-01"
+        },
+        "unit": null,
+        "display": "Jan 2025 to Dec 2025",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ],
+        "numeric_tokens": [
+          "-01",
+          "-12",
+          "2025"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Precipitation total over selected period",
+        "value": 55.12,
+        "unit": "in",
+        "display": "Precipitation total over selected period: 55.12 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "55.1",
+          "55.12"
+        ],
+        "numeric_tokens": [
+          "55.1",
+          "55.12"
+        ]
+      },
+      {
+        "fact_id": "multi_source.summary",
+        "kind": "multi_source_summary",
+        "label": "Multi-source risk evidence",
+        "value": {
+          "precipitation_total_in": 55.12,
+          "flood_event_total": 19,
+          "flood_event_category_count": 2,
+          "highest_svi_dimension": {
+            "label": "Household Characteristics",
+            "percentile": 84.85
+          },
+          "largest_land_cover": {
+            "category": "Forest",
+            "percent_area": 37.84
+          }
+        },
+        "unit": null,
+        "display": "55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+        "source_ref": "multi_source_retrieval",
+        "provenance_class": "A",
+        "claim_tags": [
+          "multi_source_summary",
+          "retrieval_scope"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history",
+          "source.flood_history",
+          "source.social_vulnerability_historical",
+          "source.land_cover_distribution"
+        ],
+        "value_numeric_tokens": [
+          "19",
+          "2",
+          "37.8",
+          "37.84",
+          "55.1",
+          "55.12",
+          "84.8",
+          "84.85"
+        ],
+        "numeric_tokens": [
+          "19",
+          "2",
+          "37.8",
+          "37.84",
+          "55.1",
+          "55.12",
+          "84.8",
+          "84.85"
+        ]
+      },
+      {
+        "fact_id": "source.critical_infrastructure",
+        "kind": "source",
+        "label": "Source for critical_infrastructure",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblinfrastructure",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblinfrastructure",
+        "source_ref": "critical_infrastructure",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.critical_infrastructure.count",
+        "kind": "record_count",
+        "label": "Retrieved critical_infrastructure record count",
+        "value": 50,
+        "unit": "records",
+        "display": "50 retrieved records",
+        "source_ref": "critical_infrastructure",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "50"
+        ],
+        "numeric_tokens": [
+          "50"
+        ]
+      },
+      {
+        "fact_id": "source.flood_history",
+        "kind": "source",
+        "label": "Source for flood_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblfloodevents",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblfloodevents",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.flood_history.count",
+        "kind": "record_count",
+        "label": "Retrieved flood_history record count",
+        "value": 2,
+        "unit": "records",
+        "display": "2 retrieved records",
+        "source_ref": "flood_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2"
+        ],
+        "numeric_tokens": [
+          "2"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      },
+      {
+        "fact_id": "source.social_vulnerability_historical",
+        "kind": "source",
+        "label": "Source for social_vulnerability_historical",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblsvi",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.social_vulnerability_historical.count",
+        "kind": "record_count",
+        "label": "Retrieved social_vulnerability_historical record count",
+        "value": 4,
+        "unit": "records",
+        "display": "4 retrieved records",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "4"
+        ],
+        "numeric_tokens": [
+          "4"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "critical_infrastructure": "3d7550e7712c5ab86b2fae306bcf4aa189fca35e24c314a07b51467a74d30c6c",
+      "flood_history": "ec75a798b9a12c21a771b008a4674dd8089af39467301ad0d9f14935d59e4dcf",
+      "land_cover_distribution": "72cf3c3ab426f3a9c4fd5b34a579f591ac49a2413e959f32f0322e7ad4623c67",
+      "precipitation_history": "1a98c9aff1f2de1358411dfaf645747f8bbe96ee72391caeca24791fd8305824",
+      "social_vulnerability_historical": "39cc1f845499b200e607fc06c75411590de04ce68ae50b56e4e9dfe4a85bcc6a"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start': '2025-01-01', 'end': '2025-12-01'}",
+      "observation_period_value": {
+        "start": "2025-01-01",
+        "end": "2025-12-01"
+      },
+      "observation_period_display": "Jan 2025 to Dec 2025",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "location",
+      "multi_source_summary",
+      "observation_value",
+      "request_scope",
+      "retrieval_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0a4b18d946fc7a60006a6ad629274881a39b4120cd7570606a",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 4.294,
+    "usage": {
+      "input_tokens": 4996,
+      "output_tokens": 405,
+      "total_tokens": 5401
+    },
+    "fact_packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371",
+    "prompt_context_sha256": "15685a379deb1973b434ffb3c8b5656cc41f5b21abb7f37c31695630c352f389",
+    "plan": {
+      "angle": "Marshall County rainfall history",
+      "headline": {
+        "role": "headline",
+        "text": "Marshall County, AL rainfall history",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "request.type"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "request_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Precipitation total over selected period",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Jan 2025 to Dec 2025, with 55.12 in precipitation; 19 flood events across 2 types; top SVI: Household Characteristics (84.85%); largest land cover: Forest (37.84%).",
+          "fact_ids": [
+            "observation.period",
+            "multi_source.summary"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness",
+            "multi_source_summary",
+            "retrieval_scope"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "07497221475c2c911433bee7ac0c3cf7e6b284c7ca18645d8da0d4fec7438a22",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "364d6b4b8669fd6860daebf671fe59ac398e6c54ee996e79f346d6e15e9bf371",
+      "block_count": 3,
+      "cited_fact_ids": [
+        "hero.value",
+        "multi_source.summary",
+        "observation.period",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

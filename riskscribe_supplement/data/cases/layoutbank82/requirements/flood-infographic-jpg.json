@@ -1,0 +1,136 @@
+{
+  "source_file": "flood-infographic-jpg.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explica cómo actuar de forma segura durante y después de una inundación, con recomendaciones sobre electricidad, desplazamiento, asistencia a personas vulnerables, agua y alimentos seguros, higiene y limpieza posterior.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "RECOMENDACIONES FRENTE A"
+    },
+    {
+      "reading_order": 2,
+      "text": "INUNDACIONES"
+    },
+    {
+      "reading_order": 3,
+      "text": "Si estás en tu casa y la zona\nes segura, permanecé allí."
+    },
+    {
+      "reading_order": 4,
+      "text": "Cortá la electricidad mediante el\ninterruptor principal y luego\ndesconectá los artefactos."
+    },
+    {
+      "reading_order": 5,
+      "text": "Permanecé lejos de ríos,\ncursos de agua y tendidos\neléctricos."
+    },
+    {
+      "reading_order": 6,
+      "text": "No dejes solos a niños y niñas,\npersonas mayores o con alguna\nenfermedad o discapacidad."
+    },
+    {
+      "reading_order": 7,
+      "text": "Si estás en un vehículo y el agua\ncomienza a subir, bajate y buscá\nuna zona segura."
+    },
+    {
+      "reading_order": 8,
+      "text": "Evitá tocar los cables\nde electricidad."
+    },
+    {
+      "reading_order": 9,
+      "text": "Si hay alguien que no pueda\nevacuarse por sus propios\nmedios, informá a las\nautoridades."
+    },
+    {
+      "reading_order": 10,
+      "text": "En caso de tener\nque desplazarte:"
+    },
+    {
+      "reading_order": 11,
+      "text": "Llevá en andas a\nniñas/os pequeños."
+    },
+    {
+      "reading_order": 12,
+      "text": "Utilizá siempre calzado, en lo\nposible botas de cuero o goma."
+    },
+    {
+      "reading_order": 13,
+      "text": "Protegé documentos y\nmedicamentos de uso diario\nen una bolsa impermeable."
+    },
+    {
+      "reading_order": 14,
+      "text": "Circulá con cuidado y\nevitá las zonas anegadas."
+    },
+    {
+      "reading_order": 15,
+      "text": "Mantenete informado con\nfuentes oficiales y seguí las\ninstrucciones de las\nautoridades."
+    },
+    {
+      "reading_order": 16,
+      "text": "Lavate las manos con agua\nsegura y jabón después de\nestar en contacto con agua de la\ninundación."
+    },
+    {
+      "reading_order": 17,
+      "text": "Desechá los alimentos y\nbebidas que hayan estado en\ncontacto con agua de la\ninundación."
+    },
+    {
+      "reading_order": 18,
+      "text": "El agua de\ninundación puede\ncontener desechos\ncloacales."
+    },
+    {
+      "reading_order": 19,
+      "text": "Consumí solo AGUA SEGURA para\nbeber, cocinar, lavar las verduras, lavarte los\ndientes y las manos."
+    },
+    {
+      "reading_order": 20,
+      "text": "Si tenés que potabilizarla:"
+    },
+    {
+      "reading_order": 21,
+      "text": "3’"
+    },
+    {
+      "reading_order": 22,
+      "text": "hervirla durante 3\nminutos y dejala\nenfriar, o..."
+    },
+    {
+      "reading_order": 23,
+      "text": "Echale 2 gotas de\nlavandina por cada\nlitro de agua."
+    },
+    {
+      "reading_order": 24,
+      "text": "Después de la inundación"
+    },
+    {
+      "reading_order": 25,
+      "text": "Realizá una limpieza profunda de pisos, paredes, muebles y\nobjetos con una preparación de desinfectante\n(una taza de lavandina por cada 10 litros de agua)."
+    },
+    {
+      "reading_order": 26,
+      "text": "10\nLts."
+    },
+    {
+      "reading_order": 27,
+      "text": "Ventilá todos los\nambientes."
+    },
+    {
+      "reading_order": 28,
+      "text": "Los electrodomésticos deben estar\ncompletamente secos antes de ponerlos\nen funcionamiento."
+    },
+    {
+      "reading_order": 29,
+      "text": "Desinfectá juguetes y otros objetos\ndestinados a niños y niñas con la\nmisma preparación."
+    },
+    {
+      "reading_order": 30,
+      "text": "Organización\nPanamericana\nde la Salud"
+    },
+    {
+      "reading_order": 31,
+      "text": "Organización\nMundial de la Salud"
+    },
+    {
+      "reading_order": 32,
+      "text": "OPS"
+    }
+  ],
+  "full_text": "RECOMENDACIONES FRENTE A\n\nINUNDACIONES\n\nSi estás en tu casa y la zona\nes segura, permanecé allí.\n\nCortá la electricidad mediante el\ninterruptor principal y luego\ndesconectá los artefactos.\n\nPermanecé lejos de ríos,\ncursos de agua y tendidos\neléctricos.\n\nNo dejes solos a niños y niñas,\npersonas mayores o con alguna\nenfermedad o discapacidad.\n\nSi estás en un vehículo y el agua\ncomienza a subir, bajate y buscá\nuna zona segura.\n\nEvitá tocar los cables\nde electricidad.\n\nSi hay alguien que no pueda\nevacuarse por sus propios\nmedios, informá a las\nautoridades.\n\nEn caso de tener\nque desplazarte:\n\nLlevá en andas a\nniñas/os pequeños.\n\nUtilizá siempre calzado, en lo\nposible botas de cuero o goma.\n\nProtegé documentos y\nmedicamentos de uso diario\nen una bolsa impermeable.\n\nCirculá con cuidado y\nevitá las zonas anegadas.\n\nMantenete informado con\nfuentes oficiales y seguí las\ninstrucciones de las\nautoridades.\n\nLavate las manos con agua\nsegura y jabón después de\nestar en contacto con agua de la\ninundación.\n\nDesechá los alimentos y\nbebidas que hayan estado en\ncontacto con agua de la\ninundación.\n\nEl agua de\ninundación puede\ncontener desechos\ncloacales.\n\nConsumí solo AGUA SEGURA para\nbeber, cocinar, lavar las verduras, lavarte los\ndientes y las manos.\n\nSi tenés que potabilizarla:\n\n3’\n\nhervirla durante 3\nminutos y dejala\nenfriar, o...\n\nEchale 2 gotas de\nlavandina por cada\nlitro de agua.\n\nDespués de la inundación\n\nRealizá una limpieza profunda de pisos, paredes, muebles y\nobjetos con una preparación de desinfectante\n(una taza de lavandina por cada 10 litros de agua).\n\n10\nLts.\n\nVentilá todos los\nambientes.\n\nLos electrodomésticos deben estar\ncompletamente secos antes de ponerlos\nen funcionamiento.\n\nDesinfectá juguetes y otros objetos\ndestinados a niños y niñas con la\nmisma preparación.\n\nOrganización\nPanamericana\nde la Salud\n\nOrganización\nMundial de la Salud\n\nOPS"
+}

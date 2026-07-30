@@ -1,0 +1,1510 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-07-30T03:33:44+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Compare every Etowah County, Alabama land-cover category using scaled areas while retaining exact shares.",
+  "step1_record": {
+    "topic": "land_cover",
+    "location": {
+      "raw": "Etowah County, Alabama",
+      "type": "county",
+      "name": "Etowah",
+      "state_abbr": "AL"
+    },
+    "request_type": "comparison"
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "override_used": true,
+    "source_payload_sha256": "20ff8dd427d96f7b1e8c783e746446a61f2b2df85db5366de5f9341fafdc5023",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "no_row_filter",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "static_baseline",
+        "label": "available land-cover baseline",
+        "date": null,
+        "source": "keyword"
+      },
+      "source_payload_sha256": "20ff8dd427d96f7b1e8c783e746446a61f2b2df85db5366de5f9341fafdc5023",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "land_cover_distribution": {
+          "policy": "no_row_filter",
+          "applied": false,
+          "reason": "The request does not define a deterministic row-level time window.",
+          "original_record_count": 8,
+          "selected_record_count": 8,
+          "original_period": {
+            "start": null,
+            "end": null
+          },
+          "selected_period": {
+            "start": null,
+            "end": null
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "payload": {
+      "pipeline": "clearvis_step1_intake_router",
+      "version": "0.2.0-chart30-diverse-replay",
+      "user_requirement": "Compare every Etowah County, Alabama land-cover category using scaled areas while retaining exact shares.",
+      "action_words": [
+        "land cover"
+      ],
+      "time_context": {
+        "bucket": "historical",
+        "signals": [
+          "frozen_live_retrieval_evaluation"
+        ]
+      },
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Etowah",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "retrieval_plan": [
+        {
+          "target_id": "land_cover_distribution",
+          "priority": 1,
+          "reason": "Frozen county-diverse retrieval selected by the requirement and deterministic data profile."
+        }
+      ],
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "land_cover_distribution": {
+            "status": "ok",
+            "target_id": "land_cover_distribution",
+            "records": [
+              {
+                "category": "Forest",
+                "raw_amount": 742382.0,
+                "percent_area": 47.21
+              },
+              {
+                "category": "Agriculture",
+                "raw_amount": 411943.0,
+                "percent_area": 26.2
+              },
+              {
+                "category": "Developed",
+                "raw_amount": 277259.0,
+                "percent_area": 17.63
+              },
+              {
+                "category": "Water",
+                "raw_amount": 40032.0,
+                "percent_area": 2.55
+              },
+              {
+                "category": "Grassland",
+                "raw_amount": 36675.0,
+                "percent_area": 2.33
+              },
+              {
+                "category": "Wetland",
+                "raw_amount": 34322.0,
+                "percent_area": 2.18
+              },
+              {
+                "category": "Shrub",
+                "raw_amount": 25420.0,
+                "percent_area": 1.62
+              },
+              {
+                "category": "Barren",
+                "raw_amount": 4527.0,
+                "percent_area": 0.29
+              }
+            ],
+            "summary": {
+              "record_count": 8,
+              "evaluation_profile": "composition_many"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tbllandcover",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "resolved_county": {
+              "fips_county_code": "01055",
+              "county": "Etowah",
+              "state_abbr": "AL",
+              "state": "Alabama",
+              "area_sqmi": 546.457548234387,
+              "centroid_latitude": 34.04721685703864,
+              "centroid_longitude": -86.03721952962185
+            },
+            "resolved_counties": [
+              {
+                "fips_county_code": "01055",
+                "county": "Etowah",
+                "state_abbr": "AL",
+                "state": "Alabama",
+                "area_sqmi": 546.457548234387,
+                "centroid_latitude": 34.04721685703864,
+                "centroid_longitude": -86.03721952962185
+              }
+            ],
+            "derivation": {
+              "method": "deterministic_view_over_frozen_retrieval_v1",
+              "profile": "composition_many",
+              "operations": [
+                "retain all immutable land-cover rows and values"
+              ],
+              "source_snapshot_id": "chart30_diverse_source_data_bank_v1:req_008:Etowah",
+              "source_records_sha256": "bc0ae8515045c142075d850cf15a8082264194bde99894051ab50b213e8670a4",
+              "derived_records_sha256": "d05ec6ff56d71ff8c74aedc8ae767f49d8fc0d4d5ec3d63186dab3f1fb7ab7e3",
+              "immutable_after_compilation": true
+            },
+            "selection_scope": {
+              "policy": "no_row_filter",
+              "applied": false,
+              "reason": "The request does not define a deterministic row-level time window.",
+              "original_record_count": 8,
+              "selected_record_count": 8,
+              "original_period": {
+                "start": null,
+                "end": null
+              },
+              "selected_period": {
+                "start": null,
+                "end": null
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "data_profile": "land_composition_many",
+        "locations": [
+          "Etowah"
+        ],
+        "chart_option_policy": "evaluation_selected_from_deterministically_eligible_subtypes",
+        "immutable_after_step2": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "land_cover_distribution"
+          ]
+        }
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "no_row_filter",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "static_baseline",
+          "label": "available land-cover baseline",
+          "date": null,
+          "source": "keyword"
+        },
+        "source_payload_sha256": "20ff8dd427d96f7b1e8c783e746446a61f2b2df85db5366de5f9341fafdc5023",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "land_cover_distribution": {
+            "policy": "no_row_filter",
+            "applied": false,
+            "reason": "The request does not define a deterministic row-level time window.",
+            "original_record_count": 8,
+            "selected_record_count": 8,
+            "original_period": {
+              "start": null,
+              "end": null
+            },
+            "selected_period": {
+              "start": null,
+              "end": null
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": true,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 1,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": 1,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": 1,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "many",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": "many",
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": "many",
+                "catalog_value": "many",
+                "retrieved_value": "many",
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "fields": [
+                  "category",
+                  "area_sqmi",
+                  "percent_area"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "land_cover_distribution",
+                "value": false,
+                "record_count": 8,
+                "record_fields": [
+                  "category",
+                  "percent_area",
+                  "raw_amount"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "land_cover_distribution",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 8
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": false,
+          "part_to_whole": true,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "record_evidence": {
+          "land_cover_distribution": {
+            "temporal": false,
+            "spatial": false,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": true,
+            "n_categories": "many",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 8,
+            "record_fields": [
+              "category",
+              "percent_area",
+              "raw_amount"
+            ],
+            "numeric_fields": [
+              "percent_area",
+              "raw_amount"
+            ],
+            "relationship_numeric_fields": [
+              "percent_area",
+              "raw_amount"
+            ],
+            "categorical_fields": [
+              "category"
+            ],
+            "temporal_distinct_counts": {}
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "land_cover_distribution"
+        ],
+        "chart_shape_signature": {
+          "temporal": false,
+          "part_to_whole": true,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": false,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 4,
+            "condition": "reference_cmp == yes",
+            "field": "reference_cmp",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 5,
+            "condition": "part_to_whole == yes",
+            "field": "part_to_whole",
+            "value": true,
+            "matched": true,
+            "category_id": "composition"
+          }
+        ],
+        "elected_category": {
+          "category_id": "composition",
+          "category_number": 1,
+          "label": "Composition",
+          "signature_rule": "part_to_whole = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "part_to_whole",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "composition",
+            "category_number": 1,
+            "label": "Composition",
+            "signature_rule": "part_to_whole = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "part_to_whole",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 1
+              },
+              {
+                "field": "n_categories",
+                "value": "many"
+              },
+              {
+                "field": "temporal",
+                "value": false
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Treemap",
+            "score": 92,
+            "reason": "part_to_whole is true with many or nested categories.",
+            "catalog_fit": "Many parts shown as nested or hierarchical rectangles.",
+            "rank": 1
+          },
+          {
+            "subtype": "Voronoi Treemap",
+            "score": 82,
+            "reason": "same composition fit as treemap, but with an organic packing variant.",
+            "catalog_fit": "Many parts as organic or irregular area packing.",
+            "rank": 2
+          },
+          {
+            "subtype": "Proportional Area",
+            "score": 76,
+            "reason": "many category magnitudes can be encoded by scaled areas.",
+            "catalog_fit": "Relative magnitudes shown by scaled shapes or circles.",
+            "rank": 3
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Pie Chart",
+            "fit": "Few parts, simple shares of a single total."
+          },
+          {
+            "name": "Donut Chart",
+            "fit": "Same as pie, with center space reserved for a total or label."
+          },
+          {
+            "name": "Semicircle Donut",
+            "fit": "A single proportion or gauge-like read."
+          },
+          {
+            "name": "Stacked Bar",
+            "fit": "Parts of a total in one or a few bars."
+          },
+          {
+            "name": "Treemap",
+            "fit": "Many parts shown as nested or hierarchical rectangles."
+          },
+          {
+            "name": "Voronoi Treemap",
+            "fit": "Many parts as organic or irregular area packing."
+          },
+          {
+            "name": "Waffle Chart",
+            "fit": "A proportion shown as a grid of unit squares."
+          },
+          {
+            "name": "Proportional Area",
+            "fit": "Relative magnitudes shown by scaled shapes or circles."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Pie Chart",
+            "fit": "Few parts, simple shares of a single total."
+          },
+          {
+            "name": "Donut Chart",
+            "fit": "Same as pie, with center space reserved for a total or label."
+          },
+          {
+            "name": "Semicircle Donut",
+            "fit": "A single proportion or gauge-like read."
+          },
+          {
+            "name": "Stacked Bar",
+            "fit": "Parts of a total in one or a few bars."
+          },
+          {
+            "name": "Treemap",
+            "fit": "Many parts shown as nested or hierarchical rectangles."
+          },
+          {
+            "name": "Voronoi Treemap",
+            "fit": "Many parts as organic or irregular area packing."
+          },
+          {
+            "name": "Waffle Chart",
+            "fit": "A proportion shown as a grid of unit squares."
+          },
+          {
+            "name": "Proportional Area",
+            "fit": "Relative magnitudes shown by scaled shapes or circles."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        },
+        "selected_subtype": {
+          "subtype": "Proportional Area",
+          "score": 76,
+          "reason": "many category magnitudes can be encoded by scaled areas.",
+          "catalog_fit": "Relative magnitudes shown by scaled shapes or circles.",
+          "rank": 3,
+          "selection_source": "validated_user_or_evaluation_choice",
+          "elected_category_unchanged": true
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "part_to_whole_distribution"
+        ],
+        "elected_chart_category": {
+          "category_id": "composition",
+          "category_number": 1,
+          "label": "Composition",
+          "signature_rule": "part_to_whole = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "part_to_whole",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Treemap",
+            "score": 92,
+            "reason": "part_to_whole is true with many or nested categories.",
+            "catalog_fit": "Many parts shown as nested or hierarchical rectangles.",
+            "rank": 1
+          },
+          {
+            "subtype": "Voronoi Treemap",
+            "score": 82,
+            "reason": "same composition fit as treemap, but with an organic packing variant.",
+            "catalog_fit": "Many parts as organic or irregular area packing.",
+            "rank": 2
+          },
+          {
+            "subtype": "Proportional Area",
+            "score": 76,
+            "reason": "many category magnitudes can be encoded by scaled areas.",
+            "catalog_fit": "Relative magnitudes shown by scaled shapes or circles.",
+            "rank": 3
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B curated knowledge is KG-only; this standalone run records empty KG if no node exists.",
+      "C": "Class C guidance uses approved templates when KG guidance is empty."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "b14939640774bc2bb3cba6c9f73f230bb84f4747645a95be1d519dbc61d6370f",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "land_cover",
+        "unit": null,
+        "display": "Land Cover",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Etowah County, Alabama",
+          "type": "county",
+          "name": "Etowah",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Etowah County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "static_baseline",
+        "unit": null,
+        "display": "available land-cover baseline",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Largest land cover: Forest",
+        "value": 47.21,
+        "unit": "%",
+        "display": "Largest land cover: Forest: 47.21 %",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "top_category"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "47.2",
+          "47.21"
+        ],
+        "numeric_tokens": [
+          "47.2",
+          "47.21"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "8"
+        ],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "land_cover_distribution": "cacb327909838ed525e4d41ba3fe051e92af91eb179d5851007b7386d68401a9"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "land_cover_distribution",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "static_baseline",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "top_category",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "de4282a045c78390c1da27ee72c57bb27a3d5d861ed32775d0c8b3dfd8102ae6"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_00ada3584ca713b0006a6ac6166fe081a1b81ea212f5240824",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 3.009,
+    "usage": {
+      "input_tokens": 1961,
+      "output_tokens": 126,
+      "total_tokens": 2087
+    },
+    "fact_packet_sha256": "de4282a045c78390c1da27ee72c57bb27a3d5d861ed32775d0c8b3dfd8102ae6",
+    "prompt_context_sha256": "c6d61a259bf656bbf75c78f7cbab59988edcabde97dde3a17d9419be169a30b3",
+    "plan": {
+      "angle": "Forest is the largest land cover in Etowah County, AL.",
+      "headline": {
+        "role": "headline",
+        "text": "Forest leads Etowah County land cover",
+        "fact_ids": [
+          "request.location",
+          "hero.value",
+          "request.topic"
+        ],
+        "claim_tags": [
+          "location",
+          "observation_value",
+          "top_category",
+          "topic"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Largest land cover",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "top_category"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "a0eb9b89cce29abc5b340f09901f8a302bcf880ccaedf13cd82624509ab7c205",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "de4282a045c78390c1da27ee72c57bb27a3d5d861ed32775d0c8b3dfd8102ae6",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Forest leads Etowah County land cover",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.location",
+              "hero.value",
+              "request.topic"
+            ],
+            "claim_tags": [
+              "location",
+              "observation_value",
+              "top_category",
+              "topic"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Largest land cover",
+              "value": 47.21,
+              "unit": "%",
+              "source_target": "land_cover_distribution",
+              "provenance_class": "A",
+              "focus_category": null,
+              "fact_ids": [
+                "hero.value"
+              ]
+            },
+            "source": "land_cover_distribution",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "hero.value"
+            ],
+            "claim_tags": [
+              "top_category"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Proportional Area",
+            "source_targets": [
+              "land_cover_distribution"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified narrative context and official reference comparison when available",
+        "blocks": [],
+        "status": "not_available",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "KG guidance or approved Class C template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Land-cover shares provide context for local risk planning.",
+              "Developed, wetland, forest, and water categories describe different parts of the landscape.",
+              "Static land-cover context does not replace current hazard or exposure information."
+            ],
+            "heading": "Planning context",
+            "guidance_mode": "interpretive",
+            "source": "approved_template_library",
+            "template_id": "TPL-LC-01",
+            "template_label": "Land cover context guidance set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tbllandcover",
+            "source_tables": [
+              "flai.tbllandcover"
+            ],
+            "provenance_class": "A",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "static_baseline",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "empty",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "reason": "No curated KG guidance node is configured for this standalone Step 2 run."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-LC-01",
+        "guidance_mode": "interpretive",
+        "selection_reason": "Topic-based approved template selection."
+      }
+    },
+    "fact_packet_sha256": "de4282a045c78390c1da27ee72c57bb27a3d5d861ed32775d0c8b3dfd8102ae6",
+    "narrative_plan_sha256": "a0eb9b89cce29abc5b340f09901f8a302bcf880ccaedf13cd82624509ab7c205",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 1,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 0.5,
+        "z": 0.2787320593948712,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Largest land cover: Forest",
+      "value": 47.21,
+      "unit": "%",
+      "source_target": "land_cover_distribution",
+      "provenance_class": "A",
+      "focus_category": null
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

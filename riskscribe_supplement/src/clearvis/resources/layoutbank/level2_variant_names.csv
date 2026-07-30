@@ -1,0 +1,10 @@
+framework_id,variant_id_within_framework,variant_label,framework_variant,n
+0,0,figure-dominant,Framework 0 - figure-dominant,63
+0,1,text-dominant,Framework 0 - text-dominant,62
+0,2,small figure-dominant outlier,Framework 0 - small figure-dominant outlier,6
+1,0,text-dominant,Framework 1 - text-dominant,49
+1,1,figure-dominant,Framework 1 - figure-dominant,23
+2,0,text-dominant,Framework 2 - text-dominant,108
+2,1,figure-dominant,Framework 2 - figure-dominant,22
+3,0,figure-dominant,Framework 3 - figure-dominant,19
+3,1,text-dominant,Framework 3 - text-dominant,58

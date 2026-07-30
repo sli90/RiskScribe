@@ -1,0 +1,48 @@
+{
+  "source_file": "norovirus-8.5x11-jan14-color-tag.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how and when to wash hands thoroughly with soap and water to prevent norovirus, emphasizing key moments involving food, toilet use or diaper changes, and giving medicine.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "WASH\nYOUR\nHANDS\nWELL\nTO PREVENT\nNOROVIRUS."
+    },
+    {
+      "reading_order": 2,
+      "text": "WASH with SOAP AND WATER for\nat least 20 SECONDS, especially:"
+    },
+    {
+      "reading_order": 3,
+      "text": "BEFORE"
+    },
+    {
+      "reading_order": 4,
+      "text": "eating,\npreparing, or\nhandling food."
+    },
+    {
+      "reading_order": 5,
+      "text": "AFTER"
+    },
+    {
+      "reading_order": 6,
+      "text": "using the toilet or\nchanging diapers."
+    },
+    {
+      "reading_order": 7,
+      "text": "BEFORE"
+    },
+    {
+      "reading_order": 8,
+      "text": "giving yourself\nor someone\nelse medicine."
+    },
+    {
+      "reading_order": 9,
+      "text": "CDC™"
+    },
+    {
+      "reading_order": 10,
+      "text": "U.S. CENTERS FOR DISEASE\nCONTROL AND PREVENTION"
+    }
+  ],
+  "full_text": "WASH\nYOUR\nHANDS\nWELL\nTO PREVENT\nNOROVIRUS.\n\nWASH with SOAP AND WATER for\nat least 20 SECONDS, especially:\n\nBEFORE\n\neating,\npreparing, or\nhandling food.\n\nAFTER\n\nusing the toilet or\nchanging diapers.\n\nBEFORE\n\ngiving yourself\nor someone\nelse medicine.\n\nCDC™\n\nU.S. CENTERS FOR DISEASE\nCONTROL AND PREVENTION"
+}

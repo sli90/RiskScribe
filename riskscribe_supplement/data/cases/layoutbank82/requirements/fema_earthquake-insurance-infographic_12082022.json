@@ -1,0 +1,232 @@
+{
+  "source_file": "fema_earthquake-insurance-infographic_12082022.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the state of earthquake insurance in the United States, including what typical policies cover and exclude, key market trends, and barriers contributing to the insurance gap.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "EARTHQUAKE INSURANCE"
+    },
+    {
+      "reading_order": 2,
+      "text": "CLOSING THE INSURANCE GAP"
+    },
+    {
+      "reading_order": 3,
+      "text": "Lessons learned from the aftermath of disasters have revealed, time and again, that you can effectively manage\nrisk and recover faster after a disaster if you have insurance. However, the increase in insurance premiums has\nmade coverage unattainable in many areas, contributing to the decrease of individuals with insurance covering\nseismic claims. Below, learn more about the state of earthquake insurance in the United States."
+    },
+    {
+      "reading_order": 4,
+      "text": "LANDSCAPE TODAY"
+    },
+    {
+      "reading_order": 5,
+      "text": "1."
+    },
+    {
+      "reading_order": 6,
+      "text": "Traditional earthquake insurance covers damage\ncaused by an earthquake by indemnifying pure loss."
+    },
+    {
+      "reading_order": 7,
+      "text": "2."
+    },
+    {
+      "reading_order": 8,
+      "text": "Parametric insurance is a relatively new approach\nthat insures policyholders against specific events by\nusing a model to calculate the actual damage inflicted.\nPayments are triggered if set parameters agreed on\nin the contract are met and verified by a third party."
+    },
+    {
+      "reading_order": 9,
+      "text": "3."
+    },
+    {
+      "reading_order": 10,
+      "text": "Standard homeowners insurance does not cover\ndamage resulting from land movement or landslides."
+    },
+    {
+      "reading_order": 11,
+      "text": "4."
+    },
+    {
+      "reading_order": 12,
+      "text": "Most insurance companies stopped insuring\nearthquake policies in the 1990s due to\nprojections that hinted that a major\nearthquake could make them insolvent."
+    },
+    {
+      "reading_order": 13,
+      "text": "5."
+    },
+    {
+      "reading_order": 14,
+      "text": "Most potential insurance buyers, if impacted\nby an earthquake, would experience damage\nthat does not exceed their deductibles, making\ninsurance’s high rates unaffordable."
+    },
+    {
+      "reading_order": 15,
+      "text": "TOP THREE MARKETS:"
+    },
+    {
+      "reading_order": 16,
+      "text": "CALIFORNIA"
+    },
+    {
+      "reading_order": 17,
+      "text": "California experiences"
+    },
+    {
+      "reading_order": 18,
+      "text": "90%"
+    },
+    {
+      "reading_order": 19,
+      "text": "of the country’s\nearthquakes."
+    },
+    {
+      "reading_order": 20,
+      "text": "ONLY"
+    },
+    {
+      "reading_order": 21,
+      "text": "13%"
+    },
+    {
+      "reading_order": 22,
+      "text": "of its residents\nhad earthquake insurance in\n2019."
+    },
+    {
+      "reading_order": 23,
+      "text": "WASHINGTON"
+    },
+    {
+      "reading_order": 24,
+      "text": "11.3%"
+    },
+    {
+      "reading_order": 25,
+      "text": "of Washington’s\nresidents were\ncovered in 2017, despite being the\nsecond largest market in the\nseismic space."
+    },
+    {
+      "reading_order": 26,
+      "text": "MISSOURI"
+    },
+    {
+      "reading_order": 27,
+      "text": "In Missouri premium rates skyrocketed over a fifteen\nyear period — in comparison:"
+    },
+    {
+      "reading_order": 28,
+      "text": "60%\nIN 2000"
+    },
+    {
+      "reading_order": 29,
+      "text": "11.4%\nIN 2021"
+    },
+    {
+      "reading_order": 30,
+      "text": "of New Madrid property\nowners had earthquake\ninsurance."
+    },
+    {
+      "reading_order": 31,
+      "text": "EARTHQUAKE INSURANCE"
+    },
+    {
+      "reading_order": 32,
+      "text": "CLOSING THE INSURANCE GAP"
+    },
+    {
+      "reading_order": 33,
+      "text": "INSIDE A TYPICAL EARTHQUAKE POLICY"
+    },
+    {
+      "reading_order": 34,
+      "text": "COVERS:"
+    },
+    {
+      "reading_order": 35,
+      "text": "REPAIRS"
+    },
+    {
+      "reading_order": 36,
+      "text": "to your home and attached structures."
+    },
+    {
+      "reading_order": 37,
+      "text": "PERSONAL BELONGINGS"
+    },
+    {
+      "reading_order": 38,
+      "text": "such as furniture and clothes."
+    },
+    {
+      "reading_order": 39,
+      "text": "ADDITIONAL\nLIVING EXPENSES"
+    },
+    {
+      "reading_order": 40,
+      "text": "for when your home is uninhabitable\nwhen an earthquake hits."
+    },
+    {
+      "reading_order": 41,
+      "text": "DOES NOT COVER:"
+    },
+    {
+      "reading_order": 42,
+      "text": "FIRES"
+    },
+    {
+      "reading_order": 43,
+      "text": "caused by earthquakes.*"
+    },
+    {
+      "reading_order": 44,
+      "text": "VEHICLE DAMAGE"
+    },
+    {
+      "reading_order": 45,
+      "text": "Comprehension auto insurance is required\nto cover this."
+    },
+    {
+      "reading_order": 46,
+      "text": "FLOODS"
+    },
+    {
+      "reading_order": 47,
+      "text": "Flood insurance is needed, even if the flood is\ncaused by an earthquake."
+    },
+    {
+      "reading_order": 48,
+      "text": "SINKHOLES"
+    },
+    {
+      "reading_order": 49,
+      "text": "Coverage can be added to your homeowner\ninsurance or through separate coverage.\nCheck first though - certain states mandate\ninsurers offer sinkhole insurance."
+    },
+    {
+      "reading_order": 50,
+      "text": "MASONRY VENEER"
+    },
+    {
+      "reading_order": 51,
+      "text": "such as brick stone or rock used for your\nhome’s veneer."
+    },
+    {
+      "reading_order": 52,
+      "text": "*Homeowners insurance typically covers fires caused by earthquakes."
+    },
+    {
+      "reading_order": 53,
+      "text": "U.S. DEPARTMENT OF\nHOMELAND SECURITY"
+    },
+    {
+      "reading_order": 54,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 55,
+      "text": "WWW.FEMA.GOV/EARTHQUAKE"
+    },
+    {
+      "reading_order": 56,
+      "text": "Ready®"
+    }
+  ],
+  "full_text": "EARTHQUAKE INSURANCE\n\nCLOSING THE INSURANCE GAP\n\nLessons learned from the aftermath of disasters have revealed, time and again, that you can effectively manage\nrisk and recover faster after a disaster if you have insurance. However, the increase in insurance premiums has\nmade coverage unattainable in many areas, contributing to the decrease of individuals with insurance covering\nseismic claims. Below, learn more about the state of earthquake insurance in the United States.\n\nLANDSCAPE TODAY\n\n1.\n\nTraditional earthquake insurance covers damage\ncaused by an earthquake by indemnifying pure loss.\n\n2.\n\nParametric insurance is a relatively new approach\nthat insures policyholders against specific events by\nusing a model to calculate the actual damage inflicted.\nPayments are triggered if set parameters agreed on\nin the contract are met and verified by a third party.\n\n3.\n\nStandard homeowners insurance does not cover\ndamage resulting from land movement or landslides.\n\n4.\n\nMost insurance companies stopped insuring\nearthquake policies in the 1990s due to\nprojections that hinted that a major\nearthquake could make them insolvent.\n\n5.\n\nMost potential insurance buyers, if impacted\nby an earthquake, would experience damage\nthat does not exceed their deductibles, making\ninsurance’s high rates unaffordable.\n\nTOP THREE MARKETS:\n\nCALIFORNIA\n\nCalifornia experiences\n\n90%\n\nof the country’s\nearthquakes.\n\nONLY\n\n13%\n\nof its residents\nhad earthquake insurance in\n2019.\n\nWASHINGTON\n\n11.3%\n\nof Washington’s\nresidents were\ncovered in 2017, despite being the\nsecond largest market in the\nseismic space.\n\nMISSOURI\n\nIn Missouri premium rates skyrocketed over a fifteen\nyear period — in comparison:\n\n60%\nIN 2000\n\n11.4%\nIN 2021\n\nof New Madrid property\nowners had earthquake\ninsurance.\n\nEARTHQUAKE INSURANCE\n\nCLOSING THE INSURANCE GAP\n\nINSIDE A TYPICAL EARTHQUAKE POLICY\n\nCOVERS:\n\nREPAIRS\n\nto your home and attached structures.\n\nPERSONAL BELONGINGS\n\nsuch as furniture and clothes.\n\nADDITIONAL\nLIVING EXPENSES\n\nfor when your home is uninhabitable\nwhen an earthquake hits.\n\nDOES NOT COVER:\n\nFIRES\n\ncaused by earthquakes.*\n\nVEHICLE DAMAGE\n\nComprehension auto insurance is required\nto cover this.\n\nFLOODS\n\nFlood insurance is needed, even if the flood is\ncaused by an earthquake.\n\nSINKHOLES\n\nCoverage can be added to your homeowner\ninsurance or through separate coverage.\nCheck first though - certain states mandate\ninsurers offer sinkhole insurance.\n\nMASONRY VENEER\n\nsuch as brick stone or rock used for your\nhome’s veneer.\n\n*Homeowners insurance typically covers fires caused by earthquakes.\n\nU.S. DEPARTMENT OF\nHOMELAND SECURITY\n\nFEMA\n\nWWW.FEMA.GOV/EARTHQUAKE\n\nReady®"
+}

@@ -1,0 +1,48 @@
+{
+  "source_file": "hurricane-watch-warning.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain the difference between a Hurricane Watch and a Hurricane Warning, and instruct people how to prepare and respond to each.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "HURRICANE\nWATCH"
+    },
+    {
+      "reading_order": 2,
+      "text": "A Hurricane Watch is issued when\nhurricane conditions are possible,\ntypically within 48 hours."
+    },
+    {
+      "reading_order": 3,
+      "text": "Prepare your home by boarding up\nwindows and moving loose items\nindoors. Have an emergency supply\nkit ready."
+    },
+    {
+      "reading_order": 4,
+      "text": "Hurricane Winds Possible."
+    },
+    {
+      "reading_order": 5,
+      "text": "HURRICANE\nWARNING"
+    },
+    {
+      "reading_order": 6,
+      "text": "A Hurricane Warning is issued when\nhurricane conditions are expected,\ntypically within 36 hours."
+    },
+    {
+      "reading_order": 7,
+      "text": "Be ready to seek shelter in a sturdy\nstructure or evacuate if ordered."
+    },
+    {
+      "reading_order": 8,
+      "text": "Hurricane Winds Expected!"
+    },
+    {
+      "reading_order": 9,
+      "text": "NOAA"
+    },
+    {
+      "reading_order": 10,
+      "text": "weather.gov"
+    }
+  ],
+  "full_text": "HURRICANE\nWATCH\n\nA Hurricane Watch is issued when\nhurricane conditions are possible,\ntypically within 48 hours.\n\nPrepare your home by boarding up\nwindows and moving loose items\nindoors. Have an emergency supply\nkit ready.\n\nHurricane Winds Possible.\n\nHURRICANE\nWARNING\n\nA Hurricane Warning is issued when\nhurricane conditions are expected,\ntypically within 36 hours.\n\nBe ready to seek shelter in a sturdy\nstructure or evacuate if ordered.\n\nHurricane Winds Expected!\n\nNOAA\n\nweather.gov"
+}

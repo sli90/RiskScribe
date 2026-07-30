@@ -1,0 +1,732 @@
+{
+  "source_file": "hus_spotlight_Dec2017_1.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize U.S. adolescent health status and trends in teenage childbearing, tobacco use, suicide deaths, and obesity using Health, United States report data published in December 2017.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Health, United States Spotlight"
+    },
+    {
+      "reading_order": 2,
+      "text": "Health Status and Determinants"
+    },
+    {
+      "reading_order": 3,
+      "text": "December 2017"
+    },
+    {
+      "reading_order": 4,
+      "text": "ABOUT HEALTH, UNITED STATES"
+    },
+    {
+      "reading_order": 5,
+      "text": "Health, United States is the annual report on health, produced by the\nNational Center for Health Statistics and submitted by the Secretary of the\nDepartment of Health and Human Services to the President and Congress."
+    },
+    {
+      "reading_order": 6,
+      "text": "The report uses data from government sources as well as private and global\nsources to present an overview of national health trends. This infographic\nfeatures indicators relating to adolescent health from the report’s Health\nStatus and Determinants section."
+    },
+    {
+      "reading_order": 7,
+      "text": "For more information, visit the Health, United States website at:\nhttps://www.cdc.gov/nchs/hus.htm."
+    },
+    {
+      "reading_order": 8,
+      "text": "Four Subject Areas\nof Health, United States"
+    },
+    {
+      "reading_order": 9,
+      "text": "Health status\n& determinants"
+    },
+    {
+      "reading_order": 10,
+      "text": "Health care\nresources"
+    },
+    {
+      "reading_order": 11,
+      "text": "Utilization\nof health\nresources"
+    },
+    {
+      "reading_order": 12,
+      "text": "$"
+    },
+    {
+      "reading_order": 13,
+      "text": "Health care\nexpenditures\n& payers"
+    },
+    {
+      "reading_order": 14,
+      "text": "TEENAGE CHILDBEARING"
+    },
+    {
+      "reading_order": 15,
+      "text": "SOURCE"
+    },
+    {
+      "reading_order": 16,
+      "text": "NCHS, National Vital\nStatistics System (NVSS)"
+    },
+    {
+      "reading_order": 17,
+      "text": "METHODOLOGY"
+    },
+    {
+      "reading_order": 18,
+      "text": "Data on the mother's\nrace and Hispanic origin\nare generally provided by\nthe mother at the time of\ndelivery."
+    },
+    {
+      "reading_order": 19,
+      "text": "NOTES"
+    },
+    {
+      "reading_order": 20,
+      "text": "• Data represent resident\n  births in the 50 states\n  and the District of\n  Columbia (D.C.).\n• Racial and ethnic\n  disparities in any given\n  year are summarized\n  using the difference\n  between the highest\n  and lowest group rates\n  for that year."
+    },
+    {
+      "reading_order": 21,
+      "text": "Births among females aged 15–19, by race and Hispanic\norigin: 2006–2016"
+    },
+    {
+      "reading_order": 22,
+      "text": "Live births per 1,000 females aged 15–19"
+    },
+    {
+      "reading_order": 23,
+      "text": "80"
+    },
+    {
+      "reading_order": 24,
+      "text": "70"
+    },
+    {
+      "reading_order": 25,
+      "text": "60"
+    },
+    {
+      "reading_order": 26,
+      "text": "50"
+    },
+    {
+      "reading_order": 27,
+      "text": "40"
+    },
+    {
+      "reading_order": 28,
+      "text": "30"
+    },
+    {
+      "reading_order": 29,
+      "text": "20"
+    },
+    {
+      "reading_order": 30,
+      "text": "10"
+    },
+    {
+      "reading_order": 31,
+      "text": "0"
+    },
+    {
+      "reading_order": 32,
+      "text": "Hispanic"
+    },
+    {
+      "reading_order": 33,
+      "text": "American Indian or Alaska Native\n(AIAN), not Hispanic (NH)"
+    },
+    {
+      "reading_order": 34,
+      "text": "Black, not Hispanic"
+    },
+    {
+      "reading_order": 35,
+      "text": "White, not Hispanic"
+    },
+    {
+      "reading_order": 36,
+      "text": "Asian or Pacific Islander (API), not Hispanic"
+    },
+    {
+      "reading_order": 37,
+      "text": "2006"
+    },
+    {
+      "reading_order": 38,
+      "text": "2011"
+    },
+    {
+      "reading_order": 39,
+      "text": "2016"
+    },
+    {
+      "reading_order": 40,
+      "text": "34.7"
+    },
+    {
+      "reading_order": 41,
+      "text": "31.9"
+    },
+    {
+      "reading_order": 42,
+      "text": "29.3"
+    },
+    {
+      "reading_order": 43,
+      "text": "14.4"
+    },
+    {
+      "reading_order": 44,
+      "text": "5.2"
+    },
+    {
+      "reading_order": 45,
+      "text": "How did teenage childbearing change from 2006 through 2016?"
+    },
+    {
+      "reading_order": 46,
+      "text": "AIAN, NH"
+    },
+    {
+      "reading_order": 47,
+      "text": "Stable"
+    },
+    {
+      "reading_order": 48,
+      "text": "Decrease"
+    },
+    {
+      "reading_order": 49,
+      "text": "Hispanic"
+    },
+    {
+      "reading_order": 50,
+      "text": "Decrease"
+    },
+    {
+      "reading_order": 51,
+      "text": "Black, NH"
+    },
+    {
+      "reading_order": 52,
+      "text": "Stable"
+    },
+    {
+      "reading_order": 53,
+      "text": "Decrease"
+    },
+    {
+      "reading_order": 54,
+      "text": "White, NH"
+    },
+    {
+      "reading_order": 55,
+      "text": "Stable"
+    },
+    {
+      "reading_order": 56,
+      "text": "Decrease"
+    },
+    {
+      "reading_order": 57,
+      "text": "API, NH"
+    },
+    {
+      "reading_order": 58,
+      "text": "Decrease"
+    },
+    {
+      "reading_order": 59,
+      "text": "Teenage childbearing reached a\nhistoric low\nof 20.3 live births per 1,000\nfemales aged 15–19 in 2016."
+    },
+    {
+      "reading_order": 60,
+      "text": "Birth rates for females aged 15–19\ndecreased\nacross all five racial and ethnic\ngroups between 2006 and 2016."
+    },
+    {
+      "reading_order": 61,
+      "text": "The difference between the highest\nand lowest group birth rates for\nfemales aged 15–19 narrowed\nfrom 2006 through 2016."
+    },
+    {
+      "reading_order": 62,
+      "text": "Hispanic"
+    },
+    {
+      "reading_order": 63,
+      "text": "Highest rate (2006)"
+    },
+    {
+      "reading_order": 64,
+      "text": "AIAN, NH"
+    },
+    {
+      "reading_order": 65,
+      "text": "Highest rate (2016)"
+    },
+    {
+      "reading_order": 66,
+      "text": "API, NH"
+    },
+    {
+      "reading_order": 67,
+      "text": "Lowest rate (2006)"
+    },
+    {
+      "reading_order": 68,
+      "text": "API, NH"
+    },
+    {
+      "reading_order": 69,
+      "text": "Lowest rate (2016)"
+    },
+    {
+      "reading_order": 70,
+      "text": "TOBACCO USE"
+    },
+    {
+      "reading_order": 71,
+      "text": "SOURCE"
+    },
+    {
+      "reading_order": 72,
+      "text": "SAMHSA, National Survey on\nDrug Use and Health (NSDUH)"
+    },
+    {
+      "reading_order": 73,
+      "text": "RESPONDENTS"
+    },
+    {
+      "reading_order": 74,
+      "text": "Noninstitutionalized adolescents\nresiding in the 50 states and D.C."
+    },
+    {
+      "reading_order": 75,
+      "text": "METHODOLOGY"
+    },
+    {
+      "reading_order": 76,
+      "text": "Tobacco use was self-reported by\nthe respondent. Tobacco products\ndo not include e-cigarettes."
+    },
+    {
+      "reading_order": 77,
+      "text": "Tobacco products include\nCIGARETTES, CIGARS, PIPE\nTOBACCO, and SMOKELESS\nTOBACCO."
+    },
+    {
+      "reading_order": 78,
+      "text": "In 2016, roughly 5 out\nof 100 adolescents aged\n12–17 used a tobacco\nproduct in the past month\ncompared with 13 out of\n100 in 2006."
+    },
+    {
+      "reading_order": 79,
+      "text": "CIGARETTES"
+    },
+    {
+      "reading_order": 80,
+      "text": "3.4%"
+    },
+    {
+      "reading_order": 81,
+      "text": "of adolescents aged 12–17\nsmoked cigarettes in the\npast month in 2016."
+    },
+    {
+      "reading_order": 82,
+      "text": "Cigarette smoking in\nthe past month among\nadolescents decreased\n7.0 percentage points\nbetween 2006 and 2016."
+    },
+    {
+      "reading_order": 83,
+      "text": "2006"
+    },
+    {
+      "reading_order": 84,
+      "text": "2016"
+    },
+    {
+      "reading_order": 85,
+      "text": "CIGARS"
+    },
+    {
+      "reading_order": 86,
+      "text": "1.8%"
+    },
+    {
+      "reading_order": 87,
+      "text": "of adolescents aged 12–17\nsmoked cigars in the past\nmonth in 2016."
+    },
+    {
+      "reading_order": 88,
+      "text": "Cigar smoking in the\npast month among\nadolescents decreased\n2.3 percentage points\nbetween 2006 and 2016."
+    },
+    {
+      "reading_order": 89,
+      "text": "2006"
+    },
+    {
+      "reading_order": 90,
+      "text": "2016"
+    },
+    {
+      "reading_order": 91,
+      "text": "PIPE TOBACCO"
+    },
+    {
+      "reading_order": 92,
+      "text": "0.5%"
+    },
+    {
+      "reading_order": 93,
+      "text": "of adolescents aged 12–17\nsmoked pipe tobacco in\nthe past month in 2016."
+    },
+    {
+      "reading_order": 94,
+      "text": "Pipe tobacco smoking in\nthe past month among\nadolescents decreased\n0.2 percentage points\nbetween 2006 and 2016."
+    },
+    {
+      "reading_order": 95,
+      "text": "2006"
+    },
+    {
+      "reading_order": 96,
+      "text": "2016"
+    },
+    {
+      "reading_order": 97,
+      "text": "SMOKELESS TOBACCO"
+    },
+    {
+      "reading_order": 98,
+      "text": "1.4%"
+    },
+    {
+      "reading_order": 99,
+      "text": "of adolescents aged 12–17\nused smokeless tobacco\nin the past month in 2016."
+    },
+    {
+      "reading_order": 100,
+      "text": "The smokeless tobacco\nsurvey question was\nrevised as of 2015.\nMore data are needed\nto establish a trend."
+    },
+    {
+      "reading_order": 101,
+      "text": "SUICIDE DEATHS"
+    },
+    {
+      "reading_order": 102,
+      "text": "SOURCE"
+    },
+    {
+      "reading_order": 103,
+      "text": "NCHS, National Vital\nStatistics System (NVSS)"
+    },
+    {
+      "reading_order": 104,
+      "text": "METHODOLOGY"
+    },
+    {
+      "reading_order": 105,
+      "text": "Cause of death was\ncertified by an attending\nphysician, coroner, or\nmedical examiner and\nrecorded on the death\ncertificate."
+    },
+    {
+      "reading_order": 106,
+      "text": "NOTES"
+    },
+    {
+      "reading_order": 107,
+      "text": "• Data represent resident\n  deaths in the 50 states\n  and D.C.\n• Suburban counties are\n  large fringe metro\n  counties.\n• Rural counties are\n  nonmetropolitan\n  counties."
+    },
+    {
+      "reading_order": 108,
+      "text": "Suicide rates among adolescents aged 15–19, by\nurbanization of county of residence: 2005 and 2015"
+    },
+    {
+      "reading_order": 109,
+      "text": "Deaths per 100,000 population"
+    },
+    {
+      "reading_order": 110,
+      "text": "20"
+    },
+    {
+      "reading_order": 111,
+      "text": "15"
+    },
+    {
+      "reading_order": 112,
+      "text": "10"
+    },
+    {
+      "reading_order": 113,
+      "text": "5"
+    },
+    {
+      "reading_order": 114,
+      "text": "0"
+    },
+    {
+      "reading_order": 115,
+      "text": "2005"
+    },
+    {
+      "reading_order": 116,
+      "text": "2015"
+    },
+    {
+      "reading_order": 117,
+      "text": "6.0"
+    },
+    {
+      "reading_order": 118,
+      "text": "7.4"
+    },
+    {
+      "reading_order": 119,
+      "text": "Large central\nmetro"
+    },
+    {
+      "reading_order": 120,
+      "text": "7.0"
+    },
+    {
+      "reading_order": 121,
+      "text": "8.8"
+    },
+    {
+      "reading_order": 122,
+      "text": "Suburban"
+    },
+    {
+      "reading_order": 123,
+      "text": "8.0"
+    },
+    {
+      "reading_order": 124,
+      "text": "10.7"
+    },
+    {
+      "reading_order": 125,
+      "text": "Medium/small\nmetro"
+    },
+    {
+      "reading_order": 126,
+      "text": "10.3"
+    },
+    {
+      "reading_order": 127,
+      "text": "14.3"
+    },
+    {
+      "reading_order": 128,
+      "text": "Rural"
+    },
+    {
+      "reading_order": 129,
+      "text": "More urban counties"
+    },
+    {
+      "reading_order": 130,
+      "text": "More rural counties"
+    },
+    {
+      "reading_order": 131,
+      "text": "How much did suicide rates increase between 2005 and 2015?"
+    },
+    {
+      "reading_order": 132,
+      "text": "Large central\nmetro"
+    },
+    {
+      "reading_order": 133,
+      "text": "24.9%"
+    },
+    {
+      "reading_order": 134,
+      "text": "Suburban"
+    },
+    {
+      "reading_order": 135,
+      "text": "26.2%"
+    },
+    {
+      "reading_order": 136,
+      "text": "Medium/small\nmetro"
+    },
+    {
+      "reading_order": 137,
+      "text": "33.8%"
+    },
+    {
+      "reading_order": 138,
+      "text": "Rural"
+    },
+    {
+      "reading_order": 139,
+      "text": "39.2%"
+    },
+    {
+      "reading_order": 140,
+      "text": "Between 2005 and 2015, suicide\nrates among adolescents aged 15–19\nincreased\nfor all four urbanization categories."
+    },
+    {
+      "reading_order": 141,
+      "text": "The suicide rate among adolescents aged\n15–19 living in RURAL COUNTIES was nearly\nTWICE THE SUICIDE RATE\namong adolescents aged 15–19 living in\nLARGE CENTRAL METRO COUNTIES in 2015."
+    },
+    {
+      "reading_order": 142,
+      "text": "For adolescents aged 15–19, suicide\nwas the SECOND LEADING CAUSE OF\nDEATH in 2015. Unintentional injuries\nwere the leading cause of death."
+    },
+    {
+      "reading_order": 143,
+      "text": "OBESITY"
+    },
+    {
+      "reading_order": 144,
+      "text": "SOURCE"
+    },
+    {
+      "reading_order": 145,
+      "text": "NCHS, National Health\nand Nutrition Examination\nSurvey (NHANES)"
+    },
+    {
+      "reading_order": 146,
+      "text": "PARTICIPANTS"
+    },
+    {
+      "reading_order": 147,
+      "text": "Noninstitutionalized\nadolescents."
+    },
+    {
+      "reading_order": 148,
+      "text": "METHODOLOGY"
+    },
+    {
+      "reading_order": 149,
+      "text": "Participant weight and\nheight were measured\nduring the physical\nexamination component\nof NHANES."
+    },
+    {
+      "reading_order": 150,
+      "text": "Obesity among adolescents aged 12–19, by sex:\n1999–2000 through 2015–2016"
+    },
+    {
+      "reading_order": 151,
+      "text": "Percent"
+    },
+    {
+      "reading_order": 152,
+      "text": "25"
+    },
+    {
+      "reading_order": 153,
+      "text": "20"
+    },
+    {
+      "reading_order": 154,
+      "text": "15"
+    },
+    {
+      "reading_order": 155,
+      "text": "10"
+    },
+    {
+      "reading_order": 156,
+      "text": "5"
+    },
+    {
+      "reading_order": 157,
+      "text": "0"
+    },
+    {
+      "reading_order": 158,
+      "text": "Boys"
+    },
+    {
+      "reading_order": 159,
+      "text": "Total"
+    },
+    {
+      "reading_order": 160,
+      "text": "Girls"
+    },
+    {
+      "reading_order": 161,
+      "text": "1999–\n2000"
+    },
+    {
+      "reading_order": 162,
+      "text": "2003–\n2004"
+    },
+    {
+      "reading_order": 163,
+      "text": "2007–\n2008"
+    },
+    {
+      "reading_order": 164,
+      "text": "2011–\n2012"
+    },
+    {
+      "reading_order": 165,
+      "text": "2015–\n2016"
+    },
+    {
+      "reading_order": 166,
+      "text": "20.9"
+    },
+    {
+      "reading_order": 167,
+      "text": "20.6"
+    },
+    {
+      "reading_order": 168,
+      "text": "20.2"
+    },
+    {
+      "reading_order": 169,
+      "text": "Obesity in youth is defined as a BODY\nMASS INDEX (BMI) greater than or equal to\nthe age- and sex-specific 95th percentile\nof the 2000 CDC Growth Charts."
+    },
+    {
+      "reading_order": 170,
+      "text": "BMI ="
+    },
+    {
+      "reading_order": 171,
+      "text": "measured weight (kg)"
+    },
+    {
+      "reading_order": 172,
+      "text": "[measured height (m)]²"
+    },
+    {
+      "reading_order": 173,
+      "text": "From 1999–2000 through 2015–2016,\nobesity among adolescents aged 12–19\nincreased\nfrom 14.8% to 20.6%."
+    },
+    {
+      "reading_order": 174,
+      "text": "13"
+    },
+    {
+      "reading_order": 175,
+      "text": "In 2015–2016, one in\nfive adolescents aged\n12–19 had obesity."
+    },
+    {
+      "reading_order": 176,
+      "text": "The prevalence of obesity\nwas not statistically different\nbetween girls and boys\naged 12–19."
+    },
+    {
+      "reading_order": 177,
+      "text": "For additional information on Health, United States, visit\nhttps://www.cdc.gov/nchs/hus.htm."
+    },
+    {
+      "reading_order": 178,
+      "text": "For more information about NCHS and its programs, visit\nhttps://www.cdc.gov/nchs."
+    },
+    {
+      "reading_order": 179,
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES • USA"
+    },
+    {
+      "reading_order": 180,
+      "text": "CDC"
+    },
+    {
+      "reading_order": 181,
+      "text": "TM"
+    }
+  ],
+  "full_text": "Health, United States Spotlight\n\nHealth Status and Determinants\n\nDecember 2017\n\nABOUT HEALTH, UNITED STATES\n\nHealth, United States is the annual report on health, produced by the\nNational Center for Health Statistics and submitted by the Secretary of the\nDepartment of Health and Human Services to the President and Congress.\n\nThe report uses data from government sources as well as private and global\nsources to present an overview of national health trends. This infographic\nfeatures indicators relating to adolescent health from the report’s Health\nStatus and Determinants section.\n\nFor more information, visit the Health, United States website at:\nhttps://www.cdc.gov/nchs/hus.htm.\n\nFour Subject Areas\nof Health, United States\n\nHealth status\n& determinants\n\nHealth care\nresources\n\nUtilization\nof health\nresources\n\n$\n\nHealth care\nexpenditures\n& payers\n\nTEENAGE CHILDBEARING\n\nSOURCE\n\nNCHS, National Vital\nStatistics System (NVSS)\n\nMETHODOLOGY\n\nData on the mother's\nrace and Hispanic origin\nare generally provided by\nthe mother at the time of\ndelivery.\n\nNOTES\n\n• Data represent resident\n  births in the 50 states\n  and the District of\n  Columbia (D.C.).\n• Racial and ethnic\n  disparities in any given\n  year are summarized\n  using the difference\n  between the highest\n  and lowest group rates\n  for that year.\n\nBirths among females aged 15–19, by race and Hispanic\norigin: 2006–2016\n\nLive births per 1,000 females aged 15–19\n\n80\n\n70\n\n60\n\n50\n\n40\n\n30\n\n20\n\n10\n\n0\n\nHispanic\n\nAmerican Indian or Alaska Native\n(AIAN), not Hispanic (NH)\n\nBlack, not Hispanic\n\nWhite, not Hispanic\n\nAsian or Pacific Islander (API), not Hispanic\n\n2006\n\n2011\n\n2016\n\n34.7\n\n31.9\n\n29.3\n\n14.4\n\n5.2\n\nHow did teenage childbearing change from 2006 through 2016?\n\nAIAN, NH\n\nStable\n\nDecrease\n\nHispanic\n\nDecrease\n\nBlack, NH\n\nStable\n\nDecrease\n\nWhite, NH\n\nStable\n\nDecrease\n\nAPI, NH\n\nDecrease\n\nTeenage childbearing reached a\nhistoric low\nof 20.3 live births per 1,000\nfemales aged 15–19 in 2016.\n\nBirth rates for females aged 15–19\ndecreased\nacross all five racial and ethnic\ngroups between 2006 and 2016.\n\nThe difference between the highest\nand lowest group birth rates for\nfemales aged 15–19 narrowed\nfrom 2006 through 2016.\n\nHispanic\n\nHighest rate (2006)\n\nAIAN, NH\n\nHighest rate (2016)\n\nAPI, NH\n\nLowest rate (2006)\n\nAPI, NH\n\nLowest rate (2016)\n\nTOBACCO USE\n\nSOURCE\n\nSAMHSA, National Survey on\nDrug Use and Health (NSDUH)\n\nRESPONDENTS\n\nNoninstitutionalized adolescents\nresiding in the 50 states and D.C.\n\nMETHODOLOGY\n\nTobacco use was self-reported by\nthe respondent. Tobacco products\ndo not include e-cigarettes.\n\nTobacco products include\nCIGARETTES, CIGARS, PIPE\nTOBACCO, and SMOKELESS\nTOBACCO.\n\nIn 2016, roughly 5 out\nof 100 adolescents aged\n12–17 used a tobacco\nproduct in the past month\ncompared with 13 out of\n100 in 2006.\n\nCIGARETTES\n\n3.4%\n\nof adolescents aged 12–17\nsmoked cigarettes in the\npast month in 2016.\n\nCigarette smoking in\nthe past month among\nadolescents decreased\n7.0 percentage points\nbetween 2006 and 2016.\n\n2006\n\n2016\n\nCIGARS\n\n1.8%\n\nof adolescents aged 12–17\nsmoked cigars in the past\nmonth in 2016.\n\nCigar smoking in the\npast month among\nadolescents decreased\n2.3 percentage points\nbetween 2006 and 2016.\n\n2006\n\n2016\n\nPIPE TOBACCO\n\n0.5%\n\nof adolescents aged 12–17\nsmoked pipe tobacco in\nthe past month in 2016.\n\nPipe tobacco smoking in\nthe past month among\nadolescents decreased\n0.2 percentage points\nbetween 2006 and 2016.\n\n2006\n\n2016\n\nSMOKELESS TOBACCO\n\n1.4%\n\nof adolescents aged 12–17\nused smokeless tobacco\nin the past month in 2016.\n\nThe smokeless tobacco\nsurvey question was\nrevised as of 2015.\nMore data are needed\nto establish a trend.\n\nSUICIDE DEATHS\n\nSOURCE\n\nNCHS, National Vital\nStatistics System (NVSS)\n\nMETHODOLOGY\n\nCause of death was\ncertified by an attending\nphysician, coroner, or\nmedical examiner and\nrecorded on the death\ncertificate.\n\nNOTES\n\n• Data represent resident\n  deaths in the 50 states\n  and D.C.\n• Suburban counties are\n  large fringe metro\n  counties.\n• Rural counties are\n  nonmetropolitan\n  counties.\n\nSuicide rates among adolescents aged 15–19, by\nurbanization of county of residence: 2005 and 2015\n\nDeaths per 100,000 population\n\n20\n\n15\n\n10\n\n5\n\n0\n\n2005\n\n2015\n\n6.0\n\n7.4\n\nLarge central\nmetro\n\n7.0\n\n8.8\n\nSuburban\n\n8.0\n\n10.7\n\nMedium/small\nmetro\n\n10.3\n\n14.3\n\nRural\n\nMore urban counties\n\nMore rural counties\n\nHow much did suicide rates increase between 2005 and 2015?\n\nLarge central\nmetro\n\n24.9%\n\nSuburban\n\n26.2%\n\nMedium/small\nmetro\n\n33.8%\n\nRural\n\n39.2%\n\nBetween 2005 and 2015, suicide\nrates among adolescents aged 15–19\nincreased\nfor all four urbanization categories.\n\nThe suicide rate among adolescents aged\n15–19 living in RURAL COUNTIES was nearly\nTWICE THE SUICIDE RATE\namong adolescents aged 15–19 living in\nLARGE CENTRAL METRO COUNTIES in 2015.\n\nFor adolescents aged 15–19, suicide\nwas the SECOND LEADING CAUSE OF\nDEATH in 2015. Unintentional injuries\nwere the leading cause of death.\n\nOBESITY\n\nSOURCE\n\nNCHS, National Health\nand Nutrition Examination\nSurvey (NHANES)\n\nPARTICIPANTS\n\nNoninstitutionalized\nadolescents.\n\nMETHODOLOGY\n\nParticipant weight and\nheight were measured\nduring the physical\nexamination component\nof NHANES.\n\nObesity among adolescents aged 12–19, by sex:\n1999–2000 through 2015–2016\n\nPercent\n\n25\n\n20\n\n15\n\n10\n\n5\n\n0\n\nBoys\n\nTotal\n\nGirls\n\n1999–\n2000\n\n2003–\n2004\n\n2007–\n2008\n\n2011–\n2012\n\n2015–\n2016\n\n20.9\n\n20.6\n\n20.2\n\nObesity in youth is defined as a BODY\nMASS INDEX (BMI) greater than or equal to\nthe age- and sex-specific 95th percentile\nof the 2000 CDC Growth Charts.\n\nBMI =\n\nmeasured weight (kg)\n\n[measured height (m)]²\n\nFrom 1999–2000 through 2015–2016,\nobesity among adolescents aged 12–19\nincreased\nfrom 14.8% to 20.6%.\n\n13\n\nIn 2015–2016, one in\nfive adolescents aged\n12–19 had obesity.\n\nThe prevalence of obesity\nwas not statistically different\nbetween girls and boys\naged 12–19.\n\nFor additional information on Health, United States, visit\nhttps://www.cdc.gov/nchs/hus.htm.\n\nFor more information about NCHS and its programs, visit\nhttps://www.cdc.gov/nchs.\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES • USA\n\nCDC\n\nTM"
+}

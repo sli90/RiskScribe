@@ -1,0 +1,88 @@
+{
+  "source_file": "flood-cleanup-infographic-color-medium.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people about the health and safety risks of flood cleanup and instruct them on protective equipment, electrical and generator safety, and cleaning and drying a home to reduce mold and contamination.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "FLOOD CLEANUP:\nTIPS FOR A HEALTHY HOME"
+    },
+    {
+      "reading_order": 2,
+      "text": "EPA"
+    },
+    {
+      "reading_order": 3,
+      "text": "Flood Water Can Make the Air in Your Home Unhealthy"
+    },
+    {
+      "reading_order": 4,
+      "text": "Flood waters can carry sewage and\nother harmful substances. After\na flood, standing water and wet\nmaterials can become a breeding\nground for viruses, bacteria and mold."
+    },
+    {
+      "reading_order": 5,
+      "text": "Children, pregnant people, and\npeople with weakened immune\nsystems or chronic breathing\nproblems like asthma should\nnot take part in flood cleanup."
+    },
+    {
+      "reading_order": 6,
+      "text": "Be aware of the risk of electrocution. Do not touch electrical equipment if it is wet or you\nare standing in water. If it is safe to do so, turn off the electricity to prevent electric shock."
+    },
+    {
+      "reading_order": 7,
+      "text": "Operate portable generators safely. If you lose power, a portable generator can be used for\ntemporary power. Only use generators outside and at least 20 feet away from buildings."
+    },
+    {
+      "reading_order": 8,
+      "text": "Wear personal protective\nequipment when you\nclean up:"
+    },
+    {
+      "reading_order": 9,
+      "text": "Goggles"
+    },
+    {
+      "reading_order": 10,
+      "text": "N-95 respirator"
+    },
+    {
+      "reading_order": 11,
+      "text": "Long sleeves"
+    },
+    {
+      "reading_order": 12,
+      "text": "Protective\ngloves"
+    },
+    {
+      "reading_order": 13,
+      "text": "Long pants"
+    },
+    {
+      "reading_order": 14,
+      "text": "Boots or work\nshoes"
+    },
+    {
+      "reading_order": 15,
+      "text": "Clean and dry your home\nand everything in it within\n24 to 48 hours, if you can."
+    },
+    {
+      "reading_order": 16,
+      "text": "Clean hard surfaces with\ndetergent and water. Do\nnot mix cleaning products\ntogether or add bleach to\nother chemicals. Throw\naway anything that cannot\nbe cleaned and dried."
+    },
+    {
+      "reading_order": 17,
+      "text": "While cleaning, ventilate\nand dry your home by using\nfans and dehumidifiers\nand by opening doors and\nwindows, if possible. If you\nalready can see mold, do\nnot use fans because fans\nmay spread the mold."
+    },
+    {
+      "reading_order": 18,
+      "text": "This job may be too difficult or dangerous for you.\nIt may be best to get help from experienced and\nqualified professionals, if you can."
+    },
+    {
+      "reading_order": 19,
+      "text": "Scan this QR code with your smartphone camera, or visit this link for more information:"
+    },
+    {
+      "reading_order": 20,
+      "text": "www.epa.gov/indoor-air-quality-iaq/resources-flood-cleanup-and-indoor-air-quality"
+    }
+  ],
+  "full_text": "FLOOD CLEANUP:\nTIPS FOR A HEALTHY HOME\n\nEPA\n\nFlood Water Can Make the Air in Your Home Unhealthy\n\nFlood waters can carry sewage and\nother harmful substances. After\na flood, standing water and wet\nmaterials can become a breeding\nground for viruses, bacteria and mold.\n\nChildren, pregnant people, and\npeople with weakened immune\nsystems or chronic breathing\nproblems like asthma should\nnot take part in flood cleanup.\n\nBe aware of the risk of electrocution. Do not touch electrical equipment if it is wet or you\nare standing in water. If it is safe to do so, turn off the electricity to prevent electric shock.\n\nOperate portable generators safely. If you lose power, a portable generator can be used for\ntemporary power. Only use generators outside and at least 20 feet away from buildings.\n\nWear personal protective\nequipment when you\nclean up:\n\nGoggles\n\nN-95 respirator\n\nLong sleeves\n\nProtective\ngloves\n\nLong pants\n\nBoots or work\nshoes\n\nClean and dry your home\nand everything in it within\n24 to 48 hours, if you can.\n\nClean hard surfaces with\ndetergent and water. Do\nnot mix cleaning products\ntogether or add bleach to\nother chemicals. Throw\naway anything that cannot\nbe cleaned and dried.\n\nWhile cleaning, ventilate\nand dry your home by using\nfans and dehumidifiers\nand by opening doors and\nwindows, if possible. If you\nalready can see mold, do\nnot use fans because fans\nmay spread the mold.\n\nThis job may be too difficult or dangerous for you.\nIt may be best to get help from experienced and\nqualified professionals, if you can.\n\nScan this QR code with your smartphone camera, or visit this link for more information:\n\nwww.epa.gov/indoor-air-quality-iaq/resources-flood-cleanup-and-indoor-air-quality"
+}

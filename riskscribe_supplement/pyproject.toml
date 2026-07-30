@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools==83.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riskscribe-supplement"
+version = "1.0.0"
+description = "Reproducible LayoutBank discovery and fact-locked infographic generation pipeline."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "anthropic==0.120.2",
+  "CairoSVG==2.9.0",
+  "google-genai==2.14.0",
+  "matplotlib==3.9.2",
+  "numpy==1.26.4",
+  "openai==2.50.0",
+  "pandas==2.2.2",
+  "pillow==12.3.0",
+  "psycopg2-binary==2.9.12",
+  "pydantic==2.13.4",
+  "scikit-learn==1.8.0",
+  "scipy==1.13.1",
+  "seaborn==0.13.2"
+]
+
+[project.scripts]
+riskscribe-run = "clearvis.final_runner:main"
+riskscribe-job = "clearvis.job_runner:main"
+riskscribe-intake = "clearvis.step1_pipeline:main"
+riskscribe-render = "clearvis.phase4_renderer:main"
+riskscribe-review = "clearvis.phase5_background_media_review:main"
+riskscribe-layoutbank82 = "clearvis.layoutbank82_runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["clearvis*", "layoutbank*"]
+
+[tool.setuptools.package-data]
+clearvis = [
+  "resources/*.json",
+  "resources/layoutbank/*.csv"
+]

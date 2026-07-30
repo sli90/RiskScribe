@@ -1,0 +1,747 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:57:45+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "f8b9e820f613545e8bca409e3103a2f83ae8a250fb26ee0aaf48af0744511e9f",
+  "narrative_plan_sha256": "e080f61a0c0d9ec17d416d878bec07bfccdc4e1c35c1f62088254ea6c639277b",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "3",
+    "variant_id_within_framework": "1",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 3 - text-dominant",
+    "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+    "layout_candidate_score": 0.80162
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "supporting_fact_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "97e06aac6442aa0799bee4e492cd7b8a1211c7f8b1d45f5440a79f624d218c42",
+    "atom_count": 8,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 8,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 1,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 299,
+      "total_text_characters": 299,
+      "critical_characters": 206,
+      "average_action_length": 68.667,
+      "maximum_atom_length": 76,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "dominant",
+      "requires_image": true,
+      "title_characters": 35,
+      "deck_characters": 0,
+      "callout_characters": 21,
+      "action_total_characters": 206,
+      "source_characters": 37,
+      "has_statistics": true,
+      "story_block_count": 8,
+      "required_story_block_count": 7,
+      "story_role_count": 6,
+      "atoms_sha256": "97e06aac6442aa0799bee4e492cd7b8a1211c7f8b1d45f5440a79f624d218c42"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Madison County, AL rainfall history",
+      "content_payload": "Madison County, AL rainfall history",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "request.type"
+      ],
+      "claim_tags": [
+        "topic",
+        "location",
+        "request_scope"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.06333333333333334,
+          "y1": 0.12627450980392158,
+          "x2": 0.6348484848484849,
+          "y2": 0.1631372549019608,
+          "cx": 0.3490909090909091,
+          "cy": 0.14470588235294118,
+          "width": 0.5715151515151515,
+          "height": 0.03686274509803922,
+          "aspect_ratio": 15.503868471953577
+        },
+        "area_fraction": 0.021067617349970293,
+        "primary_cell": "top_left",
+        "detector_score": 0.8116,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "003eabf42fea1f088d9d1293c8332374ea8a8f4114e47419917cecb59c92ae14",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "003eabf42fea1f088d9d1293c8332374ea8a8f4114e47419917cecb59c92ae14"
+      },
+      "atom_source_block_snapshot_sha256": "ec4340e0d9f42a3f3ad3347513e760a708bbb5c14048e755ef2b355b821580c5",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Selected period precipitation total\", \"provenance_class\": \"A\", \"record_count\": 12, \"source_target\": \"precipitation_history\", \"status\": \"bound\", \"unit\": \"in\", \"value\": 53.71}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Selected period precipitation total",
+        "value": 53.71,
+        "unit": "in",
+        "source_target": "precipitation_history",
+        "provenance_class": "A",
+        "record_count": 12,
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "precipitation_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.065455,
+          "y1": 0.040824,
+          "x2": 0.84697,
+          "y2": 0.118275,
+          "cx": 0.456212,
+          "cy": 0.079549,
+          "width": 0.781515,
+          "height": 0.077451,
+          "aspect_ratio": 10.090449
+        },
+        "area_fraction": 0.060529,
+        "primary_cell": "top_left",
+        "detector_score": 0.9612,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "d714dccabd56e55e65beae9bd226684085bf4fcfb20a832abaa61dde861483ce",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "d714dccabd56e55e65beae9bd226684085bf4fcfb20a832abaa61dde861483ce"
+      },
+      "atom_source_block_snapshot_sha256": "5585489c886a4cc54c885260688432752f3318c64744b612027bbf46b2e91355",
+      "compact_padding": true,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Line Graph\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"precipitation_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Line Graph",
+        "source_targets": [
+          "precipitation_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "precipitation_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 18,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.6848484848484848,
+          "y1": 0.3129411764705882,
+          "x2": 0.9324242424242424,
+          "y2": 0.5403921568627451,
+          "cx": 0.8086363636363636,
+          "cy": 0.42666666666666664,
+          "width": 0.24757575757575756,
+          "height": 0.2274509803921569,
+          "aspect_ratio": 1.0884796238244512
+        },
+        "area_fraction": 0.05631134878193702,
+        "primary_cell": "middle_right",
+        "detector_score": 0.6943,
+        "assignment_score": 0.754441,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "ec51e8ea4239ef3a160db192732cf6e7922b08d9a44abaaa13606ac31e2a1303",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "ec51e8ea4239ef3a160db192732cf6e7922b08d9a44abaaa13606ac31e2a1303"
+      },
+      "atom_source_block_snapshot_sha256": "74bf0e29d400cae18b7feba226948c07390b07ac36922b1e4c021a628fc00da4",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_supporting_fact_01",
+      "story_order_index": 3,
+      "story_role": "context",
+      "story_role_id": 3,
+      "communicative_job": "how unusual is this",
+      "block_id": "supporting_fact_01",
+      "block_type": "annotation",
+      "required": false,
+      "status": "bound",
+      "content_summary": "Jan 2025 to Dec 2025.",
+      "content_payload": "Jan 2025 to Dec 2025.",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "observation.period"
+      ],
+      "claim_tags": [
+        "historical_scope",
+        "freshness"
+      ],
+      "presentation": "caption",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 14,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.36818181818181817,
+          "y1": 0.5756862745098039,
+          "x2": 0.6348484848484849,
+          "y2": 0.7992156862745098,
+          "cx": 0.5015151515151515,
+          "cy": 0.6874509803921569,
+          "width": 0.2666666666666667,
+          "height": 0.22352941176470587,
+          "aspect_ratio": 1.1929824561403513
+        },
+        "area_fraction": 0.05960784313725491,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9846,
+        "assignment_score": 0.810918,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "supporting_fact_01",
+      "atom_ids": [
+        "supporting_fact_01"
+      ],
+      "atom_role": "SUPPORTING_FACT",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "5f6d46bb04d70686f2bd18aec8ec316e7519b17b1fcef8ce384587c29af4531a",
+      "atom_immutable_payload_sha256_by_id": {
+        "supporting_fact_01": "5f6d46bb04d70686f2bd18aec8ec316e7519b17b1fcef8ce384587c29af4531a"
+      },
+      "atom_source_block_snapshot_sha256": "df9a569e35c9c4652d139a827a2b24bd0f715468f6e79a3deaf506b9c94503ca",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_01",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Each value is paired with its recorded date and precipitation unit.\", \"The selected period is historical and does not represent a current forecast.\"]",
+      "content_payload": [
+        "Each value is paired with its recorded date and precipitation unit.",
+        "The selected period is historical and does not represent a current forecast."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this record",
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 20,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.671212,
+          "y1": 0.59298,
+          "x2": 0.940909,
+          "y2": 0.825451,
+          "cx": 0.806061,
+          "cy": 0.709216,
+          "width": 0.269697,
+          "height": 0.232471,
+          "aspect_ratio": 1.160134
+        },
+        "area_fraction": 0.062697,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.984,
+        "assignment_score": 0.77914,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "ca2213af44aa576034d3c2eb7b0040e3117b670842f24a2c3b91731cb13d865b",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "ca2213af44aa576034d3c2eb7b0040e3117b670842f24a2c3b91731cb13d865b",
+        "action_02": "9e51a947646330985fd788c390e3eb9b8b955fde07cd5a5dd9d13c8d4a9e33d8"
+      },
+      "atom_source_block_snapshot_sha256": "9b82924d96c003ac06e9e64e3105bc55b47c25855b5c7295ca1bad6b4829ebc0",
+      "compact_padding": true,
+      "hide_role_heading": true
+    },
+    {
+      "binding_id": "06_action_panel_02",
+      "story_order_index": 6,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Change is interpreted within observations from the same source.\"]",
+      "content_payload": [
+        "Change is interpreted within observations from the same source."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "About this record",
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 8,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.058485,
+          "y1": 0.65298,
+          "x2": 0.313939,
+          "y2": 0.857216,
+          "cx": 0.186212,
+          "cy": 0.755098,
+          "width": 0.255455,
+          "height": 0.204235,
+          "aspect_ratio": 1.250786
+        },
+        "area_fraction": 0.052173,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9822,
+        "assignment_score": 0.731087,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "85926707d29200e9f32382ca7c961eb71c00243b2f4139f24323f5ec02d598f7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "85926707d29200e9f32382ca7c961eb71c00243b2f4139f24323f5ec02d598f7"
+      },
+      "atom_source_block_snapshot_sha256": "9b82924d96c003ac06e9e64e3105bc55b47c25855b5c7295ca1bad6b4829ebc0",
+      "compact_padding": true,
+      "hide_role_heading": true
+    },
+    {
+      "binding_id": "07_source_01",
+      "story_order_index": 7,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblmonthlyprecipitation",
+      "content_payload": "Sources: flai.tblmonthlyprecipitation",
+      "source": [
+        "flai.tblmonthlyprecipitation"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+        "page_index": 0,
+        "block_index": 21,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.042424,
+          "y1": 0.92049,
+          "x2": 0.290303,
+          "y2": 0.96549,
+          "cx": 0.166364,
+          "cy": 0.94299,
+          "width": 0.247879,
+          "height": 0.045,
+          "aspect_ratio": 5.508418
+        },
+        "area_fraction": 0.011155,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.5991,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9d41b305d42d85918da423d80127cc85cf4c1d4f5cf1f2df64c1132e58727e4d"
+      },
+      "atom_source_block_snapshot_sha256": "0d838bb9b0275ab2e940b907c2bf6948619e4b6cb2f49034571691c23de46477",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "97e06aac6442aa0799bee4e492cd7b8a1211c7f8b1d45f5440a79f624d218c42",
+    "required_atom_count": 7,
+    "bound_atom_count": 8,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 2,
+        "groups": [
+          [
+            "action_01",
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 15,
+    "action_atom_count": 3,
+    "action_panel_count": 2,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "applied",
+    "enabled": true,
+    "sequence": [
+      "reduce_padding",
+      "hide_redundant_role_heading",
+      "expand_critical_region_into_adjacent_gap",
+      "contract_tertiary_source_region",
+      "reduce_title_dominance"
+    ],
+    "operations": [
+      {
+        "operation": "reduce_padding",
+        "atom_id": "statistic_01",
+        "content_changed": false
+      },
+      {
+        "operation": "reduce_padding",
+        "atom_id": "action_panel_01",
+        "content_changed": false
+      },
+      {
+        "operation": "hide_redundant_role_heading",
+        "atom_id": "action_panel_01",
+        "hidden_text": "Recommended actions",
+        "hidden_text_authority": "renderer_generic_label_not_immutable_content",
+        "content_changed": false
+      },
+      {
+        "operation": "reduce_padding",
+        "atom_id": "action_panel_02",
+        "content_changed": false
+      },
+      {
+        "operation": "hide_redundant_role_heading",
+        "atom_id": "action_panel_02",
+        "hidden_text": "Recommended actions",
+        "hidden_text_authority": "renderer_generic_label_not_immutable_content",
+        "content_changed": false
+      },
+      {
+        "operation": "expand_critical_region_into_adjacent_gap",
+        "atom_id": "statistic_01",
+        "before_bbox": {
+          "x1": 0.06545454545454546,
+          "y1": 0.058823529411764705,
+          "x2": 0.8469696969696969,
+          "y2": 0.11686274509803922,
+          "cx": 0.4562121212121212,
+          "cy": 0.08784313725490196,
+          "width": 0.7815151515151515,
+          "height": 0.058039215686274515,
+          "aspect_ratio": 13.465294840294838
+        },
+        "after_bbox": {
+          "x1": 0.065455,
+          "y1": 0.040824,
+          "x2": 0.84697,
+          "y2": 0.118275,
+          "cx": 0.456212,
+          "cy": 0.079549,
+          "width": 0.781515,
+          "height": 0.077451,
+          "aspect_ratio": 10.090449
+        },
+        "maximum_edge_change": 0.018,
+        "content_changed": false
+      },
+      {
+        "operation": "expand_critical_region_into_adjacent_gap",
+        "atom_id": "action_panel_01",
+        "before_bbox": {
+          "x1": 0.6712121212121213,
+          "y1": 0.6109803921568627,
+          "x2": 0.9409090909090909,
+          "y2": 0.8074509803921569,
+          "cx": 0.8060606060606061,
+          "cy": 0.7092156862745098,
+          "width": 0.26969696969696966,
+          "height": 0.19647058823529417,
+          "aspect_ratio": 1.3727091272001446
+        },
+        "after_bbox": {
+          "x1": 0.671212,
+          "y1": 0.59298,
+          "x2": 0.940909,
+          "y2": 0.825451,
+          "cx": 0.806061,
+          "cy": 0.709216,
+          "width": 0.269697,
+          "height": 0.232471,
+          "aspect_ratio": 1.160134
+        },
+        "maximum_edge_change": 0.018,
+        "content_changed": false
+      },
+      {
+        "operation": "expand_critical_region_into_adjacent_gap",
+        "atom_id": "action_panel_02",
+        "before_bbox": {
+          "x1": 0.05848484848484849,
+          "y1": 0.6709803921568628,
+          "x2": 0.31393939393939396,
+          "y2": 0.8392156862745098,
+          "cx": 0.18621212121212122,
+          "cy": 0.7550980392156863,
+          "width": 0.2554545454545455,
+          "height": 0.16823529411764704,
+          "aspect_ratio": 1.5184361093452006
+        },
+        "after_bbox": {
+          "x1": 0.058485,
+          "y1": 0.65298,
+          "x2": 0.313939,
+          "y2": 0.857216,
+          "cx": 0.186212,
+          "cy": 0.755098,
+          "width": 0.255455,
+          "height": 0.204235,
+          "aspect_ratio": 1.250786
+        },
+        "maximum_edge_change": 0.018,
+        "content_changed": false
+      },
+      {
+        "operation": "contract_tertiary_source_region",
+        "atom_id": "source_01",
+        "before_bbox": {
+          "x1": 0.04242424242424243,
+          "y1": 0.883921568627451,
+          "x2": 0.2903030303030303,
+          "y2": 0.9654901960784313,
+          "cx": 0.16636363636363635,
+          "cy": 0.9247058823529412,
+          "width": 0.24787878787878787,
+          "height": 0.08156862745098037,
+          "aspect_ratio": 3.038898601398602
+        },
+        "after_bbox": {
+          "x1": 0.042424,
+          "y1": 0.92049,
+          "x2": 0.290303,
+          "y2": 0.96549,
+          "cx": 0.166364,
+          "cy": 0.94299,
+          "width": 0.247879,
+          "height": 0.045,
+          "aspect_ratio": 5.508418
+        },
+        "content_changed": false
+      }
+    ],
+    "operation_count": 9,
+    "immutable_content_changed": false,
+    "trigger": {
+      "technical_status_before": "fail",
+      "aesthetic_status_before": "fail",
+      "technical_blocking_reasons_before": [
+        "1 content-region overlap(s) exceed the allowed fraction"
+      ],
+      "aesthetic_blocking_reasons_before": [
+        "04_action_panel_01 (actions, critical) effective font 11.20px is below the hard minimum 12.00px at 960px display width"
+      ]
+    },
+    "outcome": {
+      "technical_status_after": "pass",
+      "aesthetic_status_after": "pass",
+      "successful": true
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "279_nidcd-multimedia-la-voz-el-habla-y-el-lenguaje-que-son",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 7,
+    "bound_slot_count": 7,
+    "atom_aware": true,
+    "bounded_repair_applied": true
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

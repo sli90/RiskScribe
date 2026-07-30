@@ -1,0 +1,36 @@
+{
+  "snapshot_id": "clearvis_flai_seed_2026-07-28",
+  "database": "ciroh",
+  "schema": "flai",
+  "postgres_version": "15.8",
+  "postgis_image": "postgis/postgis:15-3.4",
+  "seed_file": "init/10_flai_seed.sql",
+  "seed_sha256": "0ebadb488602f9fa849d2323b3e62f387ae5256fd4afa8bfe7dbb721bfb1dd4e",
+  "tables": {
+    "tblfloodevents": 706,
+    "tblinfrastructure": 5013,
+    "tbllandcover": 67,
+    "tblmonthlyprecipitation": 4824,
+    "tblrivergauge": 1049,
+    "tblsvi": 1340,
+    "tclcounties": 3142,
+    "tcleventtypes": 2,
+    "tclstates": 50,
+    "tclsvithemes": 4,
+    "tclsvivariables": 16
+  },
+  "supported_retrieval_targets": [
+    "critical_infrastructure",
+    "flood_history",
+    "land_cover_distribution",
+    "precipitation_history",
+    "river_gauge_history",
+    "river_gauge_status_historical_fallback",
+    "social_vulnerability_historical"
+  ],
+  "notes": [
+    "This snapshot reproduces the Docker data used by the final pipeline at export time.",
+    "Current river-gauge status is attempted from NOAA/NWPS before the historical Docker fallback.",
+    "Forecast precipitation, county elevation, and NOAA inundation are cataloged but are not present in this snapshot."
+  ]
+}

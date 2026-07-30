@@ -1,0 +1,580 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:05:00+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "1566f55f3a00b696ac4a54ed81b2423f83c0ecf4b7447042c83dfb82bcdd3a14",
+  "narrative_plan_sha256": "6919672c7cf2a24b0578bc41c9e39f2b508348229d4cd6e11b96462dec35393e",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "0",
+    "variant_id_within_framework": "0",
+    "variant_label": "figure-dominant",
+    "framework_variant": "Framework 0 - figure-dominant",
+    "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "23b794635f8adb184b4fae0980ecceabd7facd2af504f6e3a5c6237abbc1d6f1",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 197,
+      "total_text_characters": 197,
+      "critical_characters": 130,
+      "average_action_length": 43.333,
+      "maximum_atom_length": 58,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 39,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 130,
+      "source_characters": 28,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "23b794635f8adb184b4fae0980ecceabd7facd2af504f6e3a5c6237abbc1d6f1"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "36 flood events in Jefferson County, AL",
+      "content_payload": "36 flood events in Jefferson County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "location",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.04542857142857143,
+          "y1": 0.2910772578890098,
+          "x2": 0.09971428571428571,
+          "y2": 0.39934711643090315,
+          "cx": 0.07257142857142856,
+          "cy": 0.3452121871599565,
+          "width": 0.054285714285714284,
+          "height": 0.10826985854189336,
+          "aspect_ratio": 0.5013926776740847
+        },
+        "area_fraction": 0.005877506606559925,
+        "primary_cell": "middle_left",
+        "detector_score": 0.7863,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "ab74f272aff198f0420141b6f0c3ba5151bb1f00226ac99fe2830b975f134b53",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "ab74f272aff198f0420141b6f0c3ba5151bb1f00226ac99fe2830b975f134b53"
+      },
+      "atom_source_block_snapshot_sha256": "7605b2f517220d32c26911c5bfd2a58e3c4d38a2aecc0d2b75bda3e39ed0c537",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Recorded flood events\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"events\", \"value\": 36}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded flood events",
+        "value": 36,
+        "unit": "events",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.038857142857142854,
+          "y1": 0.06420021762785637,
+          "x2": 0.3954285714285714,
+          "y2": 0.22252448313384113,
+          "cx": 0.21714285714285714,
+          "cy": 0.14336235038084874,
+          "width": 0.35657142857142854,
+          "height": 0.15832426550598477,
+          "aspect_ratio": 2.2521590574374075
+        },
+        "area_fraction": 0.05645390952899114,
+        "primary_cell": "top_left",
+        "detector_score": 0.7212,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "cd5bc1506ab8012d4abcb424347c74b9046380f0a34f80c02aa5a54f7c6cec41",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "cd5bc1506ab8012d4abcb424347c74b9046380f0a34f80c02aa5a54f7c6cec41"
+      },
+      "atom_source_block_snapshot_sha256": "a16a0b6169bca3c44d011261bdeb66e6093571dc3bb593832ae70ac8cdbbd570",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Area Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Area Chart",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.4937142857142857,
+          "y1": 0.002176278563656148,
+          "x2": 0.9911428571428571,
+          "y2": 0.7720348204570185,
+          "cx": 0.7424285714285714,
+          "cy": 0.3871055495103373,
+          "width": 0.4974285714285714,
+          "height": 0.7698585418933624,
+          "aspect_ratio": 0.6461298334174658
+        },
+        "area_fraction": 0.3829496346960983,
+        "primary_cell": "middle_right",
+        "detector_score": 0.7868,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "3baacc25c69c6c39ab44623544eb3dc0008b53c82be9a5e6a6f1e999344056fe",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "3baacc25c69c6c39ab44623544eb3dc0008b53c82be9a5e6a6f1e999344056fe"
+      },
+      "atom_source_block_snapshot_sha256": "0955a099aa6af3cb9f3ebd65565f64971a1568cd90332196bfe1f754d97206df",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Move to higher ground if flooding begins.\"]",
+      "content_payload": [
+        "Move to higher ground if flooding begins."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11371428571428571,
+          "y1": 0.4581066376496192,
+          "x2": 0.40085714285714286,
+          "y2": 0.5527747551686616,
+          "cx": 0.2572857142857143,
+          "cy": 0.5054406964091404,
+          "width": 0.28714285714285714,
+          "height": 0.09466811751904242,
+          "aspect_ratio": 3.0331527093596065
+        },
+        "area_fraction": 0.027183273744753607,
+        "primary_cell": "middle_left",
+        "detector_score": 0.946,
+        "assignment_score": 0.65528,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_02",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Never drive through floodwater.\"]",
+      "content_payload": [
+        "Never drive through floodwater."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11314285714285714,
+          "y1": 0.6033732317736671,
+          "x2": 0.46914285714285714,
+          "y2": 0.7399347116430903,
+          "cx": 0.29114285714285715,
+          "cy": 0.6716539717083787,
+          "width": 0.356,
+          "height": 0.13656147986942324,
+          "aspect_ratio": 2.6068844621513954
+        },
+        "area_fraction": 0.04861588683351467,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9583,
+        "assignment_score": 0.758156,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_02": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_03",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_03",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Follow local emergency alerts and evacuation instructions.\"]",
+      "content_payload": [
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 9,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.11371428571428571,
+          "y1": 0.7747551686615887,
+          "x2": 0.4142857142857143,
+          "y2": 0.8661588683351469,
+          "cx": 0.264,
+          "cy": 0.8204570184983677,
+          "width": 0.3005714285714286,
+          "height": 0.09140369967355821,
+          "aspect_ratio": 3.2883945578231297
+        },
+        "area_fraction": 0.027473340587595214,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.9477,
+        "assignment_score": 0.656672,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_03",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+        "page_index": 0,
+        "block_index": 12,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.6908571428571428,
+          "y1": 0.8699673558215452,
+          "x2": 0.862,
+          "y2": 0.9363438520130577,
+          "cx": 0.7764285714285715,
+          "cy": 0.9031556039173014,
+          "width": 0.17114285714285715,
+          "height": 0.06637649619151254,
+          "aspect_ratio": 2.5783653395784536
+        },
+        "area_fraction": 0.011359863205347431,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.6196,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d"
+      },
+      "atom_source_block_snapshot_sha256": "12f5453bf615705bd048ac89c6b10f5c3a2a25845762a29ff824e304b5b284d1",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "23b794635f8adb184b4fae0980ecceabd7facd2af504f6e3a5c6237abbc1d6f1",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 3,
+        "groups": [
+          [
+            "action_01"
+          ],
+          [
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 4,
+    "action_atom_count": 3,
+    "action_panel_count": 3,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "311_ready-gov-winter-ready-prepare-for-winter-power-outages-fb-x",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 7,
+    "bound_slot_count": 7,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

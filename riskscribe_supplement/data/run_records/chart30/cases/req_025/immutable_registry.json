@@ -1,0 +1,581 @@
+{
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_bindings": [
+    {
+      "claim_tags": [
+        "location",
+        "request_scope",
+        "topic",
+        "observation_value",
+        "category_share"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "request.location",
+        "request.type",
+        "request.topic",
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "title_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "00_title_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "headline",
+      "content_payload": "Houston and Jefferson County forest share",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "content_summary": "Houston and Jefferson County forest share",
+      "story_order_index": 0,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [
+        "observation_value",
+        "category_share"
+      ],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "what, where, when",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "narrative_authority": "openai_llm",
+      "block_id": "statistic_01",
+      "status": "bound",
+      "story_role": "hook_situation",
+      "binding_id": "01_statistic_01",
+      "story_role_id": 1,
+      "heading": null,
+      "block_type": "kpi",
+      "content_payload": {
+        "status": "bound",
+        "label": "Forest share",
+        "value": 51.52,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "focus_category": "Forest",
+        "focus_group": "Jefferson",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "land_cover_distribution",
+      "provenance_class": "A",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"focus_category\": \"Forest\", \"focus_group\": \"Jefferson\", \"label\": \"Forest share\", \"provenance_class\": \"A\", \"source_target\": \"land_cover_distribution\", \"status\": \"bound\", \"unit\": \"%\", \"value...",
+      "story_order_index": 1,
+      "presentation": "display"
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "why believe it / how much",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "data_visual_01",
+      "status": "bound",
+      "story_role": "evidence",
+      "binding_id": "02_data_visual_01",
+      "story_role_id": 2,
+      "heading": null,
+      "block_type": "chart",
+      "content_payload": {
+        "chart_subtype": "Slope Chart",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_subtitle": "Houston vs Jefferson County land-cover shares (%).",
+        "series_labels": [
+          "Houston",
+          "Jefferson"
+        ],
+        "mark_semantics": "Each slope connects the two county shares for one land-cover category."
+      },
+      "source": [
+        "land_cover_distribution"
+      ],
+      "provenance_class": "A",
+      "content_summary": "{\"chart_subtitle\": \"Houston vs Jefferson County land-cover shares (%).\", \"chart_subtype\": \"Slope Chart\", \"mark_semantics\": \"Each slope connects the two county shares for one land-cover category.\", \"reason\": \"Phase 2 c...",
+      "story_order_index": 2,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": "interpretive",
+      "communicative_job": "what to do",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "action_panel_01",
+      "status": "bound",
+      "story_role": "action",
+      "binding_id": "03_action_panel_01",
+      "story_role_id": 4,
+      "heading": "Planning context",
+      "block_type": "action_text",
+      "content_payload": [
+        "Land-cover shares provide context for local risk planning.",
+        "Developed, wetland, forest, and water categories describe different parts of the landscape.",
+        "Static land-cover context does not replace current hazard or exposure information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "content_summary": "[\"Land-cover shares provide context for local risk planning.\", \"Developed, wetland, forest, and water categories describe different parts of the landscape.\", \"Static land-cover context does not replace current hazard...",
+      "story_order_index": 3,
+      "presentation": null
+    },
+    {
+      "claim_tags": [],
+      "required": true,
+      "guidance_mode": null,
+      "communicative_job": "who says so",
+      "fact_ids": [],
+      "narrative_authority": null,
+      "block_id": "source_01",
+      "status": "bound",
+      "story_role": "source",
+      "binding_id": "06_source_01",
+      "story_role_id": 5,
+      "heading": null,
+      "block_type": "footer",
+      "content_payload": "Sources: flai.tbllandcover",
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "provenance_class": "A",
+      "content_summary": "Sources: flai.tbllandcover",
+      "story_order_index": 6,
+      "presentation": null
+    }
+  ],
+  "data_targets": {
+    "land_cover_distribution": {
+      "status": "ok",
+      "target_id": "land_cover_distribution",
+      "records": [
+        {
+          "category": "Agriculture",
+          "group": "Houston",
+          "value": 43.62,
+          "baseline": 0.0
+        },
+        {
+          "category": "Wetland",
+          "group": "Houston",
+          "value": 17.44,
+          "baseline": 0.0
+        },
+        {
+          "category": "Developed",
+          "group": "Houston",
+          "value": 17.15,
+          "baseline": 0.0
+        },
+        {
+          "category": "Forest",
+          "group": "Houston",
+          "value": 16.24,
+          "baseline": 0.0
+        },
+        {
+          "category": "Shrub",
+          "group": "Houston",
+          "value": 3.0,
+          "baseline": 0.0
+        },
+        {
+          "category": "Grassland",
+          "group": "Houston",
+          "value": 1.93,
+          "baseline": 0.0
+        },
+        {
+          "category": "Water",
+          "group": "Houston",
+          "value": 0.56,
+          "baseline": 0.0
+        },
+        {
+          "category": "Barren",
+          "group": "Houston",
+          "value": 0.07,
+          "baseline": 0.0
+        },
+        {
+          "category": "Forest",
+          "group": "Jefferson",
+          "value": 51.52,
+          "baseline": 0.0
+        },
+        {
+          "category": "Developed",
+          "group": "Jefferson",
+          "value": 35.29,
+          "baseline": 0.0
+        },
+        {
+          "category": "Agriculture",
+          "group": "Jefferson",
+          "value": 6.03,
+          "baseline": 0.0
+        },
+        {
+          "category": "Grassland",
+          "group": "Jefferson",
+          "value": 2.19,
+          "baseline": 0.0
+        },
+        {
+          "category": "Shrub",
+          "group": "Jefferson",
+          "value": 1.59,
+          "baseline": 0.0
+        },
+        {
+          "category": "Barren",
+          "group": "Jefferson",
+          "value": 1.24,
+          "baseline": 0.0
+        },
+        {
+          "category": "Water",
+          "group": "Jefferson",
+          "value": 1.11,
+          "baseline": 0.0
+        },
+        {
+          "category": "Wetland",
+          "group": "Jefferson",
+          "value": 1.03,
+          "baseline": 0.0
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tbllandcover",
+        "query_role": "chart30_diverse_read_only_export"
+      },
+      "resolved_county": {
+        "fips_county_code": "01069",
+        "county": "Houston",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 576.66376656156,
+        "centroid_latitude": 31.151710044553173,
+        "centroid_longitude": -85.30038816122735
+      },
+      "summary": {
+        "record_count": 16,
+        "evaluation_profile": "land_two_county_reference"
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": null,
+  "resolved_counties": [],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "71d9a821ecbb366c3d1e815a03a02241cbb75c1670018c425e4df9df453365f2",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "land_cover",
+        "unit": null,
+        "display": "Land Cover",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": [
+          {
+            "raw": "Houston",
+            "type": "county",
+            "name": "Houston",
+            "state_abbr": "AL"
+          },
+          {
+            "raw": "Jefferson",
+            "type": "county",
+            "name": "Jefferson",
+            "state_abbr": "AL"
+          }
+        ],
+        "unit": null,
+        "display": "Houston and Jefferson Counties, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "comparison",
+        "unit": null,
+        "display": "comparison",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical period",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Forest share in Jefferson County",
+        "value": 51.52,
+        "unit": "%",
+        "display": "Forest share in Jefferson County: 51.52 %",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "category_share"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "51.5",
+          "51.52"
+        ],
+        "numeric_tokens": [
+          "51.5",
+          "51.52"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 16,
+        "unit": "records",
+        "display": "16 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "16"
+        ],
+        "numeric_tokens": [
+          "16"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "land_cover_distribution": "cb7ca1ea23dfaf4a61b7a73096e4213d63ac50b6dbd2bf6ab03c7dcbef9e740e"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "observation_period_value": null,
+      "observation_period_display": null,
+      "target_id": "land_cover_distribution",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical period",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "category_share",
+      "location",
+      "observation_value",
+      "request_scope",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v12_metric_semantics",
+    "response_id": "resp_0da0a825ae30196f006a6ad42664d081a29e1b547055d2f09e",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 3.355,
+    "usage": {
+      "input_tokens": 4204,
+      "output_tokens": 253,
+      "total_tokens": 4457
+    },
+    "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+    "prompt_context_sha256": "7ec650c89402c5c3b08e4e3b5973d8428ffb7398a8f57664f9c5d1fd1328536d",
+    "plan": {
+      "angle": "Forest share comparison in Houston and Jefferson Counties, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Houston and Jefferson County forest share",
+        "fact_ids": [
+          "request.location",
+          "request.type",
+          "request.topic",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "location",
+          "request_scope",
+          "topic",
+          "observation_value",
+          "category_share"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Forest share",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "category_share"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [],
+      "omitted_fact_ids": []
+    },
+    "plan_sha256": "6be391d7eeec2b8aea2b04d3a19283cf73dc26bc4f15b9870e2c5d1c143b5e58",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+      "block_count": 2,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic",
+        "request.type"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:49:00+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "a9ff84c3a5eb5ef6ac283a6bfbcf593656c05129f2380664f717d278f233d140",
+  "narrative_plan_sha256": "d352df75fb379eeaf139e475ef57218a0e1b15de21f4a0b6f501a2fcd6c2e92c",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "2",
+    "variant_id_within_framework": "0",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 2 - text-dominant",
+    "document_id": "329_scrape_reliefweb_page-0002",
+    "layout_candidate_score": 0.819923
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "378e7b4134d26228c244ee0a92d6debce52c7653cd24c0c1b35e8ff588524171",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 198,
+      "total_text_characters": 198,
+      "critical_characters": 130,
+      "average_action_length": 43.333,
+      "maximum_atom_length": 58,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 40,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 130,
+      "source_characters": 28,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "378e7b4134d26228c244ee0a92d6debce52c7653cd24c0c1b35e8ff588524171"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "42 flood events in Lauderdale County, AL",
+      "content_payload": "42 flood events in Lauderdale County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.06545454545454546,
+          "y1": 0.05176470588235294,
+          "x2": 0.296969696969697,
+          "y2": 0.10431372549019607,
+          "cx": 0.1812121212121212,
+          "cy": 0.0780392156862745,
+          "width": 0.23151515151515153,
+          "height": 0.05254901960784313,
+          "aspect_ratio": 4.405698778833108
+        },
+        "area_fraction": 0.012165894236482473,
+        "primary_cell": "top_left",
+        "detector_score": 0.9295,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "bd7286593761fca7a88c530aa8a189a24c751bc5a32f24c64ad34f4e9108a5c0",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "bd7286593761fca7a88c530aa8a189a24c751bc5a32f24c64ad34f4e9108a5c0"
+      },
+      "atom_source_block_snapshot_sha256": "b373209e4da2edf73cb5747f1ca161e6ebf234d715a1b891c2f2fd06407bd1ea",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Recorded flood events\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"events\", \"value\": 42}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded flood events",
+        "value": 42,
+        "unit": "events",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 23,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.673939393939394,
+          "y1": 0.20784313725490197,
+          "x2": 0.94,
+          "y2": 0.30196078431372547,
+          "cx": 0.8069696969696969,
+          "cy": 0.2549019607843137,
+          "width": 0.266060606060606,
+          "height": 0.0941176470588235,
+          "aspect_ratio": 2.8268939393939396
+        },
+        "area_fraction": 0.02504099821746879,
+        "primary_cell": "top_right",
+        "detector_score": 0.9758,
+        "assignment_score": 0.767446,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "75b896f006ffa36cc7b2dfa220032f46db28f1d3d5b9c5a805edbb7a67c46c1c",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "75b896f006ffa36cc7b2dfa220032f46db28f1d3d5b9c5a805edbb7a67c46c1c"
+      },
+      "atom_source_block_snapshot_sha256": "34bf4311ba29b99d0a08e62e4759a805ad60acc9c9bc6051202d1ea748f73cff",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Pictorial Chart\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Pictorial Chart",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 10,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.0012121212121212121,
+          "y1": 0.6047058823529412,
+          "x2": 0.4509090909090909,
+          "y2": 0.8525490196078431,
+          "cx": 0.22606060606060607,
+          "cy": 0.7286274509803922,
+          "width": 0.4496969696969697,
+          "height": 0.24784313725490192,
+          "aspect_ratio": 1.8144418872266976
+        },
+        "area_fraction": 0.11145430778371954,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.5396,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "cec955dbd77519ebe2bcf6e36f1eb1f1cbc63c030318ac6a7995c183e0eec98b",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "cec955dbd77519ebe2bcf6e36f1eb1f1cbc63c030318ac6a7995c183e0eec98b"
+      },
+      "atom_source_block_snapshot_sha256": "221de00e66d7d5aeb76048ac66977187f0ed0f5ff9eb5c8e1b6dedffd7b0188a",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Move to higher ground if flooding begins.\"]",
+      "content_payload": [
+        "Move to higher ground if flooding begins."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.041212121212121214,
+          "y1": 0.4258823529411765,
+          "x2": 0.31757575757575757,
+          "y2": 0.4980392156862745,
+          "cx": 0.17939393939393938,
+          "cy": 0.4619607843137255,
+          "width": 0.27636363636363637,
+          "height": 0.07215686274509803,
+          "aspect_ratio": 3.8300395256917
+        },
+        "area_fraction": 0.019941532976827093,
+        "primary_cell": "middle_left",
+        "detector_score": 0.9692,
+        "assignment_score": 0.620519,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "04_action_panel_02",
+      "story_order_index": 4,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_02",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Never drive through floodwater.\"]",
+      "content_payload": [
+        "Never drive through floodwater."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 28,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.6878787878787879,
+          "y1": 0.5498039215686275,
+          "x2": 0.9666666666666667,
+          "y2": 0.7490196078431373,
+          "cx": 0.8272727272727273,
+          "cy": 0.6494117647058824,
+          "width": 0.2787878787878788,
+          "height": 0.1992156862745098,
+          "aspect_ratio": 1.3994273443092342
+        },
+        "area_fraction": 0.05553891859774213,
+        "primary_cell": "middle_right",
+        "detector_score": 0.9779,
+        "assignment_score": 0.732587,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_02",
+      "atom_ids": [
+        "action_02"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_02": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "05_action_panel_03",
+      "story_order_index": 5,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_03",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Follow local emergency alerts and evacuation instructions.\"]",
+      "content_payload": [
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 20,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.03696969696969697,
+          "y1": 0.88,
+          "x2": 0.7418181818181818,
+          "y2": 0.9647058823529412,
+          "cx": 0.3893939393939394,
+          "cy": 0.9223529411764706,
+          "width": 0.7048484848484848,
+          "height": 0.08470588235294119,
+          "aspect_ratio": 8.321127946127945
+        },
+        "area_fraction": 0.0597048128342246,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.4743,
+        "assignment_score": 0.811383,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_03",
+      "atom_ids": [
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_03": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "329_scrape_reliefweb_page-0002",
+        "page_index": 0,
+        "block_index": 29,
+        "layout_type": "vision_footnote",
+        "bbox_norm": {
+          "x1": 0.6884848484848485,
+          "y1": 0.7521568627450981,
+          "x2": 0.8442424242424242,
+          "y2": 0.7701960784313725,
+          "cx": 0.7663636363636364,
+          "cy": 0.7611764705882353,
+          "width": 0.15575757575757576,
+          "height": 0.018039215686274424,
+          "aspect_ratio": 8.634387351778697
+        },
+        "area_fraction": 0.0028097445038621376,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.9235,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d"
+      },
+      "atom_source_block_snapshot_sha256": "12f5453bf615705bd048ac89c6b10f5c3a2a25845762a29ff824e304b5b284d1",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "378e7b4134d26228c244ee0a92d6debce52c7653cd24c0c1b35e8ff588524171",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 3,
+        "groups": [
+          [
+            "action_01"
+          ],
+          [
+            "action_02"
+          ],
+          [
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 22,
+    "action_atom_count": 3,
+    "action_panel_count": 3,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "329_scrape_reliefweb_page-0002",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 7,
+    "bound_slot_count": 7,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

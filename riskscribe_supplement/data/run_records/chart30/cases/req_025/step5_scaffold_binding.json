@@ -1,0 +1,597 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T04:33:44+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "dfee57a8d4fa69cbeeb0c79f6c9916d8cb21dac18b4e28c3e3902b9e0dd500c0",
+  "narrative_plan_sha256": "6be391d7eeec2b8aea2b04d3a19283cf73dc26bc4f15b9870e2c5d1c143b5e58",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "3",
+    "variant_id_within_framework": "1",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 3 - text-dominant",
+    "document_id": "035_Hypertension_Age_1718",
+    "layout_candidate_score": 0.9136
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "8e8b26b945c740675d8ea80dbeb14ea5406b4e5891453506dfe309b6cc854631",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 298,
+      "total_text_characters": 298,
+      "critical_characters": 231,
+      "average_action_length": 77.0,
+      "maximum_atom_length": 91,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 41,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 231,
+      "source_characters": 26,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "8e8b26b945c740675d8ea80dbeb14ea5406b4e5891453506dfe309b6cc854631"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Houston and Jefferson County forest share",
+      "content_payload": "Houston and Jefferson County forest share",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.location",
+        "request.type",
+        "request.topic",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "location",
+        "request_scope",
+        "topic",
+        "observation_value",
+        "category_share"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "035_Hypertension_Age_1718",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.030277063696086834,
+          "y1": 0.07538549400342662,
+          "x2": 0.2573550414167381,
+          "y2": 0.17475728155339806,
+          "cx": 0.14381605255641247,
+          "cy": 0.12507138777841234,
+          "width": 0.22707797772065125,
+          "height": 0.09937178754997145,
+          "aspect_ratio": 2.285135281545174
+        },
+        "area_fraction": 0.022565144559333707,
+        "primary_cell": "top_left",
+        "detector_score": 0.9048,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "ce833f2cd05303b615bbd0ad5f7c4f6f007a16ea05dae04a9fccf15526f00016",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "ce833f2cd05303b615bbd0ad5f7c4f6f007a16ea05dae04a9fccf15526f00016"
+      },
+      "atom_source_block_snapshot_sha256": "a0e3aa5ea38469b57fd9da668d3aeb7f2af09625e702b748d0debe9f44751fa4",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"focus_category\": \"Forest\", \"focus_group\": \"Jefferson\", \"label\": \"Forest share\", \"provenance_class\": \"A\", \"source_target\": \"land_cover_distribution\", \"status\": \"bound\", \"unit\": \"%\", \"value...",
+      "content_payload": {
+        "status": "bound",
+        "label": "Forest share",
+        "value": 51.52,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "focus_category": "Forest",
+        "focus_group": "Jefferson",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "land_cover_distribution",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value",
+        "category_share"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "035_Hypertension_Age_1718",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.518709,
+          "y1": 0.037968,
+          "x2": 0.921451,
+          "y2": 0.19417,
+          "cx": 0.72008,
+          "cy": 0.116069,
+          "width": 0.402742,
+          "height": 0.156202,
+          "aspect_ratio": 2.578339
+        },
+        "area_fraction": 0.062909,
+        "primary_cell": "top_right",
+        "detector_score": 0.4749,
+        "assignment_score": 0.8272,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "e486a5b5ce4102cb2cede519bf12000721f522550f69713dfb298fcf6cd9d55a",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "e486a5b5ce4102cb2cede519bf12000721f522550f69713dfb298fcf6cd9d55a"
+      },
+      "atom_source_block_snapshot_sha256": "34987f6804d66a2f44d033879d246f78e8dfa3b0478c6e3e022de9ddf2fd7779",
+      "compact_padding": true,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtitle\": \"Houston vs Jefferson County land-cover shares (%).\", \"chart_subtype\": \"Slope Chart\", \"mark_semantics\": \"Each slope connects the two county shares for one land-cover category.\", \"reason\": \"Phase 2 c...",
+      "content_payload": {
+        "chart_subtype": "Slope Chart",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape.",
+        "chart_subtitle": "Houston vs Jefferson County land-cover shares (%).",
+        "series_labels": [
+          "Houston",
+          "Jefferson"
+        ],
+        "mark_semantics": "Each slope connects the two county shares for one land-cover category."
+      },
+      "source": [
+        "land_cover_distribution"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "035_Hypertension_Age_1718",
+        "page_index": 0,
+        "block_index": 5,
+        "layout_type": "chart",
+        "bbox_norm": {
+          "x1": 0.508140531276778,
+          "y1": 0.202170188463735,
+          "x2": 0.9791488146243931,
+          "y2": 1.0,
+          "cx": 0.7436446729505856,
+          "cy": 0.6010850942318675,
+          "width": 0.471008283347615,
+          "height": 0.797829811536265,
+          "aspect_ratio": 0.5903618497792942
+        },
+        "area_fraction": 0.3757844499352474,
+        "primary_cell": "middle_right",
+        "detector_score": 0.8033,
+        "assignment_score": 1.0,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "ddc2bb93cf05db1b7dc084f6cf5739b2e27d34a5e463b55508c1c4163f82e91f",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "ddc2bb93cf05db1b7dc084f6cf5739b2e27d34a5e463b55508c1c4163f82e91f"
+      },
+      "atom_source_block_snapshot_sha256": "752f79df81cde4da63dfd7c14a59df0881291628ffecb6db988d237ca3b110d3",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Land-cover shares provide context for local risk planning.\", \"Developed, wetland, forest, and water categories describe different parts of the landscape.\", \"Static land-cover context does not replace current hazard...",
+      "content_payload": [
+        "Land-cover shares provide context for local risk planning.",
+        "Developed, wetland, forest, and water categories describe different parts of the landscape.",
+        "Static land-cover context does not replace current hazard or exposure information."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "interpretive",
+      "heading": "Planning context",
+      "region": {
+        "document_id": "035_Hypertension_Age_1718",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.028849,
+          "y1": 0.184741,
+          "x2": 0.426164,
+          "y2": 0.352666,
+          "cx": 0.227506,
+          "cy": 0.268704,
+          "width": 0.397315,
+          "height": 0.167925,
+          "aspect_ratio": 2.366032
+        },
+        "area_fraction": 0.066719,
+        "primary_cell": "top_left",
+        "detector_score": 0.8178,
+        "assignment_score": 0.727995,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "79b48c571fc20105870387357e58753cfe24650368c282321e651fa21be9dd43",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "79b48c571fc20105870387357e58753cfe24650368c282321e651fa21be9dd43",
+        "action_02": "dcf40cf5147a7b9e91397f1fce4f706de0593d21084d2c6b9c1d20f262f271db",
+        "action_03": "de49e7ffc16e318b2cfccb1dafd4a59f7c9af93a050b497d4e5d4da5512f672c"
+      },
+      "atom_source_block_snapshot_sha256": "e8184890f1caad99c2f64e01c9f89580951af8a1dc4627b800cbd877c76a66d2",
+      "compact_padding": true,
+      "hide_role_heading": true
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tbllandcover",
+      "content_payload": "Sources: flai.tbllandcover",
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "035_Hypertension_Age_1718",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.010283,
+          "y1": 0.955,
+          "x2": 0.470723,
+          "y2": 1.0,
+          "cx": 0.240503,
+          "cy": 0.9775,
+          "width": 0.46044,
+          "height": 0.045,
+          "aspect_ratio": 10.231997
+        },
+        "area_fraction": 0.02072,
+        "primary_cell": "bottom_left",
+        "detector_score": 0.5686,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "fafdbef1a787b7b432167d636de7bf277443c0b90c932319505b9b588500081c"
+      },
+      "atom_source_block_snapshot_sha256": "1261e4a8927623fcf445deeea109cdc1fcd6ed649d7fae0f407cfae4ab14ff62",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "8e8b26b945c740675d8ea80dbeb14ea5406b4e5891453506dfe309b6cc854631",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 0,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "applied",
+    "enabled": true,
+    "sequence": [
+      "reduce_padding",
+      "hide_redundant_role_heading",
+      "expand_critical_region_into_adjacent_gap",
+      "contract_tertiary_source_region",
+      "reduce_title_dominance"
+    ],
+    "operations": [
+      {
+        "operation": "reduce_padding",
+        "atom_id": "statistic_01",
+        "content_changed": false
+      },
+      {
+        "operation": "reduce_padding",
+        "atom_id": "action_panel_01",
+        "content_changed": false
+      },
+      {
+        "operation": "hide_redundant_role_heading",
+        "atom_id": "action_panel_01",
+        "hidden_text": "Recommended actions",
+        "hidden_text_authority": "renderer_generic_label_not_immutable_content",
+        "content_changed": false
+      },
+      {
+        "operation": "expand_critical_region_into_adjacent_gap",
+        "atom_id": "statistic_01",
+        "before_bbox": {
+          "x1": 0.5187089403027706,
+          "y1": 0.05596801827527127,
+          "x2": 0.9214510139960012,
+          "y2": 0.18846373500856653,
+          "cx": 0.7200799771493859,
+          "cy": 0.12221587664191891,
+          "width": 0.40274207369323056,
+          "height": 0.13249571673329524,
+          "aspect_ratio": 3.039661082055374
+        },
+        "after_bbox": {
+          "x1": 0.518709,
+          "y1": 0.037968,
+          "x2": 0.921451,
+          "y2": 0.19417,
+          "cx": 0.72008,
+          "cy": 0.116069,
+          "width": 0.402742,
+          "height": 0.156202,
+          "aspect_ratio": 2.578339
+        },
+        "maximum_edge_change": 0.018,
+        "content_changed": false
+      },
+      {
+        "operation": "expand_critical_region_into_adjacent_gap",
+        "atom_id": "action_panel_01",
+        "before_bbox": {
+          "x1": 0.028848900314195944,
+          "y1": 0.2027412906910337,
+          "x2": 0.42616395315624106,
+          "y2": 0.33466590519703027,
+          "cx": 0.2275064267352185,
+          "cy": 0.268703597944032,
+          "width": 0.3973150528420451,
+          "height": 0.13192461450599657,
+          "aspect_ratio": 3.0116825001143765
+        },
+        "after_bbox": {
+          "x1": 0.028849,
+          "y1": 0.184741,
+          "x2": 0.426164,
+          "y2": 0.352666,
+          "cx": 0.227506,
+          "cy": 0.268704,
+          "width": 0.397315,
+          "height": 0.167925,
+          "aspect_ratio": 2.366032
+        },
+        "maximum_edge_change": 0.018,
+        "content_changed": false
+      },
+      {
+        "operation": "contract_tertiary_source_region",
+        "atom_id": "source_01",
+        "before_bbox": {
+          "x1": 0.010282776349614395,
+          "y1": 0.3672187321530554,
+          "x2": 0.4707226506712368,
+          "y2": 1.0,
+          "cx": 0.2405027135104256,
+          "cy": 0.6836093660765277,
+          "width": 0.4604398743216224,
+          "height": 0.6327812678469447,
+          "aspect_ratio": 0.7276446028313726
+        },
+        "after_bbox": {
+          "x1": 0.010283,
+          "y1": 0.955,
+          "x2": 0.470723,
+          "y2": 1.0,
+          "cx": 0.240503,
+          "cy": 0.9775,
+          "width": 0.46044,
+          "height": 0.045,
+          "aspect_ratio": 10.231997
+        },
+        "content_changed": false
+      }
+    ],
+    "operation_count": 6,
+    "immutable_content_changed": false,
+    "trigger": {
+      "technical_status_before": "fail",
+      "aesthetic_status_before": "fail",
+      "technical_blocking_reasons_before": [
+        "non-footer content uses only 0.305 of the usable page height, below 0.450"
+      ],
+      "aesthetic_blocking_reasons_before": [
+        "03_action_panel_01 (actions, critical) effective font 8.51px is below the hard minimum 12.00px at 960px display width"
+      ]
+    },
+    "outcome": {
+      "technical_status_after": "pass",
+      "aesthetic_status_after": "pass",
+      "successful": true
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "035_Hypertension_Age_1718",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": true
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

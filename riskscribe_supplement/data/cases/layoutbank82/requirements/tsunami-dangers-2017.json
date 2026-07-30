@@ -1,0 +1,36 @@
+{
+  "source_file": "tsunami-dangers-2017.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Warn people that tsunamis are deadly, emphasizing the risks to coastal areas and the dangers of rapid flooding and strong currents to people and boats.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Tsunamis"
+    },
+    {
+      "reading_order": 2,
+      "text": "Are Deadly"
+    },
+    {
+      "reading_order": 3,
+      "text": "Coastal areas are at risk"
+    },
+    {
+      "reading_order": 4,
+      "text": "Tsunamis can rapidly flood the land and\ncause great destruction"
+    },
+    {
+      "reading_order": 5,
+      "text": "Strong currents can drown swimmers and\ndestroy boats in harbors"
+    },
+    {
+      "reading_order": 6,
+      "text": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE"
+    },
+    {
+      "reading_order": 7,
+      "text": "weather.gov/tsunamisafety"
+    }
+  ],
+  "full_text": "Tsunamis\n\nAre Deadly\n\nCoastal areas are at risk\n\nTsunamis can rapidly flood the land and\ncause great destruction\n\nStrong currents can drown swimmers and\ndestroy boats in harbors\n\nNATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION\nNOAA\nU.S. DEPARTMENT OF COMMERCE\n\nweather.gov/tsunamisafety"
+}

@@ -1,0 +1,286 @@
+{
+  "evaluation_id": "clearvis_30_unique_chart_cases_v1",
+  "purpose": "Run 20 standard and 10 additional complex, non-repeated chart subtypes through the official ClearVis pipeline and a maximum of two bounded multi-agent revision rounds.",
+  "case_count": 30,
+  "review": {
+    "mode": "review-and-revise",
+    "max_rounds": 2
+  },
+  "cases": [
+    {
+      "case_id": "req_001",
+      "cohort": "standard_20",
+      "requirement": "Show how Mobile County land-cover area is divided among forest, wetland, developed, water, and all remaining cover.",
+      "target_subtype": "Pie Chart",
+      "expected_category": "composition",
+      "data_profile": "composition_few",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_002",
+      "cohort": "standard_20",
+      "requirement": "Summarize Mobile County forest, wetland, developed, water, and remaining land-cover shares with the total emphasized in the center.",
+      "target_subtype": "Donut Chart",
+      "expected_category": "composition",
+      "data_profile": "composition_few",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_003",
+      "cohort": "standard_20",
+      "requirement": "Show forest's share of the selected Mobile County land-cover total as one headline proportion.",
+      "target_subtype": "Semicircle Donut",
+      "expected_category": "composition",
+      "data_profile": "composition_binary",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_004",
+      "cohort": "standard_20",
+      "requirement": "Show how Mobile County land-cover shares combine within natural and human-modified cover groups.",
+      "target_subtype": "Stacked Bar",
+      "expected_category": "composition",
+      "data_profile": "composition_multi_series",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_005",
+      "cohort": "standard_20",
+      "requirement": "Display the full Mobile County land-cover distribution so the largest and smallest categories are easy to compare.",
+      "target_subtype": "Treemap",
+      "expected_category": "composition",
+      "data_profile": "composition_many",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_006",
+      "cohort": "standard_20",
+      "requirement": "Present the full Mobile County land-cover distribution as an organic weighted-area composition.",
+      "target_subtype": "Voronoi Treemap",
+      "expected_category": "composition",
+      "data_profile": "composition_many",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_007",
+      "cohort": "standard_20",
+      "requirement": "Show Mobile County, Alabama forest, wetland, developed, water, and remaining land-cover shares as a 100-unit composition.",
+      "target_subtype": "Waffle Chart",
+      "expected_category": "composition",
+      "data_profile": "composition_few",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_008",
+      "cohort": "standard_20",
+      "requirement": "Compare all Mobile County land-cover categories using scaled areas while retaining their exact percentages.",
+      "target_subtype": "Proportional Area",
+      "expected_category": "composition",
+      "data_profile": "composition_many",
+      "source_target_ids": ["land_cover_distribution"]
+    },
+    {
+      "case_id": "req_009",
+      "cohort": "standard_20",
+      "requirement": "Compare the recorded count of major flood-event types in the Mobile County snapshot.",
+      "target_subtype": "Vertical Bar",
+      "expected_category": "categorical_comparison",
+      "data_profile": "flood_type_counts_few",
+      "source_target_ids": ["flood_history"]
+    },
+    {
+      "case_id": "req_010",
+      "cohort": "standard_20",
+      "requirement": "Rank the available Mobile County social-vulnerability indicators from highest to lowest percentile.",
+      "target_subtype": "Horizontal Bar",
+      "expected_category": "categorical_comparison",
+      "data_profile": "svi_many",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_011",
+      "cohort": "standard_20",
+      "requirement": "Compare seasonal precipitation totals for Mobile and Baldwin Counties side by side.",
+      "target_subtype": "Grouped Bar",
+      "expected_category": "categorical_comparison",
+      "data_profile": "precipitation_season_grouped",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_012",
+      "cohort": "standard_20",
+      "requirement": "Show the relative positions of many Mobile County vulnerability indicators with minimal visual ink.",
+      "target_subtype": "Lollipop Chart",
+      "expected_category": "categorical_comparison",
+      "data_profile": "svi_many",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_013",
+      "cohort": "standard_20",
+      "requirement": "Compare Mobile County's four social-vulnerability theme percentiles as one multidimensional profile.",
+      "target_subtype": "Radar Chart",
+      "expected_category": "categorical_comparison",
+      "data_profile": "svi_theme_profile",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_014",
+      "cohort": "standard_20",
+      "requirement": "Show the relative count of recorded Mobile County, Alabama flood-event types with repeated public-facing symbols.",
+      "target_subtype": "Pictorial Chart",
+      "expected_category": "categorical_comparison",
+      "data_profile": "flood_type_counts_few",
+      "source_target_ids": ["flood_history"]
+    },
+    {
+      "case_id": "req_015",
+      "cohort": "standard_20",
+      "requirement": "Compare Mobile County vulnerability indicator percentiles as position-encoded points.",
+      "target_subtype": "Dot Chart",
+      "expected_category": "categorical_comparison",
+      "data_profile": "svi_many",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_016",
+      "cohort": "standard_20",
+      "requirement": "Show the monthly precipitation history available for Mobile County over time.",
+      "target_subtype": "Line Graph",
+      "expected_category": "trend_evolution",
+      "data_profile": "precipitation_single_series",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_017",
+      "cohort": "standard_20",
+      "requirement": "Show the stored Mobile County river-stage observations as discrete readings held until the next observation.",
+      "target_subtype": "Stepped Line",
+      "expected_category": "trend_evolution",
+      "data_profile": "gauge_stage_single_series",
+      "source_target_ids": ["river_gauge_history"]
+    },
+    {
+      "case_id": "req_018",
+      "cohort": "standard_20",
+      "requirement": "Emphasize the magnitude of Mobile County's available monthly precipitation history.",
+      "target_subtype": "Area Chart",
+      "expected_category": "trend_evolution",
+      "data_profile": "precipitation_single_series",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_019",
+      "cohort": "standard_20",
+      "requirement": "Overlay the available Mobile and Baldwin County monthly precipitation histories for comparison.",
+      "target_subtype": "Layered Area",
+      "expected_category": "trend_evolution",
+      "data_profile": "precipitation_two_series",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_020",
+      "cohort": "standard_20",
+      "requirement": "Show how the recorded Mobile County, Alabama flood-event type shares combine to 100 percent in each benchmark year.",
+      "target_subtype": "Stacked Area",
+      "expected_category": "trend_evolution",
+      "data_profile": "temporal_part_to_whole",
+      "source_target_ids": ["flood_history"]
+    },
+    {
+      "case_id": "req_021",
+      "cohort": "complex_10",
+      "requirement": "Track how Mobile County, Baldwin County, and their derived two-county average precipitation ranks change from March through December 2025.",
+      "target_subtype": "Bump Chart",
+      "expected_category": "trend_evolution",
+      "data_profile": "precipitation_rank_series",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_022",
+      "cohort": "complex_10",
+      "requirement": "Show which Mobile County vulnerability indicators sit above or below the 50th-percentile benchmark.",
+      "target_subtype": "Diverging Bar",
+      "expected_category": "deviation_gap",
+      "data_profile": "svi_reference",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_023",
+      "cohort": "complex_10",
+      "requirement": "Compare the recorded monthly precipitation distributions for Mobile and Baldwin Counties, Alabama, using opposing bars for each matched 2025 month.",
+      "target_subtype": "Pyramid Chart",
+      "expected_category": "deviation_gap",
+      "data_profile": "precipitation_two_group_distribution",
+      "source_target_ids": ["precipitation_history"]
+    },
+    {
+      "case_id": "req_024",
+      "cohort": "complex_10",
+      "requirement": "Compare each Mobile County, Alabama social-vulnerability theme's highest indicator percentile with its theme-average percentile and show the gap.",
+      "target_subtype": "Dumbbell Plot",
+      "expected_category": "deviation_gap",
+      "data_profile": "svi_two_state_reference",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_025",
+      "cohort": "complex_10",
+      "requirement": "Show the direction from each Mobile County, Alabama social-vulnerability theme's average percentile to its highest indicator percentile.",
+      "target_subtype": "Slope Chart",
+      "expected_category": "deviation_gap",
+      "data_profile": "svi_two_state_reference",
+      "source_target_ids": ["social_vulnerability_historical"]
+    },
+    {
+      "case_id": "req_026",
+      "cohort": "complex_10",
+      "requirement": "Show the span from each stored Mobile County river-stage value to its corresponding recorded maximum.",
+      "target_subtype": "Span Chart",
+      "expected_category": "deviation_gap",
+      "data_profile": "gauge_span_reference",
+      "source_target_ids": ["river_gauge_history"]
+    },
+    {
+      "case_id": "req_027",
+      "cohort": "complex_10",
+      "requirement": "Compare stored river-gauge stage and discharge values for Mobile County, Alabama; encode each record's recorded maximum stage as bubble size.",
+      "target_subtype": "Bubble Chart",
+      "expected_category": "correlation_flow",
+      "data_profile": "gauge_two_quantitative",
+      "source_target_ids": ["river_gauge_history"]
+    },
+    {
+      "case_id": "req_028",
+      "cohort": "complex_10",
+      "requirement": "Compare recorded Mobile County, Alabama flood-event counts across event types and event years as a matrix.",
+      "target_subtype": "Heatmap",
+      "expected_category": "correlation_flow",
+      "data_profile": "flood_flow_matrix",
+      "source_target_ids": ["flood_history"]
+    },
+    {
+      "case_id": "req_029",
+      "cohort": "complex_10",
+      "requirement": "Show how recorded Mobile County flood-event types flow into event-year groups.",
+      "target_subtype": "Alluvial Diagram",
+      "expected_category": "correlation_flow",
+      "data_profile": "flood_flow_matrix",
+      "source_target_ids": ["flood_history"]
+    },
+    {
+      "case_id": "req_030",
+      "cohort": "complex_10",
+      "requirement": "Create one coordinated Mobile County brief combining precipitation, land cover, flood-event, and social-vulnerability evidence.",
+      "target_subtype": "Multi-panel",
+      "expected_category": "bonus",
+      "data_profile": "multi_source",
+      "source_target_ids": [
+        "precipitation_history",
+        "land_cover_distribution",
+        "flood_history",
+        "social_vulnerability_historical"
+      ]
+    }
+  ]
+}

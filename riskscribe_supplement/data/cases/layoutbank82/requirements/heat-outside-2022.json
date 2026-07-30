@@ -1,0 +1,40 @@
+{
+  "source_file": "heat-outside-2022.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Instruct people how to protect themselves from heat and sun exposure.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "PROTECT YOURSELF\nFROM HEAT & SUN"
+    },
+    {
+      "reading_order": 2,
+      "text": "Drink plenty of water and avoid alcohol.\nBeverages with electrolytes can also help\nprotect against heat stress."
+    },
+    {
+      "reading_order": 3,
+      "text": "SPF\n30"
+    },
+    {
+      "reading_order": 4,
+      "text": "Apply sunscreen (SPF 30 or higher)\nevery two hours."
+    },
+    {
+      "reading_order": 5,
+      "text": "Wear lightweight, loose-fitting, and\nlight-colored clothing."
+    },
+    {
+      "reading_order": 6,
+      "text": "Take regular breaks in the shade."
+    },
+    {
+      "reading_order": 7,
+      "text": "weather.gov"
+    },
+    {
+      "reading_order": 8,
+      "text": "NOAA"
+    }
+  ],
+  "full_text": "PROTECT YOURSELF\nFROM HEAT & SUN\n\nDrink plenty of water and avoid alcohol.\nBeverages with electrolytes can also help\nprotect against heat stress.\n\nSPF\n30\n\nApply sunscreen (SPF 30 or higher)\nevery two hours.\n\nWear lightweight, loose-fitting, and\nlight-colored clothing.\n\nTake regular breaks in the shade.\n\nweather.gov\n\nNOAA"
+}

@@ -1,0 +1,64 @@
+{
+  "source_file": "severe-weather-hazards-2019.png",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain common severe weather hazards and instruct people on the immediate safety actions to take during each one.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "NATIONAL WEATHER SERVICE"
+    },
+    {
+      "reading_order": 2,
+      "text": "Understanding"
+    },
+    {
+      "reading_order": 3,
+      "text": "SEVERE\nWEATHER\nHAZARDS"
+    },
+    {
+      "reading_order": 4,
+      "text": "TORNADO"
+    },
+    {
+      "reading_order": 5,
+      "text": "ACTION\nTake shelter\nimmediately in a\nsturdy structure"
+    },
+    {
+      "reading_order": 6,
+      "text": "HAIL"
+    },
+    {
+      "reading_order": 7,
+      "text": "ACTION\nMove indoors away\nfrom windows"
+    },
+    {
+      "reading_order": 8,
+      "text": "LIGHTNING"
+    },
+    {
+      "reading_order": 9,
+      "text": "ACTION\nMove indoors if\nyou hear thunder"
+    },
+    {
+      "reading_order": 10,
+      "text": "WIND"
+    },
+    {
+      "reading_order": 11,
+      "text": "ACTION\nMove indoors away\nfrom windows"
+    },
+    {
+      "reading_order": 12,
+      "text": "FLOODING"
+    },
+    {
+      "reading_order": 13,
+      "text": "James Hobbs"
+    },
+    {
+      "reading_order": 14,
+      "text": "ACTION\nAvoid rising\ncreeks and water-\ncovered roads"
+    }
+  ],
+  "full_text": "NATIONAL WEATHER SERVICE\n\nUnderstanding\n\nSEVERE\nWEATHER\nHAZARDS\n\nTORNADO\n\nACTION\nTake shelter\nimmediately in a\nsturdy structure\n\nHAIL\n\nACTION\nMove indoors away\nfrom windows\n\nLIGHTNING\n\nACTION\nMove indoors if\nyou hear thunder\n\nWIND\n\nACTION\nMove indoors away\nfrom windows\n\nFLOODING\n\nJames Hobbs\n\nACTION\nAvoid rising\ncreeks and water-\ncovered roads"
+}

@@ -1,0 +1,466 @@
+{
+  "pipeline": "clearvis_phase4_v3c_atom_scaffold_binding",
+  "version": "0.1.0",
+  "generated_at": "2026-07-30T03:35:46+00:00",
+  "status": "scaffold_bound",
+  "method": "immutable_atom_monotonic_allocation_with_bounded_repair_v1",
+  "input_status": {
+    "step2": "story_spec_ready",
+    "step4": "variant_matched",
+    "step45": "visual_roles_assigned",
+    "atoms": "atoms_ready"
+  },
+  "fact_packet_sha256": "74525bc90cbf042a9652c53f64d52cce1be0bda7128d0d82b57908d7446d10a8",
+  "narrative_plan_sha256": "0f1262502f3bb75a5552feca5fdcb485b3025523f675a7eb77b1c512bf848d53",
+  "narrative_authority": "openai_llm",
+  "scaffold": {
+    "framework_id": "1",
+    "variant_id_within_framework": "0",
+    "variant_label": "text-dominant",
+    "framework_variant": "Framework 1 - text-dominant",
+    "document_id": "312_ready-gov_flood-watch_flood-warning",
+    "layout_candidate_score": 0.8606
+  },
+  "story_order": [
+    "title_01",
+    "statistic_01",
+    "data_visual_01",
+    "action_01",
+    "action_02",
+    "action_03",
+    "source_01"
+  ],
+  "content_atoms": {
+    "atoms_sha256": "f6393e7821aad799ca7dfd5695826a68c10af3dc2aa082a7e488fb44a1d9dfae",
+    "atom_count": 7,
+    "signature": {
+      "schema": "clearvis_atom_content_signature_v1",
+      "atom_count": 7,
+      "action_count": 3,
+      "critical_atom_count": 4,
+      "supporting_fact_count": 0,
+      "statistic_count": 1,
+      "source_count": 1,
+      "visual_atom_count": 1,
+      "total_characters": 192,
+      "total_text_characters": 192,
+      "critical_characters": 130,
+      "average_action_length": 43.333,
+      "maximum_atom_length": 58,
+      "required_hierarchy_levels": 3,
+      "estimated_hierarchy_levels": 3,
+      "preferred_repeated_regions": 3,
+      "image_requirement": "supporting",
+      "requires_image": true,
+      "title_characters": 34,
+      "deck_characters": 0,
+      "callout_characters": 0,
+      "action_total_characters": 130,
+      "source_characters": 28,
+      "has_statistics": true,
+      "story_block_count": 7,
+      "required_story_block_count": 7,
+      "story_role_count": 5,
+      "atoms_sha256": "f6393e7821aad799ca7dfd5695826a68c10af3dc2aa082a7e488fb44a1d9dfae"
+    }
+  },
+  "content_bindings": [
+    {
+      "binding_id": "00_title_01",
+      "story_order_index": 0,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "title_01",
+      "block_type": "headline",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Flood events in Colbert County, AL",
+      "content_payload": "Flood events in Colbert County, AL",
+      "source": "verified_narrative_plan",
+      "provenance_class": "A",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value"
+      ],
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "312_ready-gov_flood-watch_flood-warning",
+        "page_index": 0,
+        "block_index": 3,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.024285714285714285,
+          "y1": 0.09902067464635474,
+          "x2": 0.36657142857142855,
+          "y2": 0.3574537540805223,
+          "cx": 0.19542857142857142,
+          "cy": 0.22823721436343852,
+          "width": 0.34228571428571425,
+          "height": 0.2584330794341676,
+          "aspect_ratio": 1.3244655639097742
+        },
+        "area_fraction": 0.08845795118918079,
+        "primary_cell": "top_left",
+        "detector_score": 0.6596,
+        "assignment_score": 1.0,
+        "source": "atom_title_top_region_assignment"
+      },
+      "assignment_reason": "atom_title_top_region_assignment",
+      "atom_id": "title_01",
+      "atom_ids": [
+        "title_01"
+      ],
+      "atom_role": "TITLE",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "68000928703ccd6687a75fa71056364620d8940670202fbeac223f22e8b68dfa",
+      "atom_immutable_payload_sha256_by_id": {
+        "title_01": "68000928703ccd6687a75fa71056364620d8940670202fbeac223f22e8b68dfa"
+      },
+      "atom_source_block_snapshot_sha256": "6e69f85e4ad8a1db39aa2f093fa17d2836be3722d2c424f4822897d0e4b7504d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "01_statistic_01",
+      "story_order_index": 1,
+      "story_role": "hook_situation",
+      "story_role_id": 1,
+      "communicative_job": "what, where, when",
+      "block_id": "statistic_01",
+      "block_type": "kpi",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"fact_ids\": [\"hero.value\"], \"label\": \"Recorded flood events\", \"provenance_class\": \"A\", \"source_target\": \"flood_history\", \"status\": \"bound\", \"unit\": \"events\", \"value\": 43}",
+      "content_payload": {
+        "status": "bound",
+        "label": "Recorded flood events",
+        "value": 43,
+        "unit": "events",
+        "source_target": "flood_history",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "source": "flood_history",
+      "provenance_class": "A",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "claim_tags": [
+        "observation_value"
+      ],
+      "presentation": "display",
+      "narrative_authority": "openai_llm",
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "312_ready-gov_flood-watch_flood-warning",
+        "page_index": 0,
+        "block_index": 2,
+        "layout_type": "paragraph_title",
+        "bbox_norm": {
+          "x1": 0.43114285714285716,
+          "y1": 0.036996735582154515,
+          "x2": 0.6034285714285714,
+          "y2": 0.4276387377584331,
+          "cx": 0.5172857142857143,
+          "cy": 0.2323177366702938,
+          "width": 0.17228571428571426,
+          "height": 0.3906420021762786,
+          "aspect_ratio": 0.4410322323915638
+        },
+        "area_fraction": 0.0673020363749417,
+        "primary_cell": "top_right",
+        "detector_score": 0.4539,
+        "assignment_score": 0.8488,
+        "source": "phase3_step45_locked_kpi_role"
+      },
+      "assignment_reason": "phase3_step45_locked_kpi_role",
+      "atom_id": "statistic_01",
+      "atom_ids": [
+        "statistic_01"
+      ],
+      "atom_role": "STATISTIC",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "63b9eb09252c25cda31b6ad4ddcca82c73a31d9f52d4d60481d9fb2a74c836b1",
+      "atom_immutable_payload_sha256_by_id": {
+        "statistic_01": "63b9eb09252c25cda31b6ad4ddcca82c73a31d9f52d4d60481d9fb2a74c836b1"
+      },
+      "atom_source_block_snapshot_sha256": "bfbeb07e454953bff66361eb5a2d10e249fbd76772aae7172cab6701d8e6bb6e",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "02_data_visual_01",
+      "story_order_index": 2,
+      "story_role": "evidence",
+      "story_role_id": 2,
+      "communicative_job": "why believe it / how much",
+      "block_id": "data_visual_01",
+      "block_type": "chart",
+      "required": true,
+      "status": "bound",
+      "content_summary": "{\"chart_subtype\": \"Vertical Bar\", \"reason\": \"Phase 2 chart subtype from the retrieved data shape.\", \"source_targets\": [\"flood_history\"]}",
+      "content_payload": {
+        "chart_subtype": "Vertical Bar",
+        "source_targets": [
+          "flood_history"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "source": [
+        "flood_history"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "312_ready-gov_flood-watch_flood-warning",
+        "page_index": 0,
+        "block_index": 4,
+        "layout_type": "image",
+        "bbox_norm": {
+          "x1": 0.0,
+          "y1": 0.45973884657236125,
+          "x2": 0.3842857142857143,
+          "y2": 0.8443960826985855,
+          "cx": 0.19214285714285714,
+          "cy": 0.6520674646354734,
+          "width": 0.3842857142857143,
+          "height": 0.3846572361262242,
+          "aspect_ratio": 0.9990341483127904
+        },
+        "area_fraction": 0.14781828073993472,
+        "primary_cell": "middle_left",
+        "detector_score": 0.6303,
+        "assignment_score": 0.8724,
+        "source": "phase3_step45_locked_chart_role"
+      },
+      "assignment_reason": "phase3_step45_locked_chart_role",
+      "atom_id": "data_visual_01",
+      "atom_ids": [
+        "data_visual_01"
+      ],
+      "atom_role": "DATA_VISUAL",
+      "atom_importance": "important_supporting",
+      "atom_immutable_payload_sha256": "9b353f2afd849a2230cd5c9ecc3f3a8da99d4ae390cf53adfa0b782b3906758f",
+      "atom_immutable_payload_sha256_by_id": {
+        "data_visual_01": "9b353f2afd849a2230cd5c9ecc3f3a8da99d4ae390cf53adfa0b782b3906758f"
+      },
+      "atom_source_block_snapshot_sha256": "7e977cc0933ba10fcf53be6d87fbc0ae53656e681ea74010842e3f37c255f410",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "03_action_panel_01",
+      "story_order_index": 3,
+      "story_role": "action",
+      "story_role_id": 4,
+      "communicative_job": "what to do",
+      "block_id": "action_panel_01",
+      "block_type": "action_text",
+      "required": true,
+      "status": "bound",
+      "content_summary": "[\"Move to higher ground if flooding begins.\", \"Never drive through floodwater.\", \"Follow local emergency alerts and evacuation instructions.\"]",
+      "content_payload": [
+        "Move to higher ground if flooding begins.",
+        "Never drive through floodwater.",
+        "Follow local emergency alerts and evacuation instructions."
+      ],
+      "source": "approved_template_library",
+      "provenance_class": "C",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": "general",
+      "heading": "Recommended actions",
+      "region": {
+        "document_id": "312_ready-gov_flood-watch_flood-warning",
+        "page_index": 0,
+        "block_index": 1,
+        "layout_type": "text",
+        "bbox_norm": {
+          "x1": 0.638,
+          "y1": 0.10609357997823722,
+          "x2": 0.974,
+          "y2": 0.3563656147986942,
+          "cx": 0.806,
+          "cy": 0.2312295973884657,
+          "width": 0.33599999999999997,
+          "height": 0.250272034820457,
+          "aspect_ratio": 1.3425391304347825
+        },
+        "area_fraction": 0.08409140369967355,
+        "primary_cell": "top_right",
+        "detector_score": 0.5307,
+        "assignment_score": 0.792761,
+        "source": "monotonic_role_aware_region_assignment_v1"
+      },
+      "assignment_reason": "monotonic_role_aware_region_assignment_v1",
+      "atom_id": "action_panel_01",
+      "atom_ids": [
+        "action_01",
+        "action_02",
+        "action_03"
+      ],
+      "atom_role": "ACTION",
+      "atom_importance": "critical",
+      "atom_immutable_payload_sha256": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+      "atom_immutable_payload_sha256_by_id": {
+        "action_01": "5f9d98dc225efef8118fb47a7b21a6484be60d62d5113adc52d26405d93188a7",
+        "action_02": "ecc9939e93a8bf5758146eb02b188c891c8f323da61519f9a3a7128c1c7c95be",
+        "action_03": "8146e86389923258806332f107b8a0c4d39096d7ddf00c62f5c23e4fdd6980ef"
+      },
+      "atom_source_block_snapshot_sha256": "52a4b187f1774d0ba4dd911cf31d0658ee6fdd69ee018c6b52e2c6ed27734c7d",
+      "compact_padding": false,
+      "hide_role_heading": false
+    },
+    {
+      "binding_id": "06_source_01",
+      "story_order_index": 6,
+      "story_role": "source",
+      "story_role_id": 5,
+      "communicative_job": "who says so",
+      "block_id": "source_01",
+      "block_type": "footer",
+      "required": true,
+      "status": "bound",
+      "content_summary": "Sources: flai.tblfloodevents",
+      "content_payload": "Sources: flai.tblfloodevents",
+      "source": [
+        "flai.tblfloodevents"
+      ],
+      "provenance_class": "A",
+      "fact_ids": [],
+      "claim_tags": [],
+      "presentation": null,
+      "narrative_authority": null,
+      "guidance_mode": null,
+      "heading": null,
+      "region": {
+        "document_id": "312_ready-gov_flood-watch_flood-warning",
+        "page_index": 0,
+        "block_index": 7,
+        "layout_type": "footer_image",
+        "bbox_norm": {
+          "x1": 0.8442857142857143,
+          "y1": 0.8890097932535365,
+          "x2": 0.9785714285714285,
+          "y2": 0.9798694232861807,
+          "cx": 0.9114285714285715,
+          "cy": 0.9344396082698585,
+          "width": 0.13428571428571423,
+          "height": 0.09085963003264419,
+          "aspect_ratio": 1.4779469632164235
+        },
+        "area_fraction": 0.012201150318669357,
+        "primary_cell": "bottom_right",
+        "detector_score": 0.8627,
+        "assignment_score": 1.0,
+        "source": "atom_source_footer_region_assignment"
+      },
+      "assignment_reason": "atom_source_footer_region_assignment",
+      "atom_id": "source_01",
+      "atom_ids": [
+        "source_01"
+      ],
+      "atom_role": "SOURCE",
+      "atom_importance": "tertiary",
+      "atom_immutable_payload_sha256": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d",
+      "atom_immutable_payload_sha256_by_id": {
+        "source_01": "9a394f678b5c21fb32fd8f252c0f8a0cff742c66793f5bdcda9f3d1e9672358d"
+      },
+      "atom_source_block_snapshot_sha256": "12f5453bf615705bd048ac89c6b10f5c3a2a25845762a29ff824e304b5b284d1",
+      "compact_padding": false,
+      "hide_role_heading": false
+    }
+  ],
+  "coverage_audit": {
+    "status": "pass",
+    "required_blocks": 7,
+    "bound_required_blocks": 7,
+    "missing_required_blocks": [],
+    "optional_unbound_blocks": [],
+    "visual_role_bindings_locked": true
+  },
+  "atom_integrity_audit": {
+    "status": "pass",
+    "source_atoms_sha256": "f6393e7821aad799ca7dfd5695826a68c10af3dc2aa082a7e488fb44a1d9dfae",
+    "required_atom_count": 7,
+    "bound_atom_count": 7,
+    "all_required_atoms_bound_once": true,
+    "immutable_payload_hashes_preserved": true,
+    "immutable_content_changed": false
+  },
+  "atom_allocation": {
+    "status": "complete",
+    "method": "monotonic_role_aware_region_assignment_v1",
+    "operations": [
+      {
+        "operation": "distribute_repeated_atoms",
+        "atom_count": 3,
+        "panel_count": 1,
+        "groups": [
+          [
+            "action_01",
+            "action_02",
+            "action_03"
+          ]
+        ],
+        "content_changed": false
+      }
+    ],
+    "operation_count": 1,
+    "virtual_region_split_count": 0,
+    "discarded_too_small_region_count": 2,
+    "action_atom_count": 3,
+    "action_panel_count": 1,
+    "immutable_content_changed": false
+  },
+  "bounded_repair": {
+    "status": "not_needed",
+    "enabled": false,
+    "operations": [],
+    "immutable_content_changed": false,
+    "operation_count": 0,
+    "trigger": {
+      "technical_status_before": "pass",
+      "aesthetic_status_before": "pass"
+    }
+  },
+  "reserved_mutable_image_region": null,
+  "rendering_plan": {
+    "mode": "layoutbank_atom_scaffold_content_plan",
+    "document_id": "312_ready-gov_flood-watch_flood-warning",
+    "normalized_coordinate_system": "LayoutBank/MinerU bbox_norm",
+    "slot_count": 5,
+    "bound_slot_count": 5,
+    "atom_aware": true,
+    "bounded_repair_applied": false
+  },
+  "handoff": {
+    "next": "Render the immutable atom-aware scaffold.",
+    "scaffold_binding_locked": true,
+    "ready_for_renderer": true
+  },
+  "provenance": {
+    "layoutbank_block_positions": "clearvis/resources/layoutbank/mineru_layout_block_positions_410.csv",
+    "atom_extraction_method": "deterministic_existing_semantic_boundaries_v1"
+  }
+}

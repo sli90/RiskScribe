@@ -1,0 +1,240 @@
+{
+  "source_file": "101752_50thPoster_16x20.pdf",
+  "model": "gpt-5.6-sol",
+  "requirement": "Summarize the National Flood Insurance Program’s first half-century across the United States, including major milestones, nationwide reach, flood-risk mapping, mitigation and insurance work, disaster claims, and future priorities.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Since 1968, the National Flood Insurance Program\n(NFIP) has used flood insurance to empower Americans\nto protect the lives they’ve built."
+    },
+    {
+      "reading_order": 2,
+      "text": "1968"
+    },
+    {
+      "reading_order": 3,
+      "text": "The National Flood Insurance Act of 1968 launches the NFIP with\ntwo primary goals: reducing future flood damage and protecting\nproperty owners."
+    },
+    {
+      "reading_order": 4,
+      "text": "1973"
+    },
+    {
+      "reading_order": 5,
+      "text": "The Flood Insurance Protection Act of 1973 requires the purchase\nof flood insurance for some homeowners in high-risk flood zones."
+    },
+    {
+      "reading_order": 6,
+      "text": "1979"
+    },
+    {
+      "reading_order": 7,
+      "text": "Executive Order 12127 officially makes the NFIP part of the Federal\nEmergency Management Agency (FEMA)."
+    },
+    {
+      "reading_order": 8,
+      "text": "1989"
+    },
+    {
+      "reading_order": 9,
+      "text": "After making landfall in South Carolina, Hurricane Hugo causes\nmore than $375 million in NFIP claims damage."
+    },
+    {
+      "reading_order": 10,
+      "text": "1993"
+    },
+    {
+      "reading_order": 11,
+      "text": "The Midwest Floods cause more than $270 million in NFIP\nclaims damage."
+    },
+    {
+      "reading_order": 12,
+      "text": "1995"
+    },
+    {
+      "reading_order": 13,
+      "text": "Spring flooding in Louisiana causes more than $585 million in NFIP\nclaims damage."
+    },
+    {
+      "reading_order": 14,
+      "text": "2003"
+    },
+    {
+      "reading_order": 15,
+      "text": "The NFIP digitizes its flood mapping process, modernizing how the\nprogram represents flood risk."
+    },
+    {
+      "reading_order": 16,
+      "text": "2004"
+    },
+    {
+      "reading_order": 17,
+      "text": "The Flood Insurance Reform Act of 2004 eliminates incentives to\nrebuild on properties that repeatedly flood, increases transparency\nof the claims process, and establishes a flood insurance training\nrequirement for insurance professionals."
+    },
+    {
+      "reading_order": 18,
+      "text": "2005"
+    },
+    {
+      "reading_order": 19,
+      "text": "Hurricane Katrina becomes the most expensive hurricane in American\nhistory. In just one year, NFIP claims damage exceeds $17 billion."
+    },
+    {
+      "reading_order": 20,
+      "text": "2012"
+    },
+    {
+      "reading_order": 21,
+      "text": "The Biggert-Waters Flood Insurance Reform Act of 2012 authorizes the\nnational mapping program and implements rate changes to\nincrease the NFIP’s fiscal soundness."
+    },
+    {
+      "reading_order": 22,
+      "text": "Hurricane Sandy causes more than $8 billion in NFIP claims damage."
+    },
+    {
+      "reading_order": 23,
+      "text": "2014"
+    },
+    {
+      "reading_order": 24,
+      "text": "The Homeowner Flood Insurance Affordability Act of 2014 restores\ngrandfathering and places limits on flood insurance rate increases,\nushering in a new customer-centric era at the NFIP."
+    },
+    {
+      "reading_order": 25,
+      "text": "2017"
+    },
+    {
+      "reading_order": 26,
+      "text": "Hurricanes Harvey, Irma, and Maria result in more than $6.3 billion in\nNFIP claims damage."
+    },
+    {
+      "reading_order": 27,
+      "text": "2018"
+    },
+    {
+      "reading_order": 28,
+      "text": "FEMA announces a future-focused strategic plan to build a national\nculture of preparedness and close the insurance gap."
+    },
+    {
+      "reading_order": 29,
+      "text": "U.S. DEPARTMENT OF\nHOMELAND SECURITY"
+    },
+    {
+      "reading_order": 30,
+      "text": "FEMA"
+    },
+    {
+      "reading_order": 31,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 32,
+      "text": "For more information about the NFIP,\nvisit FloodSmart.gov or call 1-800-427-4661."
+    },
+    {
+      "reading_order": 33,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 34,
+      "text": "50 Years of the NFIP"
+    },
+    {
+      "reading_order": 35,
+      "text": "(1968–2018)"
+    },
+    {
+      "reading_order": 36,
+      "text": "From the rivers of the Pacific Northwest to the beaches of\nthe Gulf Coast, the National Flood Insurance Program (NFIP)\nhelps protect Americans against the financial hardships of\nflooding. The NFIP has built a proud legacy of helping people\nbefore, during, and after flood disasters in 10 regions across\nthe United States."
+    },
+    {
+      "reading_order": 37,
+      "text": "REGION 10"
+    },
+    {
+      "reading_order": 38,
+      "text": "REGION 9"
+    },
+    {
+      "reading_order": 39,
+      "text": "REGION 8"
+    },
+    {
+      "reading_order": 40,
+      "text": "REGION 7"
+    },
+    {
+      "reading_order": 41,
+      "text": "REGION 6"
+    },
+    {
+      "reading_order": 42,
+      "text": "REGION 5"
+    },
+    {
+      "reading_order": 43,
+      "text": "REGION 4"
+    },
+    {
+      "reading_order": 44,
+      "text": "REGION 3"
+    },
+    {
+      "reading_order": 45,
+      "text": "REGION 2"
+    },
+    {
+      "reading_order": 46,
+      "text": "REGION 1"
+    },
+    {
+      "reading_order": 47,
+      "text": "50"
+    },
+    {
+      "reading_order": 48,
+      "text": "NATIONAL FLOOD\nINSURANCE PROGRAM"
+    },
+    {
+      "reading_order": 49,
+      "text": "We address the risks of flooding in three key ways:"
+    },
+    {
+      "reading_order": 50,
+      "text": "Risk Mapping"
+    },
+    {
+      "reading_order": 51,
+      "text": "We identify flood hazards by mapping riverine and coastal areas.\nTo date, we’ve mapped 1.1 million miles—that’s 100 percent of the\nnation’s populated areas."
+    },
+    {
+      "reading_order": 52,
+      "text": "Mitigation"
+    },
+    {
+      "reading_order": 53,
+      "text": "We assist local communities by supporting floodplain management efforts\nthat reduce the built environment’s exposure to floodwaters. This saves\nthe nation more than $1.6 billion each year in reduced flood losses."
+    },
+    {
+      "reading_order": 54,
+      "text": "Flood Insurance"
+    },
+    {
+      "reading_order": 55,
+      "text": "We protect more than 5 million policyholders across 10 regions and\n22,000 communities from the financial losses flooding can bring."
+    },
+    {
+      "reading_order": 56,
+      "text": "We are charting a bold course over the next\n50 years—and beyond."
+    },
+    {
+      "reading_order": 57,
+      "text": "Our goal is to double the number of properties covered by flood\ninsurance and quadruple the amount invested in mitigation."
+    },
+    {
+      "reading_order": 58,
+      "text": "To reach these goals, we’re reducing complexity, updating our offerings,\nimproving the claims process, and increasing transparency. And above\nall, we’ll continue to put customers first in everything we do."
+    }
+  ],
+  "full_text": "Since 1968, the National Flood Insurance Program\n(NFIP) has used flood insurance to empower Americans\nto protect the lives they’ve built.\n\n1968\n\nThe National Flood Insurance Act of 1968 launches the NFIP with\ntwo primary goals: reducing future flood damage and protecting\nproperty owners.\n\n1973\n\nThe Flood Insurance Protection Act of 1973 requires the purchase\nof flood insurance for some homeowners in high-risk flood zones.\n\n1979\n\nExecutive Order 12127 officially makes the NFIP part of the Federal\nEmergency Management Agency (FEMA).\n\n1989\n\nAfter making landfall in South Carolina, Hurricane Hugo causes\nmore than $375 million in NFIP claims damage.\n\n1993\n\nThe Midwest Floods cause more than $270 million in NFIP\nclaims damage.\n\n1995\n\nSpring flooding in Louisiana causes more than $585 million in NFIP\nclaims damage.\n\n2003\n\nThe NFIP digitizes its flood mapping process, modernizing how the\nprogram represents flood risk.\n\n2004\n\nThe Flood Insurance Reform Act of 2004 eliminates incentives to\nrebuild on properties that repeatedly flood, increases transparency\nof the claims process, and establishes a flood insurance training\nrequirement for insurance professionals.\n\n2005\n\nHurricane Katrina becomes the most expensive hurricane in American\nhistory. In just one year, NFIP claims damage exceeds $17 billion.\n\n2012\n\nThe Biggert-Waters Flood Insurance Reform Act of 2012 authorizes the\nnational mapping program and implements rate changes to\nincrease the NFIP’s fiscal soundness.\n\nHurricane Sandy causes more than $8 billion in NFIP claims damage.\n\n2014\n\nThe Homeowner Flood Insurance Affordability Act of 2014 restores\ngrandfathering and places limits on flood insurance rate increases,\nushering in a new customer-centric era at the NFIP.\n\n2017\n\nHurricanes Harvey, Irma, and Maria result in more than $6.3 billion in\nNFIP claims damage.\n\n2018\n\nFEMA announces a future-focused strategic plan to build a national\nculture of preparedness and close the insurance gap.\n\nU.S. DEPARTMENT OF\nHOMELAND SECURITY\n\nFEMA\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\nFor more information about the NFIP,\nvisit FloodSmart.gov or call 1-800-427-4661.\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\n50 Years of the NFIP\n\n(1968–2018)\n\nFrom the rivers of the Pacific Northwest to the beaches of\nthe Gulf Coast, the National Flood Insurance Program (NFIP)\nhelps protect Americans against the financial hardships of\nflooding. The NFIP has built a proud legacy of helping people\nbefore, during, and after flood disasters in 10 regions across\nthe United States.\n\nREGION 10\n\nREGION 9\n\nREGION 8\n\nREGION 7\n\nREGION 6\n\nREGION 5\n\nREGION 4\n\nREGION 3\n\nREGION 2\n\nREGION 1\n\n50\n\nNATIONAL FLOOD\nINSURANCE PROGRAM\n\nWe address the risks of flooding in three key ways:\n\nRisk Mapping\n\nWe identify flood hazards by mapping riverine and coastal areas.\nTo date, we’ve mapped 1.1 million miles—that’s 100 percent of the\nnation’s populated areas.\n\nMitigation\n\nWe assist local communities by supporting floodplain management efforts\nthat reduce the built environment’s exposure to floodwaters. This saves\nthe nation more than $1.6 billion each year in reduced flood losses.\n\nFlood Insurance\n\nWe protect more than 5 million policyholders across 10 regions and\n22,000 communities from the financial losses flooding can bring.\n\nWe are charting a bold course over the next\n50 years—and beyond.\n\nOur goal is to double the number of properties covered by flood\ninsurance and quadruple the amount invested in mitigation.\n\nTo reach these goals, we’re reducing complexity, updating our offerings,\nimproving the claims process, and increasing transparency. And above\nall, we’ll continue to put customers first in everything we do."
+}

@@ -1,0 +1,68 @@
+{
+  "source_file": "bcs_postcard_earthquake.jpg",
+  "model": "gpt-5.6-sol",
+  "requirement": "Explain how modern seismic-resistant building codes reduce earthquake losses nationwide, comparing California, Washington, and national post-adoption building totals and average annual savings.",
+  "text_blocks": [
+    {
+      "reading_order": 1,
+      "text": "Let Building Codes Save\nYou from Earthquakes"
+    },
+    {
+      "reading_order": 2,
+      "text": "Findings from across the nation indicate the adoption and\nenforcement of modern seismic-resistant building codes since\n2000 indicates an average annual savings of $60 million. California\nand Washington account for 87% of the nation’s total savings"
+    },
+    {
+      "reading_order": 3,
+      "text": "State"
+    },
+    {
+      "reading_order": 4,
+      "text": "Number of\nPost-2000\nStructures"
+    },
+    {
+      "reading_order": 5,
+      "text": "Money Saved\nannually, on average"
+    },
+    {
+      "reading_order": 6,
+      "text": "CA"
+    },
+    {
+      "reading_order": 7,
+      "text": "1.3m"
+    },
+    {
+      "reading_order": 8,
+      "text": "$41\nmillion"
+    },
+    {
+      "reading_order": 9,
+      "text": "WA"
+    },
+    {
+      "reading_order": 10,
+      "text": "507k"
+    },
+    {
+      "reading_order": 11,
+      "text": "$11\nmillion"
+    },
+    {
+      "reading_order": 12,
+      "text": "National"
+    },
+    {
+      "reading_order": 13,
+      "text": "2.4m"
+    },
+    {
+      "reading_order": 14,
+      "text": "$60\nmillion"
+    },
+    {
+      "reading_order": 15,
+      "text": "The study’s model considers\nresults of buildings designed\nto withstand greater levels\nof shaking from mapped\nincreased seismic hazard."
+    }
+  ],
+  "full_text": "Let Building Codes Save\nYou from Earthquakes\n\nFindings from across the nation indicate the adoption and\nenforcement of modern seismic-resistant building codes since\n2000 indicates an average annual savings of $60 million. California\nand Washington account for 87% of the nation’s total savings\n\nState\n\nNumber of\nPost-2000\nStructures\n\nMoney Saved\nannually, on average\n\nCA\n\n1.3m\n\n$41\nmillion\n\nWA\n\n507k\n\n$11\nmillion\n\nNational\n\n2.4m\n\n$60\nmillion\n\nThe study’s model considers\nresults of buildings designed\nto withstand greater levels\nof shaking from mapped\nincreased seismic hazard."
+}
