@@ -9,7 +9,6 @@ commands from the `riskscribe_supplement` directory.
 |---|---:|---|
 | Verify the package and frozen artifacts | No | None |
 | Run the direct image-generation baseline | No | OpenAI |
-| Run the code-interpreter baseline | No | OpenAI |
 | Run RiskScribe from a raw user requirement | Yes | OpenAI, Gemini, Claude |
 
 ## Included Input/Output Example
@@ -81,23 +80,7 @@ python baselines/run_image_gen.py data/cases/example_land_cover.json `
 
 On Linux or macOS, replace the PowerShell continuation character with `\`.
 
-## 3. Optional Code-Interpreter Baseline
-
-This command also runs without Docker:
-
-```powershell
-python baselines/run_code_interpreter.py data/cases/example_land_cover.json
-```
-
-Expected files:
-
-```text
-outputs/baselines/code_interpreter/infographic.png
-outputs/baselines/code_interpreter/manifest.json
-outputs/baselines/code_interpreter/response.json
-```
-
-## 4. Full RiskScribe Run
+## 3. Full RiskScribe Run
 
 Use this path to start from the raw user requirement and execute retrieval,
 selection, rendering, and the two-round multi-agent review.
@@ -138,7 +121,7 @@ baselines. During the full run, RiskScribe uses the raw `requirement`, applies
 the `options`, and retrieves the corresponding records from the bundled
 database.
 
-## 5. No-API Verification
+## 4. No-API Verification
 
 This verifies the package structure and frozen artifacts without Docker or API
 calls:

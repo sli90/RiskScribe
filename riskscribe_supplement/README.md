@@ -146,7 +146,6 @@ require Docker:
 
 ```powershell
 python baselines/run_image_gen.py data/cases/example_land_cover.json
-python baselines/run_code_interpreter.py data/cases/example_land_cover.json
 ```
 
 Baseline calls require `OPENAI_API_KEY` and save their own provenance

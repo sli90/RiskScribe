@@ -21,7 +21,6 @@ listed here. Internal helpers under `src/` are imported by these commands.
 | Review | `runtime/render/review.py` | Phase-4 render | review, bounded repair, selection | yes |
 | Validation | `runtime/render/validate_output.py` | one run directory | deterministic pass/fail | no |
 | Baseline | `baselines/run_image_gen.py` | requirement/facts JSON | direct image-model PNG | OpenAI |
-| Baseline | `baselines/run_code_interpreter.py` | requirement/facts JSON | code-generated PNG | OpenAI |
 | Evaluation | `evaluation/run_chart30.py` | 30 frozen chart cases | reviewed batch | yes |
 | Evaluation | `evaluation/run_layoutbank82.py` | 82 filename-matched cases | reviewed batch | yes |
 | Evaluation | `evaluation/fidelity_check.py` | run records | fidelity table | no |
