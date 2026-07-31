@@ -1,0 +1,810 @@
+{
+    "pipeline":  "clearvis_step1_intake_router",
+    "version":  "0.1.0",
+    "generated_at":  "2026-07-02T11:31:29.168790+00:00",
+    "user_requirement":  "What is the land cover distribution in Mobile County, Alabama?",
+    "llm":  {
+                "requested":  true,
+                "used":  true,
+                "model":  "gpt-4o-mini",
+                "error":  null,
+                "fallback_allowed":  true
+            },
+    "action_words":  [
+                         {
+                             "word":  "land_cover_distribution",
+                             "kind":  "topic",
+                             "evidence":  "What is the land cover distribution",
+                             "source":  "llm",
+                             "confidence":  1.0
+                         },
+                         {
+                             "word":  "land_cover",
+                             "kind":  "retrieval_trigger",
+                             "evidence":  "land cover",
+                             "source":  "validated_retrieval_plan",
+                             "confidence":  0.7
+                         },
+                         {
+                             "word":  "land_use",
+                             "kind":  "retrieval_trigger",
+                             "evidence":  "land use",
+                             "source":  "validated_retrieval_plan",
+                             "confidence":  0.7
+                         },
+                         {
+                             "word":  "distribution",
+                             "kind":  "retrieval_trigger",
+                             "evidence":  "distribution",
+                             "source":  "validated_retrieval_plan",
+                             "confidence":  0.7
+                         }
+                     ],
+    "time_context":  {
+                         "bucket":  "current",
+                         "signals":  [
+
+                                     ],
+                         "years":  [
+
+                                   ],
+                         "relative_window":  null
+                     },
+    "entities":  {
+                     "locations":  [
+                                       {
+                                           "raw":  "Mobile County, Alabama",
+                                           "type":  "county",
+                                           "name":  "Mobile County",
+                                           "state":  "Alabama"
+                                       }
+                                   ],
+                     "hazards":  [
+
+                                 ],
+                     "audience":  [
+                                      "general_public"
+                                  ]
+                 },
+    "retrieval_plan":  [
+                           {
+                               "target_id":  "land_cover_distribution",
+                               "label":  "Land Cover Distribution",
+                               "priority":  1,
+                               "retrieval_kind":  "categorical_distribution",
+                               "trigger_words":  [
+                                                     "land cover",
+                                                     "land use",
+                                                     "distribution"
+                                                 ],
+                               "reason":  "User is asking for land cover distribution in a specific county.",
+                               "expected_fields":  [
+                                                       "category",
+                                                       "area_sqmi",
+                                                       "percent_area"
+                                                   ],
+                               "time_scope":  [
+                                                  "current",
+                                                  "historical"
+                                              ],
+                               "provenance":  {
+                                                  "catalog_version_source":  "data_catalog.json",
+                                                  "selection_source":  "llm"
+                                              }
+                           }
+                       ],
+    "data_retrieval":  {
+                           "status":  "ok",
+                           "connection":  {
+                                              "host":  "localhost",
+                                              "port":  "5433",
+                                              "database":  "ciroh"
+                                          },
+                           "resolved_county":  {
+                                                   "fips_county_code":  "01097",
+                                                   "county":  "Mobile",
+                                                   "state_abbr":  "AL",
+                                                   "state":  "Alabama",
+                                                   "area_sqmi":  1272.1798428132,
+                                                   "centroid_latitude":  30.78693462559515,
+                                                   "centroid_longitude":  -88.2082045914411
+                                               },
+                           "resolved_counties":  [
+                                                     {
+                                                         "fips_county_code":  "01097",
+                                                         "county":  "Mobile",
+                                                         "state_abbr":  "AL",
+                                                         "state":  "Alabama",
+                                                         "area_sqmi":  1272.1798428132,
+                                                         "centroid_latitude":  30.78693462559515,
+                                                         "centroid_longitude":  -88.2082045914411
+                                                     }
+                                                 ],
+                           "targets":  {
+                                           "land_cover_distribution":  {
+                                                                           "status":  "ok",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "records":  [
+                                                                                           {
+                                                                                               "category":  "Forest",
+                                                                                               "raw_amount":  1193931.0,
+                                                                                               "percent_area":  32.63
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Wetland",
+                                                                                               "raw_amount":  911881.0,
+                                                                                               "percent_area":  24.92
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Developed",
+                                                                                               "raw_amount":  767986.0,
+                                                                                               "percent_area":  20.99
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Agriculture",
+                                                                                               "raw_amount":  393058.0,
+                                                                                               "percent_area":  10.74
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Grassland",
+                                                                                               "raw_amount":  142493.0,
+                                                                                               "percent_area":  3.89
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Water",
+                                                                                               "raw_amount":  116634.0,
+                                                                                               "percent_area":  3.19
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Shrub",
+                                                                                               "raw_amount":  106355.0,
+                                                                                               "percent_area":  2.91
+                                                                                           },
+                                                                                           {
+                                                                                               "category":  "Barren",
+                                                                                               "raw_amount":  26978.0,
+                                                                                               "percent_area":  0.74
+                                                                                           }
+                                                                                       ],
+                                                                           "summary":  {
+                                                                                           "record_count":  8
+                                                                                       },
+                                                                           "source":  {
+                                                                                          "type":  "postgres",
+                                                                                          "table":  "flai.tbllandcover",
+                                                                                          "query_role":  "county_land_cover_distribution"
+                                                                                      },
+                                                                           "resolved_county":  {
+                                                                                                   "fips_county_code":  "01097",
+                                                                                                   "county":  "Mobile",
+                                                                                                   "state_abbr":  "AL",
+                                                                                                   "state":  "Alabama",
+                                                                                                   "area_sqmi":  1272.1798428132,
+                                                                                                   "centroid_latitude":  30.78693462559515,
+                                                                                                   "centroid_longitude":  -88.2082045914411
+                                                                                               }
+                                                                       }
+                                       },
+                           "summary":  {
+                                           "target_count":  1,
+                                           "ok_target_count":  1,
+                                           "record_count":  8
+                                       }
+                       },
+    "data_shape_signature":  {
+                                 "method":  "catalog_plus_optional_retrieved_data",
+                                 "fields":  [
+                                                {
+                                                    "field":  "temporal",
+                                                    "question":  "Is there a time / date / year axis?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "part_to_whole",
+                                                    "question":  "Do values represent shares of one total?",
+                                                    "answer":  true,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  true,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  true,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "n_series",
+                                                    "question":  "How many data series / groups are compared?",
+                                                    "answer":  1,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  1,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  1,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "n_categories",
+                                                    "question":  "Cardinality of the main categorical axis: few or many?",
+                                                    "answer":  "many",
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  "many",
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  "many",
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "reference_cmp",
+                                                    "question":  "Are values measured against a baseline / target / before-after comparison?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "two_quantitative",
+                                                    "question":  "Are there two numeric variables to relate?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "flow",
+                                                    "question":  "Is it a transfer source-to-target between nodes or stages?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "hierarchical",
+                                                    "question":  "Are categories nested inside categories?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "spatial",
+                                                    "question":  "Is it geographic?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                },
+                                                {
+                                                    "field":  "single_value",
+                                                    "question":  "Is it one headline number rather than a distribution?",
+                                                    "answer":  false,
+                                                    "provenance":  [
+                                                                       {
+                                                                           "source":  "catalog",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "fields":  [
+                                                                                          "category",
+                                                                                          "area_sqmi",
+                                                                                          "percent_area"
+                                                                                      ]
+                                                                       },
+                                                                       {
+                                                                           "source":  "retrieved_data",
+                                                                           "target_id":  "land_cover_distribution",
+                                                                           "value":  false,
+                                                                           "record_count":  8,
+                                                                           "record_fields":  [
+                                                                                                 "category",
+                                                                                                 "percent_area",
+                                                                                                 "raw_amount"
+                                                                                             ]
+                                                                       }
+                                                                   ]
+                                                }
+                                            ],
+                                 "compact":  {
+                                                 "temporal":  false,
+                                                 "part_to_whole":  true,
+                                                 "n_series":  1,
+                                                 "n_categories":  "many",
+                                                 "reference_cmp":  false,
+                                                 "two_quantitative":  false,
+                                                 "flow":  false,
+                                                 "hierarchical":  false,
+                                                 "spatial":  false,
+                                                 "single_value":  false
+                                             },
+                                 "record_evidence":  {
+                                                         "land_cover_distribution":  {
+                                                                                         "temporal":  false,
+                                                                                         "spatial":  false,
+                                                                                         "two_quantitative":  false,
+                                                                                         "single_value":  false,
+                                                                                         "part_to_whole":  true,
+                                                                                         "n_categories":  "many",
+                                                                                         "n_series":  1,
+                                                                                         "reference_cmp":  false,
+                                                                                         "hierarchical":  false,
+                                                                                         "flow":  false,
+                                                                                         "record_count":  8,
+                                                                                         "record_fields":  [
+                                                                                                               "category",
+                                                                                                               "percent_area",
+                                                                                                               "raw_amount"
+                                                                                                           ],
+                                                                                         "numeric_fields":  [
+                                                                                                                "percent_area",
+                                                                                                                "raw_amount"
+                                                                                                            ],
+                                                                                         "relationship_numeric_fields":  [
+                                                                                                                             "percent_area",
+                                                                                                                             "raw_amount"
+                                                                                                                         ],
+                                                                                         "categorical_fields":  [
+                                                                                                                    "category"
+                                                                                                                ]
+                                                                                     }
+                                                     }
+                             },
+    "chart_selection":  {
+                            "method":  "phase2_special_routing_then_cascade_v1",
+                            "selection_status":  "chart_category_elected",
+                            "special_routes":  [
+
+                                               ],
+                            "chartable_target_ids":  [
+                                                         "land_cover_distribution"
+                                                     ],
+                            "chart_shape_signature":  {
+                                                          "temporal":  false,
+                                                          "part_to_whole":  true,
+                                                          "n_series":  1,
+                                                          "n_categories":  "many",
+                                                          "reference_cmp":  false,
+                                                          "two_quantitative":  false,
+                                                          "flow":  false,
+                                                          "hierarchical":  false,
+                                                          "spatial":  false,
+                                                          "single_value":  false
+                                                      },
+                            "stage1_cascade_trace":  [
+                                                         {
+                                                             "order":  1,
+                                                             "condition":  "flow == yes",
+                                                             "field":  "flow",
+                                                             "value":  false,
+                                                             "matched":  false,
+                                                             "category_id":  null
+                                                         },
+                                                         {
+                                                             "order":  2,
+                                                             "condition":  "two_quantitative == yes",
+                                                             "field":  "two_quantitative",
+                                                             "value":  false,
+                                                             "matched":  false,
+                                                             "category_id":  null
+                                                         },
+                                                         {
+                                                             "order":  3,
+                                                             "condition":  "temporal == yes",
+                                                             "field":  "temporal",
+                                                             "value":  false,
+                                                             "matched":  false,
+                                                             "category_id":  null
+                                                         },
+                                                         {
+                                                             "order":  4,
+                                                             "condition":  "reference_cmp == yes",
+                                                             "field":  "reference_cmp",
+                                                             "value":  false,
+                                                             "matched":  false,
+                                                             "category_id":  null
+                                                         },
+                                                         {
+                                                             "order":  5,
+                                                             "condition":  "part_to_whole == yes",
+                                                             "field":  "part_to_whole",
+                                                             "value":  true,
+                                                             "matched":  true,
+                                                             "category_id":  "composition"
+                                                         }
+                                                     ],
+                            "elected_category":  {
+                                                     "category_id":  "composition",
+                                                     "category_number":  1,
+                                                     "label":  "Composition",
+                                                     "signature_rule":  "part_to_whole = yes",
+                                                     "score":  100,
+                                                     "matched_signature_fields":  [
+                                                                                      {
+                                                                                          "field":  "part_to_whole",
+                                                                                          "value":  true
+                                                                                      },
+                                                                                      {
+                                                                                          "field":  "n_series",
+                                                                                          "value":  1
+                                                                                      },
+                                                                                      {
+                                                                                          "field":  "n_categories",
+                                                                                          "value":  "many"
+                                                                                      },
+                                                                                      {
+                                                                                          "field":  "temporal",
+                                                                                          "value":  false
+                                                                                      }
+                                                                                  ],
+                                                     "reasons":  [
+                                                                     "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+                                                                 ]
+                                                 },
+                            "eligible_categories":  [
+                                                        {
+                                                            "category_id":  "composition",
+                                                            "category_number":  1,
+                                                            "label":  "Composition",
+                                                            "signature_rule":  "part_to_whole = yes",
+                                                            "score":  100,
+                                                            "matched_signature_fields":  [
+                                                                                             {
+                                                                                                 "field":  "part_to_whole",
+                                                                                                 "value":  true
+                                                                                             },
+                                                                                             {
+                                                                                                 "field":  "n_series",
+                                                                                                 "value":  1
+                                                                                             },
+                                                                                             {
+                                                                                                 "field":  "n_categories",
+                                                                                                 "value":  "many"
+                                                                                             },
+                                                                                             {
+                                                                                                 "field":  "temporal",
+                                                                                                 "value":  false
+                                                                                             }
+                                                                                         ],
+                                                            "reasons":  [
+                                                                            "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+                                                                        ]
+                                                        }
+                                                    ],
+                            "recommended_subtypes":  [
+                                                         {
+                                                             "subtype":  "Treemap",
+                                                             "score":  92,
+                                                             "reason":  "part_to_whole is true with many or nested categories.",
+                                                             "catalog_fit":  "Many parts shown as nested or hierarchical rectangles.",
+                                                             "rank":  1
+                                                         },
+                                                         {
+                                                             "subtype":  "Voronoi Treemap",
+                                                             "score":  82,
+                                                             "reason":  "same composition fit as treemap, but with an organic packing variant.",
+                                                             "catalog_fit":  "Many parts as organic or irregular area packing.",
+                                                             "rank":  2
+                                                         },
+                                                         {
+                                                             "subtype":  "Proportional Area",
+                                                             "score":  76,
+                                                             "reason":  "many category magnitudes can be encoded by scaled areas.",
+                                                             "catalog_fit":  "Relative magnitudes shown by scaled shapes or circles.",
+                                                             "rank":  3
+                                                         }
+                                                     ],
+                            "all_subtypes_in_elected_category":  [
+                                                                     {
+                                                                         "name":  "Pie Chart",
+                                                                         "fit":  "Few parts, simple shares of a single total."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Donut Chart",
+                                                                         "fit":  "Same as pie, with center space reserved for a total or label."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Semicircle Donut",
+                                                                         "fit":  "A single proportion or gauge-like read."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Stacked Bar",
+                                                                         "fit":  "Parts of a total in one or a few bars."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Treemap",
+                                                                         "fit":  "Many parts shown as nested or hierarchical rectangles."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Voronoi Treemap",
+                                                                         "fit":  "Many parts as organic or irregular area packing."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Waffle Chart",
+                                                                         "fit":  "A proportion shown as a grid of unit squares."
+                                                                     },
+                                                                     {
+                                                                         "name":  "Proportional Area",
+                                                                         "fit":  "Relative magnitudes shown by scaled shapes or circles."
+                                                                     }
+                                                                 ],
+                            "category_reference_subtypes":  [
+                                                                {
+                                                                    "name":  "Pie Chart",
+                                                                    "fit":  "Few parts, simple shares of a single total."
+                                                                },
+                                                                {
+                                                                    "name":  "Donut Chart",
+                                                                    "fit":  "Same as pie, with center space reserved for a total or label."
+                                                                },
+                                                                {
+                                                                    "name":  "Semicircle Donut",
+                                                                    "fit":  "A single proportion or gauge-like read."
+                                                                },
+                                                                {
+                                                                    "name":  "Stacked Bar",
+                                                                    "fit":  "Parts of a total in one or a few bars."
+                                                                },
+                                                                {
+                                                                    "name":  "Treemap",
+                                                                    "fit":  "Many parts shown as nested or hierarchical rectangles."
+                                                                },
+                                                                {
+                                                                    "name":  "Voronoi Treemap",
+                                                                    "fit":  "Many parts as organic or irregular area packing."
+                                                                },
+                                                                {
+                                                                    "name":  "Waffle Chart",
+                                                                    "fit":  "A proportion shown as a grid of unit squares."
+                                                                },
+                                                                {
+                                                                    "name":  "Proportional Area",
+                                                                    "fit":  "Relative magnitudes shown by scaled shapes or circles."
+                                                                }
+                                                            ],
+                            "assembly_recommendation":  null,
+                            "framework_compatibility":  {
+                                                            "method":  "deterministic_selection_time_filter",
+                                                            "status":  "pending_discovered_framework_slot",
+                                                            "reason":  "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+                                                        }
+                        },
+    "next_step_recommendation":  {
+                                     "status":  "ready_for_shape_or_chart_selection",
+                                     "chart_data_candidates":  [
+                                                                   "part_to_whole_distribution"
+                                                               ],
+                                     "elected_chart_category":  {
+                                                                    "category_id":  "composition",
+                                                                    "category_number":  1,
+                                                                    "label":  "Composition",
+                                                                    "signature_rule":  "part_to_whole = yes",
+                                                                    "score":  100,
+                                                                    "matched_signature_fields":  [
+                                                                                                     {
+                                                                                                         "field":  "part_to_whole",
+                                                                                                         "value":  true
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "field":  "n_series",
+                                                                                                         "value":  1
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "field":  "n_categories",
+                                                                                                         "value":  "many"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "field":  "temporal",
+                                                                                                         "value":  false
+                                                                                                     }
+                                                                                                 ],
+                                                                    "reasons":  [
+                                                                                    "Phase 2 fixed cascade selected this category at step 5: part_to_whole == yes."
+                                                                                ]
+                                                                },
+                                     "chart_subtype_candidates":  [
+                                                                      {
+                                                                          "subtype":  "Treemap",
+                                                                          "score":  92,
+                                                                          "reason":  "part_to_whole is true with many or nested categories.",
+                                                                          "catalog_fit":  "Many parts shown as nested or hierarchical rectangles.",
+                                                                          "rank":  1
+                                                                      },
+                                                                      {
+                                                                          "subtype":  "Voronoi Treemap",
+                                                                          "score":  82,
+                                                                          "reason":  "same composition fit as treemap, but with an organic packing variant.",
+                                                                          "catalog_fit":  "Many parts as organic or irregular area packing.",
+                                                                          "rank":  2
+                                                                      },
+                                                                      {
+                                                                          "subtype":  "Proportional Area",
+                                                                          "score":  76,
+                                                                          "reason":  "many category magnitudes can be encoded by scaled areas.",
+                                                                          "catalog_fit":  "Relative magnitudes shown by scaled shapes or circles.",
+                                                                          "rank":  3
+                                                                      }
+                                                                  ],
+                                     "blockers":  [
+
+                                                  ],
+                                     "handoff_note":  "Records are available in data_retrieval.targets. The data_shape_signature has already been refreshed from those rows where records were returned."
+                                 },
+    "provenance":  {
+                       "env_file_loaded":  ".env",
+                       "catalog":  "clearvis/resources/data_catalog.json",
+                       "catalog_version":  "clearvis_step1_catalog_v1",
+                       "intake_method":  "llm",
+                       "retrieved_data_path":  null,
+                       "live_data_retrieval":  true
+                   }
+}

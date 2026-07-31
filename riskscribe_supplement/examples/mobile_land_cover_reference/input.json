@@ -118,12 +118,31 @@
       "query_role": "county_land_cover_distribution"
     }
   },
+  "retrieval_override_file": "retrieval_override.json",
+  "options": {
+    "retrieve_data": false,
+    "require_gazetteer": false,
+    "use_llm_step1": false,
+    "use_llm_narrative": true,
+    "allow_narrative_fallback": false,
+    "chart_subtype_choice": "Treemap",
+    "layout_selection_mode": "atom_compatible",
+    "layout_document_choice": "010_22-331327-HUS-small-infographic-Hospital-use",
+    "layout_candidate_limit": 3,
+    "aesthetic_policy": "report",
+    "map_provider": "google_static",
+    "review_mode": "review-and-revise",
+    "max_review_rounds": 2,
+    "tonal_mode": "auto"
+  },
+  "models": {},
   "immutable_constraints": {
     "locked_fields": [
       "requirement",
       "retrieval_snapshot.resolved_location",
       "retrieval_snapshot.records",
-      "retrieval_snapshot.source"
+      "retrieval_snapshot.source",
+      "retrieval_override_file"
     ],
     "percentages_are_independently_rounded": true,
     "displayed_percentage_sum": 100.01,

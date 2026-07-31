@@ -20,7 +20,6 @@ class ReleaseStructureTests(unittest.TestCase):
             "discovery/level2_variants.py",
             "discovery/build_layoutbank_catalog.py",
             "runtime/run_pipeline.py",
-            "runtime/replay_reference.py",
             "evaluation/fidelity_check.py",
             "evaluation/layout_validity.py",
             "evaluation/story_completeness.py",

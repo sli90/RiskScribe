@@ -7,7 +7,7 @@ commands from the `riskscribe_supplement` directory.
 
 | Goal | Docker required? | API keys |
 |---|---:|---|
-| Replay the exact bundled reference | No | None |
+| Run the bundled Mobile County case | No | OpenAI, Gemini, Claude |
 | Run RiskScribe from a raw user requirement | Yes | OpenAI, Gemini, Claude |
 
 ## Included Input/Output Example
@@ -18,7 +18,8 @@ can be inspected without Docker or API calls. It includes the user requirement,
 retrieved records, structured output data, exact PNG/SVG, mutable background,
 immutable registry, and render manifest.
 
-Section 2 shows how to replay and verify this exact paired output.
+Its input also contains the frozen retrieval payload needed to run all
+RiskScribe stages without a database connection.
 
 ## 1. One-Time Setup
 
@@ -44,43 +45,7 @@ python -m pip install -e .
 cp .env.example .env
 ```
 
-Do not commit `.env`. The included `.gitignore` excludes it.
-
-## 2. Exact Reference Replay
-
-This command requires neither Docker nor API keys:
-
-```powershell
-python runtime/replay_reference.py `
-  examples/mobile_land_cover_reference/input.json
-```
-
-Expected files:
-
-```text
-outputs/references/mobile_land_cover_reference/infographic.png
-outputs/references/mobile_land_cover_reference/infographic.svg
-outputs/references/mobile_land_cover_reference/replay_manifest.json
-```
-
-The replay verifies the hashes of the frozen input/output package and copies
-the exact paired PNG and SVG. It does not generate a new design or call an
-image model. To choose another destination:
-
-```powershell
-python runtime/replay_reference.py `
-  examples/mobile_land_cover_reference/input.json `
-  --output-dir outputs/references/reviewer_run_01
-```
-
-On Linux or macOS, replace the PowerShell continuation character with `\`.
-
-## 3. Full RiskScribe Run
-
-Use this path to start from the raw user requirement and execute retrieval,
-selection, rendering, and the two-round multi-agent review.
-
-First, add the required model keys to `.env`:
+Add the required model keys to `.env`:
 
 ```text
 OPENAI_API_KEY=your_key_here
@@ -88,7 +53,40 @@ GEMINI_API_KEY=your_key_here
 CLAUDE_API_KEY=your_key_here
 ```
 
-Then start the bundled PostGIS data service:
+Do not commit `.env`. The included `.gitignore` excludes it.
+
+## 2. Run the Bundled Case Without Docker
+
+The input supplies a frozen retrieval override and disables live gazetteer and
+database access. Run the complete RiskScribe pipeline:
+
+```powershell
+python runtime/run_pipeline.py `
+  --input examples/mobile_land_cover_reference/input.json `
+  --output-dir outputs/mobile_land_cover_offline
+```
+
+The final files are written to:
+
+```text
+outputs/mobile_land_cover_offline/result/infographic.png
+outputs/mobile_land_cover_offline/result/infographic.svg
+outputs/mobile_land_cover_offline/result/result_manifest.json
+outputs/mobile_land_cover_offline/result/REVIEW_SUMMARY.md
+```
+
+This executes intent parsing, frozen-data intake, chart and layout selection,
+narrative generation, fact-locked rendering, and up to two agentic review
+rounds. The Treemap and reference LayoutBank document are pinned by the input.
+The immutable data remain fixed, while LLM-generated styling can vary between
+runs.
+
+## 3. Run a New Requirement With Docker
+
+Use this path to start from the raw user requirement and execute retrieval,
+selection, rendering, and the two-round multi-agent review.
+
+Start the bundled PostGIS data service:
 
 ```powershell
 docker compose up -d
@@ -111,10 +109,8 @@ Stop the data service when finished:
 docker compose down
 ```
 
-The `factual_content` object in the example remains available as a frozen
-inspection fixture. During the full run, RiskScribe uses the raw `requirement`,
-applies the `options`, and retrieves the corresponding records from the
-bundled database.
+During this run, RiskScribe uses the raw `requirement`, applies the `options`,
+and retrieves the corresponding records from the bundled database.
 
 ## 4. No-API Verification
 

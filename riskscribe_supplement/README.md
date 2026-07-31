@@ -139,17 +139,20 @@ The compact records omit SVG/PNG payloads. `fidelity_check.py` therefore
 verifies registry and review-lock hashes by default; add `--require-svg` when
 full render artifacts are present.
 
-## Exact Reference Replay
+## Run the Example Without Docker
 
-Replay and verify the bundled Mobile County result without Docker or API calls:
+Run the complete RiskScribe pipeline with the bundled Mobile County retrieval
+snapshot:
 
 ```powershell
-python runtime/replay_reference.py `
-  examples/mobile_land_cover_reference/input.json
+python runtime/run_pipeline.py `
+  --input examples/mobile_land_cover_reference/input.json `
+  --output-dir outputs/mobile_land_cover_offline
 ```
 
-This command validates all artifact hashes and copies the paired exact PNG and
-SVG to `outputs/references/mobile_land_cover_reference/`.
+The input disables live retrieval and gazetteer lookup, so Docker is not used.
+The remaining selection, narrative, rendering, and two-round review stages run
+normally and require the configured model API keys.
 
 ## Verification
 

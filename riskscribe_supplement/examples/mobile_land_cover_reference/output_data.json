@@ -74,6 +74,7 @@
     "multi_agent_review_used": false
   },
   "artifacts": {
+    "retrieval_override": "retrieval_override.json",
     "png": "infographic.png",
     "svg": "infographic.svg",
     "mutable_background": "layers/mutable_background.png",
@@ -84,6 +85,7 @@
     "decoration_plan": "provenance/decoration_plan.json"
   },
   "artifact_sha256": {
+    "retrieval_override.json": "671124a954bc2c343d7b1050794d2d6ac2285ae48d5e93c60ee2027ab640e05f",
     "infographic.png": "756d85e0a4c6296f9face599aa6604ac971437e15631d88decd57aa4b41d4e41",
     "infographic.svg": "b406466ca9a58928c075f935d9047dcb5a8f1d43d04ac9be2ec7c0da1c701094",
     "layers/mutable_background.png": "e4bec416ba5d5f633a28cc3baeaa3409e01d9b0f01bd3f7dd12330e823dcd765",
@@ -95,6 +97,8 @@
   },
   "reproducibility": {
     "frozen_output_is_exact": true,
+    "offline_pipeline_supported": true,
+    "database_required_for_offline_pipeline": false,
     "pixel_identical_new_image_generation_guaranteed": false,
     "reason": "The image-model background is nondeterministic. Reuse the bundled mutable background for pixel-identical composition.",
     "immutable_data_changed": false,

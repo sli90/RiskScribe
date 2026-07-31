@@ -17,10 +17,10 @@ if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
 from clearvis.final_runner import run_final_pipeline  # noqa: E402
-
-
-def load_json(path: Path) -> dict[str, Any]:
-    return json.loads(path.read_text(encoding="utf-8"))
+from clearvis.runtime_input import (  # noqa: E402
+    load_json,
+    load_retrieval_override,
+)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -61,6 +61,11 @@ def main() -> None:
     args = build_parser().parse_args()
     config = load_json(args.config)
     input_entry = load_json(args.input) if args.input else {}
+    retrieval_override = load_retrieval_override(
+        input_entry,
+        input_path=args.input,
+        default_base_dir=ROOT,
+    )
     input_options = input_entry.get("options") or {}
     input_models = input_entry.get("models") or {}
 
@@ -126,12 +131,13 @@ def main() -> None:
                 narrative["allow_fact_safe_fallback"],
             )
         ),
-        retrieve_data=bool(
-            option("retrieve_data", retrieval["enabled"])
-        )
-        and not args.no_retrieve_data,
+        retrieve_data=(
+            bool(option("retrieve_data", retrieval["enabled"]))
+            and not args.no_retrieve_data
+            and retrieval_override is None
+        ),
         retrieval_limit=int(option("retrieval_limit", retrieval["limit"])),
-        retrieval_override=input_entry.get("retrieval_override"),
+        retrieval_override=retrieval_override,
         chart_subtype_choice=chart_subtype,
         layout_selection_mode=str(
             option(
@@ -177,7 +183,10 @@ def main() -> None:
             {
                 "status": manifest.get("status"),
                 "output_dir": str(output_dir.resolve()),
-                "final_result": manifest.get("final_result"),
+                "final_result": (
+                    manifest.get("published_result")
+                    or manifest.get("final_result")
+                ),
             },
             indent=2,
         )

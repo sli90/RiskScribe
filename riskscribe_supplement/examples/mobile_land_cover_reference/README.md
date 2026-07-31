@@ -11,6 +11,7 @@ This package documents the exact RiskScribe draft shown below.
 - the user requirement;
 - frozen `factual_content` containing the displayed percentages;
 - the resolved location and all eight raw retrieval records;
+- a file-backed retrieval override for an end-to-end run without Docker;
 - the PostgreSQL source and query role;
 - the immutable-data constraints.
 
@@ -65,14 +66,17 @@ nondeterministic. Pixel-identical regeneration requires reusing
 `layers/mutable_background.png`; a new image-model call can produce a visually
 similar but not pixel-identical plate.
 
-This is a frozen pre-review RiskScribe output. Replay and verify the exact
-paired result from the supplement root:
+This is a frozen pre-review RiskScribe output. To run the current complete
+pipeline with the same retrieved records but without Docker:
 
 ```powershell
-python runtime/replay_reference.py `
-  examples/mobile_land_cover_reference/input.json `
-  --output-dir outputs/references/mobile_land_cover_reference
+python runtime/run_pipeline.py `
+  --input examples/mobile_land_cover_reference/input.json `
+  --output-dir outputs/mobile_land_cover_offline
 ```
 
-This replay validates every bundled artifact hash and copies the exact PNG and
-SVG. It performs no image generation and does not rerun the full pipeline.
+`input.json` points to the frozen `retrieval_override.json`, disables live
+retrieval and gazetteer validation, and pins the Treemap and reference
+LayoutBank document. The pipeline still performs generation and up to two
+agentic review rounds, so its mutable styling can differ from the bundled
+pre-review image.

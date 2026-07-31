@@ -14,7 +14,6 @@ listed here. Internal helpers under `src/` are imported by these commands.
 | Discovery | `discovery/level2_variants.py` | features, Level-1 catalog | variant assignments/profiles | no |
 | Discovery | `discovery/build_layoutbank_catalog.py` | medoids, variants, manifest | final LayoutBank catalog | no |
 | Runtime | `runtime/run_pipeline.py` | requirement JSON or text | final reviewed infographic | yes |
-| Reference | `runtime/replay_reference.py` | frozen reference input | verified exact PNG/SVG | no |
 | Runtime | `runtime/intent_parse.py` | requirement | intent, shape, eligible charts | optional |
 | Runtime | `runtime/story_spec.py` | requirement and retrieval | fact packet and story spec | yes |
 | Runtime | `runtime/selection.py` | story spec | framework and variant | no |
