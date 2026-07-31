@@ -1,8 +1,0 @@
-{
-  "schema_version": "1.0",
-  "image_generation": {
-    "model": "gpt-image-2",
-    "size": "1536x1024",
-    "quality": "high"
-  }
-}

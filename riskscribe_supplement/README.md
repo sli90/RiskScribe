@@ -139,24 +139,24 @@ The compact records omit SVG/PNG payloads. `fidelity_check.py` therefore
 verifies registry and review-lock hashes by default; add `--require-svg` when
 full render artifacts are present.
 
-## Baselines
+## Exact Reference Replay
 
-The baselines use the frozen factual content in the example JSON and do not
-require Docker:
+Replay and verify the bundled Mobile County result without Docker or API calls:
 
 ```powershell
-python baselines/run_image_gen.py data/cases/example_land_cover.json
+python runtime/replay_reference.py `
+  examples/mobile_land_cover_reference/input.json
 ```
 
-Baseline calls require `OPENAI_API_KEY` and save their own provenance
-manifests. Pipeline options are excluded from the baseline model prompt.
+This command validates all artifact hashes and copies the paired exact PNG and
+SVG to `outputs/references/mobile_land_cover_reference/`.
 
 ## Verification
 
 ```powershell
 python prompts/export_prompts.py
 python -m unittest discover -s tests -v
-python -m compileall -q src preprocessing discovery runtime evaluation baselines prompts
+python -m compileall -q src preprocessing discovery runtime evaluation prompts
 ```
 
 `SCRIPT_INDEX.md` maps each public command to its inputs and outputs.

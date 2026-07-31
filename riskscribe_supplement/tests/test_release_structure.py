@@ -21,7 +21,6 @@ class ReleaseStructureTests(unittest.TestCase):
             "discovery/build_layoutbank_catalog.py",
             "runtime/run_pipeline.py",
             "runtime/replay_reference.py",
-            "baselines/run_image_gen.py",
             "evaluation/fidelity_check.py",
             "evaluation/layout_validity.py",
             "evaluation/story_completeness.py",

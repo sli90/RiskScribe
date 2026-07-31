@@ -7,8 +7,7 @@ commands from the `riskscribe_supplement` directory.
 
 | Goal | Docker required? | API keys |
 |---|---:|---|
-| Verify the package and frozen artifacts | No | None |
-| Run the direct image-generation baseline | No | OpenAI |
+| Replay the exact bundled reference | No | None |
 | Run RiskScribe from a raw user requirement | Yes | OpenAI, Gemini, Claude |
 
 ## Included Input/Output Example
@@ -19,15 +18,7 @@ can be inspected without Docker or API calls. It includes the user requirement,
 retrieved records, structured output data, exact PNG/SVG, mutable background,
 immutable registry, and render manifest.
 
-Replay and verify its exact paired output:
-
-```powershell
-python runtime/replay_reference.py `
-  examples/mobile_land_cover_reference/input.json
-```
-
-This replay does not call an image model. The direct image-generation baseline
-in Section 2 intentionally creates a new, nondeterministic comparison image.
+Section 2 shows how to replay and verify this exact paired output.
 
 ## 1. One-Time Setup
 
@@ -53,39 +44,33 @@ python -m pip install -e .
 cp .env.example .env
 ```
 
-For a baseline run, add only this value to `.env`:
-
-```text
-OPENAI_API_KEY=your_key_here
-```
-
 Do not commit `.env`. The included `.gitignore` excludes it.
 
-## 2. Fastest Reviewer Run: Image Baseline
+## 2. Exact Reference Replay
 
-Docker is not used by this command:
+This command requires neither Docker nor API keys:
 
 ```powershell
-python baselines/run_image_gen.py data/cases/example_land_cover.json
+python runtime/replay_reference.py `
+  examples/mobile_land_cover_reference/input.json
 ```
 
 Expected files:
 
 ```text
-outputs/baselines/image_gen/infographic.png
-outputs/baselines/image_gen/manifest.json
+outputs/references/mobile_land_cover_reference/infographic.png
+outputs/references/mobile_land_cover_reference/infographic.svg
+outputs/references/mobile_land_cover_reference/replay_manifest.json
 ```
 
-The example JSON contains both the user requirement and a frozen set of eight
-Mobile County land-cover percentages. The baseline sends only `requirement` and
-`factual_content` to the model. Pipeline controls such as retrieval limits and
-review rounds are not sent as infographic facts.
-
-To preserve multiple runs, choose a different output directory:
+The replay verifies the hashes of the frozen input/output package and copies
+the exact paired PNG and SVG. It does not generate a new design or call an
+image model. To choose another destination:
 
 ```powershell
-python baselines/run_image_gen.py data/cases/example_land_cover.json `
-  --output-dir outputs/baselines/image_gen/reviewer_run_01
+python runtime/replay_reference.py `
+  examples/mobile_land_cover_reference/input.json `
+  --output-dir outputs/references/reviewer_run_01
 ```
 
 On Linux or macOS, replace the PowerShell continuation character with `\`.
@@ -126,10 +111,10 @@ Stop the data service when finished:
 docker compose down
 ```
 
-The `factual_content` object in the example is used by the standalone
-baselines. During the full run, RiskScribe uses the raw `requirement`, applies
-the `options`, and retrieves the corresponding records from the bundled
-database.
+The `factual_content` object in the example remains available as a frozen
+inspection fixture. During the full run, RiskScribe uses the raw `requirement`,
+applies the `options`, and retrieves the corresponding records from the
+bundled database.
 
 ## 4. No-API Verification
 
@@ -155,12 +140,6 @@ Activate the virtual environment and rerun:
 python -m pip install -r requirements.txt
 python -m pip install -e .
 ```
-
-### Baseline input has no `factual_content`
-
-Baseline runners do not query Docker. Use a frozen input containing both
-`requirement` and `factual_content`, such as
-`data/cases/example_land_cover.json`.
 
 ### Full pipeline cannot connect to PostgreSQL
 

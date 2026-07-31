@@ -1,6 +1,6 @@
 # Script Index
 
-Only stable production, discovery, baseline, and evaluation entry points are
+Only stable production, discovery, reference, and evaluation entry points are
 listed here. Internal helpers under `src/` are imported by these commands.
 
 | Area | Entry point | Primary input | Primary output | External API |
@@ -21,7 +21,6 @@ listed here. Internal helpers under `src/` are imported by these commands.
 | Render | `runtime/render/compile_svg.py` | Step-5 binding | SVG/PNG and immutable registry | yes |
 | Review | `runtime/render/review.py` | Phase-4 render | review, bounded repair, selection | yes |
 | Validation | `runtime/render/validate_output.py` | one run directory | deterministic pass/fail | no |
-| Baseline | `baselines/run_image_gen.py` | requirement/facts JSON | direct image-model PNG | OpenAI |
 | Evaluation | `evaluation/run_chart30.py` | 30 frozen chart cases | reviewed batch | yes |
 | Evaluation | `evaluation/run_layoutbank82.py` | 82 filename-matched cases | reviewed batch | yes |
 | Evaluation | `evaluation/fidelity_check.py` | run records | fidelity table | no |

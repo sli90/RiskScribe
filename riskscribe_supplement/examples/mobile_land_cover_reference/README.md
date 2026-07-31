@@ -9,16 +9,15 @@ This package documents the exact RiskScribe draft shown below.
 [`input.json`](input.json) contains:
 
 - the user requirement;
-- baseline-ready `factual_content` containing the displayed percentages;
+- frozen `factual_content` containing the displayed percentages;
 - the resolved location and all eight raw retrieval records;
 - the PostgreSQL source and query role;
 - the immutable-data constraints.
 
 The factual records were retrieved from `flai.tbllandcover` and then frozen for
 this reference example. The largest category is Forest at 32.63 percent.
-The file follows the same `requirement` plus `factual_content` contract used by
-the standalone baseline commands; `retrieval_snapshot` retains the complete
-records for provenance.
+The paired input/output contract uses `requirement` plus `factual_content`;
+`retrieval_snapshot` retains the complete records for provenance.
 
 ## Structured Output
 
@@ -66,8 +65,8 @@ nondeterministic. Pixel-identical regeneration requires reusing
 `layers/mutable_background.png`; a new image-model call can produce a visually
 similar but not pixel-identical plate.
 
-This is a frozen pre-review RiskScribe output, not the direct image-generation
-baseline. Replay and verify the exact paired result from the supplement root:
+This is a frozen pre-review RiskScribe output. Replay and verify the exact
+paired result from the supplement root:
 
 ```powershell
 python runtime/replay_reference.py `
