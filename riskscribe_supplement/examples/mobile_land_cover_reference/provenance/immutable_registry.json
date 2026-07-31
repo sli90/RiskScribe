@@ -1,0 +1,578 @@
+{
+  "story_order": [
+    "hook_situation",
+    "evidence",
+    "context",
+    "action",
+    "source"
+  ],
+  "content_bindings": [
+    {
+      "story_order_index": 0,
+      "communicative_job": "what, where, when",
+      "guidance_mode": null,
+      "story_role_id": 1,
+      "narrative_authority": "openai_llm",
+      "source": "verified_narrative_plan",
+      "claim_tags": [
+        "topic",
+        "location",
+        "observation_value",
+        "top_category"
+      ],
+      "story_role": "hook_situation",
+      "presentation": "display",
+      "heading": null,
+      "block_id": "hook_headline",
+      "binding_id": "00_hook_headline",
+      "status": "bound",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value"
+      ],
+      "content_payload": "Forest Leads Mobile County",
+      "provenance_class": "A",
+      "required": true,
+      "block_type": "headline",
+      "content_summary": "Forest Leads Mobile County"
+    },
+    {
+      "story_order_index": 1,
+      "communicative_job": "what, where, when",
+      "guidance_mode": null,
+      "story_role_id": 1,
+      "narrative_authority": "openai_llm",
+      "source": "land_cover_distribution",
+      "claim_tags": [
+        "observation_value",
+        "top_category"
+      ],
+      "story_role": "hook_situation",
+      "presentation": "display",
+      "heading": null,
+      "block_id": "hook_kpi",
+      "binding_id": "01_hook_kpi",
+      "status": "bound",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "content_payload": {
+        "status": "bound",
+        "label": "Largest land cover",
+        "value": 32.63,
+        "unit": "%",
+        "source_target": "land_cover_distribution",
+        "provenance_class": "A",
+        "fact_ids": [
+          "hero.value"
+        ]
+      },
+      "provenance_class": "A",
+      "required": true,
+      "block_type": "kpi",
+      "content_summary": "Largest land cover: 32.63 %"
+    },
+    {
+      "story_order_index": 2,
+      "communicative_job": "why believe it / how much",
+      "guidance_mode": null,
+      "story_role_id": 2,
+      "narrative_authority": null,
+      "source": [
+        "land_cover_distribution"
+      ],
+      "claim_tags": [],
+      "story_role": "evidence",
+      "presentation": null,
+      "heading": null,
+      "block_id": "evidence_chart",
+      "binding_id": "02_evidence_chart",
+      "status": "bound",
+      "fact_ids": [],
+      "content_payload": {
+        "chart_subtype": "Treemap",
+        "source_targets": [
+          "land_cover_distribution"
+        ],
+        "reason": "Phase 2 chart subtype from the retrieved data shape."
+      },
+      "provenance_class": "A",
+      "required": true,
+      "block_type": "chart",
+      "content_summary": "Treemap from land_cover_distribution"
+    },
+    {
+      "story_order_index": 3,
+      "communicative_job": "how unusual is this",
+      "guidance_mode": null,
+      "story_role_id": 3,
+      "narrative_authority": "openai_llm",
+      "source": "verified_narrative_plan",
+      "claim_tags": [
+        "location"
+      ],
+      "story_role": "context",
+      "presentation": "caption",
+      "heading": null,
+      "block_id": "context_narrative_1",
+      "binding_id": "03_context_narrative_1",
+      "status": "bound",
+      "fact_ids": [
+        "request.location"
+      ],
+      "content_payload": "Mobile County, AL",
+      "provenance_class": "A",
+      "required": false,
+      "block_type": "annotation",
+      "content_summary": "Mobile County, AL"
+    },
+    {
+      "story_order_index": 4,
+      "communicative_job": "how unusual is this",
+      "guidance_mode": null,
+      "story_role_id": 3,
+      "narrative_authority": "openai_llm",
+      "source": "verified_narrative_plan",
+      "claim_tags": [
+        "observation_value",
+        "top_category"
+      ],
+      "story_role": "context",
+      "presentation": "inline",
+      "heading": null,
+      "block_id": "context_narrative_2",
+      "binding_id": "04_context_narrative_2",
+      "status": "bound",
+      "fact_ids": [
+        "hero.value"
+      ],
+      "content_payload": "Forest: 32.63 %",
+      "provenance_class": "A",
+      "required": false,
+      "block_type": "annotation",
+      "content_summary": "Forest: 32.63 %"
+    },
+    {
+      "story_order_index": 5,
+      "communicative_job": "what to do",
+      "guidance_mode": "general",
+      "story_role_id": 4,
+      "narrative_authority": null,
+      "source": "approved_template_library",
+      "claim_tags": [],
+      "story_role": "action",
+      "presentation": null,
+      "heading": "Recommended actions",
+      "block_id": "action_guidance",
+      "binding_id": "05_action_guidance",
+      "status": "bound",
+      "fact_ids": [],
+      "content_payload": [
+        "Use land cover shares as context for local risk planning.",
+        "Compare developed, wetland, forest, and water categories before choosing outreach emphasis.",
+        "Pair static land cover context with current hazard or exposure layers when making public-risk decisions."
+      ],
+      "provenance_class": "C",
+      "required": true,
+      "block_type": "checklist",
+      "content_summary": "Use land cover shares as context for local risk planning.; Compare developed, wetland, forest, and water categories before choosing outreach emphasis.; Pair static land cover context with current hazard or exposure la..."
+    },
+    {
+      "story_order_index": 6,
+      "communicative_job": "who says so",
+      "guidance_mode": null,
+      "story_role_id": 5,
+      "narrative_authority": null,
+      "source": [
+        "flai.tbllandcover"
+      ],
+      "claim_tags": [],
+      "story_role": "source",
+      "presentation": null,
+      "heading": null,
+      "block_id": "source_footer",
+      "binding_id": "06_source_footer",
+      "status": "bound",
+      "fact_ids": [],
+      "content_payload": "Sources: flai.tbllandcover",
+      "provenance_class": "A",
+      "required": true,
+      "block_type": "footer",
+      "content_summary": "Sources: flai.tbllandcover"
+    }
+  ],
+  "data_targets": {
+    "land_cover_distribution": {
+      "status": "ok",
+      "target_id": "land_cover_distribution",
+      "records": [
+        {
+          "category": "Forest",
+          "raw_amount": 1193931.0,
+          "percent_area": 32.63
+        },
+        {
+          "category": "Wetland",
+          "raw_amount": 911881.0,
+          "percent_area": 24.92
+        },
+        {
+          "category": "Developed",
+          "raw_amount": 767986.0,
+          "percent_area": 20.99
+        },
+        {
+          "category": "Agriculture",
+          "raw_amount": 393058.0,
+          "percent_area": 10.74
+        },
+        {
+          "category": "Grassland",
+          "raw_amount": 142493.0,
+          "percent_area": 3.89
+        },
+        {
+          "category": "Water",
+          "raw_amount": 116634.0,
+          "percent_area": 3.19
+        },
+        {
+          "category": "Shrub",
+          "raw_amount": 106355.0,
+          "percent_area": 2.91
+        },
+        {
+          "category": "Barren",
+          "raw_amount": 26978.0,
+          "percent_area": 0.74
+        }
+      ],
+      "source": {
+        "type": "postgres",
+        "table": "flai.tbllandcover",
+        "query_role": "county_land_cover_distribution"
+      },
+      "resolved_county": {
+        "fips_county_code": "01097",
+        "county": "Mobile",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1272.1798428132,
+        "centroid_latitude": 30.78693462559515,
+        "centroid_longitude": -88.2082045914411
+      },
+      "summary": {
+        "record_count": 8
+      },
+      "semantic_quality": null,
+      "authoritative_attempt": null
+    }
+  },
+  "resolved_county": {
+    "fips_county_code": "01097",
+    "county": "Mobile",
+    "state_abbr": "AL",
+    "state": "Alabama",
+    "area_sqmi": 1272.1798428132,
+    "centroid_latitude": 30.78693462559515,
+    "centroid_longitude": -88.2082045914411
+  },
+  "resolved_counties": [
+    {
+      "fips_county_code": "01097",
+      "county": "Mobile",
+      "state_abbr": "AL",
+      "state": "Alabama",
+      "area_sqmi": 1272.1798428132,
+      "centroid_latitude": 30.78693462559515,
+      "centroid_longitude": -88.2082045914411
+    }
+  ],
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "29d60186bbdda98f944225bb7c5cf36d3b4a1676afbfa050038002926a617714",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "land_cover",
+        "unit": null,
+        "display": "Land Cover",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Mobile County, Alabama",
+          "type": "county",
+          "name": "Mobile",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Mobile County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "static_baseline",
+        "unit": null,
+        "display": "available land-cover baseline",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Largest land cover: Forest",
+        "value": 32.63,
+        "unit": "%",
+        "display": "Largest land cover: Forest: 32.63 %",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value",
+          "top_category"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "numeric_tokens": [
+          "32.6",
+          "32.63"
+        ]
+      },
+      {
+        "fact_id": "source.land_cover_distribution",
+        "kind": "source",
+        "label": "Source for land_cover_distribution",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tbllandcover",
+          "query_role": "county_land_cover_distribution"
+        },
+        "unit": null,
+        "display": "flai.tbllandcover",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "records.land_cover_distribution.count",
+        "kind": "record_count",
+        "label": "Retrieved land_cover_distribution record count",
+        "value": 8,
+        "unit": "records",
+        "display": "8 retrieved records",
+        "source_ref": "land_cover_distribution",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "numeric_tokens": [
+          "8"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "land_cover_distribution": "de9d7979abd8a4d22806c1293539f411e2ce2887f2b44ffc8b01d1aead23a2d7"
+    },
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": null,
+      "target_id": "land_cover_distribution",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "static_baseline",
+      "label": "available land-cover baseline",
+      "date": null,
+      "source": "keyword",
+      "requested_bucket": "static_baseline",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "location",
+      "observation_value",
+      "request_scope",
+      "top_category",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true
+    },
+    "packet_sha256": "ed58b9c185d6932e8885f20ee19f7fb245346628cf48bee4ec083b63ae3ec5e7"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v2_threshold_presence_only",
+    "response_id": "resp_0ee3e050a4f62f34006a5a50c8e9a8819fbbf453f84adc48fa",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 2.602,
+    "usage": {
+      "input_tokens": 1170,
+      "output_tokens": 191,
+      "total_tokens": 1361
+    },
+    "fact_packet_sha256": "ed58b9c185d6932e8885f20ee19f7fb245346628cf48bee4ec083b63ae3ec5e7",
+    "prompt_context_sha256": "8b5f5bc72536931ec3924b240cc32d0366e0cc50a8aeec27c7dd82345cd9a4c8",
+    "plan": {
+      "angle": "Forest is the largest land cover in Mobile County, AL",
+      "headline": {
+        "role": "headline",
+        "text": "Forest Leads Mobile County",
+        "fact_ids": [
+          "request.topic",
+          "request.location",
+          "hero.value"
+        ],
+        "claim_tags": [
+          "topic",
+          "location",
+          "observation_value",
+          "top_category"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Largest land cover",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value",
+          "top_category"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Mobile County, AL",
+          "fact_ids": [
+            "request.location"
+          ],
+          "claim_tags": [
+            "location"
+          ],
+          "treatment": "caption"
+        },
+        {
+          "role": "context",
+          "text": "Forest: 32.63 %",
+          "fact_ids": [
+            "hero.value"
+          ],
+          "claim_tags": [
+            "observation_value",
+            "top_category"
+          ],
+          "treatment": "inline"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.type"
+      ]
+    },
+    "plan_sha256": "28e696b470b7ff09291ade8a4af41d4478d6c31e904c666d949f617d34cdcd1c",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "ed58b9c185d6932e8885f20ee19f7fb245346628cf48bee4ec083b63ae3ec5e7",
+      "block_count": 4,
+      "cited_fact_ids": [
+        "hero.value",
+        "request.location",
+        "request.topic"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  }
+}

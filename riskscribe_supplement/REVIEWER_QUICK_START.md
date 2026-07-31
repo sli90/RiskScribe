@@ -12,6 +12,14 @@ commands from the `riskscribe_supplement` directory.
 | Run the code-interpreter baseline | No | OpenAI |
 | Run RiskScribe from a raw user requirement | Yes | OpenAI, Gemini, Claude |
 
+## Included Input/Output Example
+
+The
+[`Mobile County land-cover reference`](examples/mobile_land_cover_reference/)
+can be inspected without Docker or API calls. It includes the user requirement,
+retrieved records, structured output data, exact PNG/SVG, mutable background,
+immutable registry, and render manifest.
+
 ## 1. One-Time Setup
 
 ### Windows PowerShell

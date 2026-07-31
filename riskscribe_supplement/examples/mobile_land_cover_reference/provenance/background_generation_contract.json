@@ -1,0 +1,279 @@
+{
+  "authority": "openai_image_model_mutable_design_plate",
+  "method": "images.edit",
+  "model": "gpt-image-2",
+  "prompt_profile": "illustrated_background_only",
+  "prompt_version": "guided_mutable_illustrated_background_only_v2_media_aware",
+  "scope": "full_canvas_mutable_design_plate_below_exact_foreground",
+  "retrieved_records_received": false,
+  "content_payloads_received": false,
+  "immutable_values_received": false,
+  "raw_user_request_received": true,
+  "chart_or_map_replacement_authority": false,
+  "immutable_content_change_authority": false,
+  "protected_regions": [
+    {
+      "binding_id": "00_hook_headline",
+      "block_type": "headline",
+      "story_role": "hook_situation",
+      "box": {
+        "x1": 0.035,
+        "y1": 0.1923,
+        "x2": 0.4717,
+        "y2": 0.4467
+      }
+    },
+    {
+      "binding_id": "01_hook_kpi",
+      "block_type": "kpi",
+      "story_role": "hook_situation",
+      "box": {
+        "x1": 0.0367,
+        "y1": 0.0933,
+        "x2": 0.9633,
+        "y2": 0.1783
+      }
+    },
+    {
+      "binding_id": "02_evidence_chart",
+      "block_type": "chart",
+      "story_role": "evidence",
+      "box": {
+        "x1": 0.4983,
+        "y1": 0.3168,
+        "x2": 0.965,
+        "y2": 0.7181
+      }
+    },
+    {
+      "binding_id": "03_context_narrative_1",
+      "block_type": "annotation",
+      "story_role": "context",
+      "box": {
+        "x1": 0.4983,
+        "y1": 0.1923,
+        "x2": 0.965,
+        "y2": 0.2843
+      }
+    },
+    {
+      "binding_id": "04_context_narrative_2",
+      "block_type": "annotation",
+      "story_role": "context",
+      "box": {
+        "x1": 0.035,
+        "y1": 0.6745,
+        "x2": 0.4717,
+        "y2": 0.7665
+      }
+    },
+    {
+      "binding_id": "05_action_guidance",
+      "block_type": "checklist",
+      "story_role": "action",
+      "box": {
+        "x1": 0.4983,
+        "y1": 0.7321,
+        "x2": 0.965,
+        "y2": 0.9477
+      }
+    },
+    {
+      "binding_id": "06_source_footer",
+      "block_type": "footer",
+      "story_role": "source",
+      "box": {
+        "x1": 0.035,
+        "y1": 0.9617,
+        "x2": 0.231,
+        "y2": 0.9837
+      }
+    }
+  ],
+  "protected_region_count": 7,
+  "content_region_count": 7,
+  "occupied_media_regions": [],
+  "occupied_media_region_count": 0,
+  "render_layer": "below_all_verified_text_data_marks_legends_and_sources",
+  "guide_contains_user_content": false,
+  "guide_contains_immutable_values": false,
+  "foreground_compiler": "deterministic_svg_renderer",
+  "renderer_guarded_roles": [
+    "annotation",
+    "chart",
+    "checklist",
+    "footer",
+    "headline",
+    "kpi"
+  ],
+  "fallback": "use_validated_text_model_svg_substrate",
+  "protection_method": "anonymous_role_guide_plus_content_fit_translucent_surfaces_v1",
+  "panel_boundary_authority": "deterministic_layout_renderer",
+  "generated_panel_boundary_authority": false,
+  "renderer_fit_surface_mode": "content_fit_translucent_surfaces_v1",
+  "geometry_precision": "deterministic_renderer_owned",
+  "image_model_panel_authority": false,
+  "status": "generated",
+  "prompt": "Edit the supplied anonymous construction guide into a complete, polished, full-page mutable design plate for a professional public-risk infographic. This is a background-only illustration task. The renderer, not the image model, will add every reading surface and all exact foreground content. The design plate owns only the page ground, domain illustration, ambient material, edge motifs, and visual flow. It does not own containers or foreground geometry. The guide contains no user content. Its temporary colors encode roles only: pale yellow is headline space, pale green is a KPI field, pale blue is a chart or map field, pale red is an action field, pale violet is supporting explanation, and pale teal is a separate focal-image field, while pale gray is footer space. Erase all construction colors and guide outlines in the finished artwork. Preserve every field's position, footprint, and reading order. Do not move, merge, split, cover, or remove a reserved field. Do not place illustration or dense texture inside or across a reserved field. Any margins outside the centered page frame are crop bleed. User request semantics: What is the land cover distribution in Mobile County, Alabama?. Topic: land cover. Location context: Mobile County, Alabama. Non-factual visual organization: part-to-whole composition, single series, composition visual family, compact visual density. Art direction: Coastal Land Mosaic Editorial. Design rationale: Use the full page for one continuous, subject-specific illustrated environment. Treat the guide's colored fields only as temporary exclusion zones for future content, not as visible objects in the design.. Motif concept: Abstract coastal contours and parcel-like edge traces suggesting land, water, and wetland interfaces without geographic or quantitative encoding.. Visual language: editorial; atmosphere: layered; material: wash. Final palette direction: #F4F8F7, #FFFFFF, #176B68, #B4532A, #C58B16, #9FB5B3. Reserved field arrangement: headline field at upper-left; kpi field at upper-center; chart field at middle-right; annotation field at upper-right; annotation field at lower-left; checklist field at lower-right; footer field at lower-left. Keep every reserved zone visually quiet enough to sit behind a later semi-transparent surface, but do not make the zone itself look white, empty, outlined, framed, or panel-shaped. The guide contains exactly 7 temporary reserved zones. Erase their colors and outlines completely. Continue the surrounding background naturally through those zones, while keeping them free of focal objects, faces, dense texture, and strong contrast. Do not create any boxes, panels, cards, plaques, capsules, borders, frames, white rectangles, pale rectangles, translucent rectangles, or placeholder shapes anywhere. The deterministic renderer will add exact semi-transparent reading surfaces afterward. Use unreserved space for recognizable, non-factual educational illustration derived from the request. Let the environment remain continuous behind all future content zones instead of cutting it into sections. Connect the surrounding composition using the same motif family, line rhythm, material, and edge illustration so the later exact surfaces feel integrated rather than independent cards. Use illustration at page edges and in negative space; it may approach or wrap around reserved fields but must not occupy their interiors. Prefer elegant editorial illustration, printmaking, watercolor, collage, or another subject-appropriate authored language over generic corporate geometry. Keep all reserved interiors low-detail for later content. Do not include any words, letters, numbers, pseudo-text, logos, seals, watermarks, headings, captions, labels, checkboxes, charts, axes, legends, data marks, gauges, scales, maps, geographic boundaries, quantities, thresholds, rankings, or factual claims. Do not invent damage or depict a verified current event. Do not render a mockup, device, wall, desk, or external scene. Output only the flat, full-bleed design plate.",
+  "prompt_sha256": "a13c79c20b5de8f553d3c171c5104e06e85b089b21990364fe29a01a21220461",
+  "requested_size": "1200x672",
+  "quality": "high",
+  "output_format": "png",
+  "input_fidelity": "model_default",
+  "fit_mode": "xMidYMid_slice_aligned_to_guide_content_frame",
+  "guide_sha256": "18c1f8fe58feee60efd3dab1ab856f1f8aaba6f27fcfbe4c91582aafafa0f1ef",
+  "guide_byte_count": 4504,
+  "guide_content_frame": {
+    "x": 2,
+    "y": 0,
+    "width": 1195,
+    "height": 672,
+    "source_width": 1200,
+    "source_height": 672
+  },
+  "guide_geometry_mode": "content_fit_reading_surfaces_v1",
+  "guide_layout_adjustments": [
+    {
+      "binding_id": "00_hook_headline",
+      "applied": true,
+      "reason": "text_footprint",
+      "original_height": 316.038,
+      "surface_height": 171.724,
+      "height_reduction_fraction": 0.456635,
+      "anchor": "source_top_edge"
+    },
+    {
+      "binding_id": "01_hook_kpi",
+      "applied": false,
+      "reason": "full_visual_region_required",
+      "original_height": 57.375,
+      "surface_height": 57.375
+    },
+    {
+      "binding_id": "02_evidence_chart",
+      "applied": false,
+      "reason": "full_visual_region_required",
+      "original_height": 270.854,
+      "surface_height": 270.854
+    },
+    {
+      "binding_id": "03_context_narrative_1",
+      "applied": true,
+      "reason": "text_footprint",
+      "original_height": 74.57,
+      "surface_height": 62.1,
+      "height_reduction_fraction": 0.167225,
+      "anchor": "source_top_edge"
+    },
+    {
+      "binding_id": "04_context_narrative_2",
+      "applied": true,
+      "reason": "text_footprint",
+      "original_height": 184.388,
+      "surface_height": 62.1,
+      "height_reduction_fraction": 0.66321,
+      "anchor": "source_top_edge"
+    },
+    {
+      "binding_id": "05_action_guidance",
+      "applied": false,
+      "reason": "source_height_retained",
+      "original_height": 145.552,
+      "surface_height": 145.552,
+      "height_reduction_fraction": 0.0,
+      "anchor": "source_top_edge"
+    },
+    {
+      "binding_id": "06_source_footer",
+      "applied": false,
+      "reason": "full_visual_region_required",
+      "original_height": 14.85,
+      "surface_height": 14.85
+    }
+  ],
+  "accepted_layout_geometry_changed": false,
+  "attempt_count": 1,
+  "generation_elapsed_seconds": 99.975,
+  "request_id": "req_ada2c043876b4c3aa8105a31a80e6cb4",
+  "created": 1784786231,
+  "actual_size": {
+    "width": 1200,
+    "height": 672
+  },
+  "mime_type": "image/png",
+  "image_sha256": "e4bec416ba5d5f633a28cc3baeaa3409e01d9b0f01bd3f7dd12330e823dcd765",
+  "image_byte_count": 1445678,
+  "usage": {
+    "input_tokens": 1588,
+    "input_tokens_details": {
+      "image_tokens": 798,
+      "text_tokens": 790
+    },
+    "output_tokens": 3638,
+    "total_tokens": 5226,
+    "output_tokens_details": {
+      "image_tokens": 3638,
+      "text_tokens": 0
+    }
+  },
+  "text_safety_scan": {
+    "status": "pass",
+    "passed": true,
+    "detected_tokens": [],
+    "method": "tesseract_dual_psm_consensus_v3",
+    "candidate_token_count": 3
+  },
+  "legibility_scan": {
+    "status": "renderer_guarded",
+    "passed": true,
+    "method": "content_fit_translucent_surface_guard_v1",
+    "minimum_contrast_ratio": 4.5,
+    "regions": [
+      {
+        "binding_id": "00_hook_headline",
+        "block_type": "headline",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "01_hook_kpi",
+        "block_type": "kpi",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "02_evidence_chart",
+        "block_type": "chart",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "03_context_narrative_1",
+        "block_type": "annotation",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "04_context_narrative_2",
+        "block_type": "annotation",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "05_action_guidance",
+        "block_type": "checklist",
+        "passed": true,
+        "renderer_guarded": true
+      },
+      {
+        "binding_id": "06_source_footer",
+        "block_type": "footer",
+        "passed": true,
+        "renderer_guarded": true
+      }
+    ]
+  },
+  "guide_conditioning_applied": true,
+  "geometric_adherence_validation": "input-conditioned atmosphere; exact panel and foreground geometry enforced by deterministic renderer fit surfaces",
+  "revised_prompt_sha256": null
+}

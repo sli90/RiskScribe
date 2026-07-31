@@ -8,6 +8,11 @@ reviewed infographic.
 For the shortest copy-paste instructions, start with
 [`REVIEWER_QUICK_START.md`](REVIEWER_QUICK_START.md).
 
+The worked
+[`Mobile County land-cover reference`](examples/mobile_land_cover_reference/)
+bundles one user requirement, its frozen retrieved records, structured output
+data, exact PNG/SVG, mutable background, and immutable-render provenance.
+
 ## What Is Included
 
 - production runtime and separated stage implementations under `src/`;

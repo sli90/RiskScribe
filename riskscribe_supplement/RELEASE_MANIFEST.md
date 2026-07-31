@@ -14,6 +14,8 @@
 - Metric aggregation, blinded comparison, and exact sign-test scripts.
 - Small automated tests that verify the release structure and frozen artifacts.
 - A reviewer quick-start covering no-API checks, baselines, and the full run.
+- A complete Mobile County land-cover input/output reference with frozen
+  provenance and exact render artifacts.
 - Official LTSim source with its original license and notices.
 
 ## Excluded

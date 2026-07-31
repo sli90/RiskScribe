@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "example_id": "mobile_land_cover_reference",
+  "status": "rendered",
+  "input": "input.json",
+  "content": {
+    "headline": {
+      "text": "Forest Leads Mobile County",
+      "fact_ids": [
+        "request.topic",
+        "request.location",
+        "hero.value"
+      ]
+    },
+    "kpi": {
+      "label": "Largest land cover",
+      "category": "Forest",
+      "value": 32.63,
+      "unit": "%"
+    },
+    "chart": {
+      "title": "Land-cover distribution",
+      "subtype": "Treemap",
+      "target_id": "land_cover_distribution",
+      "label_field": "category",
+      "value_field": "percent_area",
+      "area_encoding": "Area share (%)",
+      "color_encoding": "Category",
+      "record_count": 8
+    },
+    "context": [
+      "Mobile County, AL",
+      "Forest: 32.63 %"
+    ],
+    "recommended_actions": [
+      "Use land cover shares as context for local risk planning.",
+      "Compare developed, wetland, forest, and water categories before choosing outreach emphasis.",
+      "Pair static land cover context with current hazard or exposure layers when making public-risk decisions."
+    ],
+    "source_footer": "Sources: flai.tbllandcover"
+  },
+  "selection": {
+    "chart_category": "Composition",
+    "chart_subtype": "Treemap",
+    "framework_id": "1",
+    "variant_label": "figure-dominant",
+    "layout_document_id": "010_22-331327-HUS-small-infographic-Hospital-use"
+  },
+  "rendering": {
+    "canvas": {
+      "width": 1200,
+      "height": 675,
+      "orientation": "landscape"
+    },
+    "controlled_layout": true,
+    "compact_canvas": true,
+    "decoration_model": "gpt-5.6-sol",
+    "background_model": "gpt-image-2",
+    "background_profile": "illustrated_background_only",
+    "composition_layers": [
+      {
+        "order": 1,
+        "name": "mutable_background",
+        "artifact": "layers/mutable_background.png",
+        "fact_authority": false
+      },
+      {
+        "order": 2,
+        "name": "immutable_renderer_content",
+        "artifact": "infographic.svg",
+        "fact_authority": true
+      }
+    ],
+    "multi_agent_review_used": false
+  },
+  "artifacts": {
+    "png": "infographic.png",
+    "svg": "infographic.svg",
+    "mutable_background": "layers/mutable_background.png",
+    "layout_guide": "layers/layout_guide.png",
+    "immutable_registry": "provenance/immutable_registry.json",
+    "render_manifest": "provenance/render_manifest.json",
+    "background_generation_contract": "provenance/background_generation_contract.json",
+    "decoration_plan": "provenance/decoration_plan.json"
+  },
+  "artifact_sha256": {
+    "infographic.png": "756d85e0a4c6296f9face599aa6604ac971437e15631d88decd57aa4b41d4e41",
+    "infographic.svg": "b406466ca9a58928c075f935d9047dcb5a8f1d43d04ac9be2ec7c0da1c701094",
+    "layers/mutable_background.png": "e4bec416ba5d5f633a28cc3baeaa3409e01d9b0f01bd3f7dd12330e823dcd765",
+    "layers/layout_guide.png": "18c1f8fe58feee60efd3dab1ab856f1f8aaba6f27fcfbe4c91582aafafa0f1ef",
+    "provenance/immutable_registry.json": "88e0419e132d83d1187dd0673c349f8b35491b7ffde7c1666546796b8a3d004b",
+    "provenance/render_manifest.json": "c7344749f24b3bb9e9c5da22e8cffab64ca87fb407e454837bd3bb0979ba165d",
+    "provenance/background_generation_contract.json": "0d7aa1e45821c0b03b446eb5f6e7206e519165e6e6a8b9f6991e068a22ea3187",
+    "provenance/decoration_plan.json": "f4bdd23f27558e0d241e169eabe95dff5f4cda9e25ca5af36bf346f29bf4ce2f"
+  },
+  "reproducibility": {
+    "frozen_output_is_exact": true,
+    "pixel_identical_new_image_generation_guaranteed": false,
+    "reason": "The image-model background is nondeterministic. Reuse the bundled mutable background for pixel-identical composition.",
+    "immutable_data_changed": false,
+    "input_files_unchanged": true,
+    "no_text_truncation": true,
+    "layout_overlap_free": true
+  }
+}

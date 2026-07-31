@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "example_id": "mobile_land_cover_reference",
+  "request_id": "mobile_land_cover_reference",
+  "requirement": "What is the land cover distribution in Mobile County, Alabama?",
+  "factual_content": {
+    "status": "ok",
+    "target_id": "land_cover_distribution",
+    "scope": {
+      "county": "Mobile",
+      "state_abbr": "AL",
+      "state": "Alabama"
+    },
+    "measure": {
+      "category_field": "category",
+      "value_field": "percent_area",
+      "value_label": "Area share",
+      "unit": "percent"
+    },
+    "records": [
+      {
+        "category": "Forest",
+        "percent_area": 32.63
+      },
+      {
+        "category": "Wetland",
+        "percent_area": 24.92
+      },
+      {
+        "category": "Developed",
+        "percent_area": 20.99
+      },
+      {
+        "category": "Agriculture",
+        "percent_area": 10.74
+      },
+      {
+        "category": "Grassland",
+        "percent_area": 3.89
+      },
+      {
+        "category": "Water",
+        "percent_area": 3.19
+      },
+      {
+        "category": "Shrub",
+        "percent_area": 2.91
+      },
+      {
+        "category": "Barren",
+        "percent_area": 0.74
+      }
+    ],
+    "source": {
+      "type": "postgres",
+      "table": "flai.tbllandcover",
+      "query_role": "county_land_cover_distribution"
+    },
+    "display_constraints": [
+      "Use each category and percentage exactly as supplied.",
+      "The percentages are independently rounded and total 100.01%; do not renormalize them.",
+      "Do not invent comparisons, dates, thresholds, or additional values."
+    ]
+  },
+  "retrieval_snapshot": {
+    "target_id": "land_cover_distribution",
+    "resolved_location": {
+      "fips_county_code": "01097",
+      "county": "Mobile",
+      "state_abbr": "AL",
+      "state": "Alabama"
+    },
+    "records": [
+      {
+        "category": "Forest",
+        "raw_amount": 1193931.0,
+        "percent_area": 32.63
+      },
+      {
+        "category": "Wetland",
+        "raw_amount": 911881.0,
+        "percent_area": 24.92
+      },
+      {
+        "category": "Developed",
+        "raw_amount": 767986.0,
+        "percent_area": 20.99
+      },
+      {
+        "category": "Agriculture",
+        "raw_amount": 393058.0,
+        "percent_area": 10.74
+      },
+      {
+        "category": "Grassland",
+        "raw_amount": 142493.0,
+        "percent_area": 3.89
+      },
+      {
+        "category": "Water",
+        "raw_amount": 116634.0,
+        "percent_area": 3.19
+      },
+      {
+        "category": "Shrub",
+        "raw_amount": 106355.0,
+        "percent_area": 2.91
+      },
+      {
+        "category": "Barren",
+        "raw_amount": 26978.0,
+        "percent_area": 0.74
+      }
+    ],
+    "source": {
+      "type": "postgres",
+      "table": "flai.tbllandcover",
+      "query_role": "county_land_cover_distribution"
+    }
+  },
+  "immutable_constraints": {
+    "locked_fields": [
+      "requirement",
+      "retrieval_snapshot.resolved_location",
+      "retrieval_snapshot.records",
+      "retrieval_snapshot.source"
+    ],
+    "percentages_are_independently_rounded": true,
+    "displayed_percentage_sum": 100.01,
+    "renormalization_allowed": false,
+    "llm_may_generate_missing_values": false
+  }
+}

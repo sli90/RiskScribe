@@ -1,0 +1,881 @@
+{
+  "authority": "openai_llm",
+  "method": "responses_api_structured_output",
+  "model": "gpt-5.6-sol",
+  "prompt_version": "shape_aware_v15_compact_controlled_fact_safe_data_semantics_batch_novelty",
+  "prompt_profile": "compact",
+  "design_context_sha256": "7cf205023508198667aefebc89530bef8e45a5e75a7e0c4250b6e562d8dc5cab",
+  "fact_safe_decoration_brief_sha256": "6fc98ca0ae3ec1b3705b78dc71bc44ae9a4df999106513c94e7bc8c74f262fc9",
+  "fact_safe_decoration_brief": {
+    "schema": "clearvis_fact_safe_decoration_semantics_v1",
+    "request_semantics": {
+      "topic": "land_cover",
+      "request_type": "risk_brief",
+      "action_terms": [
+        {
+          "term": "land_cover_distribution",
+          "kind": "topic"
+        },
+        {
+          "term": "land_cover",
+          "kind": "retrieval_trigger"
+        },
+        {
+          "term": "land_use",
+          "kind": "retrieval_trigger"
+        },
+        {
+          "term": "distribution",
+          "kind": "retrieval_trigger"
+        }
+      ],
+      "hazards": [],
+      "audience": [
+        "general_public"
+      ],
+      "time_bucket": "current",
+      "relative_window": null,
+      "location": {
+        "type": "county",
+        "name": "Mobile",
+        "state": "AL"
+      },
+      "locations": [
+        {
+          "type": "county",
+          "name": "Mobile",
+          "state": "AL"
+        }
+      ]
+    },
+    "data_targets": [
+      {
+        "target_id": "land_cover_distribution",
+        "label": "Land Cover Distribution",
+        "retrieval_kind": "categorical_distribution",
+        "time_scope": [
+          "current",
+          "historical"
+        ],
+        "density_band": "compact",
+        "field_semantics": [
+          {
+            "field": "area_sqmi",
+            "label": "area sqmi",
+            "role": "quantitative_measure_values_withheld",
+            "unit": "square miles"
+          },
+          {
+            "field": "category",
+            "label": "category",
+            "role": "categorical_dimension",
+            "unit": null
+          },
+          {
+            "field": "percent_area",
+            "label": "percent area",
+            "role": "quantitative_measure_values_withheld",
+            "unit": "percent"
+          },
+          {
+            "field": "raw_amount",
+            "label": "raw amount",
+            "role": "quantitative_measure_values_withheld",
+            "unit": null
+          }
+        ],
+        "unordered_category_vocabularies": {
+          "category": [
+            "Agriculture",
+            "Barren",
+            "Developed",
+            "Forest",
+            "Grassland",
+            "Shrub",
+            "Water",
+            "Wetland"
+          ]
+        },
+        "source_semantics": {
+          "provider_type": "postgres",
+          "query_role": "county_land_cover_distribution"
+        }
+      }
+    ],
+    "multi_target": false,
+    "semantic_use_policy": {
+      "purpose": "motif_material_palette_and_visual_rhythm_only",
+      "raw_records_received": false,
+      "numeric_measurements_received": false,
+      "row_order_received": false,
+      "rankings_or_dominance_received": false,
+      "status_values_received": false,
+      "category_vocabularies_are_unordered": true,
+      "factual_encoding_authority": false
+    }
+  },
+  "response_id": "resp_08e703b27ef0a455006a61aca7d38c8194b95cbaf97750e21c",
+  "attempt_count": 2,
+  "layout_attempt_count": 1,
+  "style_attempt_count": 1,
+  "generation_elapsed_seconds": 54.898,
+  "attempt_elapsed_seconds": [
+    10.377,
+    44.513
+  ],
+  "parse_failure_count": 0,
+  "usage": {
+    "input_tokens": 10491,
+    "output_tokens": 3544,
+    "total_tokens": 14035
+  },
+  "layout_generation": {
+    "status": "generated",
+    "model": "gpt-5.6-sol",
+    "prompt_version": "layout_refinement_v9_compact_controlled_capacity_aware",
+    "response_id": "resp_07d3eb9acd2081ef006a61ac9de8e48196b4324b5d92c41dd8",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 10.382,
+    "audit": {
+      "status": "pass",
+      "strategy": "visual_dominant",
+      "template_relationship": "controlled",
+      "hierarchy_rationale": "Preserves the scaffold’s top KPI lane, left headline/context lane, and right context/chart/action lane. The headline carries the editorial entry point, while the chart receives primary evidence emphasis and sufficient compiler-owned marking",
+      "changed_region_count": 0,
+      "controlled_noop_accepted": true,
+      "controlled_noop_uses_base_compatibility_gate": true,
+      "mutable_region_count": 6,
+      "mean_iou_with_base_layout": 1.0,
+      "maximum_allowed_edge_shift": 0.125,
+      "maximum_observed_edge_shift": 0.0,
+      "maximum_allowed_center_shift": 0.05,
+      "maximum_observed_center_shift": 0.0,
+      "maximum_allowed_dimension_change": 0.15,
+      "maximum_observed_dimension_change": 0.0,
+      "source_edge_distance_enforced": true,
+      "structural_reference_mode": false,
+      "controlled_layout_mode": true,
+      "source_spatial_relationships_preserved": true,
+      "topology_audit": {
+        "status": "pass",
+        "relationship_count": 15,
+        "relationships": [
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "00_hook_headline",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "left_of",
+            "second": "02_evidence_chart",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "left_of",
+            "second": "03_context_narrative_1",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "above",
+            "second": "04_context_narrative_2",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.301167,
+            "required_gap": 0.008,
+            "render_gap": 0.301167,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "02_evidence_chart",
+            "base_gap": 0.138474,
+            "required_gap": 0.008,
+            "render_gap": 0.138474,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "03_context_narrative_1",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "04_context_narrative_2",
+            "base_gap": 0.496204,
+            "required_gap": 0.008,
+            "render_gap": 0.496204,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.553739,
+            "required_gap": 0.008,
+            "render_gap": 0.553739,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.783371,
+            "required_gap": 0.008,
+            "render_gap": 0.783371,
+            "passed": true
+          },
+          {
+            "first": "03_context_narrative_1",
+            "relation": "above",
+            "second": "02_evidence_chart",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "02_evidence_chart",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "03_context_narrative_1",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.429265,
+            "required_gap": 0.008,
+            "render_gap": 0.429265,
+            "passed": true
+          },
+          {
+            "first": "04_context_narrative_2",
+            "relation": "left_of",
+            "second": "05_action_guidance",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "04_context_narrative_2",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          }
+        ],
+        "failures": [],
+        "minimum_orthogonal_overlap_fraction": 0.2,
+        "maximum_center_shift": 0.05,
+        "maximum_dimension_change": 0.15
+      },
+      "geometry_frozen_after_validation": true,
+      "decorative_whitespace_delegated_to_design_plate": false,
+      "reserved_image_region_protected": true,
+      "locked_binding_ids": [
+        "06_source_footer"
+      ],
+      "region_treatments": {
+        "00_hook_headline": {
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "hero"
+        },
+        "01_hook_kpi": {
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "02_evidence_chart": {
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "primary"
+        },
+        "03_context_narrative_1": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "04_context_narrative_2": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "quiet"
+        },
+        "05_action_guidance": {
+          "surface": "accent_rule",
+          "accent_role": "highlight",
+          "emphasis": "supporting"
+        }
+      },
+      "source_layout_mode": "template_elastic",
+      "source_layout_document_id": "010_22-331327-HUS-small-infographic-Hospital-use"
+    }
+  },
+  "style_generation": {
+    "status": "generated",
+    "model": "gpt-5.6-sol",
+    "response_id": "resp_08e703b27ef0a455006a61aca7d38c8194b95cbaf97750e21c",
+    "attempt_count": 1,
+    "attempt_elapsed_seconds": [
+      44.513
+    ],
+    "parse_failure_count": 0
+  },
+  "plan": {
+    "design_name": "Coastal Land Mosaic Editorial",
+    "rationale": "An open, figure-led editorial treatment for a compact part-to-whole land-cover brief. Coastal contour lines, field-sample geometry, and planning marks create a Mobile County atmosphere without depicting measurements, rankings, locations, or category dominance. The eight chart97c2",
+    "palette": {
+      "paper": "#F4F8F7",
+      "surface": "#FFFFFF",
+      "plot": "#F0F6F5",
+      "ink": "#15232B",
+      "muted": "#4B5B62",
+      "primary": "#176B68",
+      "secondary": "#B4532A",
+      "highlight": "#C58B16",
+      "line": "#9FB5B3",
+      "grid": "#D5E1DF",
+      "chart_colors": [
+        "#176B68",
+        "#2F6B3C",
+        "#B4532A",
+        "#C58B16",
+        "#315B8A",
+        "#7A4E8D",
+        "#8A5A2B",
+        "#397B86"
+      ]
+    },
+    "background": {
+      "pattern": "contour_lines",
+      "density": 3,
+      "opacity": 0.14,
+      "atmosphere": "layered"
+    },
+    "panels": {
+      "style": "flat",
+      "corner_radius": 16.0,
+      "border_width": 0.0,
+      "silhouette": "organic",
+      "material": "wash",
+      "depth": "flat"
+    },
+    "typography": {
+      "font_family": "Segoe UI",
+      "headline_font_family": "Georgia",
+      "body_font_family": "Segoe UI",
+      "headline_weight": 700,
+      "body_weight": 400
+    },
+    "composition": {
+      "visual_language": "editorial",
+      "headline_scale": "masthead",
+      "kpi_treatment": "editorial_statement",
+      "context_treatment": "editorial_caption",
+      "action_treatment": "open_checks",
+      "chart_treatment": "editorial_bleed",
+      "visual_rhythm": "asymmetric"
+    },
+    "chart_style": {
+      "plot_surface": "open",
+      "plot_corner_radius": 12.0,
+      "frame_accent": "none",
+      "grid_mode": "minimal",
+      "grid_weight": "hairline",
+      "axis_emphasis": "quiet",
+      "line_weight": "standard",
+      "line_marker": "none",
+      "series_label_mode": "direct",
+      "marker_scale": "medium",
+      "mark_opacity": 0.94,
+      "value_label_emphasis": "strong",
+      "treemap_spacing": "balanced",
+      "bubble_outline": "surface",
+      "map_marker": "ring"
+    },
+    "decorative_elements": [
+      {
+        "primitive": "stripe_cluster",
+        "x": 0.055,
+        "y": 0.075,
+        "width": 0.07,
+        "height": 0.015,
+        "rotation": 0.0,
+        "color_role": "primary",
+        "opacity": 0.22,
+        "stroke_width": 1.0,
+        "repetitions": 4
+      },
+      {
+        "primitive": "circle",
+        "x": 0.935,
+        "y": 0.085,
+        "width": 0.035,
+        "height": 0.035,
+        "rotation": 0.0,
+        "color_role": "highlight",
+        "opacity": 0.18,
+        "stroke_width": 1.5,
+        "repetitions": 1
+      },
+      {
+        "primitive": "line",
+        "x": 0.97,
+        "y": 0.48,
+        "width": 0.045,
+        "height": 0.2,
+        "rotation": 0.0,
+        "color_role": "line",
+        "opacity": 0.24,
+        "stroke_width": 1.0,
+        "repetitions": 1
+      },
+      {
+        "primitive": "dot_cluster",
+        "x": 0.075,
+        "y": 0.89,
+        "width": 0.07,
+        "height": 0.055,
+        "rotation": 0.0,
+        "color_role": "secondary",
+        "opacity": 0.16,
+        "stroke_width": 1.0,
+        "repetitions": 6
+      },
+      {
+        "primitive": "line",
+        "x": 0.88,
+        "y": 0.965,
+        "width": 0.12,
+        "height": 0.01,
+        "rotation": 0.0,
+        "color_role": "primary",
+        "opacity": 0.24,
+        "stroke_width": 2.0,
+        "repetitions": 1
+      }
+    ],
+    "thematic_background": {
+      "concept": "Abstract coastal contours and parcel-like edge traces suggesting land, water, and wetland interfaces without geographic or quantitative encoding.",
+      "color_role": "primary",
+      "opacity": 0.14,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 675\"><path d=\"M0 82 C42 54 86 59 126 31 C156 11 188 8 222 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M0 118 C52 88 91 96 142 62 C174 41 207 35 252 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M1010 0 C1042 24 1082 24 1110 53 C1141 85 1168 82 1200 105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M1200 214 C1168 197 1140 212 1112 191 C1085 171 1082 136 1045 124\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M1200 565 C1161 540 1127 552 1097 577 C1066 602 1038 627 994 641\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M0 530 C36 514 65 524 91 550 C119 578 151 598 198 606\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"1147\" cy=\"45\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"38\" r=\"7\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"916\" y1=\"660\" x2=\"1180\" y2=\"660\" stroke=\"currentColor\" stroke-width=\"1\"/><polyline points=\"1168,310 1190,329 1172,349 1196,371\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>"
+    },
+    "thematic_icons": {
+      "page_top_right": {
+        "semantic_role": "topic: varied land-cover surfaces",
+        "color_role": "primary",
+        "opacity": 0.32,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M16 70 C28 51 38 55 48 36 C57 20 75 18 84 20 C83 40 74 58 57 67 C42 75 27 73 16 70 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M24 68 C39 59 51 48 70 29\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M45 52 C39 45 34 41 28 39\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"50\" y1=\"49\" x2=\"69\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"77\" cy=\"76\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      "kpi_watermark": {
+        "semantic_role": "data context: categorical area sample",
+        "color_role": "secondary",
+        "opacity": 0.2,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect x=\"16\" y=\"18\" width=\"56\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M16 44 C29 38 40 49 51 43 C60 38 66 35 72 37 M43 18 C39 32 47 42 42 55 C39 64 41 70 44 74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"67\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"79\" y1=\"78\" x2=\"90\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"5\"/></svg>"
+      },
+      "actions_watermark": {
+        "semantic_role": "planning and action: review route and confirm steps",
+        "color_role": "highlight",
+        "opacity": 0.24,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M14 25 L38 16 L62 25 L86 16 L86 75 L62 84 L38 75 L14 84 Z M38 16 L38 75 M62 25 L62 84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M25 58 C35 48 43 52 50 43 C58 33 67 36 74 29\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><polyline points=\"64,61 71,68 84,52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><circle cx=\"25\" cy=\"58\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      }
+    },
+    "layout_composition": {
+      "strategy": "visual_dominant",
+      "template_relationship": "controlled",
+      "hierarchy_rationale": "Preserves the scaffold’s top KPI lane, left headline/context lane, and right context/chart/action lane. The headline carries the editorial entry point, while the chart receives primary evidence emphasis and sufficient compiler-owned marking",
+      "regions": [
+        {
+          "binding_id": "00_hook_headline",
+          "x1": 0.035,
+          "y1": 0.192333,
+          "x2": 0.471667,
+          "y2": 0.660537,
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "hero"
+        },
+        {
+          "binding_id": "01_hook_kpi",
+          "x1": 0.036667,
+          "y1": 0.093333,
+          "x2": 0.963333,
+          "y2": 0.178333,
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        {
+          "binding_id": "02_evidence_chart",
+          "x1": 0.498333,
+          "y1": 0.316807,
+          "x2": 0.965,
+          "y2": 0.718072,
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "primary"
+        },
+        {
+          "binding_id": "03_context_narrative_1",
+          "x1": 0.498333,
+          "y1": 0.192333,
+          "x2": 0.965,
+          "y2": 0.302807,
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        {
+          "binding_id": "04_context_narrative_2",
+          "x1": 0.035,
+          "y1": 0.674537,
+          "x2": 0.471667,
+          "y2": 0.947704,
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "quiet"
+        },
+        {
+          "binding_id": "05_action_guidance",
+          "x1": 0.498333,
+          "y1": 0.732072,
+          "x2": 0.965,
+          "y2": 0.947704,
+          "surface": "accent_rule",
+          "accent_role": "highlight",
+          "emphasis": "supporting"
+        }
+      ]
+    }
+  },
+  "plan_sha256": "22f247b66cb3d882f7cc66f44e7bd070957499d668b5d91ac69df5ca028798de",
+  "validation": {
+    "status": "pass",
+    "contrast_ratios": {
+      "ink_on_paper": 15.007,
+      "ink_on_surface": 16.065,
+      "ink_on_plot": 14.693,
+      "muted_on_surface": 7.066,
+      "muted_on_plot": 6.462
+    },
+    "chart_color_count": 8,
+    "accent_hue_family_count": 2,
+    "chart_hue_family_count": 5,
+    "batch_palette_novelty": {
+      "status": "pass",
+      "passed": true,
+      "history_count": 0,
+      "minimum_primary_hue_distance_required": 0.0,
+      "minimum_primary_hue_distance_observed": null,
+      "primary_hue_degrees": 177.857,
+      "primary_hue_distances": [],
+      "primary_hue_novelty_passed": true,
+      "style_signature": {
+        "paper": "#f4f8f7",
+        "material": "wash",
+        "silhouette": "organic",
+        "atmosphere": "layered",
+        "headline_font_family": "Georgia",
+        "body_font_family": "Segoe UI",
+        "visual_rhythm": "asymmetric"
+      },
+      "duplicate_style_signature_case_ids": [],
+      "complete_style_signature_novelty_passed": true,
+      "method": "batch_primary_hue_and_complete_style_signature_v1"
+    },
+    "chart_style_validated": true,
+    "chart_style_tokens": {
+      "plot_surface": "open",
+      "plot_corner_radius": 12.0,
+      "frame_accent": "none",
+      "grid_mode": "minimal",
+      "grid_weight": "hairline",
+      "axis_emphasis": "quiet",
+      "line_weight": "standard",
+      "line_marker": "none",
+      "series_label_mode": "direct",
+      "marker_scale": "medium",
+      "mark_opacity": 0.94,
+      "value_label_emphasis": "strong",
+      "treemap_spacing": "balanced",
+      "bubble_outline": "surface",
+      "map_marker": "ring"
+    },
+    "editorial_surface_tokens": {
+      "style": "flat",
+      "corner_radius": 16.0,
+      "border_width": 0.0,
+      "silhouette": "organic",
+      "material": "wash",
+      "depth": "flat"
+    },
+    "selected_chart_surface": "open",
+    "decorative_element_count": 5,
+    "thematic_background_validated": true,
+    "thematic_icon_count": 3,
+    "creative_layout_enabled": true,
+    "creative_layout_validated": true,
+    "creative_layout_audit": {
+      "status": "pass",
+      "strategy": "visual_dominant",
+      "template_relationship": "controlled",
+      "hierarchy_rationale": "Preserves the scaffold’s top KPI lane, left headline/context lane, and right context/chart/action lane. The headline carries the editorial entry point, while the chart receives primary evidence emphasis and sufficient compiler-owned marking",
+      "changed_region_count": 0,
+      "controlled_noop_accepted": true,
+      "controlled_noop_uses_base_compatibility_gate": true,
+      "mutable_region_count": 6,
+      "mean_iou_with_base_layout": 1.0,
+      "maximum_allowed_edge_shift": 0.125,
+      "maximum_observed_edge_shift": 0.0,
+      "maximum_allowed_center_shift": 0.05,
+      "maximum_observed_center_shift": 0.0,
+      "maximum_allowed_dimension_change": 0.15,
+      "maximum_observed_dimension_change": 0.0,
+      "source_edge_distance_enforced": true,
+      "structural_reference_mode": false,
+      "controlled_layout_mode": true,
+      "source_spatial_relationships_preserved": true,
+      "topology_audit": {
+        "status": "pass",
+        "relationship_count": 15,
+        "relationships": [
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "00_hook_headline",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "left_of",
+            "second": "02_evidence_chart",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "left_of",
+            "second": "03_context_narrative_1",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "above",
+            "second": "04_context_narrative_2",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "00_hook_headline",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.301167,
+            "required_gap": 0.008,
+            "render_gap": 0.301167,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "02_evidence_chart",
+            "base_gap": 0.138474,
+            "required_gap": 0.008,
+            "render_gap": 0.138474,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "03_context_narrative_1",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "04_context_narrative_2",
+            "base_gap": 0.496204,
+            "required_gap": 0.008,
+            "render_gap": 0.496204,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.553739,
+            "required_gap": 0.008,
+            "render_gap": 0.553739,
+            "passed": true
+          },
+          {
+            "first": "01_hook_kpi",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.783371,
+            "required_gap": 0.008,
+            "render_gap": 0.783371,
+            "passed": true
+          },
+          {
+            "first": "03_context_narrative_1",
+            "relation": "above",
+            "second": "02_evidence_chart",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "02_evidence_chart",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          },
+          {
+            "first": "03_context_narrative_1",
+            "relation": "above",
+            "second": "05_action_guidance",
+            "base_gap": 0.429265,
+            "required_gap": 0.008,
+            "render_gap": 0.429265,
+            "passed": true
+          },
+          {
+            "first": "04_context_narrative_2",
+            "relation": "left_of",
+            "second": "05_action_guidance",
+            "base_gap": 0.026666,
+            "required_gap": 0.008,
+            "render_gap": 0.026666,
+            "passed": true
+          },
+          {
+            "first": "04_context_narrative_2",
+            "relation": "above",
+            "second": "06_source_footer",
+            "base_gap": 0.014,
+            "required_gap": 0.008,
+            "render_gap": 0.014,
+            "passed": true
+          }
+        ],
+        "failures": [],
+        "minimum_orthogonal_overlap_fraction": 0.2,
+        "maximum_center_shift": 0.05,
+        "maximum_dimension_change": 0.15
+      },
+      "geometry_frozen_after_validation": true,
+      "decorative_whitespace_delegated_to_design_plate": false,
+      "reserved_image_region_protected": true,
+      "locked_binding_ids": [
+        "06_source_footer"
+      ],
+      "region_treatments": {
+        "00_hook_headline": {
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "hero"
+        },
+        "01_hook_kpi": {
+          "surface": "accent_rule",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "02_evidence_chart": {
+          "surface": "open",
+          "accent_role": "primary",
+          "emphasis": "primary"
+        },
+        "03_context_narrative_1": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "supporting"
+        },
+        "04_context_narrative_2": {
+          "surface": "open",
+          "accent_role": "secondary",
+          "emphasis": "quiet"
+        },
+        "05_action_guidance": {
+          "surface": "accent_rule",
+          "accent_role": "highlight",
+          "emphasis": "supporting"
+        }
+      },
+      "source_layout_mode": "template_elastic",
+      "source_layout_document_id": "010_22-331327-HUS-small-infographic-Hospital-use"
+    },
+    "svg_sanitizer": "text_free_allowlist_v1",
+    "validator_action": "accept_or_reject_only"
+  },
+  "retrieved_records_received": false,
+  "content_payloads_received": false,
+  "fact_safe_decoration_brief_received": true,
+  "unordered_category_vocabulary_received": true,
+  "numeric_measurements_received": false,
+  "row_order_received": false,
+  "rankings_or_dominance_received": false,
+  "status_values_received": false,
+  "layout_change_authority": "bounded_topology_preserving_geometry",
+  "chart_style_change_authority": "bounded_presentation_tokens",
+  "chart_data_change_authority": false,
+  "chart_encoding_change_authority": false,
+  "creative_layout_enabled": true,
+  "structural_reference_layout": false,
+  "controlled_layout": true,
+  "revision_requested": false,
+  "revision_prompt_version": null,
+  "revision_context_sha256": null,
+  "hand_authored_style_presets": false,
+  "aesthetic_batch_context": null,
+  "aesthetic_batch_context_sha256": null
+}

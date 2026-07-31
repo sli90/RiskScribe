@@ -9,6 +9,7 @@ recursive-include discovery *.py *.md
 recursive-include runtime *.py *.md
 recursive-include baselines *.py *.md
 recursive-include evaluation *.py *.md
+recursive-include examples *.md *.json *.png *.svg
 recursive-include tests *.py
 include docker-compose.yml
 include requirements.txt

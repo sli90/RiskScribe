@@ -49,6 +49,20 @@ class BaselineInputTests(unittest.TestCase):
         self.assertNotIn("options", payload)
         self.assertNotIn("models", payload)
 
+    def test_reference_example_uses_the_baseline_input_contract(self) -> None:
+        payload = load_payload(
+            ROOT
+            / "examples"
+            / "mobile_land_cover_reference"
+            / "input.json"
+        )
+        self.assertEqual(
+            payload["requirement"],
+            "What is the land cover distribution in Mobile County, Alabama?",
+        )
+        self.assertEqual(len(payload["factual_content"]["records"]), 8)
+        self.assertNotIn("retrieval_snapshot", payload)
+
     def test_missing_factual_content_is_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "invalid.json"
