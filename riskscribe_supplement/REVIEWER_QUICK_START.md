@@ -19,6 +19,16 @@ can be inspected without Docker or API calls. It includes the user requirement,
 retrieved records, structured output data, exact PNG/SVG, mutable background,
 immutable registry, and render manifest.
 
+Replay and verify its exact paired output:
+
+```powershell
+python runtime/replay_reference.py `
+  examples/mobile_land_cover_reference/input.json
+```
+
+This replay does not call an image model. The direct image-generation baseline
+in Section 2 intentionally creates a new, nondeterministic comparison image.
+
 ## 1. One-Time Setup
 
 ### Windows PowerShell

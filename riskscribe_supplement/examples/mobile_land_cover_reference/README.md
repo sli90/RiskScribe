@@ -66,17 +66,14 @@ nondeterministic. Pixel-identical regeneration requires reusing
 `layers/mutable_background.png`; a new image-model call can produce a visually
 similar but not pixel-identical plate.
 
-This is a full RiskScribe reference output, not the direct image-generation
-baseline.
-
-The same requirement and displayed facts can be passed to the direct baseline
-for comparison:
+This is a frozen pre-review RiskScribe output, not the direct image-generation
+baseline. Replay and verify the exact paired result from the supplement root:
 
 ```powershell
-python baselines/run_image_gen.py `
+python runtime/replay_reference.py `
   examples/mobile_land_cover_reference/input.json `
-  --output-dir outputs/baselines/mobile_land_cover_reference
+  --output-dir outputs/references/mobile_land_cover_reference
 ```
 
-That command creates a new baseline image. It does not recreate the frozen
-RiskScribe SVG composition or guarantee the same background.
+This replay validates every bundled artifact hash and copies the exact PNG and
+SVG. It performs no image generation and does not rerun the full pipeline.
