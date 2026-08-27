@@ -37,7 +37,11 @@ ClearVis walks a user through a constrained workflow:
 6. Confirm a ranked layout framework from the LayoutBank  
 7. Confirm a ranked variant inside that framework  
 8. Review the bound scaffold (region assignments + warnings)  
-9. Export scaffold JSON (pixel renderer / PNG-SVG export is future work)
+9. Generate the first SVG/PNG draft using immutable content and bounded mutable decoration  
+10. Run independent semantic and visual reviews against predefined metrics and thresholds  
+11. Apply bounded corrections to mutable presentation elements, for up to two review rounds  
+12. Review the final status, unresolved findings, and immutable-content verification  
+13. Export the approved SVG/PNG and its provenance and review reports  
 
 ### Product principles
 
