@@ -1,0 +1,19 @@
+# ClearVis UI — implementation plan
+
+Owner: Margulan. Orchestrated by Claude (Fable) with Sonnet sub-agents. Commit after every stage.
+Stages marked **[needs mentor]** are deliberately left out until input arrives.
+
+| # | Stage | Deliverable | Status |
+|---|-------|-------------|--------|
+| 1 | Design tokens + shell | Inter font, teal palette in `globals.css`; `AppHeader` (logo, run title + DRAFT badge, save icon, avatar); 6-step horizontal `Stepper`; `WIZARD_STEPS` = request/data/chart/story/layout/preview | |
+| 2 | Mock data = walkthrough | `mock-api.ts` returns the Mobile County numbers: sources table (NLCD 2021 / USDA CDL / AL GAP), charts Treemap 92 / Voronoi 82 / Proportional Area 76, 5-role provenance binding, frameworks 1 (0.2189) / 0 (0.2838) / 3 (0.2861) / 2 (0.3182), variants figure-dominant (0.0589) / text-dominant, scaffold regions + 1 warning | |
+| 3 | Request screen | Prompt textarea + Detected fields (topic, location, request type, time scope, audience selects) + `Retrieve data` / `Save draft` | |
+| 4 | Data + Chart screen | Retrieved Data table with Verified badges; chart-type cards (Recommended badge, selected ring); "Why this fits" disclosure; `Confirm chart →` | |
+| 5 | Layout screen — right panel | "Select Framework": top-3 by Gower distance (rank 1 = REC, selected), silhouette thumbnails; "Select Variant" grid with Recalculating… state; `Continue to preview →` | |
+| 6 | Layout screen — left panel (Provenance) | 5-role cards per Figma: number, role, communicative job, block-type chips, content box, bound / not_available status. Built to the Figma as-is; content scope owned by Fabricio | |
+| 7 | Preview screen | Scaffold region grid (headline / KPI strip / chart 60% / context-map / action / source footer) + Preview Inspector (chart, framework, variant, data status, warnings) + `Approve preview` / `Regenerate binding` / Back | |
+| 8 | Polish + QA | `npm run build` + lint clean, keyboard/focus states, responsive down to 1024px, debug drawer kept behind a header toggle | |
+| 9 | API contract draft | `frontend/src/lib/api-types.ts` mirroring step1/2/3/4 JSON as described in the PDF + `docs/API.md` endpoint sketch | |
+| 10 | **[needs mentor]** Backend wrapper | FastAPI around `riskscribe_supplement/runtime/*.py`; needs the repo | blocked |
+| 11 | **[needs mentor]** Real fetch | Replace `mock-api.ts` with `fetch`; validate overrides against ranked candidates | blocked |
+| 12 | **[needs mentor]** Story-blocks replacement | Mentor said this section will be replaced — notify him when stage 6 is done | blocked |
