@@ -31,6 +31,7 @@ export function DebugDrawer() {
           variant="ghost"
           size="sm"
           className="text-slate-300 hover:bg-slate-800 hover:text-white"
+          aria-label="Close debug view"
           onClick={() => setShowDebug(false)}
         >
           <X className="h-4 w-4" />

@@ -44,3 +44,7 @@ Build the ClearVis UI in `frontend/` to match the Figma design, then connect it 
 - Work autonomously; skip anything that needs the mentor's input and note it in `PLAN.md` instead.
 - Long unattended runs: keep the laptop awake with `caffeinate -dimsu`.
 - Reference docs live in `docs/` (`framework-selection-explanation.pdf`, `figma/*.png`, `figma/story-blocks-old.png` = superseded Story Blocks design).
+
+## QA
+- `frontend/scripts/screenshots.mjs` drives the whole wizard headlessly with Playwright and screenshots each step (see header comment for how to run). Re-run it after UI changes; compare against `docs/figma/*.png`. Latest run is in `docs/screenshots/`.
+- Known mock limitation: framework/variant rankings are identical across the three scenarios (only the land-cover numbers are real). The backend will replace them.

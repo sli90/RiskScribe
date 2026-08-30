@@ -12,7 +12,7 @@ Stages marked **[needs mentor]** are deliberately left out until input arrives.
 | 5 | Layout screen — right panel | "Select Framework": top-3 by Gower distance (rank 1 = REC, selected), silhouette thumbnails; "Select Variant" grid with Recalculating… state; `Continue to preview →` | done |
 | 6 | Layout screen — left panel (Provenance) | 5-role cards per Figma: number, role, communicative job, block-type chips, content box, bound / not_available status. Built to the Figma as-is; content scope owned by Fabricio | done |
 | 7 | Preview screen | Scaffold region grid (headline / KPI strip / chart 60% / context-map / action / source footer) + Preview Inspector (chart, framework, variant, data status, warnings) + `Approve preview` / `Regenerate binding` / Back | done |
-| 8 | Polish + QA | `npm run build` + lint clean, keyboard/focus states, responsive down to 1024px, debug drawer kept behind a header toggle | |
+| 8 | Polish + QA | `npm run build` + lint clean, keyboard/focus states, responsive down to 1024px, debug drawer kept behind a header toggle | done (Playwright walkthrough, 3 scenarios, 1024px; screenshots in docs/screenshots) |
 | 9 | API contract draft | `frontend/src/lib/api-types.ts` mirroring step1/2/3/4 JSON as described in the PDF + `docs/API.md` endpoint sketch | draft done (verify vs real JSON) |
 | 10 | **[needs mentor]** Backend wrapper | FastAPI around `riskscribe_supplement/runtime/*.py`; needs the repo | blocked |
 | 11 | **[needs mentor]** Real fetch | Replace `mock-api.ts` with `fetch`; validate overrides against ranked candidates | blocked |
