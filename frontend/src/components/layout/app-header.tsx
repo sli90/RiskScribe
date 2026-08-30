@@ -3,45 +3,41 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useWizardStore } from "@/store/wizard-store";
-import { Bug, Layers3, RotateCcw } from "lucide-react";
+import { Bug, RotateCcw, Save } from "lucide-react";
+
+function toTitleCase(value: string) {
+  return value
+    .split(" ")
+    .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
+    .join(" ");
+}
 
 export function AppHeader() {
-  const { status, showDebug, setShowDebug, reset, result } = useWizardStore();
+  const { showDebug, setShowDebug, reset, result, entities } = useWizardStore();
+
+  const runTitle = entities
+    ? `${entities.location.split(",")[0]} ${toTitleCase(entities.topic)}`
+    : null;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-4 px-4 sm:px-6">
-        <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-teal-700 to-slate-900 text-white shadow-sm">
-            <Layers3 className="h-5 w-5" />
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="text-base font-semibold tracking-tight text-slate-900">
-                ClearVis
-              </span>
-              <Badge tone="teal">RiskScribe</Badge>
-            </div>
-            <p className="text-xs text-slate-500">
-              Fact-locked infographic generation
-            </p>
-          </div>
+    <header className="sticky top-0 z-40 h-16 border-b border-[#e5e7eb] bg-white">
+      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-12">
+        <div className="flex items-center gap-4">
+          <span className="text-lg font-semibold tracking-tight text-brand">
+            ClearVis
+          </span>
+          {runTitle && (
+            <>
+              <span className="h-6 w-px bg-[#e5e7eb]" />
+              <div className="flex items-center gap-2">
+                <span className="text-sm font-medium text-gray-900">{runTitle}</span>
+                <Badge tone="neutral">DRAFT</Badge>
+              </div>
+            </>
+          )}
         </div>
 
         <div className="flex items-center gap-2">
-          {result && (
-            <Badge
-              tone={
-                status === "degraded_needs_review"
-                  ? "warning"
-                  : status === "scaffold_bound"
-                    ? "success"
-                    : "info"
-              }
-            >
-              {status}
-            </Badge>
-          )}
           <Button
             variant="ghost"
             size="sm"
@@ -51,10 +47,21 @@ export function AppHeader() {
             <Bug className="h-4 w-4" />
             Debug
           </Button>
-          <Button variant="outline" size="sm" onClick={() => reset()}>
+          <Button variant="ghost" size="sm" onClick={() => reset()}>
             <RotateCcw className="h-4 w-4" />
             New run
           </Button>
+          <button
+            type="button"
+            aria-label="Save"
+            className="flex h-9 w-9 items-center justify-center rounded-lg text-gray-500 hover:bg-gray-100"
+          >
+            <Save className="h-4 w-4" />
+          </button>
+          {result && <span className="h-6 w-px bg-[#e5e7eb]" />}
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-xs font-semibold text-white">
+            JD
+          </div>
         </div>
       </div>
     </header>

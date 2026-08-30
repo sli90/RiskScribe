@@ -38,7 +38,7 @@ interface WizardState {
   reset: () => void;
 
   submitRequest: () => Promise<void>;
-  confirmEntitiesAndRun: () => Promise<void>;
+  retrieveData: () => Promise<void>;
   selectChart: (chartId: string) => Promise<void>;
   selectFramework: (frameworkId: string) => Promise<void>;
   selectVariant: (variantId: string) => Promise<void>;
@@ -110,11 +110,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
 
     // Block layout steps when degraded
     const next = WIZARD_STEPS[idx + 1];
-    const layoutSteps: WizardStepId[] = ["framework", "variant", "scaffold", "export"];
-    if (
-      result?.status === "degraded_needs_review" &&
-      layoutSteps.includes(next.id)
-    ) {
+    const blockedSteps: WizardStepId[] = ["layout", "preview"];
+    if (result?.status === "degraded_needs_review" && blockedSteps.includes(next.id)) {
       set({
         error:
           "Layout matching is blocked until data issues are resolved (degraded_needs_review).",
@@ -144,13 +141,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set({ loading: true, error: null, status: "parsing" });
     try {
       const entities = await parseRequest(request);
-      set({
-        entities,
-        loading: false,
-        status: "validated",
-        currentStep: "entities",
-        maxReachedIndex: Math.max(get().maxReachedIndex, stepIndex("entities")),
-      });
+      set({ entities, loading: false, status: "validated" });
     } catch (e) {
       set({
         loading: false,
@@ -160,20 +151,18 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     }
   },
 
-  confirmEntitiesAndRun: async () => {
+  retrieveData: async () => {
     const { request, entities } = get();
     if (!entities) return;
     set({ loading: true, error: null });
     try {
       const result = await runPipeline(request, entities);
-      const nextStep: WizardStepId =
-        result.status === "degraded_needs_review" ? "data" : "data";
       set({
         result,
         loading: false,
         status: result.status,
-        currentStep: nextStep,
-        maxReachedIndex: Math.max(get().maxReachedIndex, stepIndex(nextStep)),
+        currentStep: "data",
+        maxReachedIndex: Math.max(get().maxReachedIndex, stepIndex("data")),
       });
     } catch (e) {
       set({

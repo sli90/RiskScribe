@@ -1,66 +1,58 @@
 "use client";
 
 import { cn } from "@/lib/utils";
-import { WIZARD_STEPS, type WizardStepId } from "@/lib/types";
+import { WIZARD_STEPS } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
 import { Check } from "lucide-react";
 
 export function Stepper() {
-  const { currentStep, maxReachedIndex, goToStep, result } = useWizardStore();
+  const { currentStep, maxReachedIndex, goToStep } = useWizardStore();
   const currentIndex = WIZARD_STEPS.findIndex((s) => s.id === currentStep);
-  const degraded = result?.status === "degraded_needs_review";
-  const blocked: WizardStepId[] = ["framework", "variant", "scaffold", "export"];
 
   return (
-    <nav aria-label="Workflow steps" className="space-y-1">
-      <p className="mb-3 px-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-        Workflow
-      </p>
-      <ol className="space-y-1">
+    <nav aria-label="Workflow steps" className="border-b border-[#e5e7eb] bg-white">
+      <ol className="mx-auto flex h-14 max-w-[1440px] items-stretch px-12">
         {WIZARD_STEPS.map((step, index) => {
-          const isCurrent = step.id === currentStep;
           const isDone = index < currentIndex;
+          const isCurrent = step.id === currentStep;
           const isReachable = index <= maxReachedIndex;
-          const isBlocked = degraded && blocked.includes(step.id);
-          const disabled = !isReachable || isBlocked;
 
           return (
-            <li key={step.id}>
+            <li key={step.id} className="flex flex-1 items-stretch">
               <button
                 type="button"
-                disabled={disabled}
+                disabled={!isReachable}
                 onClick={() => goToStep(step.id)}
                 className={cn(
-                  "flex w-full items-start gap-3 rounded-xl px-3 py-2.5 text-left transition-colors",
-                  isCurrent && "bg-teal-50 ring-1 ring-teal-200",
-                  !isCurrent && isReachable && !isBlocked && "hover:bg-slate-50",
-                  disabled && "cursor-not-allowed opacity-45",
+                  "flex h-full shrink-0 items-center gap-2 px-4 text-sm transition-colors",
+                  isCurrent && "bg-brand-50 font-semibold text-brand",
+                  !isCurrent && isDone && "font-medium text-brand",
+                  !isCurrent && !isDone && "text-gray-400",
+                  isReachable && !isCurrent && "cursor-pointer hover:text-brand-dark",
+                  !isReachable && "cursor-not-allowed",
                 )}
               >
-                <span
-                  className={cn(
-                    "mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold",
-                    isDone && "bg-teal-700 text-white",
-                    isCurrent && "bg-teal-700 text-white",
-                    !isDone && !isCurrent && "bg-slate-100 text-slate-500",
-                  )}
-                >
-                  {isDone ? <Check className="h-3.5 w-3.5" /> : index + 1}
-                </span>
-                <span className="min-w-0">
+                {isDone ? (
+                  <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-white">
+                    <Check className="h-3 w-3" />
+                  </span>
+                ) : (
                   <span
                     className={cn(
-                      "block text-sm font-medium",
-                      isCurrent ? "text-teal-900" : "text-slate-800",
+                      "flex h-5 w-5 shrink-0 items-center justify-center rounded-full border text-xs",
+                      isCurrent ? "border-brand text-brand" : "border-gray-300 text-gray-400",
                     )}
                   >
-                    {step.shortLabel}
+                    {index + 1}
                   </span>
-                  <span className="block truncate text-xs text-slate-500">
-                    {step.description}
-                  </span>
-                </span>
+                )}
+                {step.label}
               </button>
+              {index < WIZARD_STEPS.length - 1 && (
+                <div
+                  className={cn("my-auto h-0.5 flex-1", isDone ? "bg-brand" : "bg-gray-200")}
+                />
+              )}
             </li>
           );
         })}

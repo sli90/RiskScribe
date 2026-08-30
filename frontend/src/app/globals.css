@@ -1,33 +1,25 @@
 @import "tailwindcss";
 
-:root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --font-sans: var(--font-inter);
+  --color-brand: #0d9488;
+  --color-brand-dark: #0f766e;
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-success: #059669;
+  --color-success-50: #ecfdf5;
+  --color-warn: #d97706;
+  --color-warn-50: #fef3c7;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  font-family: var(--font-sans), system-ui, sans-serif;
 }
 
 * {
   box-sizing: border-box;
-}
-
-/* Avoid complex arbitrary Tailwind values that can mismatch SSR/client HTML */
-.app-shell {
-  display: flex;
-  min-height: 100%;
-  flex-direction: column;
-  background: radial-gradient(ellipse at top, #f0fdfa 0%, #f8fafc 45%, #f1f5f9 100%);
 }
 
 .app-loading {
@@ -35,7 +27,7 @@ body {
   min-height: 100vh;
   align-items: center;
   justify-content: center;
-  background: #f8fafc;
-  color: #64748b;
+  background: #f9fafb;
+  color: #6b7280;
   font-size: 0.875rem;
 }
