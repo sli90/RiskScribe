@@ -13,13 +13,11 @@ import type {
   WizardOverrides,
 } from "./types";
 
-const EXAMPLE_PROMPTS = [
+export const EXAMPLE_PROMPTS = [
   "What is the land cover distribution in Mobile County, Alabama?",
   "Compare recent rainfall for Mobile and Baldwin Counties, Alabama.",
   "Create a public warning about tomorrow's rainfall in Tuscaloosa County, Alabama.",
 ];
-
-export { EXAMPLE_PROMPTS };
 
 type Scenario = "land_cover" | "rainfall_compare" | "rainfall_warning";
 

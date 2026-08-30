@@ -2,17 +2,14 @@
 
 Guided web UI for the **RiskScribe / ClearVis** fact-locked infographic workflow.
 
-This MVP implements the recommended user journey from `INPUT_OUTPUT.pdf`:
+The UI follows the Figma design (`../docs/figma/`) as a 6-step wizard:
 
-1. Enter request  
-2. Confirm topic, location, request type, and time  
-3. Review retrieved layers and data availability  
-4. Confirm recommended chart or choose a compatible subtype  
-5. Review/edit story blocks  
-6. Confirm framework  
-7. Confirm variant  
-8. Review bound scaffold  
-9. Export scaffold JSON (renderer is future work)
+1. Request  
+2. Data  
+3. Chart  
+4. Story (5-role provenance binding)  
+5. Layout (top-3 frameworks by fit distance + variants)  
+6. Preview (scaffold + inspector)  
 
 ## Stack
 
@@ -40,6 +37,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | `npm run build`| Production build         |
 | `npm run start`| Serve production build   |
 | `npm run lint` | ESLint                   |
+| `node scripts/screenshots.mjs <dir>` | Headless walkthrough screenshots (needs Playwright) |
 
 ## Project layout
 
@@ -47,12 +45,13 @@ Open [http://localhost:3000](http://localhost:3000).
 src/
   app/                 # Next.js routes
   components/
-    layout/            # Header, stepper, summary rail, debug drawer
-    steps/             # Wizard step screens
+    layout/            # Header, stepper, step heading, debug drawer
+    screens/           # request, data-chart, story-layout, preview
     ui/                # Buttons, cards, inputs
   lib/
     types.ts           # Pipeline + UI types
-    mock-api.ts        # Mock ClearVis pipeline
+    mock-api.ts        # Mock ClearVis pipeline (numbers match docs/framework-selection-explanation.pdf)
+    api-types.ts       # Draft wire types for the future HTTP API (docs/API.md)
     utils.ts
   store/
     wizard-store.ts    # Wizard state machine

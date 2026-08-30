@@ -48,12 +48,21 @@ function ChartThumbnail({ id, selected }: { id: string; selected: boolean }) {
       </svg>
     );
   }
-  // treemap (default)
+  if (id === "treemap") {
+    return (
+      <svg viewBox="0 0 100 60" className="h-[70px] w-[110px]">
+        <rect x="4" y="4" width="52" height="52" fill={fill} />
+        <rect x="60" y="4" width="36" height="24" fill={tint} />
+        <rect x="60" y="32" width="36" height="24" fill={tint} />
+      </svg>
+    );
+  }
+  // generic bars for every other chart id
   return (
     <svg viewBox="0 0 100 60" className="h-[70px] w-[110px]">
-      <rect x="4" y="4" width="52" height="52" fill={fill} />
-      <rect x="60" y="4" width="36" height="24" fill={tint} />
-      <rect x="60" y="32" width="36" height="24" fill={tint} />
+      <rect x="10" y="24" width="18" height="32" fill={fill} />
+      <rect x="41" y="8" width="18" height="48" fill={tint} />
+      <rect x="72" y="34" width="18" height="22" fill={tint} />
     </svg>
   );
 }

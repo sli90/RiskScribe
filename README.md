@@ -23,25 +23,30 @@ Use one of the example prompts in the UI (land cover, rainfall comparison, or pu
 | [`frontend/`](frontend/) | ClearVis web UI (Next.js) — guided wizard MVP |
 | [`LayoutBank/`](LayoutBank/) | Offline framework-bank construction pipeline |
 | [`INPUT_OUTPUT.pdf`](INPUT_OUTPUT.pdf) | ClearVis input/output and UI handoff |
+| [`docs/`](docs/) | Figma frames, screenshots, framework-selection walkthrough, draft API contract |
+| [`PLAN.md`](PLAN.md) | Implementation plan and stage status |
 | [`riskscribe_workflow.png`](riskscribe_workflow.png) | System architecture diagram |
 
 ## What ClearVis does
 
 ClearVis walks a user through a constrained workflow:
 
-1. Enter a plain-language request  
-2. Confirm topic, location, request type, and time  
-3. Review retrieved layers and data availability  
-4. Confirm a recommended chart (or another **compatible** subtype only)  
-5. Review fact-locked story blocks  
-6. Confirm a ranked layout framework from the LayoutBank  
-7. Confirm a ranked variant inside that framework  
-8. Review the bound scaffold (region assignments + warnings)  
-9. Generate the first SVG/PNG draft using immutable content and bounded mutable decoration  
-10. Run independent semantic and visual reviews against predefined metrics and thresholds  
-11. Apply bounded corrections to mutable presentation elements, for up to two review rounds  
-12. Review the final status, unresolved findings, and immutable-content verification  
-13. Export the approved SVG/PNG and its provenance and review reports  
+1. **Request** — plain-language prompt + detected fields (topic, location, request type, time scope, audience)  
+2. **Data** — retrieved sources, coverage, record counts, verification status  
+3. **Chart** — recommended chart subtype plus compatible alternatives only  
+4. **Story** — 5-role provenance binding (hook, evidence, context, action, source)  
+5. **Layout** — top-3 LayoutBank frameworks by fit distance (rank 1 recommended) and ranked variants  
+6. **Preview** — bound scaffold regions, inspector, unresolved warnings, approve/regenerate  
+
+Design: `docs/figma/` (Figma frames) · current build: `docs/screenshots/` · plan and status: `PLAN.md`
+
+Beyond the UI, the pipeline continues (see `riskscribe_supplement/`):
+
+7. Generate the first SVG/PNG draft using immutable content and bounded mutable decoration  
+8. Run independent semantic and visual reviews against predefined metrics and thresholds  
+9. Apply bounded corrections to mutable presentation elements, for up to two review rounds  
+10. Review the final status, unresolved findings, and immutable-content verification  
+11. Export the approved SVG/PNG and its provenance and review reports  
 
 ### Product principles
 

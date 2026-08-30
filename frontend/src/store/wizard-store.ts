@@ -12,7 +12,6 @@ import type {
   EntityFields,
   PipelineResult,
   PipelineStatus,
-  StoryRole,
   WizardStepId,
 } from "@/lib/types";
 import { WIZARD_STEPS } from "@/lib/types";
@@ -31,7 +30,6 @@ interface WizardState {
   setRequest: (value: string) => void;
   setShowDebug: (value: boolean) => void;
   setEntities: (entities: EntityFields) => void;
-  setStoryRoles: (roles: StoryRole[]) => void;
   goToStep: (step: WizardStepId) => void;
   goNext: () => void;
   goBack: () => void;
@@ -61,41 +59,11 @@ const initialState = {
 export const useWizardStore = create<WizardState>((set, get) => ({
   ...initialState,
 
-  setRequest: (value) => set({ request: value, error: null }),
+  // editing the prompt invalidates previously detected fields
+  setRequest: (value) =>
+    set((s) => ({ request: value, error: null, entities: value === s.request ? s.entities : null })),
   setShowDebug: (value) => set({ showDebug: value }),
   setEntities: (entities) => set({ entities }),
-  setStoryRoles: (roles) => {
-    const { result } = get();
-    if (!result) return;
-    set({
-      result: {
-        ...result,
-        storyRoles: roles,
-        scaffold: {
-          ...result.scaffold,
-          regions: result.scaffold.regions.map((region) => {
-            if (region.role === "headline") {
-              const hook = roles.find((r) => r.id === "hook_situation");
-              return { ...region, assignedContent: hook?.content ?? region.assignedContent };
-            }
-            if (region.role === "context") {
-              const ctx = roles.find((r) => r.id === "context");
-              return { ...region, assignedContent: ctx?.content ?? region.assignedContent };
-            }
-            if (region.role === "action") {
-              const act = roles.find((r) => r.id === "action");
-              return { ...region, assignedContent: act?.content ?? region.assignedContent };
-            }
-            if (region.role === "source") {
-              const src = roles.find((r) => r.id === "source");
-              return { ...region, assignedContent: src?.content ?? region.assignedContent };
-            }
-            return region;
-          }),
-        },
-      },
-    });
-  },
 
   goToStep: (step) => {
     const idx = stepIndex(step);
