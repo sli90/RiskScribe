@@ -1,0 +1,109 @@
+#!/usr/bin/env python
+"""Run RiskScribe Steps 1-5 for one request and print a single JSON document.
+
+Wraps the frozen pipeline in ../riskscribe_supplement without modifying it.
+Optional user overrides are validated against the run's own ranked candidates
+(INPUT_OUTPUT.pdf: choice is constrained to compatible candidates only).
+
+    python backend/pipeline_runner.py "What is the land cover distribution in Mobile County, Alabama?" \
+        [--chart "Voronoi Treemap"] [--framework 0] [--variant 0]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SUPPLEMENT = ROOT / "riskscribe_supplement"
+sys.path.insert(0, str(SUPPLEMENT / "src"))
+
+from clearvis.phase3_step1_entities import build_phase3_step1  # noqa: E402
+from clearvis.phase3_step2_story_spec import (  # noqa: E402
+    build_phase3_step2,
+    prepare_phase2_retrieval,
+)
+from clearvis.phase3_step3_framework_match import build_phase3_step3  # noqa: E402
+from clearvis.phase3_step4_variant_match import build_phase3_step4  # noqa: E402
+from clearvis.phase3_step45_visual_role_tagger import build_phase3_step45  # noqa: E402
+from clearvis.phase4_layout_preflight import select_compatible_layout  # noqa: E402
+
+EXAMPLE = SUPPLEMENT / "examples" / "mobile_land_cover_reference"
+
+
+def retrieval_override_for(request: str) -> dict | None:
+    # ponytail: only the bundled Mobile County snapshot is available offline;
+    # anything else needs the PostGIS service (set --retrieve to use it).
+    r = request.lower()
+    if "land cover" in r and "mobile" in r:
+        return json.loads((EXAMPLE / "retrieval_override.json").read_text())
+    return None
+
+
+def pick(rankings: list[dict], key: str, wanted: str | None, label: str) -> dict:
+    if wanted is None:
+        return rankings[0]
+    for item in rankings:
+        if str(item.get(key)) == str(wanted):
+            return item
+    raise SystemExit(f"{label} {wanted!r} is not among the ranked candidates: "
+                     f"{[str(i.get(key)) for i in rankings]}")
+
+
+def run(request: str, chart: str | None, framework: str | None, variant: str | None,
+        retrieve: bool) -> dict:
+    out: dict = {"request": request,
+                 "overrides": {"selected_chart_subtype": chart,
+                               "selected_framework_id": framework,
+                               "selected_variant_id": variant}}
+    override = retrieval_override_for(request)
+    out["step1"] = step1 = build_phase3_step1(request, use_llm=False, require_gazetteer=False)
+    prepared = prepare_phase2_retrieval(
+        raw_request=request, step1_payload=step1,
+        retrieve_data=retrieve and override is None,
+        retrieval_override=override, chart_subtype_choice=None)
+    phase2 = prepared["retrieval_payload"]
+    if chart is not None:
+        pick(phase2["chart_selection"].get("recommended_subtypes") or [], "subtype", chart, "chart subtype")
+        prepared = prepare_phase2_retrieval(
+            raw_request=request, step1_payload=step1,
+            retrieve_data=retrieve and override is None,
+            retrieval_override=override, chart_subtype_choice=chart)
+        phase2 = prepared["retrieval_payload"]
+    out["phase2"] = phase2
+    out["step2"] = step2 = build_phase3_step2(
+        step1_payload=step1, raw_request=request, prepared_retrieval=prepared,
+        use_llm_narrative=False, retrieve_data=False)
+    out["status"] = step2.get("status")
+    if step2.get("status") != "story_spec_ready":
+        return out
+
+    out["step3"] = step3 = build_phase3_step3(step2_payload=step2)
+    step3["selected_framework"] = pick(step3["framework_rankings"], "framework_id", framework, "framework")
+    out["step4"] = step4 = build_phase3_step4(step3_payload=step3)
+    step4["selected_variant"] = pick(step4["variant_rankings"], "variant_id_within_framework", variant, "variant")
+    out["step45"] = step45 = build_phase3_step45(step4_payload=step4, step2_payload=step2)
+    preflight = select_compatible_layout(
+        step2_payload=step2, step4_payload=step4, step45_payload=step45,
+        layout_policy="tolerant", tolerance=0.12, aesthetic_policy="report",
+        target_display_width=1200)
+    out["step5"] = step5 = preflight.get("selected_step5_payload")
+    out["status"] = (step5 or {}).get("status") or preflight.get("status")
+    return out
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("request")
+    p.add_argument("--chart")
+    p.add_argument("--framework")
+    p.add_argument("--variant")
+    p.add_argument("--retrieve", action="store_true", help="allow live PostGIS retrieval")
+    a = p.parse_args()
+    json.dump(run(a.request, a.chart, a.framework, a.variant, a.retrieve), sys.stdout)
+
+
+if __name__ == "__main__":
+    main()

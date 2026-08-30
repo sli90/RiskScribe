@@ -27,10 +27,16 @@ Build the ClearVis UI in `frontend/` to match the Figma design, then connect it 
 - `degraded_needs_review` blocks layout matching. Raw JSON stays in a developer/debug view only.
 - Backend request must accept optional `selected_chart_subtype`, `selected_framework_id`, `selected_variant_id`, each validated against the current run's ranked candidates.
 
+## Branch
+- **All work goes on the `AAAI-27` branch** (owner's instruction, 2026-08-30). Never commit to `main`.
+
 ## Backend
-- The pipeline lives in the `riskscribe_supplement` repo (not in this repo): `runtime/intent_parse.py`, `runtime/story_spec.py`, `runtime/selection.py`; outputs `step1_intent.json`, `step2_story_spec.json`, `step3_framework_match.json`, `step4_variant_match.json`.
-- `frontend/src/lib/mock-api.ts` is the current stand-in; replace with `fetch` calls once an HTTP API exists. Until then, mock data should mirror the walkthrough numbers above.
-- `LayoutBank/` here is the offline bank-construction pipeline only (no server).
+- The frozen pipeline is `riskscribe_supplement/` on `AAAI-27` (mentor's reproducibility package). **Do not modify it**; wrap it.
+- Setup: `cd riskscribe_supplement && /opt/homebrew/bin/python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e .` (Python 3.12 required; `.venv` is git-ignored).
+- Steps 1–5 run offline with no API keys or Docker via the programmatic API: `build_phase3_step1 → prepare_phase2_retrieval → build_phase3_step2(use_llm_narrative=False) → build_phase3_step3 → build_phase3_step4 → build_phase3_step45 → select_compatible_layout` (~1 s total). Only the Mobile County land-cover request has an offline retrieval snapshot (`examples/mobile_land_cover_reference/retrieval_override.json`); other requests need the PostGIS service and otherwise come back `degraded_needs_review`.
+- `backend/pipeline_runner.py` wraps that chain into one JSON document and applies the constrained overrides (`--chart`, `--framework`, `--variant`, validated against the run's rankings). The Next.js route `frontend/src/app/api/run/route.ts` spawns it.
+- Real JSON field names: `phase2.chart_selection.recommended_subtypes[{subtype,score,rank,reason}]`, `step2.story_spec.roles[{role,communicative_job,blocks[{block_type,content|items|chart_subtype,provenance_class,status}],status,optional}]`, `step3.framework_rankings[{framework_id,distance,member_count,framework_stability,framework_medoid_document_id,per_feature[]}]`, `step4.variant_rankings[{variant_id_within_framework,variant_label,distance,member_count}]`, `step5.content_bindings[{story_role,block_type,status,content_summary,region{bbox_norm}}]`, `step5.coverage_audit`.
+- `LayoutBank/` at the repo root is the older offline bank-construction pipeline only (no server); the supplement has its own copy of the bank under `data/layoutbank/`.
 
 ## Working style
 - Keep the existing Next.js 16 / Tailwind 4 / Zustand stack; re-skin and consolidate steps rather than rewrite.

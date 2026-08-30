@@ -14,6 +14,6 @@ Stages marked **[needs mentor]** are deliberately left out until input arrives.
 | 7 | Preview screen | Scaffold region grid (headline / KPI strip / chart 60% / context-map / action / source footer) + Preview Inspector (chart, framework, variant, data status, warnings) + `Approve preview` / `Regenerate binding` / Back | done |
 | 8 | Polish + QA | `npm run build` + lint clean, keyboard/focus states, responsive down to 1024px, debug drawer kept behind a header toggle | done (Playwright walkthrough, 3 scenarios, 1024px; screenshots in docs/screenshots) |
 | 9 | API contract draft | `frontend/src/lib/api-types.ts` mirroring step1/2/3/4 JSON as described in the PDF + `docs/API.md` endpoint sketch | draft done (verify vs real JSON) |
-| 10 | **[needs mentor]** Backend wrapper | FastAPI around `riskscribe_supplement/runtime/*.py`; needs the repo | blocked |
+| 10 | Backend wrapper | `backend/pipeline_runner.py` wraps `riskscribe_supplement` Steps 1–5 (offline, ~1 s) into one JSON with validated chart/framework/variant overrides | done |
 | 11 | **[needs mentor]** Real fetch | Replace `mock-api.ts` with `fetch`; validate overrides against ranked candidates | blocked |
 | 12 | **[needs mentor]** Story-blocks replacement | Mentor said this section will be replaced — notify him when stage 6 is done | blocked |
