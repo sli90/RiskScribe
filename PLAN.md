@@ -13,7 +13,7 @@ Stages marked **[needs mentor]** are deliberately left out until input arrives.
 | 6 | Layout screen — left panel (Provenance) | 5-role cards per Figma: number, role, communicative job, block-type chips, content box, bound / not_available status. Built to the Figma as-is; content scope owned by Fabricio | |
 | 7 | Preview screen | Scaffold region grid (headline / KPI strip / chart 60% / context-map / action / source footer) + Preview Inspector (chart, framework, variant, data status, warnings) + `Approve preview` / `Regenerate binding` / Back | |
 | 8 | Polish + QA | `npm run build` + lint clean, keyboard/focus states, responsive down to 1024px, debug drawer kept behind a header toggle | |
-| 9 | API contract draft | `frontend/src/lib/api-types.ts` mirroring step1/2/3/4 JSON as described in the PDF + `docs/API.md` endpoint sketch | |
+| 9 | API contract draft | `frontend/src/lib/api-types.ts` mirroring step1/2/3/4 JSON as described in the PDF + `docs/API.md` endpoint sketch | draft done (verify vs real JSON) |
 | 10 | **[needs mentor]** Backend wrapper | FastAPI around `riskscribe_supplement/runtime/*.py`; needs the repo | blocked |
 | 11 | **[needs mentor]** Real fetch | Replace `mock-api.ts` with `fetch`; validate overrides against ranked candidates | blocked |
 | 12 | **[needs mentor]** Story-blocks replacement | Mentor said this section will be replaced — notify him when stage 6 is done | blocked |
