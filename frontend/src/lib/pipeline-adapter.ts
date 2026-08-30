@@ -226,6 +226,9 @@ function buildVariants(raw: any): { variants: VariantCandidate[]; selectedVarian
 
 function buildScaffold(raw: any): { regions: VisualRegion[]; warnings: string[]; coverageOk: boolean } {
   const step5 = raw.step5;
+  if (!step5) {
+    return { regions: [], warnings: ["No compatible layout found for this framework/variant."], coverageOk: false };
+  }
   const bindings = step5.content_bindings ?? [];
   const regions: VisualRegion[] = bindings.map((b: any) => {
     const role = BLOCK_TYPE_ROLE[b.block_type] ?? STORY_ROLE_FALLBACK[b.story_role] ?? "context";

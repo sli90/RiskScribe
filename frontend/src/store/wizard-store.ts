@@ -161,8 +161,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
   },
 
   selectChart: async (chartId) => {
-    const { result, request } = get();
-    if (!result) return;
+    const { result, request, loading } = get();
+    if (!result || loading) return;
     set({ loading: true, error: null });
     try {
       const next = await api.runPipeline(request, result.entities, {
@@ -184,8 +184,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
   },
 
   selectFramework: async (frameworkId) => {
-    const { result, request } = get();
-    if (!result) return;
+    const { result, request, loading } = get();
+    if (!result || loading) return;
     set({ loading: true, error: null });
     try {
       const next = await api.runPipeline(request, result.entities, {
@@ -207,8 +207,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
   },
 
   selectVariant: async (variantId) => {
-    const { result, request } = get();
-    if (!result) return;
+    const { result, request, loading } = get();
+    if (!result || loading) return;
     set({ loading: true, error: null });
     try {
       const next = await api.runPipeline(request, result.entities, {

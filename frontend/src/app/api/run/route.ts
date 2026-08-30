@@ -17,8 +17,13 @@ interface RunBody {
 export async function POST(req: Request) {
   const body = (await req.json()) as RunBody;
   const { request, selected_chart_subtype, selected_framework_id, selected_variant_id } = body ?? {};
-  if (!request || typeof request !== "string") {
+  if (!request || typeof request !== "string" || !request.trim()) {
     return NextResponse.json({ error: "request is required" }, { status: 400 });
+  }
+  for (const override of [selected_chart_subtype, selected_framework_id, selected_variant_id]) {
+    if (override !== undefined && typeof override !== "string") {
+      return NextResponse.json({ error: "overrides must be strings" }, { status: 400 });
+    }
   }
 
   const pythonPath =
