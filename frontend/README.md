@@ -65,17 +65,14 @@ src/
 - **Degradation** — missing evidence blocks layout matching  
 - **Debug JSON** — available via the Debug button, not the default UX  
 
-## Backend handoff
+## Backend
 
-When a real API exists, replace `mock-api.ts` with fetches that accept:
+`POST /api/run` (`src/app/api/run/route.ts`) spawns `../backend/pipeline_runner.py`, which runs the
+frozen pipeline in `../riskscribe_supplement` (Python 3.12 venv required — see the root `CLAUDE.md`).
+`src/lib/pipeline-adapter.ts` maps the raw stage JSON to the UI types; `src/lib/mock-api.ts` remains
+as a fallback (`NEXT_PUBLIC_USE_MOCK=1`). Contract and env vars: `../docs/API.md`.
 
-```json
-{
-  "request": "...",
-  "selected_chart_subtype": "Treemap",
-  "selected_framework_id": "1",
-  "selected_variant_id": "1"
-}
+```bash
+cp .env.example .env.local   # then: npm run dev
+npm run test                 # adapter test against src/lib/fixtures/land-cover-run.json
 ```
-
-Selections must be validated against the current run’s ranked candidates.

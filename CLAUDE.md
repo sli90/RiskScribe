@@ -52,5 +52,6 @@ Build the ClearVis UI in `frontend/` to match the Figma design, then connect it 
 - Reference docs live in `docs/` (`framework-selection-explanation.pdf`, `figma/*.png`, `figma/story-blocks-old.png` = superseded Story Blocks design).
 
 ## QA
-- `frontend/scripts/screenshots.mjs` drives the whole wizard headlessly with Playwright and screenshots each step (see header comment for how to run). Re-run it after UI changes; compare against `docs/figma/*.png`. Latest run is in `docs/screenshots/`.
-- Known mock limitation: framework/variant rankings are identical across the three scenarios (only the land-cover numbers are real). The backend will replace them.
+- `frontend/scripts/screenshots.mjs` drives the whole wizard headlessly with Playwright **against the real pipeline** (dev server running, mock off) and screenshots each step plus a framework override and the degraded rainfall path. Re-run it after UI or adapter changes; compare against `docs/figma/*.png`. Latest run is in `docs/screenshots/`.
+- `npm run test` in `frontend/` checks the adapter against the frozen land-cover run fixture; update the fixture with `backend/pipeline_runner.py` output if the supplement changes.
+- Mock mode (`NEXT_PUBLIC_USE_MOCK=1`) still exists for demos without Python; its rainfall scenarios are invented, unlike the real pipeline which returns `degraded_needs_review` for them offline.

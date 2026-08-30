@@ -107,7 +107,7 @@ function VariantThumb({ silhouette }: { silhouette: VariantCandidate["silhouette
 }
 
 export function StoryLayoutScreen() {
-  const { result, currentStep, loading, selectFramework, selectVariant, goNext, goBack } =
+  const { result, currentStep, loading, error, selectFramework, selectVariant, goNext, goBack } =
     useWizardStore();
 
   if (!result) {
@@ -139,6 +139,7 @@ export function StoryLayoutScreen() {
           <button onClick={goBack} className="text-sm text-gray-500">
             Back
           </button>
+          {error && <p className="mr-4 self-center text-sm text-amber-700">{error}</p>}
           <Button onClick={goNext}>Continue to layout &rarr;</Button>
         </div>
       )}

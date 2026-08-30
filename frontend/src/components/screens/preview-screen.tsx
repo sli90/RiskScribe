@@ -25,7 +25,7 @@ function Slot({
   return (
     <div
       className={cn(
-        "flex flex-col items-center justify-center gap-1 rounded-md border-2 border-dashed px-3 text-center",
+        "flex min-w-0 flex-col items-center justify-center gap-1 overflow-hidden rounded-md border-2 border-dashed px-3 text-center",
         box,
         border,
         bg,
@@ -92,7 +92,7 @@ export function PreviewScreen() {
             bg="bg-[#ecfdf5]"
             text="text-emerald-700"
           />
-          <div className="grid grid-cols-[3fr_2fr] gap-3">
+          <div className="grid grid-cols-[minmax(0,3fr)_minmax(0,2fr)] gap-3">
             <Slot
               region={byRole("chart")}
               box="h-[400px]"
@@ -100,7 +100,7 @@ export function PreviewScreen() {
               bg="bg-[#eff6ff]"
               text="text-blue-600"
             />
-            <div className="flex flex-col gap-3">
+            <div className="flex min-w-0 flex-col gap-3">
               <Slot
                 region={byRole("context")}
                 box="h-[180px]"

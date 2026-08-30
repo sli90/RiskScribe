@@ -1,6 +1,6 @@
 # ClearVis UI — status report
 
-Date: 2026-08-29 · Branch: `main` · Owner: Margulan Baizhakyp
+Date: 2026-08-30 · Branch: `AAAI-27` (all work lives here; `main` is untouched) · Owner: Margulan Baizhakyp
 
 ## 1. Summary
 
@@ -8,8 +8,11 @@ The ClearVis frontend has been rebuilt to match the Figma design as a 6-step wiz
 (Request → Data → Chart → Story → Layout → Preview) and runs end-to-end on a mock pipeline whose
 numbers reproduce the mentor's Mobile County land-cover walkthrough exactly. Every stage that could be
 done without the mentor's input is finished, QA'd with a headless browser walkthrough, and committed.
-The remaining work is connecting the UI to the real RiskScribe pipeline (`riskscribe_supplement`),
-which we do not yet have access to, and the "story blocks" section the mentor said he will redefine.
+**Update 2026-08-30:** the mentor pointed us to `riskscribe_supplement/` on the `AAAI-27` branch. The UI
+is now connected to the real pipeline: Steps 1–5 run offline in ~1 s, reproduce the walkthrough numbers
+exactly (Treemap 92, Framework 1 at 0.2189, figure-dominant 0.0589), honour validated chart /
+framework / variant overrides, and surface `degraded_needs_review` for requests without data. What
+remains is the "story blocks" section the mentor said he will redefine, plus live-database retrieval.
 
 Net change since the previous MVP: 6 commits, 47 files, +1,457 / −1,763 lines (the app got smaller).
 
@@ -90,7 +93,25 @@ with chart / framework / variant / data status / unresolved warnings; *Approve p
 - Screenshots of the current build: `docs/screenshots/1-request.png … 6-preview.png`.
 - `npm run lint`, `npx tsc --noEmit`, `npm run build` all clean.
 
-### Stage 9 — API contract draft (`94df2de`)
+### Stage 10 — Backend runner (`0924fb0`)
+`backend/pipeline_runner.py` imports the frozen `riskscribe_supplement` package (never modified) and
+runs `build_phase3_step1 → prepare_phase2_retrieval → build_phase3_step2 (deterministic narrative) →
+build_phase3_step3 → build_phase3_step4 → build_phase3_step45 → select_compatible_layout`, printing one
+JSON document. `--chart/--framework/--variant` are validated against that run's rankings (exit 1
+otherwise), implementing the constrained-override rule from `INPUT_OUTPUT.pdf`. The Mobile County
+request uses the bundled `retrieval_override.json`; anything else needs PostGIS (`--retrieve`).
+
+### Stage 11 — UI on the real pipeline (this commit)
+- `frontend/src/app/api/run/route.ts` — `POST /api/run` spawns the runner (`PIPELINE_PYTHON` env).
+- `frontend/src/lib/pipeline-adapter.ts` — maps the raw stage JSON to `PipelineResult`; unit-tested
+  against `src/lib/fixtures/land-cover-run.json` (`npm run test`).
+- `frontend/src/lib/api.ts` + store — real API by default, `NEXT_PUBLIC_USE_MOCK=1` for the old mock.
+- Data step shows the retrieved targets and, on degraded runs, the audit's missing elements; Story step
+  shows why Layout is blocked; Preview grid uses the real LayoutBank region boxes (`bbox_norm` sizes).
+- Browser walkthrough re-run against the real backend (`docs/screenshots/`, including a framework
+  override and the degraded rainfall path) with zero console errors.
+
+### Stage 9 — API contract (`94df2de`, rewritten in stage 11)
 - `docs/API.md`: proposed endpoints (`POST /runs`, `/runs/{id}/story`, `/frameworks`, `/variants`,
   `/scaffold`) wrapping `intent_parse.py` / `story_spec.py` / `selection.py`, with override fields and
   the invalidation rules from `INPUT_OUTPUT.pdf`.
@@ -121,11 +142,8 @@ Headless check: `npx -y playwright@1.54 install chromium && node scripts/screens
 ## 5. To-do list
 
 ### A. Blocked on the mentor — ask him now
-1. **Get the `riskscribe_supplement` repository** (the one containing `runtime/intent_parse.py`,
-   `runtime/story_spec.py`, `runtime/selection.py`, and `examples/mobile_land_cover_reference/`).
-   Without it nothing in section B can start.
-2. **Confirm the real JSON field names** of `step1_intent.json`, `step2_story_spec.json`,
-   `step3_framework_match.json`, `step4_variant_match.json` so `api-types.ts` can be corrected.
+1. ~~Get the `riskscribe_supplement` repository~~ — done, it is on `AAAI-27`.
+2. ~~Confirm the real JSON field names~~ — done, read from the real output (see `CLAUDE.md`).
 3. **Story-blocks replacement.** He said the "Story Blocks" section will be replaced and to tell him when
    we reach it — we have. Send him `docs/screenshots/4-story.png` and `5-layout.png` and ask what the
    left panel should contain instead (Fabricio Gutierrez Juarez is assigned to help here).
@@ -135,22 +153,18 @@ Headless check: `npx -y playwright@1.54 install chromium && node scripts/screens
    know whether the backend will run online, offline with the frozen example, or both.
 6. **Which environment hosts the backend** (his machine, a server, Docker) — decides how the API is deployed.
 
-### B. Backend integration (stage 10–11, once A.1 arrives)
-7. Clone `riskscribe_supplement` next to this repo; reproduce the walkthrough
-   (`python runtime/intent_parse.py … --no-llm`, `run_steps23.py`) and confirm the numbers match the mock.
-8. Write a thin FastAPI (or Flask) wrapper around the three scripts per `docs/API.md`, keyed by `run_id`,
-   storing each run's intermediate JSON on disk.
-9. Add the override parameters (`selected_chart_subtype`, `selected_framework_id`, `selected_variant_id`)
-   and validate each against the current run's ranked candidates (the PDF says the pipeline does not
-   expose these yet — this is new backend code).
-10. Implement invalidation: chart change → re-run story/frameworks/variants/scaffold; framework change →
-    variants/scaffold; variant change → scaffold.
-11. Replace `mock-api.ts` with `fetch` calls (`NEXT_PUBLIC_API_URL`), map the real JSON to the UI types
-    (or adjust the UI types to the real JSON), keep the mock behind an env flag for offline demos.
-12. Handle `degraded_needs_review` from the real pipeline: block Layout/Preview steps and surface the
-    audit issues on the Data step (store logic exists; UI copy needs the real issue text).
-13. End-to-end test with the frozen Mobile County example: UI numbers must equal the PDF's.
-14. CORS, error states (backend down, timeout), loading states for the slower real steps.
+### B. Backend integration — done (stages 10–11); what is left
+7. **Live retrieval for other requests**: start the supplement's PostGIS (`docker compose up` in
+   `riskscribe_supplement/`), fill `.env`, and pass `--retrieve` from the route (env flag). Until then
+   every request except Mobile County land cover is `degraded_needs_review`.
+8. **Detected-field edits don't feed back**: the real pipeline parses entities from the request text;
+   editing Topic/Location in the UI is display-only. Either drop the inputs or add a way to pass
+   corrected entities into Step 1 (needs a supplement change — mentor's call).
+9. **Framework display names** ("Editorial split", "Visual block", …) are the Figma's labels mapped by
+   `framework_id`; the bank itself only has ids and medoid documents. Confirm the naming with the mentor.
+10. **Steps 6–10 (render, review, publish)** are not wired; they need OpenAI/Gemini/Claude keys. The
+    Approve button currently only flips state.
+11. Runner error handling is minimal (400 on invalid override, 500 otherwise); no timeout on the spawn.
 
 ### C. UI follow-ups (no blocker, lower priority)
 15. Per-scenario framework rankings in the mock (rainfall scenarios currently reuse the land-cover

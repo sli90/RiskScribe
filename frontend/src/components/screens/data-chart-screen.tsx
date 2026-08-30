@@ -109,6 +109,9 @@ export function DataChartScreen() {
             </tr>
           </thead>
           <tbody>
+            {result.dataLayers.length === 0 && (
+              <tr><td colSpan={4} className="px-4 py-4 text-sm text-gray-500">No verified data retrieved for this request.</td></tr>
+            )}
             {result.dataLayers.map((layer) => (
               <tr key={layer.id} className="border-t border-[#e5e7eb]">
                 <td className="px-5 py-3 font-medium text-slate-900">{layer.name}</td>
@@ -130,6 +133,14 @@ export function DataChartScreen() {
         </div>
         {currentStep === "data" && (
           <div className="px-5 pb-5">
+            {result.status === "degraded_needs_review" && (
+              <div className="mb-4 rounded-lg border border-amber-300 bg-[#fffbeb] px-4 py-3 text-sm text-amber-800">
+                <p className="font-semibold">Required data is missing — layout matching is blocked.</p>
+                <ul className="mt-1 list-disc pl-5">
+                  {result.scaffold.warnings.map((w) => <li key={w}>{w}</li>)}
+                </ul>
+              </div>
+            )}
             <Button onClick={goNext}>Continue to chart →</Button>
           </div>
         )}

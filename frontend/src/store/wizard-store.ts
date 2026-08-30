@@ -1,20 +1,29 @@
 "use client";
 
 import { create } from "zustand";
-import {
-  parseRequest,
-  refreshAfterChartChange,
-  refreshAfterFrameworkChange,
-  refreshAfterVariantChange,
-  runPipeline,
-} from "@/lib/mock-api";
+import * as mockApi from "@/lib/mock-api";
+import { parseRequest as realParseRequest, runPipeline as realRunPipeline } from "@/lib/api";
 import type {
   EntityFields,
   PipelineResult,
   PipelineStatus,
+  WizardOverrides,
   WizardStepId,
 } from "@/lib/types";
 import { WIZARD_STEPS } from "@/lib/types";
+
+const USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK === "1";
+
+type ApiImpl = {
+  parseRequest: (request: string) => Promise<EntityFields>;
+  // real pipeline re-parses the request itself in one call, so `entities` is accepted
+  // only to match the mock's signature and is ignored on the real path.
+  runPipeline: (request: string, entities: EntityFields | null, overrides?: WizardOverrides) => Promise<PipelineResult>;
+};
+
+const api: ApiImpl = USE_MOCK
+  ? { parseRequest: mockApi.parseRequest, runPipeline: (r, e, o) => mockApi.runPipeline(r, e as EntityFields, o) }
+  : { parseRequest: realParseRequest, runPipeline: (r, _e, o) => realRunPipeline(r, o) };
 
 interface WizardState {
   request: string;
@@ -59,9 +68,13 @@ const initialState = {
 export const useWizardStore = create<WizardState>((set, get) => ({
   ...initialState,
 
-  // editing the prompt invalidates previously detected fields
+  // editing the prompt invalidates previously detected fields and any cached run
   setRequest: (value) =>
-    set((s) => ({ request: value, error: null, entities: value === s.request ? s.entities : null })),
+    set((s) =>
+      value === s.request
+        ? { request: value, error: null }
+        : { request: value, error: null, entities: null, result: null },
+    ),
   setShowDebug: (value) => set({ showDebug: value }),
   setEntities: (entities) => set({ entities }),
 
@@ -108,8 +121,14 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     const { request } = get();
     set({ loading: true, error: null, status: "parsing" });
     try {
-      const entities = await parseRequest(request);
-      set({ entities, loading: false, status: "validated" });
+      if (USE_MOCK) {
+        const entities = await api.parseRequest(request);
+        set({ entities, loading: false, status: "validated" });
+      } else {
+        // single call does parse + run — stash the result so retrieveData can skip re-fetching
+        const result = await api.runPipeline(request, null);
+        set({ entities: result.entities, result, loading: false, status: "validated" });
+      }
     } catch (e) {
       set({
         loading: false,
@@ -120,15 +139,15 @@ export const useWizardStore = create<WizardState>((set, get) => ({
   },
 
   retrieveData: async () => {
-    const { request, entities } = get();
+    const { request, entities, result } = get();
     if (!entities) return;
     set({ loading: true, error: null });
     try {
-      const result = await runPipeline(request, entities);
+      const next = result ?? (await api.runPipeline(request, entities));
       set({
-        result,
+        result: next,
         loading: false,
-        status: result.status,
+        status: next.status,
         currentStep: "data",
         maxReachedIndex: Math.max(get().maxReachedIndex, stepIndex("data")),
       });
@@ -146,7 +165,11 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     if (!result) return;
     set({ loading: true, error: null });
     try {
-      const next = await refreshAfterChartChange(result, chartId, request);
+      const next = await api.runPipeline(request, result.entities, {
+        selected_chart_subtype: chartId,
+        selected_framework_id: result.selectedFrameworkId,
+        selected_variant_id: result.selectedVariantId,
+      });
       set({
         result: next,
         loading: false,
@@ -165,7 +188,11 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     if (!result) return;
     set({ loading: true, error: null });
     try {
-      const next = await refreshAfterFrameworkChange(result, frameworkId, request);
+      const next = await api.runPipeline(request, result.entities, {
+        selected_chart_subtype: result.selectedChartSubtypeId,
+        selected_framework_id: frameworkId,
+        // variant reset — rank 1 of new framework
+      });
       set({
         result: next,
         loading: false,
@@ -184,7 +211,11 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     if (!result) return;
     set({ loading: true, error: null });
     try {
-      const next = await refreshAfterVariantChange(result, variantId, request);
+      const next = await api.runPipeline(request, result.entities, {
+        selected_chart_subtype: result.selectedChartSubtypeId,
+        selected_framework_id: result.selectedFrameworkId,
+        selected_variant_id: variantId,
+      });
       set({
         result: next,
         loading: false,
