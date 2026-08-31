@@ -2,7 +2,11 @@
 
 import { create } from "zustand";
 import * as mockApi from "@/lib/mock-api";
-import { parseRequest as realParseRequest, runPipeline as realRunPipeline } from "@/lib/api";
+import {
+  parseRequest as realParseRequest,
+  renderInfographic as realRenderInfographic,
+  runPipeline as realRunPipeline,
+} from "@/lib/api";
 import type {
   EntityFields,
   PipelineResult,
@@ -35,6 +39,8 @@ interface WizardState {
   loading: boolean;
   error: string | null;
   showDebug: boolean;
+  rendering: boolean;
+  renderUrl: string | null;
 
   setRequest: (value: string) => void;
   setShowDebug: (value: boolean) => void;
@@ -49,6 +55,7 @@ interface WizardState {
   selectChart: (chartId: string) => Promise<void>;
   selectFramework: (frameworkId: string) => Promise<void>;
   selectVariant: (variantId: string) => Promise<void>;
+  renderInfographic: () => Promise<void>;
 }
 
 const stepIndex = (id: WizardStepId) => WIZARD_STEPS.findIndex((s) => s.id === id);
@@ -63,6 +70,8 @@ const initialState = {
   loading: false,
   error: null as string | null,
   showDebug: false,
+  rendering: false,
+  renderUrl: null as string | null,
 };
 
 export const useWizardStore = create<WizardState>((set, get) => ({
@@ -73,7 +82,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set((s) =>
       value === s.request
         ? { request: value, error: null }
-        : { request: value, error: null, entities: null, result: null },
+        : { request: value, error: null, entities: null, result: null, renderUrl: null },
     ),
   setShowDebug: (value) => set({ showDebug: value }),
   setEntities: (entities) => set({ entities }),
@@ -174,6 +183,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         result: next,
         loading: false,
         status: next.status,
+        renderUrl: null,
       });
     } catch (e) {
       set({
@@ -197,6 +207,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         result: next,
         loading: false,
         status: next.status,
+        renderUrl: null,
       });
     } catch (e) {
       set({
@@ -220,11 +231,35 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         result: next,
         loading: false,
         status: next.status,
+        renderUrl: null,
       });
     } catch (e) {
       set({
         loading: false,
         error: e instanceof Error ? e.message : "Variant refresh failed",
+      });
+    }
+  },
+
+  renderInfographic: async () => {
+    const { result, request, rendering } = get();
+    if (!result || rendering) return;
+    if (USE_MOCK) {
+      set({ error: "Rendering needs the real pipeline — turn off NEXT_PUBLIC_USE_MOCK." });
+      return;
+    }
+    set({ rendering: true, error: null });
+    try {
+      const url = await realRenderInfographic(request, {
+        selected_chart_subtype: result.selectedChartSubtypeId,
+        selected_framework_id: result.selectedFrameworkId,
+        selected_variant_id: result.selectedVariantId,
+      });
+      set({ renderUrl: url, rendering: false });
+    } catch (e) {
+      set({
+        rendering: false,
+        error: e instanceof Error ? e.message : "Render failed",
       });
     }
   },

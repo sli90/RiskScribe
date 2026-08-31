@@ -12,6 +12,7 @@ interface RunBody {
   selected_chart_subtype?: string;
   selected_framework_id?: string;
   selected_variant_id?: string;
+  render?: boolean;
 }
 
 export async function POST(req: Request) {
@@ -39,10 +40,18 @@ export async function POST(req: Request) {
     // UI id is "<frameworkId>-<variantIdWithinFramework>" — the runner only wants the variant part.
     args.push("--variant", selected_variant_id.split("-").pop()!);
   }
+  let renderUrl: string | null = null;
+  if (body.render === true) {
+    const id = `run-${Date.now()}`;
+    args.push("--render", path.join(process.cwd(), "public/renders", id));
+    renderUrl = `/renders/${id}/infographic.svg`;
+  }
 
   try {
     const { stdout } = await execFileAsync(pythonPath, args, { maxBuffer: 50e6 });
-    return NextResponse.json(JSON.parse(stdout));
+    const doc = JSON.parse(stdout);
+    if (renderUrl && doc.render) doc.render.url = renderUrl;
+    return NextResponse.json(doc);
   } catch (e) {
     const err = e as { code?: unknown; stderr?: string; message?: string };
     if (typeof err.code === "number") {

@@ -15,6 +15,22 @@ export async function runPipeline(
   return toPipelineResult(json);
 }
 
+// Full pipeline + Phase 4 render (OpenAI decoration, ~2-4 min). Returns the SVG url.
+export async function renderInfographic(
+  request: string,
+  overrides: WizardOverrides = {},
+): Promise<string> {
+  const res = await fetch("/api/run", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ request, ...overrides, render: true }),
+  });
+  const json = await res.json();
+  if (!res.ok) throw new Error(json.error ?? "render failed");
+  if (!json.render?.url) throw new Error("render did not produce an infographic");
+  return json.render.url;
+}
+
 // The runner does entity parsing + the full pipeline in one ~1s call, so parsing just runs it once.
 export async function parseRequest(request: string): Promise<EntityFields> {
   return (await runPipeline(request)).entities;

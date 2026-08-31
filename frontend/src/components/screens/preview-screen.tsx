@@ -45,7 +45,8 @@ function Slot({
 }
 
 export function PreviewScreen() {
-  const { result, goBack, selectVariant, loading } = useWizardStore();
+  const { result, goBack, selectVariant, loading, renderInfographic, rendering, renderUrl, error } =
+    useWizardStore();
   const [approved, setApproved] = useState(false);
 
   if (!result) {
@@ -77,6 +78,23 @@ export function PreviewScreen() {
           title="Review your infographic scaffold"
           subtitle="Inspect the structural grid generated from your request. Ensure content priority aligns with goals."
         />
+        {renderUrl ? (
+          <div className="mb-6 rounded-2xl border border-teal-200 bg-white p-4">
+            <div className="mb-2 flex items-center justify-between">
+              <p className="text-sm font-semibold text-teal-700">Rendered infographic</p>
+              <a
+                href={renderUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs font-medium text-teal-700 underline"
+              >
+                Open full size
+              </a>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG, next/image can't optimize it */}
+            <img src={renderUrl} alt="Rendered infographic" className="w-full rounded-lg" />
+          </div>
+        ) : null}
         <div className="space-y-3 rounded-2xl border border-gray-200 bg-white p-8">
           <Slot
             region={byRole("headline")}
@@ -174,9 +192,24 @@ export function PreviewScreen() {
 
         <div className="mt-6 space-y-2 border-t border-gray-100 pt-6">
           {approved ? (
-            <Button className="w-full bg-emerald-600 hover:bg-emerald-600" disabled>
-              Approved ✓
-            </Button>
+            <>
+              <Button className="w-full bg-emerald-600 hover:bg-emerald-600" disabled>
+                Approved ✓
+              </Button>
+              <Button
+                variant="primary"
+                className="w-full"
+                disabled={rendering || loading}
+                onClick={renderInfographic}
+              >
+                {rendering
+                  ? "Rendering… (takes a few minutes)"
+                  : renderUrl
+                    ? "Re-render infographic"
+                    : "Generate infographic"}
+              </Button>
+              {error ? <p className="text-xs text-red-600">{error}</p> : null}
+            </>
           ) : (
             <Button variant="primary" className="w-full" onClick={() => setApproved(true)}>
               Approve preview

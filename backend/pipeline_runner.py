@@ -52,8 +52,26 @@ def pick(rankings: list[dict], key: str, wanted: str | None, label: str) -> dict
                      f"{[str(i.get(key)) for i in rankings]}")
 
 
+def render_phase4(out: dict, render_dir: str) -> None:
+    from clearvis.data_retriever import load_env_file
+    from clearvis.phase4_renderer import render_phase4_from_files
+
+    load_env_file()  # OPENAI_API_KEY from riskscribe_supplement/.env
+    d = Path(render_dir)
+    d.mkdir(parents=True, exist_ok=True)
+    step2_path = d / "step2_story_spec.json"
+    step5_path = d / "step5_scaffold_binding.json"
+    step2_path.write_text(json.dumps(out["step2"]), encoding="utf-8")
+    step5_path.write_text(json.dumps(out["step5"]), encoding="utf-8")
+    manifest = render_phase4_from_files(
+        step5_path=step5_path, step2_path=step2_path, output_dir=d,
+        map_provider="coordinate_inset")  # offline map path; no Google key needed
+    out["render"] = {"output_dir": str(d), "svg": "infographic.svg",
+                     "manifest_status": manifest.get("status")}
+
+
 def run(request: str, chart: str | None, framework: str | None, variant: str | None,
-        retrieve: bool) -> dict:
+        retrieve: bool, render_dir: str | None = None) -> dict:
     out: dict = {"request": request,
                  "overrides": {"selected_chart_subtype": chart,
                                "selected_framework_id": framework,
@@ -91,6 +109,8 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
         target_display_width=1200)
     out["step5"] = step5 = preflight.get("selected_step5_payload")
     out["status"] = (step5 or {}).get("status") or preflight.get("status")
+    if render_dir and step5:
+        render_phase4(out, render_dir)
     return out
 
 
@@ -101,8 +121,10 @@ def main() -> None:
     p.add_argument("--framework")
     p.add_argument("--variant")
     p.add_argument("--retrieve", action="store_true", help="allow live PostGIS retrieval")
+    p.add_argument("--render", metavar="DIR",
+                   help="render the Phase 4 infographic into DIR (needs OPENAI_API_KEY)")
     a = p.parse_args()
-    json.dump(run(a.request, a.chart, a.framework, a.variant, a.retrieve), sys.stdout)
+    json.dump(run(a.request, a.chart, a.framework, a.variant, a.retrieve, a.render), sys.stdout)
 
 
 if __name__ == "__main__":
