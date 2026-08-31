@@ -124,7 +124,14 @@ def main() -> None:
     p.add_argument("--render", metavar="DIR",
                    help="render the Phase 4 infographic into DIR (needs OPENAI_API_KEY)")
     a = p.parse_args()
-    json.dump(run(a.request, a.chart, a.framework, a.variant, a.retrieve, a.render), sys.stdout)
+    try:
+        result = run(a.request, a.chart, a.framework, a.variant, a.retrieve, a.render)
+    except ValueError as exc:
+        # deterministic Step 1 couldn't validate topic/location/request_type
+        raise SystemExit(
+            f"Request not understood by the offline parser: {exc}. "
+            "Try phrasing like 'What is the land cover distribution in <County> County, Alabama?'")
+    json.dump(result, sys.stdout)
 
 
 if __name__ == "__main__":
