@@ -154,9 +154,10 @@ Headless check: `npx -y playwright@1.54 install chromium && node scripts/screens
 6. **Which environment hosts the backend** (his machine, a server, Docker) — decides how the API is deployed.
 
 ### B. Backend integration — done (stages 10–11); what is left
-7. **Live retrieval for other requests**: start the supplement's PostGIS (`docker compose up` in
-   `riskscribe_supplement/`), fill `.env`, and pass `--retrieve` from the route (env flag). Until then
-   every request except Mobile County land cover is `degraded_needs_review`.
+7. **Live retrieval for other requests — done (2026-08-31)**: the supplement's seeded PostGIS runs via
+   `docker compose up -d` in `riskscribe_supplement/` (`.env` copied from `.env.example`), and the route
+   always passes `--retrieve`. Any county in the `flai` data now runs the full pipeline; Mobile County
+   still uses the frozen snapshot, and a stopped DB degrades gracefully as before.
 8. **Detected-field edits don't feed back**: the real pipeline parses entities from the request text;
    editing Topic/Location in the UI is display-only. Either drop the inputs or add a way to pass
    corrected entities into Step 1 (needs a supplement change — mentor's call).

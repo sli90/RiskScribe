@@ -30,7 +30,9 @@ export async function POST(req: Request) {
     process.env.PIPELINE_PYTHON ?? path.join(process.cwd(), "../riskscribe_supplement/.venv/bin/python");
   const scriptPath = path.join(process.cwd(), "../backend/pipeline_runner.py");
 
-  const args = [scriptPath, request];
+  // --retrieve enables live PostGIS lookups (docker compose up in riskscribe_supplement);
+  // if the DB is down the pipeline degrades gracefully, same as before.
+  const args = [scriptPath, request, "--retrieve"];
   if (selected_chart_subtype) args.push("--chart", selected_chart_subtype);
   if (selected_framework_id) args.push("--framework", selected_framework_id);
   if (selected_variant_id) {
