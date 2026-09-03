@@ -21,13 +21,6 @@ const REQUEST_TYPE_MAP: Record<string, EntityFields["requestType"]> = {
   status: "Status",
 };
 
-const FRAMEWORK_NAMES: Record<string, string> = {
-  "1": "Editorial split",
-  "0": "Visual block",
-  "3": "Multi-KPI banner",
-  "2": "Dense report",
-};
-
 const FRAMEWORK_SILHOUETTE: Record<string, FrameworkCandidate["silhouette"]> = {
   "1": "editorial-split",
   "0": "visual-block",
@@ -184,7 +177,8 @@ function buildFrameworks(raw: any): { frameworks: FrameworkCandidate[]; selected
     const id = String(f.framework_id);
     const fw: FrameworkCandidate = {
       id,
-      name: FRAMEWORK_NAMES[id] ?? `Framework ${id}`,
+      // mentor's instruction: plain numeric identifiers, matching the ids in the walkthrough PDF
+      name: `Framework ${id}`,
       rank: i + 1,
       distance: f.distance,
       members: f.member_count,

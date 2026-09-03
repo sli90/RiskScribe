@@ -15,7 +15,7 @@ await click(/retrieve data/i, 1500); await shot('2-data');
 await click(/continue to chart/i); await shot('3-chart');
 await click(/confirm chart/i); await shot('4-story');
 await click(/continue to layout/i); await shot('5-layout');
-await p.getByText('Visual block', { exact: true }).click(); await p.waitForTimeout(4000); await shot('5-layout-override-fw0');
+await p.getByText('Framework 0', { exact: true }).click(); await p.waitForTimeout(4000); await shot('5-layout-override-fw0');
 await click(/continue to preview/i); await shot('6-preview');
 // degraded path
 await click(/new run/i, 500);

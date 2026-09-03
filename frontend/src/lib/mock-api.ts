@@ -334,7 +334,7 @@ function buildFrameworks(): FrameworkCandidate[] {
   return [
     {
       id: "1",
-      name: "Editorial split",
+      name: "Framework 1",
       rank: 1,
       distance: 0.21894,
       members: 72,
@@ -344,7 +344,7 @@ function buildFrameworks(): FrameworkCandidate[] {
     },
     {
       id: "0",
-      name: "Visual block",
+      name: "Framework 0",
       rank: 2,
       distance: 0.28379,
       members: 131,
@@ -355,7 +355,7 @@ function buildFrameworks(): FrameworkCandidate[] {
     },
     {
       id: "3",
-      name: "Multi-KPI banner",
+      name: "Framework 3",
       rank: 3,
       distance: 0.28605,
       members: 77,
@@ -366,7 +366,7 @@ function buildFrameworks(): FrameworkCandidate[] {
     },
     {
       id: "2",
-      name: "Dense report",
+      name: "Framework 2",
       rank: 4,
       distance: 0.31815,
       members: 130,
