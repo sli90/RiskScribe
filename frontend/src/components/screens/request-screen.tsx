@@ -8,13 +8,14 @@ import { useWizardStore } from "@/store/wizard-store";
 
 const DRAFT_KEY = "clearvis-draft";
 
-// The five question shapes the offline parser supports (any of the 67 Alabama counties).
+// Tested question bank (any of the 67 Alabama counties works in the county slot).
+// Explicit years/ranges are supported: rainfall covers 2020-2025, SVI release is 2022.
 const EXAMPLE_PROMPTS = [
   "What is the land cover distribution in Mobile County, Alabama?",
-  "What is the flood history of Baldwin County, Alabama?",
-  "How much rainfall did Tuscaloosa County, Alabama receive recently?",
+  "How much rainfall did Mobile County, Alabama receive in 2024?",
+  "What was the rainfall trend in Jefferson County, Alabama from 2022 to 2025?",
+  "Show social vulnerability indicators for Dallas County, Alabama in 2022",
   "Show critical infrastructure in Jefferson County, Alabama",
-  "Show social vulnerability indicators for Dallas County, Alabama",
 ];
 
 function Field({

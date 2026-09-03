@@ -134,8 +134,12 @@ function DataStep() {
 
       <div className="overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-white shadow-[0_1px_3px_rgba(17,24,39,.05)]">
         <div className="grid grid-cols-[2.2fr_1.1fr_1fr_.8fr_1.3fr] border-b border-[#e5e7eb] px-6 py-[11px]">
-          {["Layer", "Status", "Records", "Coverage", "Source tables"].map((h) => (
-            <span key={h} className="text-[10px] font-semibold tracking-[0.12em] text-gray-400 uppercase">
+          {["Layer", "Status", "Rows retrieved", "Coverage", "Source tables"].map((h) => (
+            <span
+              key={h}
+              title={h === "Rows retrieved" ? "Database rows returned from the source table for this county and topic (e.g. one row per month of rainfall)" : undefined}
+              className="text-[10px] font-semibold tracking-[0.12em] text-gray-400 uppercase"
+            >
               {h}
             </span>
           ))}

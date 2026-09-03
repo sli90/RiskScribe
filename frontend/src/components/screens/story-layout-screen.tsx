@@ -151,17 +151,7 @@ function FrameworkCard({
       )}
       <FrameworkSilhouette silhouette={fw.silhouette} />
       <div className={cn("flex flex-1 flex-col gap-2", selected && "pr-[60px]")}>
-        <div className="flex items-center gap-2">
-          <span className="font-serif text-[19px] font-semibold text-[#042f2e]">{fw.name}</span>
-          <span
-            className={cn(
-              "rounded-full px-2.5 py-0.5 text-[10px] font-bold",
-              fw.stability === "confident" ? "bg-[#ecfdf5] text-[#047857]" : "bg-[#fef3c7] text-[#92400e]",
-            )}
-          >
-            {fw.stability}
-          </span>
-        </div>
+        <span className="font-serif text-[19px] font-semibold text-[#042f2e]">{fw.name}</span>
         <div className="flex flex-col gap-1">
           <div className="flex items-baseline justify-between">
             <span className="text-[10px] font-semibold tracking-[0.1em] text-gray-400 uppercase">
@@ -183,18 +173,12 @@ function FrameworkCard({
             />
           </div>
         </div>
-        <div className="flex gap-4 text-[11.5px] text-gray-500">
+        <div className="flex flex-col gap-1 text-[11.5px] text-gray-500">
           <span>
             <span className="font-bold text-gray-900">{fw.members}</span> members
           </span>
-          <span>
-            {fw.decisiveDiff ? (
-              <>
-                decisive difference: <span className="font-mono text-gray-600">{fw.decisiveDiff}</span>
-              </>
-            ) : (
-              "closest structural match"
-            )}
+          <span className="truncate">
+            medoid: <span className="font-mono text-[10.5px] text-gray-600">{fw.medoid}</span>
           </span>
         </div>
       </div>
