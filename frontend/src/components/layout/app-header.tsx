@@ -1,68 +1,32 @@
 "use client";
 
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Stepper } from "@/components/layout/stepper";
 import { useWizardStore } from "@/store/wizard-store";
-import { Bug, RotateCcw, Save } from "lucide-react";
-
-function toTitleCase(value: string) {
-  return value
-    .split(" ")
-    .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
-    .join(" ");
-}
 
 export function AppHeader() {
-  const { showDebug, setShowDebug, reset, result, entities } = useWizardStore();
-
-  const runTitle = entities
-    ? `${entities.location.split(",")[0]} ${toTitleCase(entities.topic)}`
-    : null;
+  const { showDebug, setShowDebug } = useWizardStore();
 
   return (
-    <header className="sticky top-0 z-40 h-16 border-b border-[#e5e7eb] bg-white">
-      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-12">
-        <div className="flex items-center gap-4">
-          <span className="text-lg font-semibold tracking-tight text-brand">
-            ClearVis
-          </span>
-          {runTitle && (
-            <>
-              <span className="h-6 w-px bg-[#e5e7eb]" />
-              <div className="flex items-center gap-2">
-                <span className="text-sm font-medium text-gray-900">{runTitle}</span>
-                <Badge tone="neutral">DRAFT</Badge>
-              </div>
-            </>
-          )}
+    <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
+      <div className="mx-auto flex w-full max-w-[1440px] items-center gap-9 px-10 py-[13px]">
+        <div className="flex items-center gap-2.5">
+          <div className="flex h-[27px] w-[27px] shrink-0 items-center justify-center rounded-md bg-[#042f2e] font-serif text-[15px] font-semibold text-[#5eead4]">
+            C
+          </div>
+          <span className="font-serif text-lg font-semibold text-[#042f2e]">ClearVis</span>
         </div>
 
-        <div className="flex items-center gap-2">
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => setShowDebug(!showDebug)}
-            aria-pressed={showDebug}
-          >
-            <Bug className="h-4 w-4" />
-            Debug
-          </Button>
-          <Button variant="ghost" size="sm" onClick={() => reset()}>
-            <RotateCcw className="h-4 w-4" />
-            New run
-          </Button>
-          <button
-            type="button"
-            aria-label="Save"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-gray-500 hover:bg-gray-100"
-          >
-            <Save className="h-4 w-4" />
-          </button>
-          {result && <span className="h-6 w-px bg-[#e5e7eb]" />}
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-xs font-semibold text-white">
-            JD
-          </div>
-        </div>
+        <Stepper />
+
+        <button
+          type="button"
+          onClick={() => setShowDebug(!showDebug)}
+          aria-pressed={showDebug}
+          className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+        >
+          <span className="font-mono text-[11px]">{"{ }"}</span>
+          Debug
+        </button>
       </div>
     </header>
   );

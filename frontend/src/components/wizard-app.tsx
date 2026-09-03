@@ -2,7 +2,6 @@
 
 import { AppHeader } from "@/components/layout/app-header";
 import { DebugDrawer } from "@/components/layout/debug-drawer";
-import { Stepper } from "@/components/layout/stepper";
 import { DataChartScreen } from "@/components/screens/data-chart-screen";
 import { PreviewScreen } from "@/components/screens/preview-screen";
 import { RequestScreen } from "@/components/screens/request-screen";
@@ -23,10 +22,9 @@ export function WizardApp() {
   const Screen = SCREENS[currentStep];
 
   return (
-    <div className="flex min-h-full flex-col">
+    <div className="flex min-h-full flex-col bg-[#fbfbfa]">
       <AppHeader />
-      <Stepper />
-      <main className="mx-auto w-full max-w-[1440px] flex-1 px-12 py-10">
+      <main className="flex-1">
         <Screen />
       </main>
       <DebugDrawer />

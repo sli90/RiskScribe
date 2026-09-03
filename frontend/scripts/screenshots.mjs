@@ -10,17 +10,17 @@ const shot = n => p.screenshot({ path: `${out}/${n}.png`, fullPage: true });
 const click = async (re, wait=600) => { await p.getByRole('button', { name: re }).click(); await p.waitForTimeout(wait); };
 await p.goto('http://localhost:3000'); await p.waitForTimeout(1500);
 await p.fill('textarea', 'What is the land cover distribution in Mobile County, Alabama?');
-await click(/detect fields/i, 4000); await shot('1-request');
-await click(/retrieve data/i, 1500); await shot('2-data');
+await click(/parse request/i, 4000); await shot('1-request');
+await click(/continue to data/i, 1500); await shot('2-data');
 await click(/continue to chart/i); await shot('3-chart');
-await click(/confirm chart/i); await shot('4-story');
+await click(/continue to story/i); await shot('4-story');
+await p.getByText('Framework 0', { exact: true }).click(); await p.waitForTimeout(4000); await shot('4-story-override-fw0');
 await click(/continue to layout/i); await shot('5-layout');
-await p.getByText('Framework 0', { exact: true }).click(); await p.waitForTimeout(4000); await shot('5-layout-override-fw0');
 await click(/continue to preview/i); await shot('6-preview');
-// degraded path
-await click(/new run/i, 500);
-await p.fill('textarea', 'Compare recent rainfall for Mobile and Baldwin Counties, Alabama.');
-await click(/detect fields/i, 4000); await click(/retrieve data/i, 1500); await shot('7-degraded-data');
-const cont = p.getByRole('button', { name: /continue to chart/i }); if (await cont.count()) { await cont.click(); await p.waitForTimeout(500); const cc = p.getByRole('button', { name: /confirm chart/i }); if (await cc.count()) { await cc.click(); await p.waitForTimeout(500); const cl = p.getByRole('button', { name: /continue to layout/i }); if (await cl.count()) { await cl.click(); await p.waitForTimeout(500); } } }
+// degraded path (river gauge degrades even with PostGIS up; reload resets the store)
+await p.goto('http://localhost:3000'); await p.waitForTimeout(1000);
+await p.fill('textarea', 'What is the river gauge status in Mobile County, Alabama?');
+await click(/parse request/i, 4000); await click(/continue to data/i, 1500); await shot('7-degraded-data');
+const cont = p.getByRole('button', { name: /inspect chart|continue to chart/i }); if (await cont.count()) { await cont.click(); await p.waitForTimeout(500); const cc = p.getByRole('button', { name: /continue to story/i }); if (await cc.count()) { await cc.click(); await p.waitForTimeout(500); const cl = p.getByRole('button', { name: /continue to layout/i }); if (await cl.count()) { await cl.click(); await p.waitForTimeout(500); } } }
 await shot('8-degraded-blocked');
 console.log('ERRORS', JSON.stringify(errs)); await b.close();
