@@ -1,0 +1,123 @@
+"use client";
+
+import { useState } from "react";
+import { X } from "lucide-react";
+import { clearHistory, loadHistory, type HistoryEntry } from "@/lib/history";
+import { useWizardStore } from "@/store/wizard-store";
+
+function formatWhen(ts: number) {
+  return new Date(ts).toLocaleString(undefined, {
+    month: "short",
+    day: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+function StatusChip({ status }: { status: string }) {
+  const rendered = status === "rendered";
+  const degraded = status === "degraded_needs_review";
+  return (
+    <span
+      className={
+        rendered
+          ? "rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-bold text-[#047857]"
+          : degraded
+            ? "rounded-full bg-[#fef3c7] px-2 py-0.5 text-[10px] font-bold text-[#92400e]"
+            : "rounded-full bg-[#f3f4f6] px-2 py-0.5 text-[10px] font-bold text-gray-500"
+      }
+    >
+      {rendered ? "rendered" : degraded ? "degraded" : status || "run"}
+    </span>
+  );
+}
+
+export function HistoryDrawer({ onClose }: { onClose: () => void }) {
+  const { setRequest, goToStep } = useWizardStore();
+  const [entries, setEntries] = useState<HistoryEntry[]>(() => loadHistory());
+
+  const load = (entry: HistoryEntry) => {
+    setRequest(entry.request);
+    goToStep("request");
+    onClose();
+  };
+
+  return (
+    <div className="fixed inset-y-0 right-0 z-50 flex w-full max-w-xl flex-col border-l border-[#e5e7eb] bg-white shadow-2xl">
+      <div className="flex items-center justify-between border-b border-[#e5e7eb] px-5 py-3.5">
+        <div>
+          <p className="font-serif text-[15px] font-semibold text-[#042f2e]">History</p>
+          <p className="text-xs text-gray-400">Past requests and their generated infographics (this browser)</p>
+        </div>
+        <div className="flex items-center gap-2">
+          {entries.length > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                clearHistory();
+                setEntries([]);
+              }}
+              className="rounded-md border border-[#e5e7eb] px-2.5 py-1 text-[11px] font-semibold text-gray-500 hover:bg-[#f3f4f6]"
+            >
+              Clear
+            </button>
+          )}
+          <button
+            type="button"
+            aria-label="Close history"
+            onClick={onClose}
+            className="rounded-md p-1.5 text-gray-400 hover:bg-[#f3f4f6] hover:text-gray-600"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+      </div>
+      <div className="flex-1 overflow-auto">
+        {entries.length === 0 ? (
+          <p className="px-5 py-8 text-center text-sm text-gray-400">
+            No requests yet — parse a question and it will show up here.
+          </p>
+        ) : (
+          entries.map((e) => (
+            <div key={e.request} className="flex flex-col gap-2 border-b border-[#f3f4f6] px-5 py-4">
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-[11px] text-gray-400">{formatWhen(e.ts)}</span>
+                <StatusChip status={e.status} />
+              </div>
+              <p className="text-[13.5px] leading-snug font-medium text-gray-900">{e.request}</p>
+              {e.renderUrl && (
+                <a href={e.renderUrl} target="_blank" rel="noreferrer">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG */}
+                  <img
+                    src={e.renderUrl}
+                    alt={`Infographic for: ${e.request}`}
+                    className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#99f6e4]"
+                  />
+                </a>
+              )}
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => load(e)}
+                  className="text-[11.5px] font-semibold text-[#0f766e] hover:underline"
+                >
+                  Load request
+                </button>
+                {e.renderUrl && (
+                  <a
+                    href={e.renderUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[11.5px] font-semibold text-[#0f766e] hover:underline"
+                  >
+                    Open infographic ↗
+                  </a>
+                )}
+              </div>
+            </div>
+          ))
+        )}
+      </div>
+    </div>
+  );
+}

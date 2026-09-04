@@ -1,6 +1,7 @@
 "use client";
 
 import { create } from "zustand";
+import { recordHistory } from "@/lib/history";
 import * as mockApi from "@/lib/mock-api";
 import {
   parseRequest as realParseRequest,
@@ -41,6 +42,9 @@ interface WizardState {
   showDebug: boolean;
   rendering: boolean;
   renderUrl: string | null;
+  // wall-clock start of the in-flight render; lives in the store so the
+  // Preview progress card survives navigating away and back mid-render
+  renderStartedAt: number | null;
 
   setRequest: (value: string) => void;
   setShowDebug: (value: boolean) => void;
@@ -72,6 +76,7 @@ const initialState = {
   showDebug: false,
   rendering: false,
   renderUrl: null as string | null,
+  renderStartedAt: null as number | null,
 };
 
 export const useWizardStore = create<WizardState>((set, get) => ({
@@ -136,6 +141,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
       } else {
         // single call does parse + run — stash the result so retrieveData can skip re-fetching
         const result = await api.runPipeline(request, null);
+        recordHistory(request, { status: result.status });
         set({ entities: result.entities, result, loading: false, status: "validated" });
       }
     } catch (e) {
@@ -153,6 +159,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set({ loading: true, error: null });
     try {
       const next = result ?? (await api.runPipeline(request, entities));
+      recordHistory(request, { status: next.status });
       set({
         result: next,
         loading: false,
@@ -248,17 +255,19 @@ export const useWizardStore = create<WizardState>((set, get) => ({
       set({ error: "Rendering needs the real pipeline — turn off NEXT_PUBLIC_USE_MOCK." });
       return;
     }
-    set({ rendering: true, error: null });
+    set({ rendering: true, error: null, renderStartedAt: Date.now() });
     try {
       const url = await realRenderInfographic(request, {
         selected_chart_subtype: result.selectedChartSubtypeId,
         selected_framework_id: result.selectedFrameworkId,
         selected_variant_id: result.selectedVariantId,
       });
-      set({ renderUrl: url, rendering: false });
+      recordHistory(request, { status: "rendered", renderUrl: url });
+      set({ renderUrl: url, rendering: false, renderStartedAt: null });
     } catch (e) {
       set({
         rendering: false,
+        renderStartedAt: null,
         error: e instanceof Error ? e.message : "Render failed",
       });
     }

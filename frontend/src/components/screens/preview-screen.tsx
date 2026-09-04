@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { PipelineResult, VisualRegion } from "@/lib/types";
@@ -218,16 +218,13 @@ function formatMMSS(ms: number) {
   return `${m}:${s.toString().padStart(2, "0")}`;
 }
 
-function useRenderElapsed(rendering: boolean) {
-  const [elapsedMs, setElapsedMs] = useState(0);
-  const startRef = useRef<number | null>(null);
+// startedAt lives in the store, so remounting this screen mid-render (user
+// visits Chart/Story/Layout and comes back) resumes at the true elapsed time.
+function useRenderElapsed(startedAt: number | null) {
+  const [elapsedMs, setElapsedMs] = useState(() => (startedAt ? Date.now() - startedAt : 0));
   useEffect(() => {
-    if (!rendering) {
-      startRef.current = null;
-      return;
-    }
-    startRef.current = Date.now();
-    const tick = () => setElapsedMs(Date.now() - (startRef.current ?? Date.now()));
+    if (!startedAt) return;
+    const tick = () => setElapsedMs(Date.now() - startedAt);
     // Defer the first tick instead of calling setState synchronously in the
     // effect body — the interval then keeps it current every 500ms.
     const kickoff = setTimeout(tick, 0);
@@ -236,8 +233,8 @@ function useRenderElapsed(rendering: boolean) {
       clearTimeout(kickoff);
       clearInterval(id);
     };
-  }, [rendering]);
-  return rendering ? elapsedMs : 0;
+  }, [startedAt]);
+  return startedAt ? elapsedMs : 0;
 }
 
 function StageRow({
@@ -324,10 +321,21 @@ function RenderProgressCard({ elapsedMs }: { elapsedMs: number }) {
 }
 
 export function PreviewScreen() {
-  const { result, goBack, selectVariant, loading, renderInfographic, rendering, renderUrl, error } =
-    useWizardStore();
-  const [approved, setApproved] = useState(false);
-  const elapsedMs = useRenderElapsed(rendering);
+  const {
+    result,
+    goBack,
+    selectVariant,
+    loading,
+    renderInfographic,
+    rendering,
+    renderUrl,
+    renderStartedAt,
+    error,
+  } = useWizardStore();
+  const [approvedClicked, setApprovedClicked] = useState(false);
+  // a finished or in-flight render implies the preview was approved
+  const approved = approvedClicked || Boolean(renderUrl) || rendering;
+  const elapsedMs = useRenderElapsed(renderStartedAt);
 
   if (!result) return <EmptyState onBack={goBack} />;
 
@@ -435,7 +443,7 @@ export function PreviewScreen() {
               ) : (
                 <button
                   type="button"
-                  onClick={() => setApproved(true)}
+                  onClick={() => setApprovedClicked(true)}
                   className="flex items-center justify-center gap-2 rounded-lg bg-[#0d9488] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(13,148,136,.4)] hover:bg-[#0f766e]"
                 >
                   Approve preview

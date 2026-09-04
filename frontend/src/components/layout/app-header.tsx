@@ -1,10 +1,14 @@
 "use client";
 
+import { useState } from "react";
+import { History } from "lucide-react";
+import { HistoryDrawer } from "@/components/layout/history-drawer";
 import { Stepper } from "@/components/layout/stepper";
 import { useWizardStore } from "@/store/wizard-store";
 
 export function AppHeader() {
   const { showDebug, setShowDebug } = useWizardStore();
+  const [showHistory, setShowHistory] = useState(false);
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
@@ -20,6 +24,14 @@ export function AppHeader() {
 
         <button
           type="button"
+          onClick={() => setShowHistory(true)}
+          className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+        >
+          <History className="h-3.5 w-3.5" />
+          History
+        </button>
+        <button
+          type="button"
           onClick={() => setShowDebug(!showDebug)}
           aria-pressed={showDebug}
           className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
@@ -28,6 +40,7 @@ export function AppHeader() {
           Debug
         </button>
       </div>
+      {showHistory && <HistoryDrawer onClose={() => setShowHistory(false)} />}
     </header>
   );
 }
