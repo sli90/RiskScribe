@@ -166,6 +166,39 @@ export function RequestScreen() {
                 </span>
               </div>
             </div>
+          ) : entities ? (
+            <div className="flex flex-col gap-4 rounded-xl bg-white p-6 shadow-[0_18px_48px_rgba(0,0,0,.35)]">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <h2 className="font-serif text-xl font-semibold text-[#042f2e]">Detected fields</h2>
+                  <span className="-rotate-2 rounded border-[1.5px] border-[#059669] px-2.5 py-[3px] font-serif text-[10.5px] font-semibold tracking-[0.14em] text-[#059669]">
+                    PARSED ✓
+                  </span>
+                </div>
+                <span className="text-[11.5px] text-gray-400">
+                  Read-only — fields do not feed back into the pipeline
+                </span>
+              </div>
+              <div className="grid grid-cols-3 gap-px overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-[#e5e7eb]">
+                <Field label="Topic" value={entities.topic} />
+                <Field label="Location" value={entities.location} />
+                <Field label="Request type" value={entities.requestType} />
+                <Field label="Time scope" value={entities.timeScope} />
+                <Field label="Audience" value={entities.audience} className="col-span-2" />
+              </div>
+              <div className="flex items-center justify-end gap-3">
+                {error && <p className="text-sm text-red-600">{error}</p>}
+                <button
+                  type="button"
+                  onClick={retrieveData}
+                  disabled={loading}
+                  className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(13,148,136,.35)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {loading && <Loader2 className="h-4 w-4 animate-spin" />}
+                  Continue to Data <span>→</span>
+                </button>
+              </div>
+            </div>
           ) : (
             <div className="flex flex-col gap-[11px]">
               <div className="flex items-center gap-3">
@@ -191,42 +224,6 @@ export function RequestScreen() {
           )}
         </div>
       </div>
-
-      {entities && (
-        <div className="mx-auto flex w-full max-w-[780px] flex-col gap-[18px] px-10 pt-9 pb-12">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <h2 className="font-serif text-xl font-semibold text-[#042f2e]">Detected fields</h2>
-              <span className="-rotate-2 rounded border-[1.5px] border-[#059669] px-2.5 py-[3px] font-serif text-[10.5px] font-semibold tracking-[0.14em] text-[#059669]">
-                PARSED ✓
-              </span>
-            </div>
-            <span className="text-[11.5px] text-gray-400">
-              Read-only confirmation — fields do not feed back into the pipeline
-            </span>
-          </div>
-          <div className="cv-perforation" />
-          <div className="grid grid-cols-3 gap-px overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-[#e5e7eb]">
-            <Field label="Topic" value={entities.topic} />
-            <Field label="Location" value={entities.location} />
-            <Field label="Request type" value={entities.requestType} />
-            <Field label="Time scope" value={entities.timeScope} />
-            <Field label="Audience" value={entities.audience} className="col-span-2" />
-          </div>
-          <div className="flex items-center justify-end gap-3">
-            {error && <p className="text-sm text-red-600">{error}</p>}
-            <button
-              type="button"
-              onClick={retrieveData}
-              disabled={loading}
-              className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(13,148,136,.35)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-              Continue to Data <span>→</span>
-            </button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
