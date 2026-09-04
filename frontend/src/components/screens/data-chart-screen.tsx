@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Lock } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { ChartSubtype, DataLayer } from "@/lib/types";
@@ -173,43 +174,24 @@ function DataStep() {
 
 // ---- Chart step (folio 03) ----------------------------------------------
 
+// Real reference infographics from the mentor's IGenBench case gallery
+// (https://igen-bench.vercel.app/), cropped to the Reference panel and stored
+// in public/chart-specimens/<slug>.jpg — one per catalog subtype name.
 function ChartMiniature({ label, selected }: { label: string; selected: boolean }) {
-  const norm = label.toLowerCase();
-  if (norm.includes("voronoi")) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const slug = label.toLowerCase().replace(/\s+/g, "-");
+  if (!imgFailed) {
     return (
-      <svg viewBox="0 0 132 82" className="h-[94px] w-[150px]" aria-hidden>
-        <polygon points="0,0 58,0 44,38 0,50" fill="#14b8a6" />
-        <polygon points="58,0 132,0 132,28 44,38" fill="#5eead4" />
-        <polygon points="0,50 44,38 54,82 0,82" fill="#2dd4bf" />
-        <polygon points="44,38 100,34 96,82 54,82" fill="#99f6e4" />
-        <polygon points="100,34 132,28 132,82 96,82" fill="#ccfbf1" />
-      </svg>
+      /* eslint-disable-next-line @next/next/no-img-element -- static specimen asset with runtime fallback */
+      <img
+        src={`/chart-specimens/${slug}.jpg`}
+        alt={`${label} example infographic`}
+        className="h-[128px] w-auto max-w-full rounded object-contain"
+        onError={() => setImgFailed(true)}
+      />
     );
   }
-  if (norm.includes("treemap")) {
-    return (
-      <svg viewBox="0 0 132 82" className="h-[94px] w-[150px]" aria-hidden>
-        <rect x="0" y="0" width="64" height="46" fill="#0d9488" />
-        <rect x="0" y="48" width="64" height="34" fill="#14b8a6" />
-        <rect x="66" y="0" width="30" height="47" fill="#2dd4bf" />
-        <rect x="98" y="0" width="19" height="47" fill="#5eead4" />
-        <rect x="119" y="0" width="13" height="47" fill="#99f6e4" />
-        <rect x="66" y="49" width="18" height="33" fill="#5eead4" />
-        <rect x="86" y="49" width="15" height="33" fill="#99f6e4" />
-        <rect x="103" y="49" width="12" height="33" fill="#ccfbf1" />
-        <rect x="117" y="49" width="15" height="33" fill="#e6fffb" />
-      </svg>
-    );
-  }
-  if (norm.includes("proportional") || norm.includes("area")) {
-    return (
-      <svg viewBox="0 0 132 82" className="h-[94px] w-[150px]" aria-hidden>
-        <circle cx="36" cy="44" r="32" fill="#14b8a6" />
-        <circle cx="86" cy="52" r="27" fill="#5eead4" />
-        <circle cx="118" cy="60" r="22" fill="#ccfbf1" />
-      </svg>
-    );
-  }
+  // fallback sketch for subtypes without a specimen image
   return (
     <svg viewBox="0 0 132 82" className="h-[94px] w-[150px]" aria-hidden>
       <rect x="10" y="30" width="24" height="52" fill={selected ? "#0d9488" : "#9ca3af"} />
