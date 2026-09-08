@@ -6,13 +6,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
-const DRAFT_KEY = "clearvis-draft";
-
 // Requirement-style prompts, tested against the real pipeline — keep verbatim.
 const EXAMPLE_PROMPTS = [
-  "Create a planning brief on the land cover distribution in Mobile County, Alabama, for a public planning audience.",
-  "Prepare a report on the monthly rainfall Jefferson County, Alabama received from 2022 to 2025, highlighting the overall trend.",
-  "Summarize the social vulnerability indicators for Dallas County, Alabama from the 2022 release for local emergency planners.",
+  "Create a planning brief on the land cover distribution in Mobile County, Alabama, breaking down the forest, wetland, developed and open-water shares for a public planning audience reviewing land-use policy.",
+  "Prepare a report on the monthly rainfall totals Jefferson County, Alabama received from 2022 to 2025, highlighting the overall trend and any unusually wet or dry months emergency managers should note.",
+  "Summarize the social vulnerability indicators for Dallas County, Alabama from the 2022 SVI release, covering the household, housing and socioeconomic themes that matter to local emergency planners.",
 ];
 
 function Field({
@@ -35,33 +33,13 @@ function Field({
 }
 
 export function RequestScreen() {
-  const { request, setRequest, entities, setEntities, submitRequest, retrieveData, loading, error } =
+  const { request, setRequest, entities, submitRequest, retrieveData, loading, error } =
     useWizardStore();
   const [focused, setFocused] = useState(false);
+  // Google-style: clicking the bar shows all suggestions; filtering only kicks
+  // in once the user actually types in this focus session.
+  const [typedSinceFocus, setTypedSinceFocus] = useState(false);
   const blurTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  useEffect(() => {
-    if (request) return;
-    try {
-      const draft = localStorage.getItem(DRAFT_KEY);
-      if (draft) {
-        const parsed = JSON.parse(draft);
-        if (parsed.request) setRequest(parsed.request);
-        if (parsed.entities) setEntities(parsed.entities);
-      }
-    } catch {
-      // ignore corrupt draft
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify({ request, entities }));
-    } catch {
-      // storage unavailable
-    }
-  }, [request, entities]);
 
   useEffect(() => () => {
     if (blurTimeout.current) clearTimeout(blurTimeout.current);
@@ -73,11 +51,13 @@ export function RequestScreen() {
   const parseFailed = Boolean(error) && !entities;
 
   const typedWords = request.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const filteredPrompts = EXAMPLE_PROMPTS.filter((p) => {
-    const lower = p.toLowerCase();
-    return typedWords.every((w) => lower.includes(w));
-  });
-  const showSuggestions = focused && !entities && filteredPrompts.length > 0;
+  const filteredPrompts = typedSinceFocus
+    ? EXAMPLE_PROMPTS.filter((p) => {
+        const lower = p.toLowerCase();
+        return typedWords.every((w) => lower.includes(w));
+      })
+    : EXAMPLE_PROMPTS;
+  const showSuggestions = focused && filteredPrompts.length > 0;
 
   const pickPrompt = (p: string) => {
     setRequest(p);
@@ -86,7 +66,9 @@ export function RequestScreen() {
 
   return (
     <div className="flex flex-col">
-      <div className="relative flex justify-center overflow-hidden bg-[#172554] px-10 pt-16 pb-16">
+      <div className="relative flex justify-center bg-[#172554] px-10 pt-16 pb-16">
+        {/* clips only the corner motif, so the suggestions dropdown can overflow the hero */}
+        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
         <svg
           width="360"
           height="230"
@@ -104,6 +86,7 @@ export function RequestScreen() {
           <rect x="103" y="49" width="12" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
           <rect x="117" y="49" width="15" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
         </svg>
+        </div>
 
         <div className="relative flex w-full max-w-[780px] flex-col gap-[30px]">
           <div className="flex flex-col items-center gap-3 text-center">
@@ -136,10 +119,14 @@ export function RequestScreen() {
               <Textarea
                 className="min-h-[44px] flex-1 resize-none border-0 bg-transparent p-0 text-[16.5px] leading-[1.55] text-gray-900 shadow-none focus:ring-0"
                 value={request}
-                onChange={(e) => setRequest(e.target.value)}
+                onChange={(e) => {
+                  setRequest(e.target.value);
+                  setTypedSinceFocus(true);
+                }}
                 onFocus={() => {
                   if (blurTimeout.current) clearTimeout(blurTimeout.current);
                   setFocused(true);
+                  setTypedSinceFocus(false);
                 }}
                 onBlur={() => {
                   blurTimeout.current = setTimeout(() => setFocused(false), 150);
