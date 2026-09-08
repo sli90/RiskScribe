@@ -355,12 +355,14 @@ export function PreviewScreen() {
           </span>
           <div className="flex flex-col gap-1">
             <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#172554]">
-              {rendering ? "On the press" : "Proof sheet"}
+              {rendering ? "On the press" : renderUrl ? "Final infographic" : "Proof sheet"}
             </h1>
             <p className="text-[13px] text-gray-500">
               {rendering
                 ? "Scaffold is locked while the infographic is decorated and set"
-                : `Layout scaffold · ${framework?.name ?? "—"} / ${variant?.label ?? "—"} · bound regions`}
+                : renderUrl
+                  ? `Rendered · ${framework?.name ?? "—"} / ${variant?.label ?? "—"}`
+                  : `Layout scaffold · ${framework?.name ?? "—"} / ${variant?.label ?? "—"} · bound regions`}
             </p>
           </div>
         </div>
@@ -383,19 +385,22 @@ export function PreviewScreen() {
           </div>
         )}
 
-        <div className="relative">
-          <CropMarks>
-            <ProofSheet result={result} dim={rendering} />
-          </CropMarks>
-          {rendering && (
-            <div className="pointer-events-none absolute inset-3.5 flex items-center justify-center">
-              <div className="flex items-center gap-2.5 rounded-full bg-[#172554] px-[18px] py-2.5 text-[12.5px] font-semibold text-[#eff6ff] shadow-[0_10px_28px_rgba(23,37,84,.4)]">
-                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#93c5fd]" />
-                Scaffold locked during render
+        {/* once a render exists the scaffold has served its purpose — show only the infographic */}
+        {(!renderUrl || rendering) && (
+          <div className="relative">
+            <CropMarks>
+              <ProofSheet result={result} dim={rendering} />
+            </CropMarks>
+            {rendering && (
+              <div className="pointer-events-none absolute inset-3.5 flex items-center justify-center">
+                <div className="flex items-center gap-2.5 rounded-full bg-[#172554] px-[18px] py-2.5 text-[12.5px] font-semibold text-[#eff6ff] shadow-[0_10px_28px_rgba(23,37,84,.4)]">
+                  <Loader2 className="h-3.5 w-3.5 animate-spin text-[#93c5fd]" />
+                  Scaffold locked during render
+                </div>
               </div>
-            </div>
-          )}
-        </div>
+            )}
+          </div>
+        )}
       </div>
 
       <div className="mt-[76px] flex flex-col gap-4">
