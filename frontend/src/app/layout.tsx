@@ -15,7 +15,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "ClearVis · RiskScribe",
+  title: "RiskScribe · CIROH",
   description:
     "Guided, fact-locked infographic generation for hazard communication and planning briefs.",
 };

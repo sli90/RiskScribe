@@ -7,7 +7,7 @@ const WizardApp = dynamic(
     import("@/components/wizard-app").then((mod) => mod.WizardApp),
   {
     ssr: false,
-    loading: () => <div className="app-loading">Loading ClearVis…</div>,
+    loading: () => <div className="app-loading">Loading RiskScribe…</div>,
   },
 );
 

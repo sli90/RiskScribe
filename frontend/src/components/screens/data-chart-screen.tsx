@@ -108,11 +108,11 @@ function DataStep() {
     <div className="mx-auto flex max-w-[1040px] flex-col gap-5 px-10 pt-[38px] pb-[52px]">
       <div className="flex items-end justify-between">
         <div className="flex items-center gap-[18px]">
-          <span className="font-serif text-[60px] leading-none font-light text-[#042f2e] opacity-[0.14]">
+          <span className="font-serif text-[60px] leading-none font-light text-[#172554] opacity-[0.14]">
             02
           </span>
           <div className="flex flex-col gap-1">
-            <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#042f2e]">
+            <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#172554]">
               Data layers
             </h1>
             <p className="text-[13px] text-gray-500">
@@ -163,7 +163,7 @@ function DataStep() {
           type="button"
           onClick={goNext}
           disabled={loading}
-          className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(13,148,136,.35)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+          className="flex items-center gap-2 rounded-lg bg-[#2563eb] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(37,99,235,.35)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
         >
           {degraded ? "Inspect Chart" : "Continue to Chart"} <span>→</span>
         </button>
@@ -182,7 +182,7 @@ function ChartMiniature({ label, selected }: { label: string; selected: boolean 
   const slug = label.toLowerCase().replace(/\s+/g, "-");
   if (!imgFailed) {
     return (
-      /* eslint-disable-next-line @next/next/no-img-element -- static specimen asset with runtime fallback */
+      /* eslint-disable-next-line @next/next/no-img-element -- static selection asset with runtime fallback */
       <img
         src={`/chart-specimens/${slug}.jpg`}
         alt={`${label} example infographic`}
@@ -191,18 +191,18 @@ function ChartMiniature({ label, selected }: { label: string; selected: boolean 
       />
     );
   }
-  // fallback sketch for subtypes without a specimen image
+  // fallback sketch for subtypes without a reference image
   return (
     <svg viewBox="0 0 132 82" className="h-[94px] w-[150px]" aria-hidden>
-      <rect x="10" y="30" width="24" height="52" fill={selected ? "#0d9488" : "#9ca3af"} />
-      <rect x="54" y="10" width="24" height="72" fill={selected ? "#5eead4" : "#d1d5db"} />
-      <rect x="98" y="44" width="24" height="38" fill={selected ? "#99f6e4" : "#e5e7eb"} />
+      <rect x="10" y="30" width="24" height="52" fill={selected ? "#2563eb" : "#9ca3af"} />
+      <rect x="54" y="10" width="24" height="72" fill={selected ? "#93c5fd" : "#d1d5db"} />
+      <rect x="98" y="44" width="24" height="38" fill={selected ? "#bfdbfe" : "#e5e7eb"} />
     </svg>
   );
 }
 
 const RANK_STAMP = [
-  { rotate: 3, border: "border-[#0f766e]", text: "text-[#0f766e]" },
+  { rotate: 3, border: "border-[#1d4ed8]", text: "text-[#1d4ed8]" },
   { rotate: -2, border: "border-gray-400", text: "text-gray-500" },
   { rotate: 2, border: "border-gray-400", text: "text-gray-500" },
 ];
@@ -229,8 +229,8 @@ function ChartCard({
       className={cn(
         "relative flex flex-col gap-[15px] rounded-[10px] border bg-white p-6 text-left transition disabled:cursor-not-allowed disabled:opacity-60",
         selected
-          ? "border-[#0d9488] shadow-[0_0_0_3px_#ccfbf1,0_8px_24px_rgba(13,148,136,.14)]"
-          : "border-[#e5e7eb] shadow-[0_1px_3px_rgba(17,24,39,.05)] hover:border-[#0d9488] hover:shadow-[0_6px_18px_rgba(17,24,39,.09)]",
+          ? "border-[#2563eb] shadow-[0_0_0_3px_#dbeafe,0_8px_24px_rgba(37,99,235,.14)]"
+          : "border-[#e5e7eb] shadow-[0_1px_3px_rgba(17,24,39,.05)] hover:border-[#2563eb] hover:shadow-[0_6px_18px_rgba(17,24,39,.09)]",
       )}
     >
       <span
@@ -248,11 +248,11 @@ function ChartCard({
       </div>
       <div className="flex flex-col gap-2">
         <div className="flex items-baseline justify-between">
-          <span className="font-serif text-[19px] font-semibold text-[#042f2e]">{chart.label}</span>
+          <span className="font-serif text-[19px] font-semibold text-[#172554]">{chart.label}</span>
           <span
             className={cn(
               "font-serif text-[23px] font-semibold tabular-nums",
-              selected ? "text-[#0d9488]" : "text-gray-600",
+              selected ? "text-[#2563eb]" : "text-gray-600",
             )}
           >
             {chart.score}
@@ -261,7 +261,7 @@ function ChartCard({
         <div className="flex items-center gap-2">
           <div className="h-[3px] flex-1 rounded-full bg-[#eef0f2]">
             <div
-              className={cn("h-full rounded-full", selected ? "bg-[#0d9488]" : "bg-gray-400")}
+              className={cn("h-full rounded-full", selected ? "bg-[#2563eb]" : "bg-gray-400")}
               style={{ width: `${Math.min(100, chart.score)}%` }}
             />
           </div>
@@ -272,10 +272,10 @@ function ChartCard({
       <div className="flex items-center gap-[7px] border-t border-[#f3f4f6] pt-[11px]">
         {selected ? (
           <>
-            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#0d9488] text-[9px] font-bold text-white">
+            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#2563eb] text-[9px] font-bold text-white">
               ✓
             </span>
-            <span className="text-[11.5px] font-semibold tracking-[0.06em] text-[#0f766e] uppercase">
+            <span className="text-[11.5px] font-semibold tracking-[0.06em] text-[#1d4ed8] uppercase">
               Selected
             </span>
           </>
@@ -300,15 +300,15 @@ function ChartStep() {
   return (
     <div className="mx-auto flex max-w-[1140px] flex-col gap-5 px-10 pt-[38px] pb-[52px]">
       <div className="flex items-center gap-[18px]">
-        <span className="font-serif text-[60px] leading-none font-light text-[#042f2e] opacity-[0.14]">
+        <span className="font-serif text-[60px] leading-none font-light text-[#172554] opacity-[0.14]">
           03
         </span>
         <div className="flex flex-col gap-1">
-          <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#042f2e]">
-            Chart specimens
+          <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#172554]">
+            Chart selections
           </h1>
           <p className="text-[13px] text-gray-500">
-            Ranked candidates for this request. Selecting another specimen re-runs the pipeline (~1–3 s).
+            Ranked candidates for this request. Selecting another candidate re-runs the pipeline (~1–3 s).
           </p>
         </div>
       </div>
@@ -337,7 +337,7 @@ function ChartStep() {
           type="button"
           onClick={goNext}
           disabled={loading}
-          className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(13,148,136,.35)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+          className="flex items-center gap-2 rounded-lg bg-[#2563eb] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(37,99,235,.35)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
         >
           Continue to Story <span>→</span>
         </button>

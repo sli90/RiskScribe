@@ -1,21 +1,18 @@
 "use client";
 
-import { useEffect } from "react";
-import { Loader2 } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Loader2, Search } from "lucide-react";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
 const DRAFT_KEY = "clearvis-draft";
 
-// Tested question bank (any of the 67 Alabama counties works in the county slot).
-// Explicit years/ranges are supported: rainfall covers 2020-2025, SVI release is 2022.
+// Requirement-style prompts, tested against the real pipeline — keep verbatim.
 const EXAMPLE_PROMPTS = [
-  "What is the land cover distribution in Mobile County, Alabama?",
-  "How much rainfall did Mobile County, Alabama receive in 2024?",
-  "What was the rainfall trend in Jefferson County, Alabama from 2022 to 2025?",
-  "Show social vulnerability indicators for Dallas County, Alabama in 2022",
-  "Show critical infrastructure in Jefferson County, Alabama",
+  "Create a planning brief on the land cover distribution in Mobile County, Alabama, for a public planning audience.",
+  "Prepare a report on the monthly rainfall Jefferson County, Alabama received from 2022 to 2025, highlighting the overall trend.",
+  "Summarize the social vulnerability indicators for Dallas County, Alabama from the 2022 release for local emergency planners.",
 ];
 
 function Field({
@@ -40,6 +37,8 @@ function Field({
 export function RequestScreen() {
   const { request, setRequest, entities, setEntities, submitRequest, retrieveData, loading, error } =
     useWizardStore();
+  const [focused, setFocused] = useState(false);
+  const blurTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     if (request) return;
@@ -64,14 +63,30 @@ export function RequestScreen() {
     }
   }, [request, entities]);
 
+  useEffect(() => () => {
+    if (blurTimeout.current) clearTimeout(blurTimeout.current);
+  }, []);
+
   // A parse failure never leaves `entities` set, so its absence alongside an
   // error is what distinguishes "the offline parser rejected this" from any
   // other error (e.g. a retrieveData failure after entities already exist).
   const parseFailed = Boolean(error) && !entities;
 
+  const typedWords = request.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const filteredPrompts = EXAMPLE_PROMPTS.filter((p) => {
+    const lower = p.toLowerCase();
+    return typedWords.every((w) => lower.includes(w));
+  });
+  const showSuggestions = focused && !entities && filteredPrompts.length > 0;
+
+  const pickPrompt = (p: string) => {
+    setRequest(p);
+    setFocused(false);
+  };
+
   return (
     <div className="flex flex-col">
-      <div className="relative flex justify-center overflow-hidden bg-[#042f2e] px-10 pt-16 pb-16">
+      <div className="relative flex justify-center overflow-hidden bg-[#172554] px-10 pt-16 pb-16">
         <svg
           width="360"
           height="230"
@@ -79,65 +94,95 @@ export function RequestScreen() {
           aria-hidden
           className="pointer-events-none absolute -right-10 -bottom-10 opacity-[0.07]"
         >
-          <rect x="0" y="0" width="64" height="46" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="0" y="48" width="64" height="34" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="66" y="0" width="30" height="47" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="98" y="0" width="19" height="47" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="119" y="0" width="13" height="47" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="66" y="49" width="18" height="33" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="86" y="49" width="15" height="33" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="103" y="49" width="12" height="33" fill="none" stroke="#5eead4" strokeWidth=".8" />
-          <rect x="117" y="49" width="15" height="33" fill="none" stroke="#5eead4" strokeWidth=".8" />
+          <rect x="0" y="0" width="64" height="46" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="0" y="48" width="64" height="34" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="66" y="0" width="30" height="47" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="98" y="0" width="19" height="47" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="119" y="0" width="13" height="47" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="66" y="49" width="18" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="86" y="49" width="15" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="103" y="49" width="12" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
+          <rect x="117" y="49" width="15" height="33" fill="none" stroke="#93c5fd" strokeWidth=".8" />
         </svg>
 
         <div className="relative flex w-full max-w-[780px] flex-col gap-[30px]">
           <div className="flex flex-col items-center gap-3 text-center">
-            <p className="text-[10.5px] font-semibold tracking-[0.22em] text-[#5eead4] uppercase">
+            <p className="text-[10.5px] font-semibold tracking-[0.22em] text-[#93c5fd] uppercase">
               The infographic press · Alabama county data
             </p>
-            <h1 className="font-serif text-[44px] leading-[1.12] font-normal tracking-[-0.01em] text-[#f0fdfa]">
+            <h1 className="font-serif text-[44px] leading-[1.12] font-normal tracking-[-0.01em] text-[#eff6ff]">
               What would you like
               <br />
-              to <span className="text-[#5eead4] italic">visualize</span>?
+              to <span className="text-[#93c5fd] italic">visualize</span>?
             </h1>
-            <p className="text-sm leading-[1.55] text-[#99f6e4] opacity-85">
+            <p className="text-sm leading-[1.55] text-[#bfdbfe] opacity-85">
               Ask a plain-English hazard or planning question.
               <br />
-              ClearVis sets it as a designed infographic.
+              RiskScribe sets it as a designed infographic.
             </p>
           </div>
 
-          <div
-            className={cn(
-              "flex flex-col gap-3.5 rounded-xl bg-white px-[22px] pt-5 pb-3.5",
-              parseFailed
-                ? "shadow-[0_0_0_1.5px_#f87171,0_0_40px_rgba(248,113,113,.25),0_24px_60px_rgba(0,0,0,.4)]"
-                : "shadow-[0_0_0_1px_#14b8a6,0_0_46px_rgba(45,212,191,.28),0_24px_60px_rgba(0,0,0,.4)]",
-            )}
-          >
-            <Textarea
-              className="min-h-[52px] resize-none border-0 bg-transparent p-0 text-[16.5px] leading-[1.55] text-gray-900 shadow-none focus:ring-0"
-              value={request}
-              onChange={(e) => setRequest(e.target.value)}
-              placeholder="What would you like to visualize?"
-            />
-            <div className="flex items-center justify-between border-t border-[#f3f4f6] pt-3">
-              <span className="text-[11.5px] text-gray-400">
-                Offline parser · keyword-based · all 67 Alabama counties
-              </span>
+          <div className="relative">
+            <div
+              className={cn(
+                "flex items-center gap-3 rounded-[28px] bg-white py-2.5 pr-2.5 pl-5",
+                parseFailed
+                  ? "shadow-[0_0_0_1.5px_#f87171,0_0_40px_rgba(248,113,113,.25),0_24px_60px_rgba(0,0,0,.4)]"
+                  : "shadow-[0_0_0_1px_#3b82f6,0_0_46px_rgba(96,165,250,.28),0_24px_60px_rgba(0,0,0,.4)]",
+                showSuggestions && "rounded-b-none",
+              )}
+            >
+              <Search className="h-[18px] w-[18px] shrink-0 text-gray-400" />
+              <Textarea
+                className="min-h-[44px] flex-1 resize-none border-0 bg-transparent p-0 text-[16.5px] leading-[1.55] text-gray-900 shadow-none focus:ring-0"
+                value={request}
+                onChange={(e) => setRequest(e.target.value)}
+                onFocus={() => {
+                  if (blurTimeout.current) clearTimeout(blurTimeout.current);
+                  setFocused(true);
+                }}
+                onBlur={() => {
+                  blurTimeout.current = setTimeout(() => setFocused(false), 150);
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") setFocused(false);
+                }}
+                rows={2}
+                placeholder="What would you like to visualize?"
+              />
               <button
                 type="button"
                 onClick={submitRequest}
                 disabled={loading || !request.trim()}
-                className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[22px] py-2.5 text-[13.5px] font-semibold text-white shadow-[0_1px_3px_rgba(0,0,0,.3)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+                className="flex shrink-0 items-center gap-2 rounded-full bg-[#2563eb] px-[22px] py-2.5 text-[13.5px] font-semibold text-white shadow-[0_1px_3px_rgba(0,0,0,.3)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {loading && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                 Parse request <span>→</span>
               </button>
             </div>
+
+            {showSuggestions && (
+              <div className="absolute inset-x-0 top-full z-10 overflow-hidden rounded-b-[20px] border border-t-0 border-[#e5e7eb] bg-white shadow-[0_18px_36px_rgba(0,0,0,.18)]">
+                {filteredPrompts.map((p) => (
+                  <button
+                    key={p}
+                    type="button"
+                    onClick={() => pickPrompt(p)}
+                    className="flex w-full items-start gap-3 px-5 py-3 text-left text-[13.5px] text-gray-700 hover:bg-[#eff6ff]"
+                  >
+                    <Search className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gray-400" />
+                    {p}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
-          {parseFailed ? (
+          <p className="text-center text-[11.5px] text-[#bfdbfe]/80">
+            Offline parser · keyword-based · all 67 Alabama counties
+          </p>
+
+          {parseFailed && (
             <div className="flex gap-4 rounded-xl bg-white p-6 shadow-[0_18px_48px_rgba(0,0,0,.35)]">
               <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full bg-[#fee2e2] font-serif text-[19px] font-semibold text-[#b91c1c]">
                 ?
@@ -155,7 +200,7 @@ export function RequestScreen() {
                       key={p}
                       type="button"
                       onClick={() => setRequest(p)}
-                      className="rounded-full border border-[#99f6e4] bg-[#f0fdfa] px-3.5 py-[7px] text-[12.5px] text-[#0f766e] hover:bg-[#ccfbf1]"
+                      className="rounded-full border border-[#bfdbfe] bg-[#eff6ff] px-3.5 py-[7px] text-[12.5px] text-[#1d4ed8] hover:bg-[#dbeafe]"
                     >
                       {p}
                     </button>
@@ -166,11 +211,13 @@ export function RequestScreen() {
                 </span>
               </div>
             </div>
-          ) : entities ? (
+          )}
+
+          {entities && (
             <div className="flex flex-col gap-4 rounded-xl bg-white p-6 shadow-[0_18px_48px_rgba(0,0,0,.35)]">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <h2 className="font-serif text-xl font-semibold text-[#042f2e]">Detected fields</h2>
+                  <h2 className="font-serif text-xl font-semibold text-[#172554]">Detected fields</h2>
                   <span className="-rotate-2 rounded border-[1.5px] border-[#059669] px-2.5 py-[3px] font-serif text-[10.5px] font-semibold tracking-[0.14em] text-[#059669]">
                     PARSED ✓
                   </span>
@@ -192,33 +239,11 @@ export function RequestScreen() {
                   type="button"
                   onClick={retrieveData}
                   disabled={loading}
-                  className="flex items-center gap-2 rounded-lg bg-[#0d9488] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(13,148,136,.35)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+                  className="flex items-center gap-2 rounded-lg bg-[#2563eb] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(37,99,235,.35)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   {loading && <Loader2 className="h-4 w-4 animate-spin" />}
                   Continue to Data <span>→</span>
                 </button>
-              </div>
-            </div>
-          ) : (
-            <div className="flex flex-col gap-[11px]">
-              <div className="flex items-center gap-3">
-                <div className="h-px flex-1 bg-[#5eead4]/25" />
-                <span className="text-[10px] font-semibold tracking-[0.18em] text-[#5eead4] uppercase">
-                  Try a supported question
-                </span>
-                <div className="h-px flex-1 bg-[#5eead4]/25" />
-              </div>
-              <div className="flex flex-wrap justify-center gap-2">
-                {EXAMPLE_PROMPTS.map((p) => (
-                  <button
-                    key={p}
-                    type="button"
-                    onClick={() => setRequest(p)}
-                    className="rounded-full border border-[#5eead4]/45 bg-[#0d9488]/[0.18] px-[15px] py-[7px] text-[12.5px] text-[#ccfbf1] hover:bg-[#0d9488]/35"
-                  >
-                    {p}
-                  </button>
-                ))}
               </div>
             </div>
           )}

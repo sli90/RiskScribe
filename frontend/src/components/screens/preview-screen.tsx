@@ -5,6 +5,7 @@ import { Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { PipelineResult, VisualRegion } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
+import { matchScore } from "@/components/screens/story-layout-screen";
 
 function EmptyState({ onBack }: { onBack: () => void }) {
   return (
@@ -20,15 +21,15 @@ function EmptyState({ onBack }: { onBack: () => void }) {
 function TreemapOutline() {
   return (
     <svg viewBox="0 0 132 82" className="h-[124px] w-[200px] opacity-50" aria-hidden>
-      <rect x="0" y="0" width="64" height="46" fill="none" stroke="#0d9488" />
-      <rect x="0" y="48" width="64" height="34" fill="none" stroke="#0d9488" />
-      <rect x="66" y="0" width="30" height="47" fill="none" stroke="#0d9488" />
-      <rect x="98" y="0" width="19" height="47" fill="none" stroke="#0d9488" />
-      <rect x="119" y="0" width="13" height="47" fill="none" stroke="#0d9488" />
-      <rect x="66" y="49" width="18" height="33" fill="none" stroke="#0d9488" />
-      <rect x="86" y="49" width="15" height="33" fill="none" stroke="#0d9488" />
-      <rect x="103" y="49" width="12" height="33" fill="none" stroke="#0d9488" />
-      <rect x="117" y="49" width="15" height="33" fill="none" stroke="#0d9488" />
+      <rect x="0" y="0" width="64" height="46" fill="none" stroke="#2563eb" />
+      <rect x="0" y="48" width="64" height="34" fill="none" stroke="#2563eb" />
+      <rect x="66" y="0" width="30" height="47" fill="none" stroke="#2563eb" />
+      <rect x="98" y="0" width="19" height="47" fill="none" stroke="#2563eb" />
+      <rect x="119" y="0" width="13" height="47" fill="none" stroke="#2563eb" />
+      <rect x="66" y="49" width="18" height="33" fill="none" stroke="#2563eb" />
+      <rect x="86" y="49" width="15" height="33" fill="none" stroke="#2563eb" />
+      <rect x="103" y="49" width="12" height="33" fill="none" stroke="#2563eb" />
+      <rect x="117" y="49" width="15" height="33" fill="none" stroke="#2563eb" />
     </svg>
   );
 }
@@ -72,14 +73,14 @@ function ProofSheet({ result, dim }: { result: PipelineResult; dim: boolean }) {
         dim && "opacity-35 grayscale",
       )}
     >
-      <div className="flex flex-col gap-1 border border-[rgba(4,47,46,.3)] px-[15px] py-[13px]">
+      <div className="flex flex-col gap-1 border border-[rgba(23,37,84,.3)] px-[15px] py-[13px]">
         <div className="flex justify-between">
-          <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">HEADLINE</span>
+          <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">HEADLINE</span>
           <span className="text-[8.5px] tracking-[0.1em] text-gray-400">
             {headline?.sizeHint?.toUpperCase() ?? ""}
           </span>
         </div>
-        <span className="font-serif text-base font-semibold text-[#042f2e]">
+        <span className="font-serif text-base font-semibold text-[#172554]">
           {headline?.assignedContent || "—"}
         </span>
       </div>
@@ -87,23 +88,23 @@ function ProofSheet({ result, dim }: { result: PipelineResult; dim: boolean }) {
       {kpiParts.length > 1 ? (
         <div className="grid grid-cols-3 gap-[11px]">
           {kpiParts.slice(0, 3).map((p, i) => (
-            <div key={i} className="flex flex-col gap-[3px] border border-[rgba(4,47,46,.25)] px-3 py-2.5">
-              <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">KPI {i + 1}</span>
+            <div key={i} className="flex flex-col gap-[3px] border border-[rgba(23,37,84,.25)] px-3 py-2.5">
+              <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">KPI {i + 1}</span>
               <span className="text-xs text-gray-600">{p}</span>
             </div>
           ))}
         </div>
       ) : kpiParts.length === 1 ? (
-        <div className="flex flex-col gap-[3px] border border-[rgba(4,47,46,.25)] px-3 py-2.5">
-          <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">KPI</span>
+        <div className="flex flex-col gap-[3px] border border-[rgba(23,37,84,.25)] px-3 py-2.5">
+          <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">KPI</span>
           <span className="text-xs text-gray-600">{kpiParts[0]}</span>
         </div>
       ) : null}
 
       <div className="grid flex-1 grid-cols-[1.5fr_1fr] gap-[11px]">
-        <div className="flex flex-col gap-1.5 border border-[#0d9488] bg-[repeating-linear-gradient(45deg,rgba(13,148,136,.05)_0,rgba(13,148,136,.05)_5px,transparent_5px,transparent_11px)] px-[15px] py-[13px]">
+        <div className="flex flex-col gap-1.5 border border-[#2563eb] bg-[repeating-linear-gradient(45deg,rgba(37,99,235,.05)_0,rgba(37,99,235,.05)_5px,transparent_5px,transparent_11px)] px-[15px] py-[13px]">
           <div className="flex justify-between">
-            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">
+            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">
               CHART{chart ? ` · ${chart.label.toUpperCase()}` : ""}
             </span>
             <span className="text-[8.5px] tracking-[0.1em] text-gray-400">
@@ -116,14 +117,14 @@ function ProofSheet({ result, dim }: { result: PipelineResult; dim: boolean }) {
           </div>
         </div>
         <div className="flex flex-col gap-[11px]">
-          <div className="flex flex-1 flex-col gap-1 border border-[rgba(4,47,46,.25)] px-[15px] py-[13px]">
-            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">CONTEXT</span>
+          <div className="flex flex-1 flex-col gap-1 border border-[rgba(23,37,84,.25)] px-[15px] py-[13px]">
+            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">CONTEXT</span>
             <span className="text-[11.5px] leading-[1.5] text-gray-600">
               {contextRegion?.assignedContent || "—"}
             </span>
           </div>
-          <div className="flex flex-1 flex-col gap-1 border border-[rgba(4,47,46,.25)] px-[15px] py-[13px]">
-            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">ACTION</span>
+          <div className="flex flex-1 flex-col gap-1 border border-[rgba(23,37,84,.25)] px-[15px] py-[13px]">
+            <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">ACTION</span>
             <span className="text-[11.5px] leading-[1.5] text-gray-600">
               {actionRegion?.assignedContent || "—"}
             </span>
@@ -131,8 +132,8 @@ function ProofSheet({ result, dim }: { result: PipelineResult; dim: boolean }) {
         </div>
       </div>
 
-      <div className="flex items-center justify-between border border-[rgba(4,47,46,.2)] px-[15px] py-2">
-        <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#0f766e]">SOURCE / FOOTER</span>
+      <div className="flex items-center justify-between border border-[rgba(23,37,84,.2)] px-[15px] py-2">
+        <span className="text-[8.5px] font-semibold tracking-[0.18em] text-[#1d4ed8]">SOURCE / FOOTER</span>
         <span className="text-[10.5px] text-gray-500">{sourceRegion?.assignedContent || "—"}</span>
       </div>
     </div>
@@ -168,7 +169,7 @@ function InspectorCard({
   return (
     <div className="overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-white shadow-[0_1px_3px_rgba(17,24,39,.05)]">
       <div className="border-b border-[#f3f4f6] px-5 py-[13px]">
-        <span className="font-serif text-[15px] font-semibold text-[#042f2e]">Preview inspector</span>
+        <span className="font-serif text-[15px] font-semibold text-[#172554]">Preview inspector</span>
       </div>
       <div className="flex flex-col gap-[13px] px-5 py-[18px]">
         <Row label="Chart" value={chartLabel} />
@@ -254,16 +255,16 @@ function StageRow({
         </span>
       )}
       {state === "active" && (
-        <span className="flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full border-2 border-[#0d9488] bg-[#f0fdfa]">
-          <span className="h-[7px] w-[7px] animate-pulse rounded-full bg-[#0d9488]" />
+        <span className="flex h-[21px] w-[21px] shrink-0 items-center justify-center rounded-full border-2 border-[#2563eb] bg-[#eff6ff]">
+          <span className="h-[7px] w-[7px] animate-pulse rounded-full bg-[#2563eb]" />
         </span>
       )}
       {state === "pending" && <span className="h-[21px] w-[21px] shrink-0 rounded-full border-2 border-gray-300" />}
-      <span className={cn("text-[13px]", state === "active" ? "font-bold text-[#0f766e]" : "font-semibold text-gray-900")}>
+      <span className={cn("text-[13px]", state === "active" ? "font-bold text-[#1d4ed8]" : "font-semibold text-gray-900")}>
         {label}
       </span>
       {time && (
-        <span className={cn("ml-auto text-[11px] tabular-nums", state === "active" ? "text-[#0f766e]" : "text-gray-400")}>
+        <span className={cn("ml-auto text-[11px] tabular-nums", state === "active" ? "text-[#1d4ed8]" : "text-gray-400")}>
           {time}
         </span>
       )}
@@ -273,20 +274,20 @@ function StageRow({
 
 function RenderProgressCard({ elapsedMs }: { elapsedMs: number }) {
   return (
-    <div className="overflow-hidden rounded-[10px] border border-[#99f6e4] bg-white shadow-[0_10px_32px_rgba(13,148,136,.15)]">
+    <div className="overflow-hidden rounded-[10px] border border-[#bfdbfe] bg-white shadow-[0_10px_32px_rgba(37,99,235,.15)]">
       <div className="h-[3px] bg-[#eef0f2]">
         <div
-          className="h-full bg-gradient-to-r from-[#0d9488] to-[#2dd4bf]"
+          className="h-full bg-gradient-to-r from-[#2563eb] to-[#60a5fa]"
           style={{ width: `${Math.min(100, (elapsedMs / ESTIMATE_MS) * 100)}%` }}
         />
       </div>
       <div className="flex flex-col gap-5 p-6">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#ccfbf1] bg-[#f0fdfa]">
-            <Loader2 className="h-5 w-5 animate-spin text-[#0d9488]" />
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#dbeafe] bg-[#eff6ff]">
+            <Loader2 className="h-5 w-5 animate-spin text-[#2563eb]" />
           </div>
           <div className="flex flex-col gap-0.5">
-            <span className="font-serif text-lg font-semibold text-[#042f2e]">Rendering your infographic…</span>
+            <span className="font-serif text-lg font-semibold text-[#172554]">Rendering your infographic…</span>
             <span className="text-[12.5px] text-gray-500">
               This takes a few minutes. Keep this tab open — it will appear here.
             </span>
@@ -349,11 +350,11 @@ export function PreviewScreen() {
     <div className="mx-auto grid max-w-[1240px] grid-cols-[1.3fr_1fr] items-start gap-9 px-10 pt-[38px] pb-14">
       <div className="flex flex-col gap-4">
         <div className="flex items-center gap-[18px]">
-          <span className="font-serif text-[60px] leading-none font-light text-[#042f2e] opacity-[0.14]">
+          <span className="font-serif text-[60px] leading-none font-light text-[#172554] opacity-[0.14]">
             06
           </span>
           <div className="flex flex-col gap-1">
-            <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#042f2e]">
+            <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#172554]">
               {rendering ? "On the press" : "Proof sheet"}
             </h1>
             <p className="text-[13px] text-gray-500">
@@ -365,14 +366,14 @@ export function PreviewScreen() {
         </div>
 
         {renderUrl && !rendering && (
-          <div className="rounded-xl border border-[#99f6e4] bg-white p-4">
+          <div className="rounded-xl border border-[#bfdbfe] bg-white p-4">
             <div className="mb-2 flex items-center justify-between">
-              <span className="font-serif text-[15px] font-semibold text-[#042f2e]">Rendered infographic</span>
+              <span className="font-serif text-[15px] font-semibold text-[#172554]">Rendered infographic</span>
               <a
                 href={renderUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="text-xs font-semibold text-[#0f766e] underline"
+                className="text-xs font-semibold text-[#1d4ed8] underline"
               >
                 Open full size
               </a>
@@ -388,8 +389,8 @@ export function PreviewScreen() {
           </CropMarks>
           {rendering && (
             <div className="pointer-events-none absolute inset-3.5 flex items-center justify-center">
-              <div className="flex items-center gap-2.5 rounded-full bg-[#042f2e] px-[18px] py-2.5 text-[12.5px] font-semibold text-[#f0fdfa] shadow-[0_10px_28px_rgba(4,47,46,.4)]">
-                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#5eead4]" />
+              <div className="flex items-center gap-2.5 rounded-full bg-[#172554] px-[18px] py-2.5 text-[12.5px] font-semibold text-[#eff6ff] shadow-[0_10px_28px_rgba(23,37,84,.4)]">
+                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#93c5fd]" />
                 Scaffold locked during render
               </div>
             </div>
@@ -415,8 +416,8 @@ export function PreviewScreen() {
           <>
             <InspectorCard
               chartLabel={chart ? `${chart.label} · score ${chart.score}` : "—"}
-              frameworkLabel={framework ? `${framework.name} · ${framework.distance.toFixed(4)}` : "—"}
-              variantLabel={variant ? `${variant.label} · ${variant.distance.toFixed(4)}` : "—"}
+              frameworkLabel={framework ? `${framework.name} · ${matchScore(framework.distance)}% match` : "—"}
+              variantLabel={variant ? `${variant.label} · ${matchScore(variant.distance)}% match` : "—"}
               verified={verified}
               total={total}
               warnings={result.scaffold.warnings}
@@ -431,7 +432,7 @@ export function PreviewScreen() {
                     type="button"
                     onClick={renderInfographic}
                     disabled={loading}
-                    className="flex items-center justify-center gap-2 rounded-lg bg-[#0d9488] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(13,148,136,.4)] hover:bg-[#0f766e] disabled:cursor-not-allowed disabled:opacity-50"
+                    className="flex items-center justify-center gap-2 rounded-lg bg-[#2563eb] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(37,99,235,.4)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {renderUrl ? "Re-render infographic" : "Generate infographic"}
                   </button>
@@ -444,7 +445,7 @@ export function PreviewScreen() {
                 <button
                   type="button"
                   onClick={() => setApprovedClicked(true)}
-                  className="flex items-center justify-center gap-2 rounded-lg bg-[#0d9488] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(13,148,136,.4)] hover:bg-[#0f766e]"
+                  className="flex items-center justify-center gap-2 rounded-lg bg-[#2563eb] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(37,99,235,.4)] hover:bg-[#1d4ed8]"
                 >
                   Approve preview
                 </button>

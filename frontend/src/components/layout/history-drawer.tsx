@@ -46,7 +46,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
     <div className="fixed inset-y-0 right-0 z-50 flex w-full max-w-xl flex-col border-l border-[#e5e7eb] bg-white shadow-2xl">
       <div className="flex items-center justify-between border-b border-[#e5e7eb] px-5 py-3.5">
         <div>
-          <p className="font-serif text-[15px] font-semibold text-[#042f2e]">History</p>
+          <p className="font-serif text-[15px] font-semibold text-[#172554]">History</p>
           <p className="text-xs text-gray-400">Past requests and their generated infographics (this browser)</p>
         </div>
         <div className="flex items-center gap-2">
@@ -91,7 +91,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                   <img
                     src={e.renderUrl}
                     alt={`Infographic for: ${e.request}`}
-                    className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#99f6e4]"
+                    className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#bfdbfe]"
                   />
                 </a>
               )}
@@ -99,7 +99,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                 <button
                   type="button"
                   onClick={() => load(e)}
-                  className="text-[11.5px] font-semibold text-[#0f766e] hover:underline"
+                  className="text-[11.5px] font-semibold text-[#1d4ed8] hover:underline"
                 >
                   Load request
                 </button>
@@ -108,7 +108,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                     href={e.renderUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[11.5px] font-semibold text-[#0f766e] hover:underline"
+                    className="text-[11.5px] font-semibold text-[#1d4ed8] hover:underline"
                   >
                     Open infographic ↗
                   </a>

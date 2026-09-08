@@ -14,10 +14,9 @@ export function AppHeader() {
     <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
       <div className="mx-auto flex w-full max-w-[1440px] items-center gap-9 px-10 py-[13px]">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-[27px] w-[27px] shrink-0 items-center justify-center rounded-md bg-[#042f2e] font-serif text-[15px] font-semibold text-[#5eead4]">
-            C
-          </div>
-          <span className="font-serif text-lg font-semibold text-[#042f2e]">ClearVis</span>
+          {/* eslint-disable-next-line @next/next/no-img-element -- static logo asset */}
+          <img src="/ciroh.png" alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />
+          <span className="font-serif text-lg font-semibold text-[#172554]">RiskScribe</span>
         </div>
 
         <Stepper />

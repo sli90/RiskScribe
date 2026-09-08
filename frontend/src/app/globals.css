@@ -3,10 +3,10 @@
 @theme {
   --font-sans: var(--font-inter);
   --font-serif: var(--font-fraunces), Georgia, serif;
-  --color-brand: #0d9488;
-  --color-brand-dark: #0f766e;
-  --color-brand-50: #f0fdfa;
-  --color-brand-100: #ccfbf1;
+  --color-brand: #2563eb;
+  --color-brand-dark: #1d4ed8;
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
   --color-success: #059669;
   --color-success-50: #ecfdf5;
   --color-warn: #d97706;
@@ -37,7 +37,7 @@ body {
 .cv-perforation {
   height: 8px;
   background:
-    linear-gradient(#042f2e, #042f2e) left bottom/100% 1px no-repeat,
-    repeating-linear-gradient(90deg, #042f2e 0 1px, transparent 1px 28px);
+    linear-gradient(#172554, #172554) left bottom/100% 1px no-repeat,
+    repeating-linear-gradient(90deg, #172554 0 1px, transparent 1px 28px);
   opacity: 0.16;
 }

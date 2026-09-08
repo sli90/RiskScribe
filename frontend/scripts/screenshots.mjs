@@ -14,8 +14,8 @@ await click(/parse request/i, 4000); await shot('1-request');
 await click(/continue to data/i, 1500); await shot('2-data');
 await click(/continue to chart/i); await shot('3-chart');
 await click(/continue to story/i); await shot('4-story');
-await p.getByText('Framework 0', { exact: true }).click(); await p.waitForTimeout(4000); await shot('4-story-override-fw0');
 await click(/continue to layout/i); await shot('5-layout');
+await p.getByText('Framework 0', { exact: true }).click(); await p.waitForTimeout(4000); await shot('5-layout-override-fw0');
 await click(/continue to preview/i); await shot('6-preview');
 // degraded path (river gauge degrades even with PostGIS up; reload resets the store)
 await p.goto('http://localhost:3000'); await p.waitForTimeout(1000);

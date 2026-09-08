@@ -28,11 +28,11 @@ export function Stepper() {
               onClick={() => goToStep(step.id)}
               className={cn(
                 "flex items-center gap-2 rounded-full py-[5px] pr-[14px] pl-[6px] text-[10.5px] font-semibold tracking-[0.08em] uppercase transition-colors",
-                isCurrent && "bg-[#042f2e] text-white",
+                isCurrent && "bg-[#172554] text-white",
                 !isCurrent &&
                   isDone &&
                   !isLocked &&
-                  "cursor-pointer border border-[#99f6e4] bg-white text-[#0f766e] hover:bg-[#f0fdfa]",
+                  "cursor-pointer border border-[#bfdbfe] bg-white text-[#1d4ed8] hover:bg-[#eff6ff]",
                 !isCurrent &&
                   !isDone &&
                   !isLocked &&
@@ -46,8 +46,8 @@ export function Stepper() {
               <span
                 className={cn(
                   "flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full font-serif text-[11px]",
-                  isCurrent && "bg-white/[0.16] text-[#5eead4]",
-                  !isCurrent && isDone && !isLocked && "bg-[#0d9488] text-white",
+                  isCurrent && "bg-white/[0.16] text-[#93c5fd]",
+                  !isCurrent && isDone && !isLocked && "bg-[#2563eb] text-white",
                   !isCurrent && !isDone && !isLocked && "bg-[#eef0f2]",
                   isLocked && !isCurrent && "bg-[#fef3c7]",
                 )}
@@ -66,7 +66,7 @@ export function Stepper() {
               <div
                 className={cn(
                   "h-px w-4",
-                  isDone && !isLocked ? "bg-[#99f6e4]" : "bg-[#e5e7eb]",
+                  isDone && !isLocked ? "bg-[#bfdbfe]" : "bg-[#e5e7eb]",
                 )}
               />
             )}
