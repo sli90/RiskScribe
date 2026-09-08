@@ -1,0 +1,17 @@
+// Pre-generated renders for the three sample requirements (demo shortcut).
+// Each entry records the default selections the pre-render ran with; the
+// store only serves the cached SVG while the user's selections still match,
+// so any override falls through to real generation. Regenerate with:
+//   riskscribe_supplement/.venv/bin/python backend/pipeline_runner.py "<request>" \
+//     --retrieve --render frontend/public/demo-renders/<slug>
+export const DEMO_RENDERS: Record<
+  string,
+  { url: string; chart: string; framework: string; variant: string }
+> = {
+  "Create a planning brief on the land cover distribution in Mobile County, Alabama, breaking down the forest, wetland, developed and open-water shares for a public planning audience reviewing land-use policy.":
+    { url: "/demo-renders/land-cover-mobile/infographic.svg", chart: "Treemap", framework: "1", variant: "1-1" },
+  "Prepare a report on the monthly rainfall totals Jefferson County, Alabama received from 2022 to 2025, highlighting the overall trend and any unusually wet or dry months emergency managers should note.":
+    { url: "/demo-renders/rainfall-jefferson/infographic.svg", chart: "Line Graph", framework: "1", variant: "1-1" },
+  "Summarize the social vulnerability indicators for Dallas County, Alabama from the 2022 SVI release, covering the household, housing and socioeconomic themes that matter to local emergency planners.":
+    { url: "/demo-renders/svi-dallas/infographic.svg", chart: "Horizontal Bar", framework: "1", variant: "1-1" },
+};

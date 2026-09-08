@@ -1,6 +1,7 @@
 "use client";
 
 import { create } from "zustand";
+import { DEMO_RENDERS } from "@/lib/demo-renders";
 import { recordHistory } from "@/lib/history";
 import * as mockApi from "@/lib/mock-api";
 import {
@@ -255,6 +256,24 @@ export const useWizardStore = create<WizardState>((set, get) => ({
       set({ error: "Rendering needs the real pipeline — turn off NEXT_PUBLIC_USE_MOCK." });
       return;
     }
+    // Demo shortcut: the three sample requirements have pre-generated renders
+    // (committed under public/demo-renders). Serve those after a short
+    // simulated wait — but only while the selections still match the ones the
+    // pre-render used; any override falls through to real generation.
+    const demo = DEMO_RENDERS[request.trim()];
+    if (
+      demo &&
+      demo.chart === result.selectedChartSubtypeId &&
+      demo.framework === result.selectedFrameworkId &&
+      demo.variant === result.selectedVariantId
+    ) {
+      set({ rendering: true, error: null, renderStartedAt: Date.now() });
+      await new Promise((resolve) => setTimeout(resolve, 5000));
+      recordHistory(request, { status: "rendered", renderUrl: demo.url });
+      set({ renderUrl: demo.url, rendering: false, renderStartedAt: null });
+      return;
+    }
+
     set({ rendering: true, error: null, renderStartedAt: Date.now() });
     try {
       const url = await realRenderInfographic(request, {
