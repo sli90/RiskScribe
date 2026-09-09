@@ -28,7 +28,7 @@ export function MapContextPanel() {
       <div className="flex flex-1 flex-col gap-2.5 overflow-auto px-4 py-3">
         {handoff.messages.map((m, i) => (
           <div key={i} className={cn("max-w-[92%] rounded-xl px-3 py-2 text-[12.5px] leading-[1.45] whitespace-pre-wrap", m.role === "user" ? "self-end bg-[#2563eb] text-white" : "self-start bg-[#f3f4f6] text-gray-800")}>
-            {m.text}
+            {m.text.replace(/\*\*/g, "")}
           </div>
         ))}
       </div>
