@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Lock } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, withBase } from "@/lib/utils";
 import type { ChartSubtype, DataLayer } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
 
@@ -184,7 +184,7 @@ function ChartMiniature({ label, selected }: { label: string; selected: boolean 
     return (
       /* eslint-disable-next-line @next/next/no-img-element -- static selection asset with runtime fallback */
       <img
-        src={`/chart-specimens/${slug}.jpg`}
+        src={withBase(`/chart-specimens/${slug}.jpg`)}
         alt={`${label} example infographic`}
         className="h-[128px] w-auto max-w-full rounded object-contain"
         onError={() => setImgFailed(true)}

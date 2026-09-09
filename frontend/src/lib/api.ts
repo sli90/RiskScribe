@@ -1,11 +1,12 @@
 import { toPipelineResult } from "./pipeline-adapter";
 import type { EntityFields, PipelineResult, WizardOverrides } from "./types";
+import { withBase } from "./utils";
 
 export async function runPipeline(
   request: string,
   overrides: WizardOverrides = {},
 ): Promise<PipelineResult> {
-  const res = await fetch("/api/run", {
+  const res = await fetch(withBase("/api/run"), {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ request, ...overrides }),
@@ -20,7 +21,7 @@ export async function renderInfographic(
   request: string,
   overrides: WizardOverrides = {},
 ): Promise<string> {
-  const res = await fetch("/api/run", {
+  const res = await fetch(withBase("/api/run"), {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ request, ...overrides, render: true }),

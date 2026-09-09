@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { cn } from "@/lib/utils";
+import { cn, withBase } from "@/lib/utils";
 import type { FrameworkCandidate, StoryRole, VariantCandidate } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
 import { ImagePopup } from "@/components/layout/image-popup";
@@ -196,7 +196,7 @@ function FrameworkThumbnail({
     >
       {/* eslint-disable-next-line @next/next/no-img-element -- static bank asset with runtime fallback */}
       <img
-        src={`/bank/${fw.medoid}.jpg`}
+        src={withBase(`/bank/${fw.medoid}.jpg`)}
         alt={`${fw.name} medoid infographic`}
         className="h-full w-auto max-w-full object-contain"
         onError={() => setFailed(true)}
@@ -285,7 +285,7 @@ function FrameworkCard({
       </div>
       {popupOpen && (
         <ImagePopup
-          src={`/bank/${fw.medoid}.jpg`}
+          src={withBase(`/bank/${fw.medoid}.jpg`)}
           caption={`medoid: ${fw.medoid}`}
           onClose={() => setPopupOpen(false)}
         />
@@ -369,7 +369,7 @@ function VariantThumbnail({
     >
       {/* eslint-disable-next-line @next/next/no-img-element -- static bank asset with runtime fallback */}
       <img
-        src={`/bank/${documentId}.jpg`}
+        src={withBase(`/bank/${documentId}.jpg`)}
         alt={`${v.label} representative infographic`}
         className="h-full w-auto max-w-full object-contain"
         onError={() => setFailed(true)}
@@ -453,7 +453,7 @@ function VariantCard({
       </div>
       {popupOpen && documentId && (
         <ImagePopup
-          src={`/bank/${documentId}.jpg`}
+          src={withBase(`/bank/${documentId}.jpg`)}
           caption={documentId}
           onClose={() => setPopupOpen(false)}
         />

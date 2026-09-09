@@ -17,6 +17,7 @@ import type {
   WizardStepId,
 } from "@/lib/types";
 import { WIZARD_STEPS } from "@/lib/types";
+import { withBase } from "@/lib/utils";
 
 const USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK === "1";
 
@@ -269,8 +270,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     ) {
       set({ rendering: true, error: null, renderStartedAt: Date.now() });
       await new Promise((resolve) => setTimeout(resolve, 5000));
-      recordHistory(request, { status: "rendered", renderUrl: demo.url });
-      set({ renderUrl: demo.url, rendering: false, renderStartedAt: null });
+      recordHistory(request, { status: "rendered", renderUrl: withBase(demo.url) });
+      set({ renderUrl: withBase(demo.url), rendering: false, renderStartedAt: null });
       return;
     }
 

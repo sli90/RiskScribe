@@ -4,6 +4,7 @@ import { useState } from "react";
 import { History } from "lucide-react";
 import { HistoryDrawer } from "@/components/layout/history-drawer";
 import { Stepper } from "@/components/layout/stepper";
+import { withBase } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
 export function AppHeader() {
@@ -15,7 +16,7 @@ export function AppHeader() {
       <div className="mx-auto flex w-full max-w-[1440px] items-center gap-9 px-10 py-[13px]">
         <div className="flex items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element -- static logo asset */}
-          <img src="/ciroh.png" alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />
+          <img src={withBase("/ciroh.png")} alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />
           <span className="font-serif text-lg font-semibold text-[#172554]">RiskScribe</span>
         </div>
 

@@ -2,6 +2,7 @@ import { execFile } from "child_process";
 import path from "path";
 import { promisify } from "util";
 import { NextResponse } from "next/server";
+import { BASE_PATH } from "@/lib/utils";
 
 export const runtime = "nodejs";
 
@@ -44,7 +45,7 @@ export async function POST(req: Request) {
   if (body.render === true) {
     const id = `run-${Date.now()}`;
     args.push("--render", path.join(process.cwd(), "public/renders", id));
-    renderUrl = `/renders/${id}/infographic.svg`;
+    renderUrl = `${BASE_PATH}/api/renders/${id}/infographic.svg`;
   }
 
   try {
