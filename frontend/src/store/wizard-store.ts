@@ -18,6 +18,7 @@ import type {
 } from "@/lib/types";
 import { WIZARD_STEPS } from "@/lib/types";
 import { withBase } from "@/lib/utils";
+import type { Handoff } from "@/lib/handoff";
 
 const USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK === "1";
 
@@ -47,10 +48,14 @@ interface WizardState {
   // wall-clock start of the in-flight render; lives in the store so the
   // Preview progress card survives navigating away and back mid-render
   renderStartedAt: number | null;
+  handoff: Handoff | null;
+  showMapContext: boolean;
 
   setRequest: (value: string) => void;
   setShowDebug: (value: boolean) => void;
   setEntities: (entities: EntityFields) => void;
+  setHandoff: (h: Handoff) => void;
+  setShowMapContext: (v: boolean) => void;
   goToStep: (step: WizardStepId) => void;
   goNext: () => void;
   goBack: () => void;
@@ -79,6 +84,8 @@ const initialState = {
   rendering: false,
   renderUrl: null as string | null,
   renderStartedAt: null as number | null,
+  handoff: null as Handoff | null,
+  showMapContext: false,
 };
 
 export const useWizardStore = create<WizardState>((set, get) => ({
@@ -93,6 +100,9 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     ),
   setShowDebug: (value) => set({ showDebug: value }),
   setEntities: (entities) => set({ entities }),
+  setHandoff: (handoff) =>
+    set({ handoff, showMapContext: true, request: handoff.question, entities: null, result: null, renderUrl: null, error: null, currentStep: "request", maxReachedIndex: 0 }),
+  setShowMapContext: (showMapContext) => set({ showMapContext }),
 
   goToStep: (step) => {
     const idx = stepIndex(step);
@@ -131,7 +141,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set({ currentStep: WIZARD_STEPS[idx - 1].id, error: null });
   },
 
-  reset: () => set({ ...initialState }),
+  reset: () => set({ ...initialState, handoff: get().handoff }),
 
   submitRequest: async () => {
     const { request } = get();

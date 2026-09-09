@@ -1,14 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { History } from "lucide-react";
+import { History, MessageSquare } from "lucide-react";
 import { HistoryDrawer } from "@/components/layout/history-drawer";
 import { Stepper } from "@/components/layout/stepper";
 import { withBase } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
 export function AppHeader() {
-  const { showDebug, setShowDebug } = useWizardStore();
+  const { showDebug, setShowDebug, handoff, showMapContext, setShowMapContext } = useWizardStore();
   const [showHistory, setShowHistory] = useState(false);
 
   return (
@@ -22,6 +22,12 @@ export function AppHeader() {
 
         <Stepper />
 
+        {handoff && (
+          <button type="button" onClick={() => setShowMapContext(!showMapContext)} aria-pressed={showMapContext}
+            className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#bfdbfe] bg-[#eff6ff] px-3 py-[5px] text-[11.5px] font-semibold text-[#1d4ed8] hover:bg-[#dbeafe]">
+            <MessageSquare className="h-3.5 w-3.5" /> Map context
+          </button>
+        )}
         <button
           type="button"
           onClick={() => setShowHistory(true)}

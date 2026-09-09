@@ -33,7 +33,7 @@ function Field({
 }
 
 export function RequestScreen() {
-  const { request, setRequest, entities, submitRequest, retrieveData, loading, error } =
+  const { request, setRequest, entities, submitRequest, retrieveData, loading, error, handoff } =
     useWizardStore();
   const [focused, setFocused] = useState(false);
   // Google-style: clicking the bar shows all suggestions; filtering only kicks
@@ -166,7 +166,9 @@ export function RequestScreen() {
           </div>
 
           <p className="text-center text-[11.5px] text-[#bfdbfe]/80">
-            Offline parser · keyword-based · all 67 Alabama counties
+            {handoff && !entities
+              ? "Prefilled from your map chat — edit it into a requirement, then parse."
+              : "Offline parser · keyword-based · all 67 Alabama counties"}
           </p>
 
           {parseFailed && (
