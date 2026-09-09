@@ -17,3 +17,18 @@ Stages marked **[needs mentor]** are deliberately left out until input arrives.
 | 10 | Backend wrapper | `backend/pipeline_runner.py` wraps `riskscribe_supplement` Steps 1–5 (offline, ~1 s) into one JSON with validated chart/framework/variant overrides | done |
 | 11 | Real fetch | `POST /api/run` route spawns the runner; `pipeline-adapter.ts` maps stage JSON → UI types (tested against `fixtures/land-cover-run.json`); store uses it unless `NEXT_PUBLIC_USE_MOCK=1`; degraded runs surface audit warnings and block Layout | done |
 | 12 | **[needs mentor]** Story-blocks replacement | Mentor said this section will be replaced — notify him when stage 6 is done | blocked |
+
+## Platform integration — FLAI_PLATFORM branch `riskscribe-platform` (2026-09-09)
+
+Plan: `docs/superpowers/plans/2026-09-09-flai-riskscribe-platform.md`. FLAI_PLATFORM pulls this repo in as the git submodule `riskscribe/` (branch `AAAI-27`); the platform is gateway + AI Assist Map + one PostGIS + RiskScribe behind nginx (`/`, `/map/`, `/riskscribe`).
+
+| # | Stage | Deliverable | Status |
+|---|-------|-------------|--------|
+| P1 | Trim FLAI stack | compose without Neo4j/Milvus/legacy infographics; `riskscribe` service on 3002; nginx `/riskscribe` (prefix match, no strip) | done |
+| P2 | Two-module hub | gateway shows AI Assist Map + RiskScribe cards; Social/KG modules deleted | done |
+| P3 | Map: KG endpoint + handoff | `POST /map/api/kg-context` wraps the map's FAISS ontology router; chat footer button "Build an infographic from this chat →" carries the transcript in the URL hash | done |
+| P4 | RiskScribe under a basePath | `NEXT_PUBLIC_BASE_PATH`, `withBase()`, `/api/renders/*` route, root `Dockerfile` (python 3.12 + node 20, libcairo2) | done |
+| P5 | Handoff receiver | `#handoff=` parsed on mount → request prefilled, "From AI Assist Map" side panel with transcript + county, header toggle | done |
+| P6 | Knowledge-graph evidence | Data step panel under the PostGIS table: concept → ontology class → source document, GROUNDED/UNGROUNDED, hidden when `NEXT_PUBLIC_MAP_URL` unset | done |
+| P7 | Full-stack verification | `docker compose up` on the FLAI branch: `/`, `/map/`, `/riskscribe` → 200; Jefferson rainfall run retrieves 12 rows from the shared `flai_map` DB (schema parity confirmed, no second DB needed); kg-context returns paths through nginx | done |
+| P8 | **[needs mentor]** Requirement-style prompt from map context | Turn the map's detected county + data types into a requirement-style prompt instead of prefilling the raw chat question (the offline parser may reject conversational phrasing) | blocked |
