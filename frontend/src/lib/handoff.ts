@@ -15,6 +15,10 @@ export function parseHandoffHash(hash: string): Handoff | null {
   try {
     const h = JSON.parse(decodeURIComponent(m[1]));
     if (h?.v !== 1 || typeof h.question !== "string" || !Array.isArray(h.messages)) return null;
+    if (!h.messages.every((msg: unknown) => {
+      const mm = msg as { role?: unknown; text?: unknown };
+      return (mm.role === "user" || mm.role === "bot") && typeof mm.text === "string";
+    })) return null;
     return h as Handoff;
   } catch {
     return null;
