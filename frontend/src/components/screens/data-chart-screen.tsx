@@ -5,6 +5,7 @@ import { Lock } from "lucide-react";
 import { cn, withBase } from "@/lib/utils";
 import type { ChartSubtype, DataLayer } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
+import { KgEvidencePanel } from "./kg-evidence-panel";
 
 function EmptyState({ onBack }: { onBack: () => void }) {
   return (
@@ -96,7 +97,7 @@ function DegradedBanner({ warnings }: { warnings: string[] }) {
 }
 
 function DataStep() {
-  const { result, loading, goNext } = useWizardStore();
+  const { result, loading, goNext, request } = useWizardStore();
   if (!result) return null;
 
   const degraded = result.status === "degraded_needs_review";
@@ -152,6 +153,8 @@ function DataStep() {
           <DataRow key={layer.id} layer={layer} index={i} last={i === result.dataLayers.length - 1} />
         ))}
       </div>
+
+      <KgEvidencePanel query={request} />
 
       <div className="flex items-center justify-between">
         <span className="text-xs text-gray-400">
