@@ -25,10 +25,15 @@ export function WizardApp() {
   const Screen = SCREENS[currentStep];
 
   useEffect(() => {
-    const h = parseHandoffHash(window.location.hash);
-    if (!h) return;
-    setHandoff(h);
-    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    function readHash() {
+      const h = parseHandoffHash(window.location.hash);
+      if (!h) return;
+      setHandoff(h);
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+    readHash();
+    window.addEventListener("hashchange", readHash);
+    return () => window.removeEventListener("hashchange", readHash);
   }, [setHandoff]);
 
   return (

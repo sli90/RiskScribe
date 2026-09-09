@@ -27,7 +27,8 @@ export function Stepper() {
               disabled={!isReachable && !isCurrent}
               onClick={() => goToStep(step.id)}
               className={cn(
-                "flex items-center gap-2 rounded-full py-[5px] pr-[14px] pl-[6px] text-[10.5px] font-semibold tracking-[0.08em] uppercase transition-colors",
+                "flex items-center gap-2 rounded-full py-[5px] pl-[6px] text-[10.5px] font-semibold tracking-[0.08em] uppercase transition-colors",
+                isCurrent ? "pr-[14px]" : "pr-[6px] xl:pr-[14px]",
                 isCurrent && "bg-[#172554] text-white",
                 !isCurrent &&
                   isDone &&
@@ -60,12 +61,12 @@ export function Stepper() {
                   index + 1
                 )}
               </span>
-              {step.label}
+              <span className={cn("hidden xl:inline", isCurrent && "inline")}>{step.label}</span>
             </button>
             {index < WIZARD_STEPS.length - 1 && (
               <div
                 className={cn(
-                  "h-px w-4",
+                  "h-px w-2 xl:w-4",
                   isDone && !isLocked ? "bg-[#bfdbfe]" : "bg-[#e5e7eb]",
                 )}
               />

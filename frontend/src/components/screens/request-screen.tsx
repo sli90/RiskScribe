@@ -167,7 +167,9 @@ export function RequestScreen() {
 
           <p className="text-center text-[11.5px] text-[#bfdbfe]/80">
             {handoff && !entities
-              ? "Prefilled from your map chat — edit it into a requirement, then parse."
+              ? request.trim()
+                ? "Prefilled from your map chat — edit it into a requirement, then parse."
+                : "Your map chat is on the right — type a requirement, then parse."
               : "Offline parser · keyword-based · all 67 Alabama counties"}
           </p>
 

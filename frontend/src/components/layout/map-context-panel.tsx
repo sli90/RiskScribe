@@ -7,10 +7,10 @@ import { useWizardStore } from "@/store/wizard-store";
 const MAP_URL = process.env.NEXT_PUBLIC_MAP_URL || "http://localhost:3001";
 
 export function MapContextPanel() {
-  const { handoff, setShowMapContext } = useWizardStore();
+  const { handoff, setShowMapContext, setRequest, goToStep } = useWizardStore();
   if (!handoff) return null;
   return (
-    <aside className="sticky top-[57px] flex h-[calc(100vh-57px)] w-[340px] shrink-0 flex-col border-l border-[#e5e7eb] bg-white">
+    <aside aria-label="From AI Assist Map" className="sticky top-[57px] flex h-[calc(100vh-57px)] w-[340px] shrink-0 flex-col border-l border-[#e5e7eb] bg-white">
       <div className="flex items-start justify-between border-b border-[#e5e7eb] px-4 py-3">
         <div>
           <p className="font-serif text-[15px] font-semibold text-[#172554]">From AI Assist Map</p>
@@ -29,6 +29,18 @@ export function MapContextPanel() {
         {handoff.messages.map((m, i) => (
           <div key={i} className={cn("max-w-[92%] rounded-xl px-3 py-2 text-[12.5px] leading-[1.45] whitespace-pre-wrap", m.role === "user" ? "self-end bg-[#2563eb] text-white" : "self-start bg-[#f3f4f6] text-gray-800")}>
             {m.text.replace(/\*\*/g, "")}
+            {m.role === "user" && (
+              <button
+                type="button"
+                onClick={() => {
+                  setRequest(m.text);
+                  goToStep("request");
+                }}
+                className="mt-1 block text-[10.5px] font-semibold text-white/80 underline-offset-2 hover:underline"
+              >
+                Use as request
+              </button>
+            )}
           </div>
         ))}
       </div>

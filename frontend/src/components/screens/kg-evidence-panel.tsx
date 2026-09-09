@@ -4,7 +4,37 @@ import { useEffect, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { fetchKgContext, MAP_URL, type KgContext } from "@/lib/kg";
 
-type State = { kind: "loading" } | { kind: "ready"; ctx: KgContext } | { kind: "unavailable" };
+type State =
+  | { kind: "loading" }
+  | { kind: "ready"; ctx: KgContext }
+  | { kind: "unavailable" }
+  | { kind: "empty" };
+
+type EvidenceGroup = {
+  concept: string;
+  parent_label: string;
+  label: string;
+  grounded: boolean;
+  sources: { source_file: string; source_link?: string }[];
+};
+
+function groupEvidence(ctx: KgContext): EvidenceGroup[] {
+  const groups = new Map<string, EvidenceGroup>();
+  for (const e of ctx.evidence) {
+    const concept = e.triggering_concept || ctx.concepts[0] || "concept";
+    const key = `${concept}|${e.parent_label}|${e.label}`;
+    let group = groups.get(key);
+    if (!group) {
+      group = { concept, parent_label: e.parent_label, label: e.label, grounded: false, sources: [] };
+      groups.set(key, group);
+    }
+    if (e.grounded) group.grounded = true;
+    if (e.source_file && !group.sources.some((s) => s.source_file === e.source_file && s.source_link === e.source_link)) {
+      group.sources.push({ source_file: e.source_file, source_link: e.source_link });
+    }
+  }
+  return Array.from(groups.values());
+}
 
 export function KgEvidencePanel({ query }: { query: string }) {
   const [state, setState] = useState<State>({ kind: "loading" });
@@ -17,7 +47,13 @@ export function KgEvidencePanel({ query }: { query: string }) {
     const kickoff = setTimeout(() => setState({ kind: "loading" }), 0);
     fetchKgContext(query, ac.signal).then((ctx) => {
       if (ac.signal.aborted) return;
-      setState(ctx && ctx.evidence.length ? { kind: "ready", ctx } : { kind: "unavailable" });
+      if (!ctx) {
+        setState({ kind: "unavailable" });
+      } else if (!ctx.evidence.length) {
+        setState({ kind: "empty" });
+      } else {
+        setState({ kind: "ready", ctx });
+      }
     });
     return () => {
       clearTimeout(kickoff);
@@ -49,25 +85,33 @@ export function KgEvidencePanel({ query }: { query: string }) {
         </p>
       )}
       {state.kind === "unavailable" && (
+        <p className="px-6 py-4 text-[12.5px] text-gray-400">
+          Knowledge graph service unavailable — the AI Assist Map isn&apos;t reachable.
+        </p>
+      )}
+      {state.kind === "empty" && (
         <p className="px-6 py-4 text-[12.5px] text-gray-400">No ontology concepts matched this request.</p>
       )}
       {state.kind === "ready" &&
-        state.ctx.evidence.map((e, i) => (
-          <div key={`${e.label}-${i}`} className="grid grid-cols-[1fr_auto] items-center gap-4 border-b border-[#f3f4f6] px-6 py-3 last:border-b-0">
-            <div className="flex flex-wrap items-center gap-1.5 text-[12.5px]">
-              <span className="rounded bg-[#eff6ff] px-2 py-0.5 font-semibold text-[#1d4ed8]">{e.triggering_concept || state.ctx.concepts[0] || "concept"}</span>
+        groupEvidence(state.ctx).map((g, i) => (
+          <div key={`${g.concept}|${g.parent_label}|${g.label}-${i}`} className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4 border-b border-[#f3f4f6] px-6 py-3 last:border-b-0">
+            <div className="flex min-w-0 flex-wrap items-center gap-1.5 text-[12.5px]">
+              <span className="rounded bg-[#eff6ff] px-2 py-0.5 font-semibold text-[#1d4ed8]">{g.concept}</span>
               <span className="text-gray-300">→</span>
-              <span className="rounded border border-[#e5e7eb] px-2 py-0.5 text-gray-700">{e.parent_label}</span>
+              <span className="rounded border border-[#e5e7eb] px-2 py-0.5 text-gray-700">{g.parent_label}</span>
               <span className="text-gray-300">→</span>
-              <span className="font-medium text-gray-900">{e.label}</span>
-              {!e.grounded && <span className="text-[10px] text-[#92400e]">(not class-grounded)</span>}
+              <span className="font-medium text-gray-900">{g.label}</span>
+              {!g.grounded && <span className="text-[10px] text-[#92400e]">(not class-grounded)</span>}
             </div>
-            {e.source_file &&
-              (e.source_link ? (
-                <a href={e.source_link} target="_blank" rel="noreferrer" className="font-mono text-[11px] text-[#1d4ed8] hover:underline">{e.source_file}</a>
-              ) : (
-                <span className="font-mono text-[11px] text-gray-500">{e.source_file}</span>
-              ))}
+            <div className="flex max-w-[260px] flex-col items-end gap-0.5">
+              {g.sources.map((s, j) =>
+                s.source_link ? (
+                  <a key={j} href={s.source_link} target="_blank" rel="noreferrer" title={s.source_file} className="block max-w-full truncate font-mono text-[11px] text-[#1d4ed8] hover:underline">{s.source_file}</a>
+                ) : (
+                  <span key={j} title={s.source_file} className="block max-w-full truncate font-mono text-[11px] text-gray-500">{s.source_file}</span>
+                ),
+              )}
+            </div>
           </div>
         ))}
 
