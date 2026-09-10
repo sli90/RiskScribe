@@ -554,7 +554,220 @@ check("handoff UI (h): 1024x800 has no horizontal scroll", async () => {
   }
 });
 
-// ---- 7. Render (long, LAST) ------------------------------------------------
+// ---- 7. RiskScribe header nav / restart --------------------------------
+
+check("header: hub/map links, restart clears request + step", async () => {
+  await withPage(async (page) => {
+    await page.goto(RS, { waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+
+    const hubLink = page.locator('a[title="Back to the FLAI hub"]');
+    assert((await hubLink.count()) === 1, "hub link missing");
+    assert((await hubLink.getAttribute("href")) === "/", `hub href was ${await hubLink.getAttribute("href")}`);
+
+    const mapLink = page.locator('a[title="Back to the AI Assist Map"]');
+    assert((await mapLink.count()) === 1, "map link missing");
+    assert((await mapLink.getAttribute("href")) === "/map", `map href was ${await mapLink.getAttribute("href")}`);
+
+    assert((await page.locator('button[aria-label="Restart"]').count()) === 1, "Restart button missing");
+
+    await page.locator("textarea").fill(REQ1);
+    await page.getByRole("button", { name: /parse request/i }).click();
+    await page.getByRole("button", { name: /continue to data/i }).waitFor({ timeout: 20_000 });
+    await page.getByRole("button", { name: /continue to data/i }).click();
+    await page.waitForTimeout(500);
+
+    await page.locator('button[aria-label="Restart"]').click();
+    await page.waitForTimeout(300);
+
+    await page.locator("textarea").waitFor({ timeout: 10_000 });
+    assert((await page.locator("textarea").inputValue()) === "", "textarea not cleared after Restart");
+    assert(
+      (await page.getByRole("button", { name: /continue to data/i }).count()) === 0,
+      "Continue to Data still present after Restart",
+    );
+  });
+});
+
+check("routing: /riskscribe#history opens History drawer and clears hash", async () => {
+  await withPage(async (page) => {
+    await page.goto(`${RS}#history`, { waitUntil: "load" });
+    await page.waitForTimeout(800);
+    assert(await page.locator('[aria-label="Close history"]').isVisible(), "History drawer did not open from #history");
+    assert(
+      await page.getByText("Past requests and their generated infographics", { exact: false }).isVisible(),
+      "History drawer heading/subtitle not visible",
+    );
+    assert(new URL(page.url()).hash === "", `hash not cleared: ${page.url()}`);
+  });
+});
+
+// ---- 8. Lit History button (RiskScribe) --------------------------------
+
+check("lit: History button badge, drawer, and rendering label", async () => {
+  await withPage(async (page) => {
+    await page.goto(RS, { waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+
+    await page.evaluate(() => {
+      localStorage.setItem(
+        "clearvis-history",
+        JSON.stringify([
+          {
+            request: "e2e",
+            ts: Date.now(),
+            status: "rendered",
+            renderUrl: "/riskscribe/demo-renders/land-cover-mobile/infographic.svg",
+          },
+        ]),
+      );
+      localStorage.removeItem("clearvis-history-seen");
+    });
+    await page.reload({ waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+
+    const historyBtn = page.locator('button[aria-label="History"]');
+    assert(
+      (await historyBtn.getAttribute("title")) === "New infographic ready",
+      `title was ${await historyBtn.getAttribute("title")}`,
+    );
+    assert((await historyBtn.locator("span", { hasText: "1" }).count()) >= 1, "badge with '1' not found");
+
+    await historyBtn.click();
+    await page.waitForTimeout(300);
+    assert(await page.locator('[aria-label="Close history"]').isVisible(), "History drawer did not open");
+
+    await page.locator('[aria-label="Close history"]').click();
+    await page.waitForTimeout(300);
+    assert(
+      (await historyBtn.getAttribute("title")) !== "New infographic ready",
+      "title still shows unseen after closing drawer",
+    );
+    assert((await historyBtn.locator("span", { hasText: "1" }).count()) === 0, "badge still present after closing drawer");
+
+    await page.evaluate(() => {
+      localStorage.setItem(
+        "clearvis-history",
+        JSON.stringify([
+          {
+            request: "e2e",
+            ts: Date.now(),
+            status: "rendering",
+            renderUrl: "/riskscribe/api/renders/none/infographic.svg",
+          },
+        ]),
+      );
+    });
+    await page.reload({ waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+    await page.locator('button[aria-label="History"]').click();
+    await page.waitForTimeout(300);
+    assert(await page.getByText("rendering…").isVisible(), "'rendering…' status chip not visible in drawer");
+
+    await page.evaluate(() => {
+      localStorage.removeItem("clearvis-history");
+      localStorage.removeItem("clearvis-history-seen");
+    });
+  });
+});
+
+// ---- 9. Render id validation --------------------------------------------
+
+check("pipeline: numeric render_id -> 400 mentions render_id", async () => {
+  const { status, json } = await runPipeline({ request: "x", render: true, render_id: 123 });
+  assert(status === 400, `got ${status}: ${JSON.stringify(json)}`);
+  assert(
+    typeof json?.error === "string" && json.error.toLowerCase().includes("render_id"),
+    `error was ${json?.error}`,
+  );
+});
+
+// ---- 10. Map "Infographics" pill (lit history state) ---------------------
+
+check("map pill: default state hidden, href points to riskscribe history", async () => {
+  await withPage(async (page) => {
+    await page.goto(`${MAP}/`, { waitUntil: "load" });
+    await page.waitForTimeout(800);
+    const pill = page.locator("#infographics-pill");
+    assert((await pill.count()) === 1, "infographics pill not found");
+    const href = await pill.getAttribute("href");
+    assert(href.endsWith("/riskscribe#history"), `pill href was ${href}`);
+    assert(await page.locator("#infographics-count").isHidden(), "count not hidden by default");
+    assert(await page.locator("#infographics-dot").isHidden(), "dot not hidden by default");
+  });
+});
+
+check("map pill: lit states for rendered/seen/rendering entries", async () => {
+  await withPage(async (page) => {
+    const count = page.locator("#infographics-count");
+    const dot = page.locator("#infographics-dot");
+    const pill = page.locator("#infographics-pill");
+
+    // 1. a rendered entry newer than the seen mark -> count + dot + ring
+    await page.goto(RS, { waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+    await page.evaluate(() => {
+      localStorage.setItem(
+        "clearvis-history",
+        JSON.stringify([
+          {
+            request: "e2e-map",
+            ts: Date.now(),
+            status: "rendered",
+            renderUrl: "/riskscribe/demo-renders/land-cover-mobile/infographic.svg",
+          },
+        ]),
+      );
+      localStorage.removeItem("clearvis-history-seen");
+    });
+    await page.goto(`${MAP}/`, { waitUntil: "load" });
+    await page.waitForTimeout(800);
+    assert(await count.isVisible(), "count not visible for unseen rendered entry");
+    assert((await count.textContent()) === "1", `count text was ${await count.textContent()}`);
+    assert(await dot.isVisible(), "dot not visible for unseen rendered entry");
+    assert(((await pill.getAttribute("class")) || "").includes("ring-2"), "pill missing ring-2 class");
+
+    // 2. mark seen -> count stays, dot clears
+    await page.goto(RS, { waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+    await page.evaluate(() => {
+      localStorage.setItem("clearvis-history-seen", String(Date.now() + 1000));
+    });
+    await page.goto(`${MAP}/`, { waitUntil: "load" });
+    await page.waitForTimeout(800);
+    assert(await count.isVisible(), "count not visible after marking seen");
+    assert((await count.textContent()) === "1", `count text was ${await count.textContent()}`);
+    assert(await dot.isHidden(), "dot not hidden after marking seen");
+
+    // 3. a rendering entry (bad renderUrl, stays pending within the test window) -> amber dot
+    await page.goto(RS, { waitUntil: "load" });
+    await page.locator("textarea").waitFor({ timeout: 15_000 });
+    await page.evaluate(() => {
+      localStorage.setItem(
+        "clearvis-history",
+        JSON.stringify([
+          { request: "e2e-map-2", ts: Date.now(), status: "rendering", renderUrl: "/riskscribe/style-does-not-exist.css" },
+        ]),
+      );
+    });
+    await page.goto(`${MAP}/`, { waitUntil: "load" });
+    await page.waitForTimeout(800);
+    assert(await dot.isVisible(), "dot not visible for pending render");
+    assert(((await dot.getAttribute("class")) || "").includes("bg-amber-500"), "dot missing bg-amber-500 class");
+    assert(
+      (await pill.getAttribute("title")) === "Infographic rendering…",
+      `pill title was ${await pill.getAttribute("title")}`,
+    );
+
+    await page.goto(RS, { waitUntil: "load" });
+    await page.evaluate(() => {
+      localStorage.removeItem("clearvis-history");
+      localStorage.removeItem("clearvis-history-seen");
+    });
+  });
+});
+
+// ---- 11. Render (long, LAST) ------------------------------------------------
 
 check("render: request 1 with render:true -> svg served", async () => {
   if (process.env.E2E_SKIP_RENDER === "1") throw new Skip("E2E_SKIP_RENDER=1");
