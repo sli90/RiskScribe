@@ -10,13 +10,13 @@
       "source_file": "src/clearvis/phase3_narrative_llm.py",
       "source_line": 41,
       "export_file": "exported/phase3_narrative_llm__system_prompt.txt",
-      "sha256": "cc1b67fb073ccfe0392f6fb5664c98c015e99b76751e5c1c6942761f951f24bb"
+      "sha256": "49842906afd8139603469bb5771a67778287a60e1cad5a91facb9fe2e30ffd3d"
     },
     {
       "kind": "dynamic_builder",
       "name": "narrative_prompt_context",
       "source_file": "src/clearvis/phase3_narrative_llm.py",
-      "source_line": 198,
+      "source_line": 230,
       "export_file": null,
       "sha256": null
     },

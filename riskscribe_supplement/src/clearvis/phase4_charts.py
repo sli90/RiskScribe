@@ -45,6 +45,39 @@ def format_number(value: Any, digits: int = 2) -> str:
     return text.rstrip("0").rstrip(".")
 
 
+def format_kpi_display_value(value: Any, unit: str, label: str) -> tuple[str, str]:
+    """Format a locked KPI value without changing its stored numeric value."""
+
+    value_text = format_number(value)
+    normalized_unit = unit.strip().casefold()
+    if "percentile" in label.casefold() and normalized_unit in {
+        "%",
+        "percent",
+        "percentile",
+        "percentile rank",
+    }:
+        try:
+            numeric = float(value)
+        except (TypeError, ValueError):
+            numeric = None
+        if numeric is not None and abs(numeric - round(numeric)) < 1e-9:
+            integer = int(round(numeric))
+            last_two = abs(integer) % 100
+            if 11 <= last_two <= 13:
+                suffix = "th"
+            else:
+                suffix = {1: "st", 2: "nd", 3: "rd"}.get(
+                    abs(integer) % 10,
+                    "th",
+                )
+            return f"{integer:,}{suffix} percentile", "percentile"
+        return f"{value_text} percentile rank", "percentile rank"
+    display_unit = unit if normalized_unit not in {"record", "records"} else ""
+    if display_unit:
+        value_text = f"{value_text} {display_unit}".strip()
+    return value_text, display_unit
+
+
 def source_targets(binding: dict[str, Any]) -> list[str]:
     payload = binding.get("content_payload") or {}
     output: list[str] = []

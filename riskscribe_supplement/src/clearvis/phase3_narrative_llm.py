@@ -15,7 +15,7 @@ from .phase3_fact_packet import sha256_json, validate_fact_packet
 
 
 DEFAULT_NARRATIVE_MODEL = "gpt-5.4-mini"
-NARRATIVE_PROMPT_VERSION = "fact_cited_narrative_v14_bounded_intent"
+NARRATIVE_PROMPT_VERSION = "fact_cited_narrative_v17_public_editorial"
 
 
 class NarrativeBlock(BaseModel):
@@ -39,13 +39,33 @@ class NarrativePlan(BaseModel):
 
 
 SYSTEM_PROMPT = """You are the single narrative planner for a public-risk infographic.
-Write a concise editorial narrative using only the supplied FactPacket facts. The
-FactPacket is complete for this task: do not infer missing conditions, trends,
-causes, severity, safety, normality, or urgency.
+Write concise, finished public-facing copy using only the supplied FactPacket
+facts. The FactPacket is complete for this task: do not infer missing conditions,
+trends, causes, severity, safety, normality, or urgency.
+
+Write for the audience described by communication_intent, not for the people who
+built the pipeline. Use natural subject-matter language and make each rendered
+block useful on its own. Never expose process or metadata language in headline,
+KPI, or context copy, including requested, retrieved, supplied, records, rows,
+database, data points, available data, data target, indicator field, user
+requirement, or FactPacket. Do not introduce a context sentence with phrases such
+as "the request asks" or "the data shows." Convert mechanical fact labels into
+reader-facing statements while preserving their exact factual meaning.
+
+Give the rendered roles distinct editorial jobs. The headline states the main
+supported story. The KPI label explains what the locked hero value represents.
+Each context block contributes a different supported comparison, pattern, scope,
+or implication requested by the communication intent. Do not repeat the same
+observation across those roles. When a cited fact contains a list of themes,
+categories, places, periods, or indicators, turn the list into compact prose
+rather than copying its internal label or colon-delimited display string.
 
 Every block must cite the exact fact_ids that support it and list only claim_tags
-provided by those cited facts. Numbers, units, dates, locations, gauge names,
-categories, statuses, and thresholds are immutable. Copy their values exactly.
+provided by those cited facts. Numbers, metric meanings, dates, locations, gauge
+names, categories, statuses, and thresholds are immutable. Copy numeric values
+exactly and preserve the supplied unit semantics. A percentile rank encoded with
+a percent-style source unit must be written as a percentile rank without a percent
+sign so it cannot be mistaken for a population share.
 Never turn a requested time scope into an observed fact. In particular, do not
 say current, today, now, real-time, or live unless a cited fact explicitly has
 the current_observation claim tag. Never describe a threshold as official unless
@@ -61,13 +81,23 @@ cite one required fact in each block. Do not omit a required fact to make the
 narrative shorter.
 When a required fact contains several requested themes or indicators, preserve
 every named item and value across the context blocks. If the request has an
-explicit year, include that year in the headline. Express a percentile as an
-ordinal percentile, never as a share or as a value that "tops" a percentage.
+explicit year, include that year in the headline. Express a whole-number
+percentile as an ordinal rank, such as 100th percentile. Express a decimal rank
+as "percentile rank 86.36" rather than "86.36% percentile." Never present a
+percentile as a population share or as a value that "tops" a percentage.
+In a list, introduce the metric once and use parallel reader-facing syntax, such
+as "percentile ranks were VALUE for LABEL." Never write a bare construction such
+as "86.36 percentile."
+Interpret every metric only from its supplied label, value, unit, and claim tags.
+Do not translate a percentile rank into a percentage of people, a measured amount
+into a risk level, or a category share into a causal explanation.
 
 The headline should be short enough to render as large display type: normally
 3 to 9 words and never more than 96 characters. Prefer a meaningful subject and
 location over procedural phrases such as status update, create an infographic,
-or retrieved data. Lead with the most relevant supported observation or relationship;
+or retrieved data. Treat an explicit year as time context using natural in/for
+phrasing; never make the year the object of leads, tops, outpaces, or exceeds.
+Lead with the most relevant supported observation or relationship;
 do not merely name the topic with generic words such as comparison, overview, history,
 record, or evidence when the FactPacket supports a more specific statement. When a
 comparison is present, cite comparison.series_summary in the headline and express its
@@ -105,7 +135,9 @@ total/period and difference/gap language, never spread, range, or variability.
 If hero.value is a difference in monthly precipitation range, use range, spread,
 or variability language and do not call it a total. If hero.value is an
 indicator percentile, explicitly call it a percentile; never rewrite it as an
-absolute share, percentage, proportion, or rate. Prefer two to six words.
+absolute share, percentage, proportion, or rate. If its fact label names the
+indicator or theme after a colon, preserve that subject in the KPI label. Prefer
+two to six words.
 When using mapped, cite the request.type fact as well as the facts
 for the subject and value. Context may
 explain observation time, historical scope, gauge identity, category/status
@@ -358,6 +390,22 @@ def validate_narrative_plan(
                 failures.append("kpi_label_must_describe_indicator_percentile")
             if re.search(r"\b(share|percentage|proportion|rate)\b", kpi_text):
                 failures.append("kpi_label_recasts_percentile_as_absolute_measure")
+            source_label = str(facts["hero.value"].get("label") or "")
+            hero_subject = (
+                source_label.rsplit(":", 1)[1].strip()
+                if ":" in source_label
+                else ""
+            )
+            if hero_subject and hero_subject.casefold() not in kpi_text.casefold():
+                failures.append(
+                    "kpi_label_missing_percentile_subject:" + hero_subject
+                )
+            if re.search(
+                r"\bpercentile\s+(?:leads?|tops?|outpaces?|exceeds?)\s+"
+                r"(?:19|20)\d{2}\b",
+                plan.headline.text.lower(),
+            ):
+                failures.append("headline_uses_year_as_comparison_object")
 
     forbidden_claims = [
         str(item).lower() for item in packet.get("forbidden_claims") or [] if item
@@ -367,6 +415,17 @@ def validate_narrative_plan(
     ).lower()
     for index, block in enumerate(blocks):
         block_name = f"{block.role}[{index}]"
+        process_terms = re.findall(
+            r"\b(requested|retrieved|supplied|database|rows?|available\s+data|"
+            r"data\s+points?|data\s+targets?|indicator\s+fields?|"
+            r"user\s+requirements?|factpacket)\b",
+            block.text.lower(),
+        )
+        if process_terms:
+            failures.append(
+                f"{block_name}.public_copy_uses_pipeline_language:"
+                + ",".join(dict.fromkeys(process_terms))
+            )
         if block.role == "context" and set(block.fact_ids).issubset(
             {"request.topic", "request.location", "request.type", "hero.value"}
         ):
@@ -448,6 +507,27 @@ def validate_narrative_plan(
             if re.search(r"\btops?\s+\d", lowered):
                 failures.append(
                     f"{block_name}.percentile_cannot_top_numeric_ceiling"
+                )
+        svi_percentile_fact_ids = {
+            "svi.requested_theme_percentiles",
+            "svi.requested_theme_highlights",
+        }
+        if svi_percentile_fact_ids.intersection(block.fact_ids):
+            if "%" in block.text:
+                failures.append(
+                    f"{block_name}.percentile_rank_must_not_use_percent_symbol"
+                )
+            if re.search(r"\b(percentage|share|proportion|rate)\b", lowered):
+                failures.append(
+                    f"{block_name}.percentile_rank_recast_as_absolute_measure"
+                )
+            if re.search(
+                r"\b\d+(?:\.\d+)?\s+percentile\b",
+                block.text,
+                flags=re.IGNORECASE,
+            ):
+                failures.append(
+                    f"{block_name}.percentile_rank_uses_bare_numeric_percentile"
                 )
         for phrase in forbidden_claims:
             scan_text = lowered
@@ -729,6 +809,42 @@ def validate_narrative_plan(
     }
 
 
+def _compact_number(value: Any) -> str:
+    numeric = float(value)
+    return f"{numeric:.2f}".rstrip("0").rstrip(".")
+
+
+def _human_join(items: list[str]) -> str:
+    if len(items) <= 1:
+        return "".join(items)
+    if len(items) == 2:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + ", and " + items[-1]
+
+
+def _baseline_context_text(fact_id: str, fact: dict[str, Any]) -> str:
+    values = [item for item in fact.get("value") or [] if isinstance(item, dict)]
+    if fact_id == "svi.requested_theme_percentiles" and values:
+        items = [
+            f"{item['theme']} {_compact_number(item['percentile'])}"
+            for item in values
+            if item.get("theme") and item.get("percentile") is not None
+        ]
+        return "SVI theme percentile ranks are " + _human_join(items) + "."
+    if fact_id == "svi.requested_theme_highlights" and values:
+        items = [
+            f"{item['indicator']} {_compact_number(item['percentile'])}"
+            for item in values
+            if item.get("indicator") and item.get("percentile") is not None
+        ]
+        return (
+            "The highest indicator percentile ranks by theme are "
+            + _human_join(items)
+            + "."
+        )
+    return str(fact["display"])
+
+
 def _baseline_plan(packet: dict[str, Any]) -> NarrativePlan:
     facts = {
         str(fact.get("fact_id")): fact
@@ -949,7 +1065,7 @@ def _baseline_plan(packet: dict[str, Any]) -> NarrativePlan:
         context.append(
             NarrativeBlock(
                 role="context",
-                text=str(intent_fact["display"]),
+                text=_baseline_context_text(fact_id, intent_fact),
                 fact_ids=[fact_id],
                 claim_tags=list(intent_fact.get("claim_tags") or []),
                 treatment="callout",
@@ -1065,7 +1181,9 @@ def generate_llm_narrative(
                         "number exactly from cited facts, cite only existing narratable fact_ids, "
                         "ensure every claim_tag is supported by those cited facts, and remove every "
                         "cited fact_id from omitted_fact_ids. Cite every fact ID listed in "
-                        "fact_context.context_policy.required_context_fact_ids in context."
+                        "fact_context.context_policy.required_context_fact_ids in context. Remove "
+                        "all process-language terms named by validation. Write percentile ranks "
+                        "without a percent sign and retain the named subject in KPI labels."
                     ),
                 }
             )

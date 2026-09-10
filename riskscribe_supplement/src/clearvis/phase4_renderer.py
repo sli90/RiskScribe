@@ -28,6 +28,7 @@ try:
         axis_presentation,
         chart_style_audit,
         chart_style_tokens,
+        format_kpi_display_value,
         format_number,
         line_stroke_width,
         marker_scale,
@@ -96,6 +97,7 @@ except ImportError:
         axis_presentation,
         chart_style_audit,
         chart_style_tokens,
+        format_kpi_display_value,
         format_number,
         line_stroke_width,
         marker_scale,
@@ -1552,10 +1554,7 @@ def render_kpi(
                 "immutable_unit": None,
             },
         )
-    value_text = format_number(value) if value is not None else ""
-    display_unit = unit if unit.lower() not in {"record", "records"} else ""
-    if display_unit:
-        value_text = f"{value_text} {display_unit}".strip()
+    value_text, display_unit = format_kpi_display_value(value, unit, label)
     if treatment in {"editorial_statement", "pill_statement"}:
         pill = treatment == "pill_statement"
         horizontal_inset = min(34.0, max(12.0, box["width"] * 0.045)) if pill else 8.0

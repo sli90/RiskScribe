@@ -106,7 +106,7 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
     out["phase2"] = phase2
     out["step2"] = step2 = build_phase3_step2(
         step1_payload=step1, raw_request=request, prepared_retrieval=prepared,
-        use_llm_narrative=False, retrieve_data=False)
+        use_llm_narrative=True, retrieve_data=False)
     out["status"] = step2.get("status")
     if step2.get("status") != "story_spec_ready":
         return out

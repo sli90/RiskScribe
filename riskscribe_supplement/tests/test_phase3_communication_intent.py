@@ -12,6 +12,11 @@ if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
 from clearvis.phase3_fact_packet import validate_fact_packet  # noqa: E402
+from clearvis.phase4_charts import format_kpi_display_value  # noqa: E402
+from clearvis.phase3_narrative_llm import (  # noqa: E402
+    NarrativeVerificationError,
+    validate_narrative_plan,
+)
 from clearvis.phase3_step1_entities import build_phase3_step1  # noqa: E402
 from clearvis.phase3_step2_story_spec import build_phase3_step2  # noqa: E402
 
@@ -263,7 +268,46 @@ class Phase3CommunicationIntentTests(unittest.TestCase):
                 "svi.requested_theme_highlights",
             ],
         )
+        kpi = next(
+            block
+            for block in roles["hook_situation"]["blocks"]
+            if block["block_type"] == "kpi"
+        )
+        self.assertIn("No Vehicle", kpi["content"]["label"])
+        context_text = " ".join(
+            str(block.get("content") or "")
+            for block in roles["context"]["blocks"]
+        )
+        self.assertNotIn("requested", context_text.casefold())
+        self.assertNotIn("%", context_text)
         validate_fact_packet(result["fact_packet"])
+
+    def test_percentile_kpi_uses_rank_not_share_notation(self) -> None:
+        value, unit = format_kpi_display_value(
+            100.0,
+            "%",
+            "No Vehicle percentile rank",
+        )
+        self.assertEqual(value, "100th percentile")
+        self.assertEqual(unit, "percentile")
+
+    def test_public_copy_rejects_pipeline_language(self) -> None:
+        result = _run(
+            SVI_REQUIREMENT,
+            "social_vulnerability_historical",
+            _svi_target(),
+            "Dallas",
+        )
+        plan = deepcopy(result["narrative_contract"]["plan"])
+        plan["context_blocks"][1]["text"] = (
+            "Within the requested themes, Housing Cost Burden 92.42, "
+            "Aged 17 & Younger 89.39, and No Vehicle 100."
+        )
+        with self.assertRaisesRegex(
+            NarrativeVerificationError,
+            "public_copy_uses_pipeline_language:requested",
+        ):
+            validate_narrative_plan(plan, result["fact_packet"])
 
 
 if __name__ == "__main__":
