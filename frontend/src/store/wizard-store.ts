@@ -2,7 +2,7 @@
 
 import { create } from "zustand";
 import { DEMO_RENDERS } from "@/lib/demo-renders";
-import { recordHistory } from "@/lib/history";
+import { newRenderId, recordHistory } from "@/lib/history";
 import * as mockApi from "@/lib/mock-api";
 import {
   parseRequest as realParseRequest,
@@ -141,7 +141,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set({ currentStep: WIZARD_STEPS[idx - 1].id, error: null });
   },
 
-  reset: () => set({ ...initialState, handoff: get().handoff }),
+  reset: () => set({ ...initialState, handoff: get().handoff, showMapContext: get().showMapContext }),
 
   submitRequest: async () => {
     const { request } = get();
@@ -285,16 +285,23 @@ export const useWizardStore = create<WizardState>((set, get) => ({
       return;
     }
 
+    const id = newRenderId();
+    recordHistory(request, { status: "rendering", renderUrl: withBase(`/api/renders/${id}/infographic.svg`) });
     set({ rendering: true, error: null, renderStartedAt: Date.now() });
     try {
-      const url = await realRenderInfographic(request, {
-        selected_chart_subtype: result.selectedChartSubtypeId,
-        selected_framework_id: result.selectedFrameworkId,
-        selected_variant_id: result.selectedVariantId,
-      });
+      const url = await realRenderInfographic(
+        request,
+        {
+          selected_chart_subtype: result.selectedChartSubtypeId,
+          selected_framework_id: result.selectedFrameworkId,
+          selected_variant_id: result.selectedVariantId,
+        },
+        id,
+      );
       recordHistory(request, { status: "rendered", renderUrl: url });
       set({ renderUrl: url, rendering: false, renderStartedAt: null });
     } catch (e) {
+      recordHistory(request, { status: "render_failed" });
       set({
         rendering: false,
         renderStartedAt: null,

@@ -1,15 +1,51 @@
 "use client";
 
-import { useState } from "react";
-import { History, MessageSquare } from "lucide-react";
+import { useEffect, useState } from "react";
+import { ArrowLeft, History, MessageSquare, RotateCcw } from "lucide-react";
 import { HistoryDrawer } from "@/components/layout/history-drawer";
 import { Stepper } from "@/components/layout/stepper";
+import { markHistorySeen, refreshPendingRenders, unseenRenderedCount } from "@/lib/history";
 import { withBase } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
+const MAP_URL = process.env.NEXT_PUBLIC_MAP_URL || "http://localhost:3001";
+
 export function AppHeader() {
-  const { showDebug, setShowDebug, handoff, showMapContext, setShowMapContext } = useWizardStore();
-  const [showHistory, setShowHistory] = useState(false);
+  const { showDebug, setShowDebug, handoff, showMapContext, setShowMapContext, reset } = useWizardStore();
+  const [showHistory, setShowHistory] = useState(
+    () => typeof window !== "undefined" && window.location.hash === "#history",
+  );
+  const [unseen, setUnseen] = useState(0);
+
+  useEffect(() => {
+    if (window.location.hash === "#history") {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+
+    const sync = () => {
+      try {
+        setUnseen(unseenRenderedCount());
+      } catch {
+        // storage unavailable
+      }
+    };
+    sync();
+
+    window.addEventListener("storage", sync);
+    const interval = setInterval(() => {
+      refreshPendingRenders().finally(sync);
+    }, 10_000);
+    return () => {
+      window.removeEventListener("storage", sync);
+      clearInterval(interval);
+    };
+  }, []);
+
+  const openHistory = () => {
+    markHistorySeen();
+    setShowHistory(true);
+    setUnseen(0);
+  };
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
@@ -19,6 +55,15 @@ export function AppHeader() {
           <img src={withBase("/ciroh.png")} alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />
           <span className="font-serif text-lg font-semibold text-[#172554]">RiskScribe</span>
         </div>
+
+        <a
+          href={MAP_URL}
+          title="Back to the AI Assist Map"
+          className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" />
+          <span className="hidden xl:inline">Map</span>
+        </a>
 
         <Stepper />
 
@@ -31,13 +76,33 @@ export function AppHeader() {
         )}
         <button
           type="button"
-          onClick={() => setShowHistory(true)}
-          title="History"
-          aria-label="History"
+          onClick={() => reset()}
+          title="Start over with a new prompt"
+          aria-label="Restart"
           className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+        >
+          <RotateCcw className="h-3.5 w-3.5" />
+          <span className="hidden xl:inline">Restart</span>
+        </button>
+        <button
+          type="button"
+          onClick={openHistory}
+          title={unseen > 0 ? "New infographic ready" : "History"}
+          aria-label="History"
+          className={
+            unseen > 0
+              ? "flex shrink-0 items-center gap-1.5 rounded-md border border-[#2563eb] bg-[#eff6ff] px-3 py-[5px] text-[11.5px] font-semibold text-[#1d4ed8]"
+              : "flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+          }
         >
           <History className="h-3.5 w-3.5" />
           <span className="hidden xl:inline">History</span>
+          {unseen > 0 && (
+            <>
+              <span className="ml-0.5 rounded-full bg-[#2563eb] px-1.5 text-[10px] font-bold text-white">{unseen}</span>
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#2563eb]" />
+            </>
+          )}
         </button>
         <button
           type="button"

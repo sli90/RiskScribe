@@ -20,11 +20,12 @@ export async function runPipeline(
 export async function renderInfographic(
   request: string,
   overrides: WizardOverrides = {},
+  renderId?: string,
 ): Promise<string> {
   const res = await fetch(withBase("/api/run"), {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ request, ...overrides, render: true }),
+    body: JSON.stringify({ request, ...overrides, render: true, render_id: renderId }),
   });
   const json = await res.json();
   if (!res.ok) throw new Error(json.error ?? "render failed");

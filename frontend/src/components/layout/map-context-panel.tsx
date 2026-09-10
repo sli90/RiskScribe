@@ -1,10 +1,8 @@
 "use client";
 
-import { ArrowLeft, X } from "lucide-react";
+import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
-
-const MAP_URL = process.env.NEXT_PUBLIC_MAP_URL || "http://localhost:3001";
 
 export function MapContextPanel() {
   const { handoff, setShowMapContext, setRequest, goToStep } = useWizardStore();
@@ -44,9 +42,6 @@ export function MapContextPanel() {
           </div>
         ))}
       </div>
-      <a href={MAP_URL} className="flex items-center gap-1.5 border-t border-[#e5e7eb] px-4 py-3 text-[12px] font-semibold text-[#1d4ed8] hover:bg-[#f9fafb]">
-        <ArrowLeft className="h-3.5 w-3.5" /> Back to the map
-      </a>
     </aside>
   );
 }

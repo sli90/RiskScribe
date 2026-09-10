@@ -8,17 +8,20 @@ export const runtime = "nodejs";
 
 const execFileAsync = promisify(execFile);
 
+const RENDER_ID_RE = /^run-\d{10,16}-[a-z0-9]{4,8}$/;
+
 interface RunBody {
   request?: string;
   selected_chart_subtype?: string;
   selected_framework_id?: string;
   selected_variant_id?: string;
   render?: boolean;
+  render_id?: string;
 }
 
 export async function POST(req: Request) {
   const body = (await req.json()) as RunBody;
-  const { request, selected_chart_subtype, selected_framework_id, selected_variant_id } = body ?? {};
+  const { request, selected_chart_subtype, selected_framework_id, selected_variant_id, render_id } = body ?? {};
   if (!request || typeof request !== "string" || !request.trim()) {
     return NextResponse.json({ error: "request is required" }, { status: 400 });
   }
@@ -26,6 +29,9 @@ export async function POST(req: Request) {
     if (override !== undefined && typeof override !== "string") {
       return NextResponse.json({ error: "overrides must be strings" }, { status: 400 });
     }
+  }
+  if (render_id !== undefined && typeof render_id !== "string") {
+    return NextResponse.json({ error: "render_id must be a string" }, { status: 400 });
   }
 
   const pythonPath =
@@ -43,7 +49,7 @@ export async function POST(req: Request) {
   }
   let renderUrl: string | null = null;
   if (body.render === true) {
-    const id = `run-${Date.now()}`;
+    const id = render_id && RENDER_ID_RE.test(render_id) ? render_id : `run-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
     args.push("--render", path.join(process.cwd(), "public/renders", id));
     renderUrl = `${BASE_PATH}/api/renders/${id}/infographic.svg`;
   }

@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { X } from "lucide-react";
-import { clearHistory, loadHistory, type HistoryEntry } from "@/lib/history";
+import { clearHistory, loadHistory, refreshPendingRenders, type HistoryEntry } from "@/lib/history";
 import { useWizardStore } from "@/store/wizard-store";
 
 function formatWhen(ts: number) {
@@ -17,6 +17,8 @@ function formatWhen(ts: number) {
 function StatusChip({ status }: { status: string }) {
   const rendered = status === "rendered";
   const degraded = status === "degraded_needs_review";
+  const rendering = status === "rendering";
+  const failed = status === "render_failed";
   return (
     <span
       className={
@@ -24,10 +26,14 @@ function StatusChip({ status }: { status: string }) {
           ? "rounded-full bg-[#ecfdf5] px-2 py-0.5 text-[10px] font-bold text-[#047857]"
           : degraded
             ? "rounded-full bg-[#fef3c7] px-2 py-0.5 text-[10px] font-bold text-[#92400e]"
-            : "rounded-full bg-[#f3f4f6] px-2 py-0.5 text-[10px] font-bold text-gray-500"
+            : rendering
+              ? "rounded-full bg-[#fef3c7] px-2 py-0.5 text-[10px] font-bold text-[#92400e]"
+              : failed
+                ? "rounded-full bg-[#fee2e2] px-2 py-0.5 text-[10px] font-bold text-[#b91c1c]"
+                : "rounded-full bg-[#f3f4f6] px-2 py-0.5 text-[10px] font-bold text-gray-500"
       }
     >
-      {rendered ? "rendered" : degraded ? "degraded" : status || "run"}
+      {rendered ? "rendered" : degraded ? "degraded" : rendering ? "rendering…" : failed ? "render failed" : status || "run"}
     </span>
   );
 }
@@ -35,6 +41,12 @@ function StatusChip({ status }: { status: string }) {
 export function HistoryDrawer({ onClose }: { onClose: () => void }) {
   const { setRequest, goToStep } = useWizardStore();
   const [entries, setEntries] = useState<HistoryEntry[]>(() => loadHistory());
+
+  useEffect(() => {
+    refreshPendingRenders().then((changed) => {
+      if (changed) setEntries(loadHistory());
+    });
+  }, []);
 
   const load = (entry: HistoryEntry) => {
     setRequest(entry.request);
@@ -85,15 +97,21 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                 <StatusChip status={e.status} />
               </div>
               <p className="text-[13.5px] leading-snug font-medium text-gray-900">{e.request}</p>
-              {e.renderUrl && (
-                <a href={e.renderUrl} target="_blank" rel="noreferrer">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG */}
-                  <img
-                    src={e.renderUrl}
-                    alt={`Infographic for: ${e.request}`}
-                    className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#bfdbfe]"
-                  />
-                </a>
+              {e.status === "rendering" ? (
+                <p className="text-[12px] text-gray-400">
+                  Rendering on the server — this updates by itself when it&apos;s done.
+                </p>
+              ) : (
+                e.renderUrl && (
+                  <a href={e.renderUrl} target="_blank" rel="noreferrer">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG */}
+                    <img
+                      src={e.renderUrl}
+                      alt={`Infographic for: ${e.request}`}
+                      className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#bfdbfe]"
+                    />
+                  </a>
+                )
               )}
               <div className="flex items-center gap-3">
                 <button
@@ -103,7 +121,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                 >
                   Load request
                 </button>
-                {e.renderUrl && (
+                {e.status !== "rendering" && e.renderUrl && (
                   <a
                     href={e.renderUrl}
                     target="_blank"
