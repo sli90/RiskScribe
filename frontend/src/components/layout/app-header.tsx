@@ -53,7 +53,7 @@ export function AppHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
-      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-6 px-10 py-3">
+      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-6 py-3">
         <div className="flex shrink-0 items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element -- static logo asset */}
           <img src={withBase("/ciroh.png")} alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />
@@ -68,7 +68,7 @@ export function AppHeader() {
               className="flex shrink-0 items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[12.5px] font-semibold text-[#172554] hover:bg-[#eff6ff] hover:text-[#1d4ed8]"
             >
               <Home className="h-4 w-4" />
-              <span className="hidden xl:inline">Hub</span>
+              <span className="hidden min-[1400px]:inline">Hub</span>
             </a>
           )}
           <a
@@ -77,12 +77,12 @@ export function AppHeader() {
             className="flex shrink-0 items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[12.5px] font-semibold text-[#172554] hover:bg-[#eff6ff] hover:text-[#1d4ed8]"
           >
             <ArrowLeft className="h-4 w-4" />
-            <span className="hidden xl:inline">Map</span>
+            <span className="hidden min-[1400px]:inline">Map</span>
           </a>
         </div>
 
-        <div className="flex min-w-0 flex-1 justify-center">
-          <div className="flex w-fit max-w-full items-center rounded-full border border-[#d1d5db] bg-[#eef2f6] px-2 py-1.5">
+        <div className="flex flex-1 justify-center">
+          <div className="flex w-fit shrink-0 items-center rounded-full border border-[#d1d5db] bg-[#eef2f6] px-2 py-1.5">
             <Stepper />
           </div>
         </div>
@@ -92,7 +92,7 @@ export function AppHeader() {
             <button type="button" onClick={() => setShowMapContext(!showMapContext)} aria-pressed={showMapContext}
               title="Map context" aria-label="Map context"
               className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#bfdbfe] bg-[#eff6ff] px-2.5 py-1.5 text-[12.5px] font-semibold text-[#1d4ed8] hover:bg-[#dbeafe]">
-              <MessageSquare className="h-4 w-4" /> <span className="hidden xl:inline">Map context</span>
+              <MessageSquare className="h-4 w-4" /> <span className="hidden 2xl:inline">Map context</span>
             </button>
           )}
           <button
@@ -103,7 +103,7 @@ export function AppHeader() {
             className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#d1d5db] bg-white px-2.5 py-1.5 text-[12.5px] font-semibold text-[#172554] hover:border-[#9ca3af] hover:bg-[#f9fafb]"
           >
             <RotateCcw className="h-4 w-4" />
-            <span className="hidden xl:inline">Restart</span>
+            <span className="hidden min-[1400px]:inline">Restart</span>
           </button>
           <button
             type="button"
@@ -117,7 +117,7 @@ export function AppHeader() {
             }
           >
             <History className="h-4 w-4" />
-            <span className="hidden xl:inline">History</span>
+            <span className="hidden min-[1400px]:inline">History</span>
             {unseen > 0 && (
               <>
                 <span className="ml-0.5 rounded-full bg-[#2563eb] px-1.5 text-[10px] font-bold text-white">{unseen}</span>
@@ -135,7 +135,7 @@ export function AppHeader() {
             className="flex shrink-0 items-center gap-1.5 rounded-md px-2 py-1.5 text-[12px] font-medium text-[#6b7280] hover:bg-[#f3f4f6] hover:text-[#172554]"
           >
             <span className="font-mono text-[11px]">{"{ }"}</span>
-            <span className="hidden xl:inline">Debug</span>
+            <span className="hidden min-[1400px]:inline">Debug</span>
           </button>
         </div>
       </div>

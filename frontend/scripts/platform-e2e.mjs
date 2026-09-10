@@ -519,6 +519,37 @@ check("handoff UI (g): full flow to Knowledge graph evidence", async () => {
   });
 });
 
+check("header: step track encloses all steps and row fits at 1024-1728", async () => {
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  try {
+    const payload = { v: 1, source: "ai-assist-map", county: "Mobile", question: REQ1, messages: [{ role: "user", text: REQ1 }] };
+    const bad = [];
+    for (const width of [1024, 1152, 1280, 1366, 1440, 1536, 1728]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(handoffUrl(payload), { waitUntil: "load" });
+      await page.locator("header ol li").last().waitFor();
+      const m = await page.evaluate(() => {
+        const row = document.querySelector("header > div");
+        const lis = document.querySelectorAll("header ol li");
+        const track = document.querySelector("header ol").parentElement.getBoundingClientRect();
+        const first = lis[0].getBoundingClientRect();
+        const last = lis[lis.length - 1].getBoundingClientRect();
+        return {
+          docScroll: document.documentElement.scrollWidth,
+          rowOverflow: row.scrollWidth - row.clientWidth,
+          padLeft: Math.round(first.left - track.left),
+          padRight: Math.round(track.right - last.right),
+        };
+      });
+      if (m.docScroll > width || m.rowOverflow > 0 || m.padRight < 6 || m.padLeft < 6) bad.push(`${width}px ${JSON.stringify(m)}`);
+    }
+    assert(bad.length === 0, `header does not fit / track clipped at: ${bad.join("; ")}`);
+  } finally {
+    await ctx.close();
+  }
+});
+
 check("handoff UI (h): 1024x800 has no horizontal scroll", async () => {
   const ctx = await browser.newContext({ viewport: { width: 1024, height: 800 } });
   const page = await ctx.newPage();
