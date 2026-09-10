@@ -53,7 +53,7 @@ export function AppHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#e5e7eb] bg-white">
-      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-6 py-3">
+      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-6 py-3 2xl:max-w-[1600px]">
         <div className="flex shrink-0 items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element -- static logo asset */}
           <img src={withBase("/ciroh.png")} alt="CIROH" className="h-[27px] w-[27px] rounded-md object-contain" />

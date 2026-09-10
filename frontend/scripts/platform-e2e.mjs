@@ -839,7 +839,10 @@ async function main() {
     fail = 0,
     skip = 0;
   const failures = [];
-  for (const { name, fn } of checks) {
+  // E2E_ONLY=<substring> runs a subset by check name
+  const only = process.env.E2E_ONLY;
+  const selected = only ? checks.filter((c) => c.name.includes(only)) : checks;
+  for (const { name, fn } of selected) {
     try {
       await fn();
       console.log(`PASS ${name}`);
