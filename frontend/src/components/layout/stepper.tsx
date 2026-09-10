@@ -13,7 +13,7 @@ export function Stepper() {
   const degraded = result?.status === "degraded_needs_review";
 
   return (
-    <ol aria-label="Workflow steps" className="flex flex-1 items-center gap-[7px]">
+    <ol aria-label="Workflow steps" className="flex items-center gap-1.5">
       {WIZARD_STEPS.map((step, index) => {
         const isDone = index < currentIndex;
         const isCurrent = step.id === currentStep;
@@ -21,23 +21,23 @@ export function Stepper() {
         const isLocked = degraded && LOCKABLE_STEPS.includes(step.id);
 
         return (
-          <li key={step.id} className="flex items-center gap-[7px]">
+          <li key={step.id} className="flex items-center gap-1.5">
             <button
               type="button"
               disabled={!isReachable && !isCurrent}
               onClick={() => goToStep(step.id)}
               className={cn(
-                "flex items-center gap-2 rounded-full py-[5px] pl-[6px] text-[10.5px] font-semibold tracking-[0.08em] uppercase transition-colors",
+                "flex items-center gap-2 rounded-full py-[6px] pl-[6px] text-[11px] font-semibold tracking-[0.08em] uppercase transition-colors",
                 isCurrent ? "pr-[14px]" : "pr-[6px] xl:pr-[14px]",
-                isCurrent && "bg-[#172554] text-white",
+                isCurrent && "bg-[#172554] text-white shadow-[0_1px_2px_rgba(23,37,84,.35)]",
                 !isCurrent &&
                   isDone &&
                   !isLocked &&
-                  "cursor-pointer border border-[#bfdbfe] bg-white text-[#1d4ed8] hover:bg-[#eff6ff]",
+                  "cursor-pointer border border-[#93c5fd] bg-white text-[#1d4ed8] hover:bg-[#eff6ff]",
                 !isCurrent &&
                   !isDone &&
                   !isLocked &&
-                  "border border-[#e5e7eb] bg-[#f9fafb] text-[#9ca3af]",
+                  "border border-[#d1d5db] bg-white text-[#4b5563]",
                 isLocked &&
                   !isCurrent &&
                   "border border-[#fde68a] bg-[#fffbeb] text-[#92400e]",
@@ -46,10 +46,10 @@ export function Stepper() {
             >
               <span
                 className={cn(
-                  "flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full font-serif text-[11px]",
-                  isCurrent && "bg-white/[0.16] text-[#93c5fd]",
+                  "flex h-5 w-5 shrink-0 items-center justify-center rounded-full font-serif text-[11px]",
+                  isCurrent && "bg-white/[0.18] text-[#bfdbfe]",
                   !isCurrent && isDone && !isLocked && "bg-[#2563eb] text-white",
-                  !isCurrent && !isDone && !isLocked && "bg-[#eef0f2]",
+                  !isCurrent && !isDone && !isLocked && "bg-[#e5e7eb] text-[#374151]",
                   isLocked && !isCurrent && "bg-[#fef3c7]",
                 )}
               >
@@ -67,7 +67,7 @@ export function Stepper() {
               <div
                 className={cn(
                   "h-px w-2 xl:w-4",
-                  isDone && !isLocked ? "bg-[#bfdbfe]" : "bg-[#e5e7eb]",
+                  isDone && !isLocked ? "bg-[#93c5fd]" : "bg-[#cbd5e1]",
                 )}
               />
             )}
