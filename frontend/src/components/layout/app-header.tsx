@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowLeft, History, MessageSquare, RotateCcw } from "lucide-react";
+import { ArrowLeft, History, Home, MessageSquare, RotateCcw } from "lucide-react";
 import { HistoryDrawer } from "@/components/layout/history-drawer";
 import { Stepper } from "@/components/layout/stepper";
 import { markHistorySeen, refreshPendingRenders, unseenRenderedCount } from "@/lib/history";
@@ -9,6 +9,8 @@ import { withBase } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
 
 const MAP_URL = process.env.NEXT_PUBLIC_MAP_URL || "http://localhost:3001";
+// Platform hub (FLAI landing page). Empty in standalone RiskScribe → button hidden.
+const HUB_URL = process.env.NEXT_PUBLIC_HUB_URL ?? "";
 
 export function AppHeader() {
   const { showDebug, setShowDebug, handoff, showMapContext, setShowMapContext, reset } = useWizardStore();
@@ -56,6 +58,16 @@ export function AppHeader() {
           <span className="font-serif text-lg font-semibold text-[#172554]">RiskScribe</span>
         </div>
 
+        {HUB_URL && (
+          <a
+            href={HUB_URL}
+            title="Back to the FLAI hub"
+            className="flex shrink-0 items-center gap-1.5 rounded-md border border-[#e5e7eb] px-3 py-[5px] text-[11.5px] font-semibold text-[#6b7280] hover:bg-[#f3f4f6]"
+          >
+            <Home className="h-3.5 w-3.5" />
+            <span className="hidden xl:inline">Hub</span>
+          </a>
+        )}
         <a
           href={MAP_URL}
           title="Back to the AI Assist Map"
