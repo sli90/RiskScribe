@@ -54,6 +54,7 @@ export interface StoryRole {
   job: string;
   blockTypes: string[];
   content: string;
+  contentItems?: string[];
   detail?: string;
   status: "bound" | "not_available" | "degraded";
   required: boolean;

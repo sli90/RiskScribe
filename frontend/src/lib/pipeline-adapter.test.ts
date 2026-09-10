@@ -35,3 +35,43 @@ test("toPipelineResult maps the land-cover reference run", () => {
   assert.ok(result.scaffold.regions.every((r) => r.bound));
   assert.equal(result.scaffold.coverageOk, true);
 });
+
+test("toPipelineResult preserves every bound context and action item", () => {
+  const enriched = JSON.parse(JSON.stringify(raw));
+  const roles = enriched.step2.story_spec.roles;
+  const context = roles.find((role: { role: string }) => role.role === "context");
+  context.status = "bound";
+  context.blocks = [
+    { block_type: "annotation", content: "Multi-year trend." },
+    { block_type: "annotation", content: "Wet and dry month comparison." },
+  ];
+  const action = roles.find((role: { role: string }) => role.role === "action");
+  action.status = "bound";
+  action.blocks = [
+    {
+      block_type: "checklist",
+      items: ["Flood action.", "Drought action.", "Follow local alerts."],
+    },
+  ];
+  const evidence = roles.find((role: { role: string }) => role.role === "evidence");
+  evidence.blocks[0].content =
+    "Line Graph based on 12 retrieved records covering Jan 2024 to Dec 2024.";
+
+  const result = toPipelineResult(enriched);
+  assert.deepEqual(
+    result.storyRoles.find((role) => role.id === "context")?.contentItems,
+    ["Multi-year trend.", "Wet and dry month comparison."],
+  );
+  assert.deepEqual(
+    result.storyRoles.find((role) => role.id === "action")?.contentItems,
+    ["Flood action.", "Drought action.", "Follow local alerts."],
+  );
+  assert.equal(
+    result.storyRoles.find((role) => role.id === "hook_situation")?.contentItems?.length,
+    1,
+  );
+  assert.equal(
+    result.storyRoles.find((role) => role.id === "evidence")?.content,
+    "Line Graph based on 12 retrieved records covering Jan 2024 to Dec 2024.",
+  );
+});

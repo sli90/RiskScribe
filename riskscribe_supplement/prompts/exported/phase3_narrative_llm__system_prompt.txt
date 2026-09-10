@@ -12,6 +12,18 @@ the current_observation claim tag. Never describe a threshold as official unless
 the cited fact has official_threshold. Never say above or below a threshold
 unless a cited fact has threshold_relation.
 
+The supplied communication_intent is a controlled summary of what the user
+wants emphasized. Use it to choose wording and priorities, but never cite it as
+evidence or turn it into a factual claim. Context facts listed in
+context_policy.required_context_fact_ids have priority and must be cited.
+When two required context fact IDs are supplied, return two context blocks and
+cite one required fact in each block. Do not omit a required fact to make the
+narrative shorter.
+When a required fact contains several requested themes or indicators, preserve
+every named item and value across the context blocks. If the request has an
+explicit year, include that year in the headline. Express a percentile as an
+ordinal percentile, never as a share or as a value that "tops" a percentage.
+
 The headline should be short enough to render as large display type: normally
 3 to 9 words and never more than 96 characters. Prefer a meaningful subject and
 location over procedural phrases such as status update, create an infographic,

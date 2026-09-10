@@ -10,13 +10,13 @@
       "source_file": "src/clearvis/phase3_narrative_llm.py",
       "source_line": 41,
       "export_file": "exported/phase3_narrative_llm__system_prompt.txt",
-      "sha256": "4b6fe4bc5d99debbd91705645fcc28a2b1f0fc246b3496cb15f28284ce1fdbbb"
+      "sha256": "cc1b67fb073ccfe0392f6fb5664c98c015e99b76751e5c1c6942761f951f24bb"
     },
     {
       "kind": "dynamic_builder",
       "name": "narrative_prompt_context",
       "source_file": "src/clearvis/phase3_narrative_llm.py",
-      "source_line": 158,
+      "source_line": 198,
       "export_file": null,
       "sha256": null
     },
@@ -24,7 +24,7 @@
       "kind": "dynamic_builder",
       "name": "phase3_llm_system_prompt",
       "source_file": "src/clearvis/phase3_step1_entities.py",
-      "source_line": 573,
+      "source_line": 607,
       "export_file": null,
       "sha256": null
     },
@@ -256,7 +256,7 @@
       "kind": "dynamic_builder",
       "name": "llm_system_prompt",
       "source_file": "src/clearvis/step1_pipeline.py",
-      "source_line": 717,
+      "source_line": 718,
       "export_file": null,
       "sha256": null
     }

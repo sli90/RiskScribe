@@ -1,0 +1,271 @@
+{
+  "pipeline": "riskscribe_frozen_retrieval_replay",
+  "version": "1.0",
+  "user_requirement": "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.",
+  "entities": {
+    "locations": [
+      {
+        "type": "county",
+        "name": "Dallas",
+        "state": "Alabama",
+        "state_abbr": "AL"
+      }
+    ]
+  },
+  "resolved_county": {
+    "fips_county_code": "01047",
+    "county": "Dallas",
+    "state_abbr": "AL",
+    "state": "Alabama",
+    "area_sqmi": 1008.70200915847,
+    "centroid_latitude": 32.327710910443706,
+    "centroid_longitude": -87.10815471156516
+  },
+  "data_retrieval": {
+    "status": "ok",
+    "targets": {
+      "social_vulnerability_historical": {
+        "status": "ok",
+        "target_id": "social_vulnerability_historical",
+        "records": [
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": null,
+            "percentile": 0.8182,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": "Aged 17 & Younger",
+            "percentile": 0.8939,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": "Aged 65 & Older",
+            "percentile": 0.4545,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": "Civilian with a Disability",
+            "percentile": 0.5455,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": "English Language Proficiency (limited)",
+            "percentile": 0.2273,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Household Characteristics",
+            "indicator": "Single-Parent Households",
+            "percentile": 0.8182,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": null,
+            "percentile": 0.5909,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": "Crowding (>1 person/room)",
+            "percentile": 0.4394,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": "Group Quarters",
+            "percentile": 0.3333,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": "Mobile Homes",
+            "percentile": 0.3485,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": "Multi-Unit Structures (10+)",
+            "percentile": 0.4697,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Housing Type & Transportation",
+            "indicator": "No Vehicle",
+            "percentile": 1,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Racial & Ethnic Minority Status",
+            "indicator": null,
+            "percentile": 0.9242,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Racial & Ethnic Minority Status",
+            "indicator": "Minority (all except white, non-Hispanic)",
+            "percentile": 0.9242,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": null,
+            "percentile": 0.8636,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": "Below 150% Poverty",
+            "percentile": 0.9091,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": "Housing Cost Burden",
+            "percentile": 0.9242,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": "No Health Insurance",
+            "percentile": 0.4394,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": "No High School Diploma",
+            "percentile": 0.3788,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          },
+          {
+            "fips_county_code": "01047",
+            "county": "Dallas",
+            "state_abbr": "AL",
+            "release_year": 2022,
+            "theme": "Socioeconomic Status",
+            "indicator": "Unemployed",
+            "percentile": 0.8788,
+            "overall_national": 0.8925,
+            "overall_state": 0.8485
+          }
+        ],
+        "summary": {
+          "record_count": 20,
+          "record_sha256": "5303ae2edcfb374ccf9d10c0d903a3f114e7ca198227dc87b439700736637904"
+        },
+        "source": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "live_data_retrieval": false,
+    "replay": true,
+    "source_bank_id": "chart30_diverse_source_data_bank_v1",
+    "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+    "immutable_base": true
+  }
+}

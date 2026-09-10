@@ -1,0 +1,771 @@
+{
+  "pipeline": "riskscribe_frozen_retrieval_replay",
+  "version": "1.0",
+  "user_requirement": "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, in 2024. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness. Include actionable safety guidelines advising the public on what precautions to take during extreme wet and dry conditions.",
+  "entities": {
+    "locations": [
+      {
+        "type": "county",
+        "name": "Jefferson",
+        "state": "Alabama",
+        "state_abbr": "AL"
+      }
+    ]
+  },
+  "resolved_county": {
+    "fips_county_code": "01073",
+    "county": "Jefferson",
+    "state_abbr": "AL",
+    "state": "Alabama",
+    "area_sqmi": 1132.30040606325,
+    "centroid_latitude": 33.554502014529,
+    "centroid_longitude": -86.89137185507751
+  },
+  "data_retrieval": {
+    "status": "ok",
+    "targets": {
+      "precipitation_history": {
+        "status": "ok",
+        "target_id": "precipitation_history",
+        "records": [
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-01-01",
+            "year": 2020,
+            "month": 1,
+            "precipitation_in": 7.78
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-02-01",
+            "year": 2020,
+            "month": 2,
+            "precipitation_in": 13.98
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-03-01",
+            "year": 2020,
+            "month": 3,
+            "precipitation_in": 8
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-04-01",
+            "year": 2020,
+            "month": 4,
+            "precipitation_in": 8.54
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-05-01",
+            "year": 2020,
+            "month": 5,
+            "precipitation_in": 3.54
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-06-01",
+            "year": 2020,
+            "month": 6,
+            "precipitation_in": 4.4
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-07-01",
+            "year": 2020,
+            "month": 7,
+            "precipitation_in": 4.6
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-08-01",
+            "year": 2020,
+            "month": 8,
+            "precipitation_in": 4.98
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-09-01",
+            "year": 2020,
+            "month": 9,
+            "precipitation_in": 1.84
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-10-01",
+            "year": 2020,
+            "month": 10,
+            "precipitation_in": 6.05
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-11-01",
+            "year": 2020,
+            "month": 11,
+            "precipitation_in": 2.35
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2020-12-01",
+            "year": 2020,
+            "month": 12,
+            "precipitation_in": 4.26
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-01-01",
+            "year": 2021,
+            "month": 1,
+            "precipitation_in": 3.63
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-02-01",
+            "year": 2021,
+            "month": 2,
+            "precipitation_in": 4.56
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-03-01",
+            "year": 2021,
+            "month": 3,
+            "precipitation_in": 8.66
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-04-01",
+            "year": 2021,
+            "month": 4,
+            "precipitation_in": 4.45
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-05-01",
+            "year": 2021,
+            "month": 5,
+            "precipitation_in": 6.11
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-06-01",
+            "year": 2021,
+            "month": 6,
+            "precipitation_in": 9.38
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-07-01",
+            "year": 2021,
+            "month": 7,
+            "precipitation_in": 9.06
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-08-01",
+            "year": 2021,
+            "month": 8,
+            "precipitation_in": 6.4
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-09-01",
+            "year": 2021,
+            "month": 9,
+            "precipitation_in": 3.1499999999999995
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-10-01",
+            "year": 2021,
+            "month": 10,
+            "precipitation_in": 7.11
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-11-01",
+            "year": 2021,
+            "month": 11,
+            "precipitation_in": 1.76
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2021-12-01",
+            "year": 2021,
+            "month": 12,
+            "precipitation_in": 5.7
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-01-01",
+            "year": 2022,
+            "month": 1,
+            "precipitation_in": 4.63
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-02-01",
+            "year": 2022,
+            "month": 2,
+            "precipitation_in": 7.72
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-03-01",
+            "year": 2022,
+            "month": 3,
+            "precipitation_in": 8.76
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-04-01",
+            "year": 2022,
+            "month": 4,
+            "precipitation_in": 5.41
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-05-01",
+            "year": 2022,
+            "month": 5,
+            "precipitation_in": 3.23
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-06-01",
+            "year": 2022,
+            "month": 6,
+            "precipitation_in": 6.95
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-07-01",
+            "year": 2022,
+            "month": 7,
+            "precipitation_in": 5.94
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-08-01",
+            "year": 2022,
+            "month": 8,
+            "precipitation_in": 3.72
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-09-01",
+            "year": 2022,
+            "month": 9,
+            "precipitation_in": 2.22
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-10-01",
+            "year": 2022,
+            "month": 10,
+            "precipitation_in": 2.6299999999999994
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-11-01",
+            "year": 2022,
+            "month": 11,
+            "precipitation_in": 4.929999999999999
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2022-12-01",
+            "year": 2022,
+            "month": 12,
+            "precipitation_in": 3.8999999999999995
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-01-01",
+            "year": 2023,
+            "month": 1,
+            "precipitation_in": 7.579999999999999
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-02-01",
+            "year": 2023,
+            "month": 2,
+            "precipitation_in": 4.86
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-03-01",
+            "year": 2023,
+            "month": 3,
+            "precipitation_in": 4.94
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-04-01",
+            "year": 2023,
+            "month": 4,
+            "precipitation_in": 6.26
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-05-01",
+            "year": 2023,
+            "month": 5,
+            "precipitation_in": 2.7999999999999994
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-06-01",
+            "year": 2023,
+            "month": 6,
+            "precipitation_in": 2.7
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-07-01",
+            "year": 2023,
+            "month": 7,
+            "precipitation_in": 5.61
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-08-01",
+            "year": 2023,
+            "month": 8,
+            "precipitation_in": 5.539999999999999
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-09-01",
+            "year": 2023,
+            "month": 9,
+            "precipitation_in": 1.68
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-10-01",
+            "year": 2023,
+            "month": 10,
+            "precipitation_in": 0.42999999999999994
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-11-01",
+            "year": 2023,
+            "month": 11,
+            "precipitation_in": 1.21
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2023-12-01",
+            "year": 2023,
+            "month": 12,
+            "precipitation_in": 4.24
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-01-01",
+            "year": 2024,
+            "month": 1,
+            "precipitation_in": 6.96
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-02-01",
+            "year": 2024,
+            "month": 2,
+            "precipitation_in": 5.849999999999999
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-03-01",
+            "year": 2024,
+            "month": 3,
+            "precipitation_in": 5.13
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-04-01",
+            "year": 2024,
+            "month": 4,
+            "precipitation_in": 2.99
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-05-01",
+            "year": 2024,
+            "month": 5,
+            "precipitation_in": 3.41
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-06-01",
+            "year": 2024,
+            "month": 6,
+            "precipitation_in": 2.8199999999999994
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-07-01",
+            "year": 2024,
+            "month": 7,
+            "precipitation_in": 7.31
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-08-01",
+            "year": 2024,
+            "month": 8,
+            "precipitation_in": 1.0499999999999998
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-09-01",
+            "year": 2024,
+            "month": 9,
+            "precipitation_in": 6.34
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-10-01",
+            "year": 2024,
+            "month": 10,
+            "precipitation_in": 0.1
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-11-01",
+            "year": 2024,
+            "month": 11,
+            "precipitation_in": 4.54
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2024-12-01",
+            "year": 2024,
+            "month": 12,
+            "precipitation_in": 4.72
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-01-01",
+            "year": 2025,
+            "month": 1,
+            "precipitation_in": 2.4399999999999995
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-02-01",
+            "year": 2025,
+            "month": 2,
+            "precipitation_in": 4.62
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-03-01",
+            "year": 2025,
+            "month": 3,
+            "precipitation_in": 4.75
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-04-01",
+            "year": 2025,
+            "month": 4,
+            "precipitation_in": 5.69
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-05-01",
+            "year": 2025,
+            "month": 5,
+            "precipitation_in": 11
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-06-01",
+            "year": 2025,
+            "month": 6,
+            "precipitation_in": 7.249999999999999
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-07-01",
+            "year": 2025,
+            "month": 7,
+            "precipitation_in": 2.48
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-08-01",
+            "year": 2025,
+            "month": 8,
+            "precipitation_in": 3.07
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-09-01",
+            "year": 2025,
+            "month": 9,
+            "precipitation_in": 1.6899999999999997
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-10-01",
+            "year": 2025,
+            "month": 10,
+            "precipitation_in": 3.0499999999999994
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-11-01",
+            "year": 2025,
+            "month": 11,
+            "precipitation_in": 2.06
+          },
+          {
+            "fips_county_code": "01073",
+            "county": "Jefferson",
+            "state_abbr": "AL",
+            "series": "Jefferson",
+            "date": "2025-12-01",
+            "year": 2025,
+            "month": 12,
+            "precipitation_in": 1.1
+          }
+        ],
+        "summary": {
+          "record_count": 72,
+          "record_sha256": "cad480a147d304fc715c85e288fdafa2e5a4ab80e73d815f3a882637a00f15d4"
+        },
+        "source": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "live_data_retrieval": false,
+    "replay": true,
+    "source_bank_id": "chart30_diverse_source_data_bank_v1",
+    "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+    "immutable_base": true
+  }
+}

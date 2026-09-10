@@ -1,0 +1,2626 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-09-10T20:22:41+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.",
+  "step1_record": {
+    "topic": "social_vulnerability",
+    "location": {
+      "raw": "Dallas County, Alabama",
+      "type": "county",
+      "name": "Dallas",
+      "state_abbr": "AL"
+    },
+    "request_type": "risk_brief",
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "residents",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "emergency_planning",
+        "community_understanding"
+      ],
+      "analytical_focus": [
+        "theme_summary",
+        "key_insights"
+      ],
+      "guidance_topics": [],
+      "svi_themes": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Housing Type & Transportation"
+      ],
+      "presentation": [
+        "public_friendly",
+        "clear"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-friendly"
+        },
+        {
+          "field": "audiences",
+          "value": "residents",
+          "text": "residents"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "community_understanding",
+          "text": "better understand"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "theme_summary",
+          "text": "themes"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "key insights"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-friendly"
+        },
+        {
+          "field": "presentation",
+          "value": "clear",
+          "text": "clear"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Socioeconomic Status",
+          "text": "Socioeconomic Status"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Household Characteristics",
+          "text": "Household Characteristics"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Housing Type & Transportation",
+          "text": "Housing Type & Transportation"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "emergency_planners",
+            "general_public",
+            "residents"
+          ],
+          "communication_goals": [
+            "community_understanding"
+          ],
+          "analytical_focus": [
+            "key_insights"
+          ],
+          "presentation": [
+            "clear",
+            "public_friendly"
+          ],
+          "svi_themes": [
+            "Household Characteristics",
+            "Housing Type & Transportation",
+            "Socioeconomic Status"
+          ]
+        },
+        "rejected": {
+          "communication_goals": [
+            "public_awareness"
+          ],
+          "guidance_topics": [
+            "Socioeconomic Status",
+            "Household Characteristics",
+            "Housing Type & Transportation"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    }
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "knowledge_graph_requested": false,
+    "override_used": true,
+    "source_payload_sha256": "a2a7cc8ca8600ea8df0f9807c79a8f2adb80b426cee35ab76de5ae8919139260",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "explicit_year_range",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical record (2022)",
+        "date": null,
+        "years": [
+          2022
+        ],
+        "source": "explicit_year"
+      },
+      "source_payload_sha256": "a2a7cc8ca8600ea8df0f9807c79a8f2adb80b426cee35ab76de5ae8919139260",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "social_vulnerability_historical": {
+          "policy": "explicit_year_range",
+          "applied": true,
+          "reason": "Selected records from 2022 through 2022.",
+          "original_record_count": 20,
+          "selected_record_count": 20,
+          "original_period": {
+            "start": "2022-01-01",
+            "end": "2022-01-01"
+          },
+          "selected_period": {
+            "start": "2022-01-01",
+            "end": "2022-01-01"
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "content_scope": {
+      "method": "explicit_svi_theme_filter_v1",
+      "requested_themes": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Housing Type & Transportation"
+      ],
+      "original_record_count": 20,
+      "selected_record_count": 18,
+      "retained_records_are_unmodified": true
+    },
+    "payload": {
+      "pipeline": "riskscribe_frozen_retrieval_replay",
+      "version": "1.0",
+      "user_requirement": "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.",
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Dallas",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "resolved_county": {
+        "fips_county_code": "01047",
+        "county": "Dallas",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1008.70200915847,
+        "centroid_latitude": 32.327710910443706,
+        "centroid_longitude": -87.10815471156516
+      },
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "social_vulnerability_historical": {
+            "status": "ok",
+            "target_id": "social_vulnerability_historical",
+            "records": [
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": null,
+                "percentile": 0.8182,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": "Aged 17 & Younger",
+                "percentile": 0.8939,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": "Aged 65 & Older",
+                "percentile": 0.4545,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": "Civilian with a Disability",
+                "percentile": 0.5455,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": "English Language Proficiency (limited)",
+                "percentile": 0.2273,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Household Characteristics",
+                "indicator": "Single-Parent Households",
+                "percentile": 0.8182,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": null,
+                "percentile": 0.5909,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": "Crowding (>1 person/room)",
+                "percentile": 0.4394,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": "Group Quarters",
+                "percentile": 0.3333,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": "Mobile Homes",
+                "percentile": 0.3485,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": "Multi-Unit Structures (10+)",
+                "percentile": 0.4697,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Housing Type & Transportation",
+                "indicator": "No Vehicle",
+                "percentile": 1,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": null,
+                "percentile": 0.8636,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": "Below 150% Poverty",
+                "percentile": 0.9091,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": "Housing Cost Burden",
+                "percentile": 0.9242,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": "No Health Insurance",
+                "percentile": 0.4394,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": "No High School Diploma",
+                "percentile": 0.3788,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              },
+              {
+                "fips_county_code": "01047",
+                "county": "Dallas",
+                "state_abbr": "AL",
+                "release_year": 2022,
+                "theme": "Socioeconomic Status",
+                "indicator": "Unemployed",
+                "percentile": 0.8788,
+                "overall_national": 0.8925,
+                "overall_state": 0.8485
+              }
+            ],
+            "summary": {
+              "record_count": 18,
+              "record_sha256": "5303ae2edcfb374ccf9d10c0d903a3f114e7ca198227dc87b439700736637904"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblsvi",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "selection_scope": {
+              "policy": "explicit_year_range",
+              "applied": true,
+              "reason": "Selected records from 2022 through 2022.",
+              "original_record_count": 20,
+              "selected_record_count": 20,
+              "original_period": {
+                "start": "2022-01-01",
+                "end": "2022-01-01"
+              },
+              "selected_period": {
+                "start": "2022-01-01",
+                "end": "2022-01-01"
+              },
+              "retained_records_are_unmodified": true
+            },
+            "content_scope": {
+              "method": "explicit_svi_theme_filter_v1",
+              "requested_themes": [
+                "Socioeconomic Status",
+                "Household Characteristics",
+                "Housing Type & Transportation"
+              ],
+              "original_record_count": 20,
+              "selected_record_count": 18,
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "immutable_base": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "social_vulnerability_historical"
+          ]
+        }
+      },
+      "knowledge_graph": {
+        "schema": "riskscribe_knowledge_graph_evidence_v1",
+        "status": "snapshot_missing",
+        "requested": false,
+        "query": {
+          "method": "parameterized_lexical_neo4j_v1",
+          "terms": []
+        },
+        "concepts": [],
+        "relationships": [],
+        "reason": "The frozen retrieval override contains no KG snapshot; no live graph query was performed.",
+        "chart_selection_authority": false,
+        "llm_fallback_used": false,
+        "evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa"
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "explicit_year_range",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical record (2022)",
+          "date": null,
+          "years": [
+            2022
+          ],
+          "source": "explicit_year"
+        },
+        "source_payload_sha256": "a2a7cc8ca8600ea8df0f9807c79a8f2adb80b426cee35ab76de5ae8919139260",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "social_vulnerability_historical": {
+            "policy": "explicit_year_range",
+            "applied": true,
+            "reason": "Selected records from 2022 through 2022.",
+            "original_record_count": 20,
+            "selected_record_count": 20,
+            "original_period": {
+              "start": "2022-01-01",
+              "end": "2022-01-01"
+            },
+            "selected_period": {
+              "start": "2022-01-01",
+              "end": "2022-01-01"
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "content_scope": {
+        "method": "explicit_svi_theme_filter_v1",
+        "requested_themes": [
+          "Socioeconomic Status",
+          "Household Characteristics",
+          "Housing Type & Transportation"
+        ],
+        "original_record_count": 20,
+        "selected_record_count": 18,
+        "retained_records_are_unmodified": true
+      },
+      "intent_evidence": {
+        "schema": "riskscribe_intent_evidence_v1",
+        "items": [
+          {
+            "fact_id": "svi.requested_theme_percentiles",
+            "kind": "requested_svi_theme_summary",
+            "label": "Requested SVI theme percentiles",
+            "value": [
+              {
+                "theme": "Socioeconomic Status",
+                "percentile": 86.36
+              },
+              {
+                "theme": "Household Characteristics",
+                "percentile": 81.82
+              },
+              {
+                "theme": "Housing Type & Transportation",
+                "percentile": 59.09
+              }
+            ],
+            "unit": "%",
+            "display": "Requested theme percentiles: Socioeconomic Status 86.36%; Household Characteristics 81.82%; Housing Type & Transportation 59.09%.",
+            "source_ref": "social_vulnerability_historical",
+            "claim_tags": [
+              "svi_theme_percentile",
+              "requested_scope"
+            ],
+            "derived_from": [
+              "source.social_vulnerability_historical"
+            ]
+          },
+          {
+            "fact_id": "svi.requested_theme_highlights",
+            "kind": "requested_svi_indicator_highlights",
+            "label": "Highest indicator in each requested SVI theme",
+            "value": [
+              {
+                "theme": "Socioeconomic Status",
+                "indicator": "Housing Cost Burden",
+                "percentile": 92.42
+              },
+              {
+                "theme": "Household Characteristics",
+                "indicator": "Aged 17 & Younger",
+                "percentile": 89.39
+              },
+              {
+                "theme": "Housing Type & Transportation",
+                "indicator": "No Vehicle",
+                "percentile": 100.0
+              }
+            ],
+            "unit": "%",
+            "display": "Highest indicator percentile in each requested theme: Housing Cost Burden 92.42%; Aged 17 & Younger 89.39%; No Vehicle 100.00%.",
+            "source_ref": "social_vulnerability_historical",
+            "claim_tags": [
+              "indicator_percentile",
+              "requested_scope"
+            ],
+            "derived_from": [
+              "source.social_vulnerability_historical"
+            ]
+          }
+        ],
+        "required_context_fact_ids": [
+          "svi.requested_theme_percentiles",
+          "svi.requested_theme_highlights"
+        ],
+        "source_record_hashes": {
+          "social_vulnerability_historical": "63fd181ad7ab7bf806233aedea04eb9d7828eb57cc64eabe7e92c68768dcf966"
+        },
+        "policy": {
+          "raw_values_rewritten": false,
+          "derivations_are_deterministic": true,
+          "communication_intent_is_not_factual_evidence": true
+        },
+        "evidence_sha256": "52b66c1eed5fdd80a93c88fb02bcaf4b5aef9ecec17e704630da093583d1a4dd"
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 1,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": 1,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": 1,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "many",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": "many",
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": "many",
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": "many",
+                "catalog_value": "many",
+                "retrieved_value": "many",
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": true,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 18
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "fields": [
+                  "release_year",
+                  "indicator",
+                  "percentile",
+                  "theme"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "social_vulnerability_historical",
+                "value": false,
+                "record_count": 18,
+                "record_fields": [
+                  "county",
+                  "fips_county_code",
+                  "indicator",
+                  "overall_national",
+                  "overall_state",
+                  "percentile",
+                  "release_year",
+                  "state_abbr",
+                  "theme"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "social_vulnerability_historical",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 18
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": false,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": true,
+          "spatial": true,
+          "single_value": false
+        },
+        "record_evidence": {
+          "social_vulnerability_historical": {
+            "temporal": false,
+            "spatial": true,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "many",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": true,
+            "flow": false,
+            "record_count": 18,
+            "record_fields": [
+              "county",
+              "fips_county_code",
+              "indicator",
+              "overall_national",
+              "overall_state",
+              "percentile",
+              "release_year",
+              "state_abbr",
+              "theme"
+            ],
+            "numeric_fields": [
+              "fips_county_code",
+              "overall_national",
+              "overall_state",
+              "percentile",
+              "release_year"
+            ],
+            "relationship_numeric_fields": [
+              "overall_national",
+              "overall_state",
+              "percentile"
+            ],
+            "categorical_fields": [
+              "county",
+              "indicator",
+              "state_abbr",
+              "theme"
+            ],
+            "temporal_distinct_counts": {
+              "release_year": 1
+            }
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "social_vulnerability_historical"
+        ],
+        "chart_shape_signature": {
+          "temporal": false,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "many",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": true,
+          "spatial": true,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 4,
+            "condition": "reference_cmp == yes",
+            "field": "reference_cmp",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 5,
+            "condition": "part_to_whole == yes",
+            "field": "part_to_whole",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 6,
+            "condition": "else",
+            "field": "fallback",
+            "value": true,
+            "matched": true,
+            "category_id": "categorical_comparison"
+          }
+        ],
+        "elected_category": {
+          "category_id": "categorical_comparison",
+          "category_number": 2,
+          "label": "Categorical Comparison",
+          "signature_rule": "temporal = no; compare magnitudes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 6: else."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "categorical_comparison",
+            "category_number": 2,
+            "label": "Categorical Comparison",
+            "signature_rule": "temporal = no; compare magnitudes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "n_series",
+                "value": 1
+              },
+              {
+                "field": "n_categories",
+                "value": "many"
+              },
+              {
+                "field": "part_to_whole",
+                "value": false
+              },
+              {
+                "field": "temporal",
+                "value": false
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 6: else."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Horizontal Bar",
+            "score": 92,
+            "reason": "many categories or long labels are easier to scan horizontally.",
+            "catalog_fit": "Many categories or long labels, one value each.",
+            "rank": 1
+          },
+          {
+            "subtype": "Lollipop Chart",
+            "score": 84,
+            "reason": "many categories can use a lighter one-value-per-category mark.",
+            "catalog_fit": "One value per category with a minimal-ink look.",
+            "rank": 2
+          },
+          {
+            "subtype": "Dot Chart",
+            "score": 82,
+            "reason": "position-encoded points compare category magnitudes compactly.",
+            "catalog_fit": "One value per category shown as position-encoded points.",
+            "rank": 3
+          },
+          {
+            "subtype": "Pictorial Chart",
+            "score": 52,
+            "reason": "optional icon-based magnitude encoding for public-facing summaries.",
+            "catalog_fit": "Magnitudes encoded as repeated icons.",
+            "rank": 4
+          },
+          {
+            "subtype": "Radar Chart",
+            "score": 35,
+            "reason": "only strong when one/few items have several quantitative axes.",
+            "catalog_fit": "One or few items rated across three or more quantitative axes.",
+            "rank": 5
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Vertical Bar",
+            "fit": "Few categories, one value each, short labels."
+          },
+          {
+            "name": "Horizontal Bar",
+            "fit": "Many categories or long labels, one value each."
+          },
+          {
+            "name": "Grouped Bar",
+            "fit": "Several sub-series per category."
+          },
+          {
+            "name": "Lollipop Chart",
+            "fit": "One value per category with a minimal-ink look."
+          },
+          {
+            "name": "Radar Chart",
+            "fit": "One or few items rated across three or more quantitative axes."
+          },
+          {
+            "name": "Pictorial Chart",
+            "fit": "Magnitudes encoded as repeated icons."
+          },
+          {
+            "name": "Dot Chart",
+            "fit": "One value per category shown as position-encoded points."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Vertical Bar",
+            "fit": "Few categories, one value each, short labels."
+          },
+          {
+            "name": "Horizontal Bar",
+            "fit": "Many categories or long labels, one value each."
+          },
+          {
+            "name": "Grouped Bar",
+            "fit": "Several sub-series per category."
+          },
+          {
+            "name": "Lollipop Chart",
+            "fit": "One value per category with a minimal-ink look."
+          },
+          {
+            "name": "Radar Chart",
+            "fit": "One or few items rated across three or more quantitative axes."
+          },
+          {
+            "name": "Pictorial Chart",
+            "fit": "Magnitudes encoded as repeated icons."
+          },
+          {
+            "name": "Dot Chart",
+            "fit": "One value per category shown as position-encoded points."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "map_or_spatial_context",
+          "grouped_or_nested_category_view"
+        ],
+        "elected_chart_category": {
+          "category_id": "categorical_comparison",
+          "category_number": 2,
+          "label": "Categorical Comparison",
+          "signature_rule": "temporal = no; compare magnitudes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "many"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            },
+            {
+              "field": "temporal",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 6: else."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Horizontal Bar",
+            "score": 92,
+            "reason": "many categories or long labels are easier to scan horizontally.",
+            "catalog_fit": "Many categories or long labels, one value each.",
+            "rank": 1
+          },
+          {
+            "subtype": "Lollipop Chart",
+            "score": 84,
+            "reason": "many categories can use a lighter one-value-per-category mark.",
+            "catalog_fit": "One value per category with a minimal-ink look.",
+            "rank": 2
+          },
+          {
+            "subtype": "Dot Chart",
+            "score": 82,
+            "reason": "position-encoded points compare category magnitudes compactly.",
+            "catalog_fit": "One value per category shown as position-encoded points.",
+            "rank": 3
+          },
+          {
+            "subtype": "Pictorial Chart",
+            "score": 52,
+            "reason": "optional icon-based magnitude encoding for public-facing summaries.",
+            "catalog_fit": "Magnitudes encoded as repeated icons.",
+            "rank": 4
+          },
+          {
+            "subtype": "Radar Chart",
+            "score": 35,
+            "reason": "only strong when one/few items have several quantitative axes.",
+            "catalog_fit": "One or few items rated across three or more quantitative axes.",
+            "rank": 5
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B source-backed KG evidence may support general narrative context. It cannot supply chart values, local observations, or chart-routing fields.",
+      "C": "Approved Class C templates supply action guidance; unreviewed KG evidence has no action authority."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "e5503a84c28ed51810c023f1c0c2c9feec082bae2f07d5f2209dc461cbd8539a",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "social_vulnerability",
+        "unit": null,
+        "display": "Social Vulnerability",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Dallas County, Alabama",
+          "type": "county",
+          "name": "Dallas",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Dallas County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "risk_brief",
+        "unit": null,
+        "display": "risk brief",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2022)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "2022"
+        ]
+      },
+      {
+        "fact_id": "request.communication_intent",
+        "kind": "communication_intent",
+        "label": "Requested audience and editorial emphasis",
+        "value": {
+          "schema": "riskscribe_communication_intent_v1",
+          "audiences": [
+            "general_public",
+            "residents",
+            "emergency_planners"
+          ],
+          "communication_goals": [
+            "emergency_planning",
+            "community_understanding"
+          ],
+          "analytical_focus": [
+            "theme_summary",
+            "key_insights"
+          ],
+          "guidance_topics": [],
+          "svi_themes": [
+            "Socioeconomic Status",
+            "Household Characteristics",
+            "Housing Type & Transportation"
+          ],
+          "presentation": [
+            "public_friendly",
+            "clear"
+          ],
+          "evidence": [
+            {
+              "field": "audiences",
+              "value": "general_public",
+              "text": "public-friendly"
+            },
+            {
+              "field": "audiences",
+              "value": "residents",
+              "text": "residents"
+            },
+            {
+              "field": "audiences",
+              "value": "emergency_planners",
+              "text": "emergency planners"
+            },
+            {
+              "field": "communication_goals",
+              "value": "emergency_planning",
+              "text": "emergency planners"
+            },
+            {
+              "field": "communication_goals",
+              "value": "community_understanding",
+              "text": "better understand"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "theme_summary",
+              "text": "themes"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "key_insights",
+              "text": "key insights"
+            },
+            {
+              "field": "presentation",
+              "value": "public_friendly",
+              "text": "public-friendly"
+            },
+            {
+              "field": "presentation",
+              "value": "clear",
+              "text": "clear"
+            },
+            {
+              "field": "svi_themes",
+              "value": "Socioeconomic Status",
+              "text": "Socioeconomic Status"
+            },
+            {
+              "field": "svi_themes",
+              "value": "Household Characteristics",
+              "text": "Household Characteristics"
+            },
+            {
+              "field": "svi_themes",
+              "value": "Housing Type & Transportation",
+              "text": "Housing Type & Transportation"
+            }
+          ],
+          "unmapped_text_retained_in_raw_request": true,
+          "method": "llm_proposal_deterministically_validated",
+          "llm_validation": {
+            "accepted": {
+              "audiences": [
+                "emergency_planners",
+                "general_public",
+                "residents"
+              ],
+              "communication_goals": [
+                "community_understanding"
+              ],
+              "analytical_focus": [
+                "key_insights"
+              ],
+              "presentation": [
+                "clear",
+                "public_friendly"
+              ],
+              "svi_themes": [
+                "Household Characteristics",
+                "Housing Type & Transportation",
+                "Socioeconomic Status"
+              ]
+            },
+            "rejected": {
+              "communication_goals": [
+                "public_awareness"
+              ],
+              "guidance_topics": [
+                "Socioeconomic Status",
+                "Household Characteristics",
+                "Housing Type & Transportation"
+              ]
+            },
+            "policy": "controlled_value_and_explicit_source_phrase_required"
+          }
+        },
+        "unit": null,
+        "display": "Controlled communication intent retained from the user request.",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": "2022",
+        "unit": null,
+        "display": "Annual record for 2022",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "2022"
+        ],
+        "numeric_tokens": [
+          "2022"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Highest retrieved indicator percentile: No Vehicle",
+        "value": 100.0,
+        "unit": "%",
+        "display": "Highest retrieved indicator percentile: No Vehicle: 100.0 %",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "100",
+          "100.0"
+        ],
+        "numeric_tokens": [
+          "100",
+          "100.0"
+        ]
+      },
+      {
+        "fact_id": "svi.requested_theme_percentiles",
+        "kind": "requested_svi_theme_summary",
+        "label": "Requested SVI theme percentiles",
+        "value": [
+          {
+            "theme": "Socioeconomic Status",
+            "percentile": 86.36
+          },
+          {
+            "theme": "Household Characteristics",
+            "percentile": 81.82
+          },
+          {
+            "theme": "Housing Type & Transportation",
+            "percentile": 59.09
+          }
+        ],
+        "unit": "%",
+        "display": "Requested theme percentiles: Socioeconomic Status 86.36%; Household Characteristics 81.82%; Housing Type & Transportation 59.09%.",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "svi_theme_percentile",
+          "requested_scope"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.social_vulnerability_historical"
+        ],
+        "value_numeric_tokens": [
+          "59.09",
+          "59.1",
+          "81.8",
+          "81.82",
+          "86.36",
+          "86.4"
+        ],
+        "numeric_tokens": [
+          "59.09",
+          "59.1",
+          "81.8",
+          "81.82",
+          "86.36",
+          "86.4"
+        ]
+      },
+      {
+        "fact_id": "svi.requested_theme_highlights",
+        "kind": "requested_svi_indicator_highlights",
+        "label": "Highest indicator in each requested SVI theme",
+        "value": [
+          {
+            "theme": "Socioeconomic Status",
+            "indicator": "Housing Cost Burden",
+            "percentile": 92.42
+          },
+          {
+            "theme": "Household Characteristics",
+            "indicator": "Aged 17 & Younger",
+            "percentile": 89.39
+          },
+          {
+            "theme": "Housing Type & Transportation",
+            "indicator": "No Vehicle",
+            "percentile": 100.0
+          }
+        ],
+        "unit": "%",
+        "display": "Highest indicator percentile in each requested theme: Housing Cost Burden 92.42%; Aged 17 & Younger 89.39%; No Vehicle 100.00%.",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "indicator_percentile",
+          "requested_scope"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.social_vulnerability_historical"
+        ],
+        "value_numeric_tokens": [
+          "100",
+          "100.0",
+          "17",
+          "89.39",
+          "89.4",
+          "92.4",
+          "92.42"
+        ],
+        "numeric_tokens": [
+          "100",
+          "100.0",
+          "100.00",
+          "17",
+          "89.39",
+          "89.4",
+          "92.4",
+          "92.42"
+        ]
+      },
+      {
+        "fact_id": "source.social_vulnerability_historical",
+        "kind": "source",
+        "label": "Source for social_vulnerability_historical",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblsvi",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblsvi",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.social_vulnerability_historical.count",
+        "kind": "record_count",
+        "label": "Retrieved social_vulnerability_historical record count",
+        "value": 18,
+        "unit": "records",
+        "display": "18 retrieved records",
+        "source_ref": "social_vulnerability_historical",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "18"
+        ],
+        "numeric_tokens": [
+          "18"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "social_vulnerability_historical": "3656b9017a388ccdcc7800605ad036afb8be7f240549892b03625c096e9cb604"
+    },
+    "knowledge_graph_snapshot_sha256": "e998e5887a29ac2e519be04340cd1845cfdba547da71761e076f682c352d9cf0",
+    "knowledge_graph_evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa",
+    "kg_narratable_fact_ids": [],
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "residents",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "emergency_planning",
+        "community_understanding"
+      ],
+      "analytical_focus": [
+        "theme_summary",
+        "key_insights"
+      ],
+      "guidance_topics": [],
+      "svi_themes": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Housing Type & Transportation"
+      ],
+      "presentation": [
+        "public_friendly",
+        "clear"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-friendly"
+        },
+        {
+          "field": "audiences",
+          "value": "residents",
+          "text": "residents"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "community_understanding",
+          "text": "better understand"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "theme_summary",
+          "text": "themes"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "key insights"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-friendly"
+        },
+        {
+          "field": "presentation",
+          "value": "clear",
+          "text": "clear"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Socioeconomic Status",
+          "text": "Socioeconomic Status"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Household Characteristics",
+          "text": "Household Characteristics"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Housing Type & Transportation",
+          "text": "Housing Type & Transportation"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "emergency_planners",
+            "general_public",
+            "residents"
+          ],
+          "communication_goals": [
+            "community_understanding"
+          ],
+          "analytical_focus": [
+            "key_insights"
+          ],
+          "presentation": [
+            "clear",
+            "public_friendly"
+          ],
+          "svi_themes": [
+            "Household Characteristics",
+            "Housing Type & Transportation",
+            "Socioeconomic Status"
+          ]
+        },
+        "rejected": {
+          "communication_goals": [
+            "public_awareness"
+          ],
+          "guidance_topics": [
+            "Socioeconomic Status",
+            "Household Characteristics",
+            "Housing Type & Transportation"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    },
+    "intent_evidence_sha256": "52b66c1eed5fdd80a93c88fb02bcaf4b5aef9ecec17e704630da093583d1a4dd",
+    "intent_required_context_fact_ids": [
+      "svi.requested_theme_percentiles",
+      "svi.requested_theme_highlights"
+    ],
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "2022",
+      "observation_period_value": "2022",
+      "observation_period_display": "Annual record for 2022",
+      "target_id": "social_vulnerability_historical",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2022)",
+      "date": null,
+      "years": [
+        2022
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2022)",
+      "date": null,
+      "years": [
+        2022
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_scope",
+      "indicator_percentile",
+      "location",
+      "observation_value",
+      "request_scope",
+      "requested_scope",
+      "svi_theme_percentile",
+      "topic"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true,
+      "kg_context_cannot_supply_chart_values": true,
+      "kg_context_must_be_framed_as_general_source_context": true,
+      "kg_context_cannot_be_localized_without_explicit_source_scope": true,
+      "communication_intent_controls_emphasis_not_facts": true,
+      "intent_derived_facts_require_locked_source_records": true
+    },
+    "packet_sha256": "aa8ca9b87c1fa6036a2732d676e9ffb1767157ebb1855d98be797b4396dd2f77"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v14_bounded_intent",
+    "response_id": "resp_09c4a7f938116855006aa3119bc08487d1bee33081581e3eb1",
+    "attempt_count": 2,
+    "generation_elapsed_seconds": 5.132,
+    "usage": {
+      "input_tokens": 6436,
+      "output_tokens": 587,
+      "total_tokens": 7023
+    },
+    "fact_packet_sha256": "aa8ca9b87c1fa6036a2732d676e9ffb1767157ebb1855d98be797b4396dd2f77",
+    "prompt_context_sha256": "17eb085f5b0005b0eea46bb4e13be2cd71389f6e6e633ad5cf6d9fc9404f06d5",
+    "plan": {
+      "angle": "Dallas County SVI themes lead with No Vehicle",
+      "headline": {
+        "role": "headline",
+        "text": "Dallas County, AL No Vehicle at 100th percentile",
+        "fact_ids": [
+          "request.location",
+          "hero.value",
+          "svi.requested_theme_highlights"
+        ],
+        "claim_tags": [
+          "location",
+          "indicator_percentile",
+          "requested_scope"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "No Vehicle percentile",
+        "fact_ids": [
+          "hero.value",
+          "svi.requested_theme_highlights"
+        ],
+        "claim_tags": [
+          "indicator_percentile",
+          "requested_scope"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual record for 2022: Socioeconomic Status 86.36%, Household Characteristics 81.82%, Housing Type & Transportation 59.09%.",
+          "fact_ids": [
+            "observation.period",
+            "svi.requested_theme_percentiles"
+          ],
+          "claim_tags": [
+            "historical_scope",
+            "freshness",
+            "svi_theme_percentile",
+            "requested_scope"
+          ],
+          "treatment": "caption"
+        },
+        {
+          "role": "context",
+          "text": "Highest indicator percentiles by theme are Housing Cost Burden 92.42%, Aged 17 & Younger 89.39%, and No Vehicle 100.0%.",
+          "fact_ids": [
+            "svi.requested_theme_highlights"
+          ],
+          "claim_tags": [
+            "indicator_percentile",
+            "requested_scope"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.topic",
+        "request.type"
+      ]
+    },
+    "plan_sha256": "944f5b9a9cf59b06eb3ca52a25708cbe8a769602e0237e1456fbfccbfd8a7a2b",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "aa8ca9b87c1fa6036a2732d676e9ffb1767157ebb1855d98be797b4396dd2f77",
+      "block_count": 4,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "request.location",
+        "svi.requested_theme_highlights",
+        "svi.requested_theme_percentiles"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Dallas County, AL No Vehicle at 100th percentile",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.location",
+              "hero.value",
+              "svi.requested_theme_highlights"
+            ],
+            "claim_tags": [
+              "location",
+              "indicator_percentile",
+              "requested_scope"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "No Vehicle percentile",
+              "value": 100.0,
+              "unit": "%",
+              "source_target": "social_vulnerability_historical",
+              "provenance_class": "A",
+              "release_year": 2022,
+              "fact_ids": [
+                "hero.value",
+                "svi.requested_theme_highlights"
+              ]
+            },
+            "source": "social_vulnerability_historical",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "hero.value",
+              "svi.requested_theme_highlights"
+            ],
+            "claim_tags": [
+              "indicator_percentile",
+              "requested_scope"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Horizontal Bar",
+            "source_targets": [
+              "social_vulnerability_historical"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified Class A observations and source-backed Class B general context when available",
+        "blocks": [
+          {
+            "block_id": "context_narrative_1",
+            "block_type": "annotation",
+            "content": "Annual record for 2022: Socioeconomic Status 86.36%, Household Characteristics 81.82%, Housing Type & Transportation 59.09%.",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "observation.period",
+              "svi.requested_theme_percentiles"
+            ],
+            "claim_tags": [
+              "historical_scope",
+              "freshness",
+              "svi_theme_percentile",
+              "requested_scope"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "context_narrative_2",
+            "block_type": "annotation",
+            "content": "Highest indicator percentiles by theme are Housing Cost Burden 92.42%, Aged 17 & Younger 89.39%, and No Vehicle 100.0%.",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "svi.requested_theme_highlights"
+            ],
+            "claim_tags": [
+              "indicator_percentile",
+              "requested_scope"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "approved Class C guidance template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "Use SVI to identify communities that may need added support before, during, and after emergencies.",
+              "Use household and transportation indicators when planning evacuation support.",
+              "Use socioeconomic indicators when estimating outreach, shelter, and supply needs."
+            ],
+            "heading": "Planning uses",
+            "guidance_mode": "planning",
+            "source": "approved_template_library",
+            "source_labels": [
+              "CDC/ATSDR SVI"
+            ],
+            "source_urls": [
+              "https://www.atsdr.cdc.gov/place-health/php/svi/index.html"
+            ],
+            "template_id": "TPL-SVI-02",
+            "template_label": "CDC/ATSDR SVI emergency-planning use set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tblsvi, CDC/ATSDR SVI",
+            "source_tables": [
+              "flai.tblsvi"
+            ],
+            "knowledge_graph_sources": [],
+            "guidance_sources": [
+              "CDC/ATSDR SVI"
+            ],
+            "provenance_class": "A+C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "residents",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "emergency_planning",
+        "community_understanding"
+      ],
+      "analytical_focus": [
+        "theme_summary",
+        "key_insights"
+      ],
+      "guidance_topics": [],
+      "svi_themes": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Housing Type & Transportation"
+      ],
+      "presentation": [
+        "public_friendly",
+        "clear"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-friendly"
+        },
+        {
+          "field": "audiences",
+          "value": "residents",
+          "text": "residents"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "community_understanding",
+          "text": "better understand"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "theme_summary",
+          "text": "themes"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "key insights"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-friendly"
+        },
+        {
+          "field": "presentation",
+          "value": "clear",
+          "text": "clear"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Socioeconomic Status",
+          "text": "Socioeconomic Status"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Household Characteristics",
+          "text": "Household Characteristics"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Housing Type & Transportation",
+          "text": "Housing Type & Transportation"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "emergency_planners",
+            "general_public",
+            "residents"
+          ],
+          "communication_goals": [
+            "community_understanding"
+          ],
+          "analytical_focus": [
+            "key_insights"
+          ],
+          "presentation": [
+            "clear",
+            "public_friendly"
+          ],
+          "svi_themes": [
+            "Household Characteristics",
+            "Housing Type & Transportation",
+            "Socioeconomic Status"
+          ]
+        },
+        "rejected": {
+          "communication_goals": [
+            "public_awareness"
+          ],
+          "guidance_topics": [
+            "Socioeconomic Status",
+            "Household Characteristics",
+            "Housing Type & Transportation"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    },
+    "intent_coverage": {
+      "context_fact_ids": [
+        "svi.requested_theme_percentiles",
+        "svi.requested_theme_highlights"
+      ],
+      "guidance_template_id": "TPL-SVI-02",
+      "policy": "Intent selects emphasis and approved guidance; only locked facts supply data claims."
+    },
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2022)",
+      "date": null,
+      "years": [
+        2022
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2022)",
+      "date": null,
+      "years": [
+        2022
+      ],
+      "source": "explicit_year"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "snapshot_missing",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa",
+        "concept_count": 0,
+        "use": "general narrative context only",
+        "action_authority": false,
+        "reason": "The frozen retrieval override contains no KG snapshot; no live graph query was performed."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-SVI-02",
+        "guidance_mode": "planning",
+        "selection_reason": "The user explicitly requested emergency-planning and community-use context."
+      }
+    },
+    "fact_packet_sha256": "aa8ca9b87c1fa6036a2732d676e9ffb1767157ebb1855d98be797b4396dd2f77",
+    "narrative_plan_sha256": "944f5b9a9cf59b06eb3ca52a25708cbe8a769602e0237e1456fbfccbfd8a7a2b",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 3,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 1.5,
+        "z": 3.094584094628141,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "src/clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "src/clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Highest retrieved indicator percentile: No Vehicle",
+      "value": 100.0,
+      "unit": "%",
+      "source_target": "social_vulnerability_historical",
+      "provenance_class": "A",
+      "release_year": 2022
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "pipeline": "riskscribe_phase3_step1_entity_parser",
+  "version": "0.2.0",
+  "generated_at": "2026-09-10T20:19:42+00:00",
+  "raw_request": "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, in 2024. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness. Include actionable safety guidelines advising the public on what precautions to take during extreme wet and dry conditions.",
+  "status": "validated",
+  "record": {
+    "topic": "rainfall",
+    "location": {
+      "raw": "Jefferson County, Alabama",
+      "type": "county",
+      "name": "Jefferson",
+      "state_abbr": "AL"
+    },
+    "request_type": "history_report",
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "public_awareness",
+        "emergency_planning",
+        "actionable_safety"
+      ],
+      "analytical_focus": [
+        "monthly_totals",
+        "multi_year_trend",
+        "wet_dry_extremes",
+        "key_insights"
+      ],
+      "guidance_topics": [
+        "extreme_wet_conditions",
+        "extreme_dry_conditions"
+      ],
+      "svi_themes": [],
+      "presentation": [
+        "public_friendly"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-facing"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "public_awareness",
+          "text": "emergency management awareness"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "actionable_safety",
+          "text": "actionable safety guidelines"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "monthly_totals",
+          "text": "monthly rainfall totals"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "multi_year_trend",
+          "text": "multi-year trends"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "wet_dry_extremes",
+          "text": "unusually wet or dry months"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "Highlight"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_wet_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_dry_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-facing"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "general_public"
+          ],
+          "communication_goals": [
+            "public_awareness",
+            "actionable_safety"
+          ],
+          "analytical_focus": [
+            "multi_year_trend"
+          ],
+          "guidance_topics": [
+            "extreme_dry_conditions",
+            "extreme_wet_conditions"
+          ],
+          "presentation": [
+            "public_friendly"
+          ]
+        },
+        "rejected": {
+          "audiences": [
+            "residents"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    }
+  },
+  "blockers": [],
+  "llm": {
+    "requested": true,
+    "used": true,
+    "model": "gpt-4o-mini",
+    "error": null,
+    "role": "extractor_only",
+    "fallback_allowed": true
+  },
+  "candidates": {
+    "llm": {
+      "topic": "monthly rainfall totals",
+      "location": "Jefferson County, Alabama",
+      "request_type": "public-facing infographic",
+      "communication_intent": {
+        "audiences": [
+          "general_public",
+          "residents"
+        ],
+        "communication_goals": [
+          "public_awareness",
+          "actionable_safety"
+        ],
+        "analytical_focus": [
+          "multi_year_trend"
+        ],
+        "guidance_topics": [
+          "extreme_dry_conditions",
+          "extreme_wet_conditions"
+        ],
+        "svi_themes": [],
+        "presentation": [
+          "public_friendly"
+        ]
+      }
+    },
+    "keyword": {
+      "topic": "rainfall",
+      "location": [
+        {
+          "raw": "Jefferson County, Alabama",
+          "type": "county",
+          "name": "Jefferson",
+          "state": "AL",
+          "source": "keyword"
+        }
+      ],
+      "request_type": "history_report",
+      "requested_data_targets": [
+        {
+          "target_id": "precipitation_history",
+          "label": "Precipitation History",
+          "matched_triggers": [
+            "rainfall"
+          ],
+          "source": "clearvis_data_catalog"
+        }
+      ],
+      "communication_intent": {
+        "schema": "riskscribe_communication_intent_v1",
+        "audiences": [
+          "general_public",
+          "emergency_planners"
+        ],
+        "communication_goals": [
+          "public_awareness",
+          "emergency_planning",
+          "actionable_safety"
+        ],
+        "analytical_focus": [
+          "monthly_totals",
+          "multi_year_trend",
+          "wet_dry_extremes",
+          "key_insights"
+        ],
+        "guidance_topics": [
+          "extreme_wet_conditions",
+          "extreme_dry_conditions"
+        ],
+        "svi_themes": [],
+        "presentation": [
+          "public_friendly"
+        ],
+        "evidence": [
+          {
+            "field": "audiences",
+            "value": "general_public",
+            "text": "public-facing"
+          },
+          {
+            "field": "audiences",
+            "value": "emergency_planners",
+            "text": "emergency management"
+          },
+          {
+            "field": "communication_goals",
+            "value": "public_awareness",
+            "text": "emergency management awareness"
+          },
+          {
+            "field": "communication_goals",
+            "value": "emergency_planning",
+            "text": "emergency management"
+          },
+          {
+            "field": "communication_goals",
+            "value": "actionable_safety",
+            "text": "actionable safety guidelines"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "monthly_totals",
+            "text": "monthly rainfall totals"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "multi_year_trend",
+            "text": "multi-year trends"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "wet_dry_extremes",
+            "text": "unusually wet or dry months"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "key_insights",
+            "text": "Highlight"
+          },
+          {
+            "field": "guidance_topics",
+            "value": "extreme_wet_conditions",
+            "text": "extreme wet and dry conditions"
+          },
+          {
+            "field": "guidance_topics",
+            "value": "extreme_dry_conditions",
+            "text": "extreme wet and dry conditions"
+          },
+          {
+            "field": "presentation",
+            "value": "public_friendly",
+            "text": "public-facing"
+          }
+        ],
+        "unmapped_text_retained_in_raw_request": true
+      },
+      "method": "keyword"
+    }
+  },
+  "supporting_data_targets": [
+    {
+      "target_id": "precipitation_history",
+      "label": "Precipitation History",
+      "matched_triggers": [
+        "rainfall"
+      ],
+      "source": "clearvis_data_catalog"
+    }
+  ],
+  "validation": {
+    "topic": {
+      "field": "topic",
+      "status": "validated",
+      "source": "llm",
+      "value": "rainfall",
+      "evidence": "rainfall",
+      "controlled_vocabulary": "phase3_topic_context_v1"
+    },
+    "location": {
+      "field": "location",
+      "status": "validated",
+      "source": "llm",
+      "value": {
+        "raw": "Jefferson County, Alabama",
+        "type": "county",
+        "name": "Jefferson",
+        "state_abbr": "AL"
+      },
+      "evidence": [
+        {
+          "candidate": {
+            "raw": "Jefferson County, Alabama",
+            "type": "county",
+            "name": "Jefferson",
+            "state": "AL",
+            "source": "llm"
+          },
+          "status": "validated",
+          "gazetteer": "not_required",
+          "resolved": {
+            "raw": "Jefferson County, Alabama",
+            "type": "county",
+            "name": "Jefferson",
+            "state_abbr": "AL"
+          }
+        }
+      ],
+      "controlled_vocabulary": "regex_county_pattern"
+    },
+    "request_type": {
+      "field": "request_type",
+      "status": "validated",
+      "source": "llm",
+      "value": "history_report",
+      "evidence": "trends",
+      "controlled_vocabulary": "phase3_request_type_template_v1"
+    },
+    "communication_intent": {
+      "field": "communication_intent",
+      "status": "validated",
+      "source": "llm_proposal_deterministically_validated",
+      "value": {
+        "audiences": [
+          "general_public",
+          "emergency_planners"
+        ],
+        "communication_goals": [
+          "public_awareness",
+          "emergency_planning",
+          "actionable_safety"
+        ],
+        "analytical_focus": [
+          "monthly_totals",
+          "multi_year_trend",
+          "wet_dry_extremes",
+          "key_insights"
+        ],
+        "guidance_topics": [
+          "extreme_wet_conditions",
+          "extreme_dry_conditions"
+        ],
+        "svi_themes": [],
+        "presentation": [
+          "public_friendly"
+        ]
+      },
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-facing"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "public_awareness",
+          "text": "emergency management awareness"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "actionable_safety",
+          "text": "actionable safety guidelines"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "monthly_totals",
+          "text": "monthly rainfall totals"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "multi_year_trend",
+          "text": "multi-year trends"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "wet_dry_extremes",
+          "text": "unusually wet or dry months"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "Highlight"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_wet_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_dry_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-facing"
+        }
+      ],
+      "controlled_vocabulary": "riskscribe_communication_intent_v1"
+    }
+  },
+  "content_policy": {
+    "A": {
+      "label": "Factual / numeric",
+      "content": "values, thresholds, dates, place facts",
+      "policy": "Database or KG only; never LLM-generated."
+    },
+    "B": {
+      "label": "Curated knowledge",
+      "content": "impact pathways, threshold meanings",
+      "policy": "Knowledge graph only."
+    },
+    "C": {
+      "label": "Generic guidance",
+      "content": "protective actions",
+      "policy": "Prefer pre-approved template library; LLM only as flagged, non-numeric, non-place-specific fallback with deterministic blocklist checks."
+    }
+  },
+  "next_step": {
+    "ready_for_phase3_step2": true,
+    "handoff_note": "Pass the validated record plus retrieved Class A/B/C content into Phase 3 Step 2 to assemble the story-spec target profile."
+  },
+  "determinism_note": "LLM extraction is constrained and schema-validated, but not claimed deterministic. Downstream selection is deterministic given this validated record.",
+  "provenance": {
+    "env_file_loaded": ".env",
+    "location_validation": "regex only; gazetteer validation disabled"
+  }
+}

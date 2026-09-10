@@ -1,0 +1,187 @@
+{
+  "case_id": "01_jefferson_rainfall_2024",
+  "request_type": "history_report",
+  "communication_intent": {
+    "schema": "riskscribe_communication_intent_v1",
+    "audiences": [
+      "general_public",
+      "emergency_planners"
+    ],
+    "communication_goals": [
+      "public_awareness",
+      "emergency_planning",
+      "actionable_safety"
+    ],
+    "analytical_focus": [
+      "monthly_totals",
+      "multi_year_trend",
+      "wet_dry_extremes",
+      "key_insights"
+    ],
+    "guidance_topics": [
+      "extreme_wet_conditions",
+      "extreme_dry_conditions"
+    ],
+    "svi_themes": [],
+    "presentation": [
+      "public_friendly"
+    ],
+    "evidence": [
+      {
+        "field": "audiences",
+        "value": "general_public",
+        "text": "public-facing"
+      },
+      {
+        "field": "audiences",
+        "value": "emergency_planners",
+        "text": "emergency management"
+      },
+      {
+        "field": "communication_goals",
+        "value": "public_awareness",
+        "text": "emergency management awareness"
+      },
+      {
+        "field": "communication_goals",
+        "value": "emergency_planning",
+        "text": "emergency management"
+      },
+      {
+        "field": "communication_goals",
+        "value": "actionable_safety",
+        "text": "actionable safety guidelines"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "monthly_totals",
+        "text": "monthly rainfall totals"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "multi_year_trend",
+        "text": "multi-year trends"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "wet_dry_extremes",
+        "text": "unusually wet or dry months"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "key_insights",
+        "text": "Highlight"
+      },
+      {
+        "field": "guidance_topics",
+        "value": "extreme_wet_conditions",
+        "text": "extreme wet and dry conditions"
+      },
+      {
+        "field": "guidance_topics",
+        "value": "extreme_dry_conditions",
+        "text": "extreme wet and dry conditions"
+      },
+      {
+        "field": "presentation",
+        "value": "public_friendly",
+        "text": "public-facing"
+      }
+    ],
+    "unmapped_text_retained_in_raw_request": true,
+    "method": "llm_proposal_deterministically_validated",
+    "llm_validation": {
+      "accepted": {
+        "audiences": [
+          "general_public"
+        ],
+        "communication_goals": [
+          "public_awareness",
+          "actionable_safety"
+        ],
+        "analytical_focus": [
+          "multi_year_trend"
+        ],
+        "guidance_topics": [
+          "extreme_dry_conditions",
+          "extreme_wet_conditions"
+        ],
+        "presentation": [
+          "public_friendly"
+        ]
+      },
+      "rejected": {
+        "audiences": [
+          "residents"
+        ]
+      },
+      "policy": "controlled_value_and_explicit_source_phrase_required"
+    }
+  },
+  "source_record_count": 72,
+  "selected_record_count": 12,
+  "chart_category": "Trend & Evolution",
+  "rank_1_chart": "Line Graph",
+  "narrative_authority": "openai_llm",
+  "narrative_model": "gpt-5.4-mini",
+  "narrative_attempt_count": 1,
+  "headline": "Jefferson County, AL rainfall mixed in 2024",
+  "kpi": {
+    "status": "bound",
+    "label": "Precipitation total over selected period",
+    "value": 51.22,
+    "unit": "in",
+    "source_target": "precipitation_history",
+    "provenance_class": "A",
+    "record_count": 12,
+    "fact_ids": [
+      "hero.value"
+    ]
+  },
+  "context": [
+    "Annual rainfall totals from 2020 to 2025 had a downward least-squares slope of 4.97 in/year (range 47.85-70.32 in).",
+    "Largest 2024 same-month departures from the other available years: September +4.22 in; October -3.75 in."
+  ],
+  "action": {
+    "block_id": "action_guidance",
+    "block_type": "checklist",
+    "items": [
+      "During flooding, move to higher ground and never walk, swim, or drive through floodwater.",
+      "During drought, conserve water and follow local water-use restrictions.",
+      "Follow local emergency alerts, evacuation instructions, and fire-safety directions."
+    ],
+    "heading": "Wet and dry weather safety",
+    "guidance_mode": "protective",
+    "source": "approved_template_library",
+    "source_labels": [
+      "FEMA Ready.gov",
+      "NOAA/NWS"
+    ],
+    "source_urls": [
+      "https://www.ready.gov/floods",
+      "https://www.weather.gov/wrn/drought-sm"
+    ],
+    "template_id": "TPL-RAIN-10",
+    "template_label": "Public wet- and dry-condition safety guidance set",
+    "provenance_class": "C",
+    "status": "bound"
+  },
+  "source": {
+    "block_id": "source_footer",
+    "block_type": "footer",
+    "content": "Sources: flai.tblmonthlyprecipitation, FEMA Ready.gov, NOAA/NWS",
+    "source_tables": [
+      "flai.tblmonthlyprecipitation"
+    ],
+    "knowledge_graph_sources": [],
+    "guidance_sources": [
+      "FEMA Ready.gov",
+      "NOAA/NWS"
+    ],
+    "provenance_class": "A+C",
+    "status": "bound"
+  },
+  "fact_packet_sha256": "fc440d970e414f33bd8c6f2dbbc37ecc5ebd8b41c0b5d5eb96ffad1f9fde22db",
+  "status": "story_spec_ready",
+  "completeness_audit": "pass"
+}

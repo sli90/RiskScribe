@@ -30,6 +30,7 @@ export function matchScore(distance: number) {
 
 function RoleRow({ role, last }: { role: StoryRole; last: boolean }) {
   const ok = role.status === "bound";
+  const contentItems = role.contentItems?.length ? role.contentItems : role.content ? [role.content] : [];
   return (
     <div className={cn("flex flex-col gap-[7px] px-[18px] py-[15px]", !last && "border-b border-[#f3f4f6]")}>
       <div className="flex items-center justify-between gap-3">
@@ -46,9 +47,26 @@ function RoleRow({ role, last }: { role: StoryRole; last: boolean }) {
           {ok ? "OK" : role.status.replace(/_/g, " ").toUpperCase()}
         </span>
       </div>
-      {role.content ? (
+      {contentItems.length ? (
         <>
-          <p className="text-[13px] leading-[1.45] text-gray-900">{role.content}</p>
+          {contentItems.length === 1 ? (
+            <p className="text-[13px] leading-[1.45] text-gray-900">{contentItems[0]}</p>
+          ) : (
+            <ul className="flex flex-col gap-1.5">
+              {contentItems.map((item, index) => (
+                <li key={`${role.id}-${index}`} className="flex gap-2 text-[13px] leading-[1.45] text-gray-900">
+                  <span
+                    aria-hidden="true"
+                    className={cn(
+                      "mt-[7px] h-1.5 w-1.5 shrink-0",
+                      role.id === "action" ? "rounded-[2px] bg-[#047857]" : "rounded-full bg-[#2563eb]",
+                    )}
+                  />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          )}
           <div className="flex items-center gap-1.5">
             {role.blockTypes.map((bt, i) => (
               <span

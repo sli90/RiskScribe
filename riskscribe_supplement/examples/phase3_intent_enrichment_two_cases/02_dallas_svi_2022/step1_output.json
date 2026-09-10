@@ -1,0 +1,483 @@
+{
+  "pipeline": "riskscribe_phase3_step1_entity_parser",
+  "version": "0.2.0",
+  "generated_at": "2026-09-10T20:19:47+00:00",
+  "raw_request": "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.",
+  "status": "validated",
+  "record": {
+    "topic": "social_vulnerability",
+    "location": {
+      "raw": "Dallas County, Alabama",
+      "type": "county",
+      "name": "Dallas",
+      "state_abbr": "AL"
+    },
+    "request_type": "risk_brief",
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "residents",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "emergency_planning",
+        "community_understanding"
+      ],
+      "analytical_focus": [
+        "theme_summary",
+        "key_insights"
+      ],
+      "guidance_topics": [],
+      "svi_themes": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Housing Type & Transportation"
+      ],
+      "presentation": [
+        "public_friendly",
+        "clear"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-friendly"
+        },
+        {
+          "field": "audiences",
+          "value": "residents",
+          "text": "residents"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "community_understanding",
+          "text": "better understand"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "theme_summary",
+          "text": "themes"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "key insights"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-friendly"
+        },
+        {
+          "field": "presentation",
+          "value": "clear",
+          "text": "clear"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Socioeconomic Status",
+          "text": "Socioeconomic Status"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Household Characteristics",
+          "text": "Household Characteristics"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Housing Type & Transportation",
+          "text": "Housing Type & Transportation"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "emergency_planners",
+            "general_public",
+            "residents"
+          ],
+          "communication_goals": [
+            "community_understanding"
+          ],
+          "analytical_focus": [
+            "key_insights"
+          ],
+          "presentation": [
+            "clear",
+            "public_friendly"
+          ],
+          "svi_themes": [
+            "Household Characteristics",
+            "Housing Type & Transportation",
+            "Socioeconomic Status"
+          ]
+        },
+        "rejected": {
+          "communication_goals": [
+            "public_awareness"
+          ],
+          "guidance_topics": [
+            "Socioeconomic Status",
+            "Household Characteristics",
+            "Housing Type & Transportation"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    }
+  },
+  "blockers": [],
+  "llm": {
+    "requested": true,
+    "used": true,
+    "model": "gpt-4o-mini",
+    "error": null,
+    "role": "extractor_only",
+    "fallback_allowed": true
+  },
+  "candidates": {
+    "llm": {
+      "topic": null,
+      "location": "Dallas County, Alabama",
+      "request_type": null,
+      "communication_intent": {
+        "audiences": [
+          "emergency_planners",
+          "general_public",
+          "residents"
+        ],
+        "communication_goals": [
+          "community_understanding",
+          "public_awareness"
+        ],
+        "analytical_focus": [
+          "key_insights"
+        ],
+        "guidance_topics": [
+          "Socioeconomic Status",
+          "Household Characteristics",
+          "Housing Type & Transportation"
+        ],
+        "svi_themes": [
+          "Household Characteristics",
+          "Housing Type & Transportation",
+          "Socioeconomic Status"
+        ],
+        "presentation": [
+          "clear",
+          "public_friendly"
+        ]
+      }
+    },
+    "keyword": {
+      "topic": "social_vulnerability",
+      "location": [
+        {
+          "raw": "Dallas County, Alabama",
+          "type": "county",
+          "name": "Dallas",
+          "state": "AL",
+          "source": "keyword"
+        }
+      ],
+      "request_type": "risk_brief",
+      "requested_data_targets": [
+        {
+          "target_id": "social_vulnerability_historical",
+          "label": "Social Vulnerability (Historical)",
+          "matched_triggers": [
+            "social vulnerability",
+            "svi",
+            "vulnerability",
+            "household"
+          ],
+          "source": "clearvis_data_catalog"
+        }
+      ],
+      "communication_intent": {
+        "schema": "riskscribe_communication_intent_v1",
+        "audiences": [
+          "general_public",
+          "residents",
+          "emergency_planners"
+        ],
+        "communication_goals": [
+          "emergency_planning",
+          "community_understanding"
+        ],
+        "analytical_focus": [
+          "theme_summary",
+          "key_insights"
+        ],
+        "guidance_topics": [],
+        "svi_themes": [
+          "Socioeconomic Status",
+          "Household Characteristics",
+          "Housing Type & Transportation"
+        ],
+        "presentation": [
+          "public_friendly",
+          "clear"
+        ],
+        "evidence": [
+          {
+            "field": "audiences",
+            "value": "general_public",
+            "text": "public-friendly"
+          },
+          {
+            "field": "audiences",
+            "value": "residents",
+            "text": "residents"
+          },
+          {
+            "field": "audiences",
+            "value": "emergency_planners",
+            "text": "emergency planners"
+          },
+          {
+            "field": "communication_goals",
+            "value": "emergency_planning",
+            "text": "emergency planners"
+          },
+          {
+            "field": "communication_goals",
+            "value": "community_understanding",
+            "text": "better understand"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "theme_summary",
+            "text": "themes"
+          },
+          {
+            "field": "analytical_focus",
+            "value": "key_insights",
+            "text": "key insights"
+          },
+          {
+            "field": "presentation",
+            "value": "public_friendly",
+            "text": "public-friendly"
+          },
+          {
+            "field": "presentation",
+            "value": "clear",
+            "text": "clear"
+          },
+          {
+            "field": "svi_themes",
+            "value": "Socioeconomic Status",
+            "text": "Socioeconomic Status"
+          },
+          {
+            "field": "svi_themes",
+            "value": "Household Characteristics",
+            "text": "Household Characteristics"
+          },
+          {
+            "field": "svi_themes",
+            "value": "Housing Type & Transportation",
+            "text": "Housing Type & Transportation"
+          }
+        ],
+        "unmapped_text_retained_in_raw_request": true
+      },
+      "method": "keyword"
+    }
+  },
+  "supporting_data_targets": [
+    {
+      "target_id": "social_vulnerability_historical",
+      "label": "Social Vulnerability (Historical)",
+      "matched_triggers": [
+        "social vulnerability",
+        "svi",
+        "vulnerability",
+        "household"
+      ],
+      "source": "clearvis_data_catalog"
+    }
+  ],
+  "validation": {
+    "topic": {
+      "field": "topic",
+      "status": "validated",
+      "source": "keyword",
+      "value": "social_vulnerability",
+      "evidence": "social vulnerability",
+      "controlled_vocabulary": "phase3_topic_context_v1"
+    },
+    "location": {
+      "field": "location",
+      "status": "validated",
+      "source": "llm",
+      "value": {
+        "raw": "Dallas County, Alabama",
+        "type": "county",
+        "name": "Dallas",
+        "state_abbr": "AL"
+      },
+      "evidence": [
+        {
+          "candidate": {
+            "raw": "Dallas County, Alabama",
+            "type": "county",
+            "name": "Dallas",
+            "state": "AL",
+            "source": "llm"
+          },
+          "status": "validated",
+          "gazetteer": "not_required",
+          "resolved": {
+            "raw": "Dallas County, Alabama",
+            "type": "county",
+            "name": "Dallas",
+            "state_abbr": "AL"
+          }
+        }
+      ],
+      "controlled_vocabulary": "regex_county_pattern"
+    },
+    "request_type": {
+      "field": "request_type",
+      "status": "validated",
+      "source": "llm",
+      "value": "risk_brief",
+      "evidence": "summarize",
+      "controlled_vocabulary": "phase3_request_type_template_v1"
+    },
+    "communication_intent": {
+      "field": "communication_intent",
+      "status": "validated",
+      "source": "llm_proposal_deterministically_validated",
+      "value": {
+        "audiences": [
+          "general_public",
+          "residents",
+          "emergency_planners"
+        ],
+        "communication_goals": [
+          "emergency_planning",
+          "community_understanding"
+        ],
+        "analytical_focus": [
+          "theme_summary",
+          "key_insights"
+        ],
+        "guidance_topics": [],
+        "svi_themes": [
+          "Socioeconomic Status",
+          "Household Characteristics",
+          "Housing Type & Transportation"
+        ],
+        "presentation": [
+          "public_friendly",
+          "clear"
+        ]
+      },
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-friendly"
+        },
+        {
+          "field": "audiences",
+          "value": "residents",
+          "text": "residents"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency planners"
+        },
+        {
+          "field": "communication_goals",
+          "value": "community_understanding",
+          "text": "better understand"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "theme_summary",
+          "text": "themes"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "key insights"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-friendly"
+        },
+        {
+          "field": "presentation",
+          "value": "clear",
+          "text": "clear"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Socioeconomic Status",
+          "text": "Socioeconomic Status"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Household Characteristics",
+          "text": "Household Characteristics"
+        },
+        {
+          "field": "svi_themes",
+          "value": "Housing Type & Transportation",
+          "text": "Housing Type & Transportation"
+        }
+      ],
+      "controlled_vocabulary": "riskscribe_communication_intent_v1"
+    }
+  },
+  "content_policy": {
+    "A": {
+      "label": "Factual / numeric",
+      "content": "values, thresholds, dates, place facts",
+      "policy": "Database or KG only; never LLM-generated."
+    },
+    "B": {
+      "label": "Curated knowledge",
+      "content": "impact pathways, threshold meanings",
+      "policy": "Knowledge graph only."
+    },
+    "C": {
+      "label": "Generic guidance",
+      "content": "protective actions",
+      "policy": "Prefer pre-approved template library; LLM only as flagged, non-numeric, non-place-specific fallback with deterministic blocklist checks."
+    }
+  },
+  "next_step": {
+    "ready_for_phase3_step2": true,
+    "handoff_note": "Pass the validated record plus retrieved Class A/B/C content into Phase 3 Step 2 to assemble the story-spec target profile."
+  },
+  "determinism_note": "LLM extraction is constrained and schema-validated, but not claimed deterministic. Downstream selection is deterministic given this validated record.",
+  "provenance": {
+    "env_file_loaded": ".env",
+    "location_validation": "regex only; gazetteer validation disabled"
+  }
+}

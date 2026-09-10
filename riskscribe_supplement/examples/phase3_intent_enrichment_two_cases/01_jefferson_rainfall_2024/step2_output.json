@@ -1,0 +1,2525 @@
+{
+  "pipeline": "riskscribe_phase3_step2_story_spec_target_profile",
+  "version": "0.2.0",
+  "generated_at": "2026-09-10T20:19:45+00:00",
+  "status": "story_spec_ready",
+  "raw_request": "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, in 2024. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness. Include actionable safety guidelines advising the public on what precautions to take during extreme wet and dry conditions.",
+  "step1_record": {
+    "topic": "rainfall",
+    "location": {
+      "raw": "Jefferson County, Alabama",
+      "type": "county",
+      "name": "Jefferson",
+      "state_abbr": "AL"
+    },
+    "request_type": "history_report",
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "public_awareness",
+        "emergency_planning",
+        "actionable_safety"
+      ],
+      "analytical_focus": [
+        "monthly_totals",
+        "multi_year_trend",
+        "wet_dry_extremes",
+        "key_insights"
+      ],
+      "guidance_topics": [
+        "extreme_wet_conditions",
+        "extreme_dry_conditions"
+      ],
+      "svi_themes": [],
+      "presentation": [
+        "public_friendly"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-facing"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "public_awareness",
+          "text": "emergency management awareness"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "actionable_safety",
+          "text": "actionable safety guidelines"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "monthly_totals",
+          "text": "monthly rainfall totals"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "multi_year_trend",
+          "text": "multi-year trends"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "wet_dry_extremes",
+          "text": "unusually wet or dry months"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "Highlight"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_wet_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_dry_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-facing"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "general_public"
+          ],
+          "communication_goals": [
+            "public_awareness",
+            "actionable_safety"
+          ],
+          "analytical_focus": [
+            "multi_year_trend"
+          ],
+          "guidance_topics": [
+            "extreme_dry_conditions",
+            "extreme_wet_conditions"
+          ],
+          "presentation": [
+            "public_friendly"
+          ]
+        },
+        "rejected": {
+          "audiences": [
+            "residents"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    }
+  },
+  "retrieval": {
+    "method": "clearvis_routed_retrieval_authoritative_first",
+    "requested": false,
+    "knowledge_graph_requested": false,
+    "override_used": true,
+    "source_payload_sha256": "22286a4fa9d1b1bd51409441e4172fda1794cbe3f29263b0a8bb037d6b0cc116",
+    "selection_scope": {
+      "method": "deterministic_requested_time_selection_v1",
+      "policy": "explicit_year_range",
+      "requested_time_context": {
+        "status": "present",
+        "bucket": "historical",
+        "label": "historical record (2024)",
+        "date": null,
+        "years": [
+          2024
+        ],
+        "source": "explicit_year"
+      },
+      "source_payload_sha256": "22286a4fa9d1b1bd51409441e4172fda1794cbe3f29263b0a8bb037d6b0cc116",
+      "records_are_filtered_not_rewritten": true,
+      "targets": {
+        "precipitation_history": {
+          "policy": "explicit_year_range",
+          "applied": true,
+          "reason": "Selected records from 2024 through 2024.",
+          "original_record_count": 72,
+          "selected_record_count": 12,
+          "original_period": {
+            "start": "2020-01-01",
+            "end": "2025-12-01"
+          },
+          "selected_period": {
+            "start": "2024-01-01",
+            "end": "2024-12-01"
+          },
+          "retained_records_are_unmodified": true
+        }
+      }
+    },
+    "content_scope": {},
+    "payload": {
+      "pipeline": "riskscribe_frozen_retrieval_replay",
+      "version": "1.0",
+      "user_requirement": "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, in 2024. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness. Include actionable safety guidelines advising the public on what precautions to take during extreme wet and dry conditions.",
+      "entities": {
+        "locations": [
+          {
+            "type": "county",
+            "name": "Jefferson",
+            "state": "Alabama",
+            "state_abbr": "AL"
+          }
+        ]
+      },
+      "resolved_county": {
+        "fips_county_code": "01073",
+        "county": "Jefferson",
+        "state_abbr": "AL",
+        "state": "Alabama",
+        "area_sqmi": 1132.30040606325,
+        "centroid_latitude": 33.554502014529,
+        "centroid_longitude": -86.89137185507751
+      },
+      "data_retrieval": {
+        "status": "ok",
+        "targets": {
+          "precipitation_history": {
+            "status": "ok",
+            "target_id": "precipitation_history",
+            "records": [
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-01-01",
+                "year": 2024,
+                "month": 1,
+                "precipitation_in": 6.96
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-02-01",
+                "year": 2024,
+                "month": 2,
+                "precipitation_in": 5.849999999999999
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-03-01",
+                "year": 2024,
+                "month": 3,
+                "precipitation_in": 5.13
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-04-01",
+                "year": 2024,
+                "month": 4,
+                "precipitation_in": 2.99
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-05-01",
+                "year": 2024,
+                "month": 5,
+                "precipitation_in": 3.41
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-06-01",
+                "year": 2024,
+                "month": 6,
+                "precipitation_in": 2.8199999999999994
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-07-01",
+                "year": 2024,
+                "month": 7,
+                "precipitation_in": 7.31
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-08-01",
+                "year": 2024,
+                "month": 8,
+                "precipitation_in": 1.0499999999999998
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-09-01",
+                "year": 2024,
+                "month": 9,
+                "precipitation_in": 6.34
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-10-01",
+                "year": 2024,
+                "month": 10,
+                "precipitation_in": 0.1
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-11-01",
+                "year": 2024,
+                "month": 11,
+                "precipitation_in": 4.54
+              },
+              {
+                "fips_county_code": "01073",
+                "county": "Jefferson",
+                "state_abbr": "AL",
+                "series": "Jefferson",
+                "date": "2024-12-01",
+                "year": 2024,
+                "month": 12,
+                "precipitation_in": 4.72
+              }
+            ],
+            "summary": {
+              "record_count": 12,
+              "record_sha256": "cad480a147d304fc715c85e288fdafa2e5a4ab80e73d815f3a882637a00f15d4"
+            },
+            "source": {
+              "type": "postgres",
+              "table": "flai.tblmonthlyprecipitation",
+              "query_role": "chart30_diverse_read_only_export"
+            },
+            "selection_scope": {
+              "policy": "explicit_year_range",
+              "applied": true,
+              "reason": "Selected records from 2024 through 2024.",
+              "original_record_count": 72,
+              "selected_record_count": 12,
+              "original_period": {
+                "start": "2020-01-01",
+                "end": "2025-12-01"
+              },
+              "selected_period": {
+                "start": "2024-01-01",
+                "end": "2024-12-01"
+              },
+              "retained_records_are_unmodified": true
+            }
+          }
+        }
+      },
+      "provenance": {
+        "live_data_retrieval": false,
+        "replay": true,
+        "source_bank_id": "chart30_diverse_source_data_bank_v1",
+        "source_bank_sha256": "c61057805ea5236a3e36718eb9c0b228f9261314cbc796228ab3f4d76ba68869",
+        "immutable_base": true,
+        "post_scope_shape_refresh": {
+          "applied": true,
+          "policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+          "target_ids": [
+            "precipitation_history"
+          ]
+        }
+      },
+      "knowledge_graph": {
+        "schema": "riskscribe_knowledge_graph_evidence_v1",
+        "status": "snapshot_missing",
+        "requested": false,
+        "query": {
+          "method": "parameterized_lexical_neo4j_v1",
+          "terms": []
+        },
+        "concepts": [],
+        "relationships": [],
+        "reason": "The frozen retrieval override contains no KG snapshot; no live graph query was performed.",
+        "chart_selection_authority": false,
+        "llm_fallback_used": false,
+        "evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa"
+      },
+      "selection_scope": {
+        "method": "deterministic_requested_time_selection_v1",
+        "policy": "explicit_year_range",
+        "requested_time_context": {
+          "status": "present",
+          "bucket": "historical",
+          "label": "historical record (2024)",
+          "date": null,
+          "years": [
+            2024
+          ],
+          "source": "explicit_year"
+        },
+        "source_payload_sha256": "22286a4fa9d1b1bd51409441e4172fda1794cbe3f29263b0a8bb037d6b0cc116",
+        "records_are_filtered_not_rewritten": true,
+        "targets": {
+          "precipitation_history": {
+            "policy": "explicit_year_range",
+            "applied": true,
+            "reason": "Selected records from 2024 through 2024.",
+            "original_record_count": 72,
+            "selected_record_count": 12,
+            "original_period": {
+              "start": "2020-01-01",
+              "end": "2025-12-01"
+            },
+            "selected_period": {
+              "start": "2024-01-01",
+              "end": "2024-12-01"
+            },
+            "retained_records_are_unmodified": true
+          }
+        }
+      },
+      "intent_evidence": {
+        "schema": "riskscribe_intent_evidence_v1",
+        "items": [
+          {
+            "fact_id": "rainfall.multi_year_trend",
+            "kind": "derived_multi_year_trend",
+            "label": "Multi-year annual rainfall trend",
+            "value": {
+              "annual_totals": [
+                {
+                  "year": 2020,
+                  "total_in": 70.32
+                },
+                {
+                  "year": 2021,
+                  "total_in": 69.97
+                },
+                {
+                  "year": 2022,
+                  "total_in": 60.04
+                },
+                {
+                  "year": 2023,
+                  "total_in": 47.85
+                },
+                {
+                  "year": 2024,
+                  "total_in": 51.22
+                },
+                {
+                  "year": 2025,
+                  "total_in": 49.2
+                }
+              ],
+              "least_squares_slope_in_per_year": -4.97,
+              "direction": "downward"
+            },
+            "unit": "in/year",
+            "display": "Annual rainfall totals from 2020 to 2025 had a downward least-squares slope of 4.97 in/year (range 47.85-70.32 in).",
+            "source_ref": "precipitation_history",
+            "claim_tags": [
+              "historical_comparison",
+              "multi_year_trend",
+              "trend"
+            ],
+            "derived_from": [
+              "source.precipitation_history"
+            ]
+          },
+          {
+            "fact_id": "rainfall.wet_dry_departures",
+            "kind": "derived_same_month_departures",
+            "label": "Largest wet and dry monthly departures",
+            "value": {
+              "target_year": 2024,
+              "comparison_years": [
+                2020,
+                2021,
+                2022,
+                2023,
+                2025
+              ],
+              "largest_positive_departure": {
+                "month": 9,
+                "month_name": "September",
+                "target_total_in": 6.34,
+                "comparison_mean_in": 2.12,
+                "departure_in": 4.22,
+                "absolute_departure_in": 4.22
+              },
+              "largest_negative_departure": {
+                "month": 10,
+                "month_name": "October",
+                "target_total_in": 0.1,
+                "comparison_mean_in": 3.85,
+                "departure_in": -3.75,
+                "absolute_departure_in": 3.75
+              },
+              "classification": "descriptive_departure_not_official_anomaly"
+            },
+            "unit": "in",
+            "display": "Largest 2024 same-month departures from the other available years: September +4.22 in; October -3.75 in.",
+            "source_ref": "precipitation_history",
+            "claim_tags": [
+              "historical_comparison",
+              "wet_dry_departure"
+            ],
+            "derived_from": [
+              "source.precipitation_history"
+            ]
+          }
+        ],
+        "required_context_fact_ids": [
+          "rainfall.multi_year_trend",
+          "rainfall.wet_dry_departures"
+        ],
+        "source_record_hashes": {
+          "precipitation_history": "82f514cf69c3dd9fe5207d0b23438c0119fc1ddfb6752500e726b8a0e8db8ec7"
+        },
+        "policy": {
+          "raw_values_rewritten": false,
+          "derivations_are_deterministic": true,
+          "communication_intent_is_not_factual_evidence": true
+        },
+        "evidence_sha256": "960eea6784c44f31bc7fd2f4f651a9f5edff8f14ff9e6de10021aad8dda40190"
+      },
+      "data_shape_signature": {
+        "method": "catalog_plus_optional_retrieved_data",
+        "resolution_policy": "retrieved_instance_over_catalog_when_records_exist_v1",
+        "fields": [
+          {
+            "field": "temporal",
+            "question": "Is there a time / date / year axis?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": true,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": true,
+                "retrieved_value": true,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "part_to_whole",
+            "question": "Do values represent shares of one total?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "n_series",
+            "question": "How many data series / groups are compared?",
+            "answer": 1,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": 1,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": 1,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": 1,
+                "catalog_value": 1,
+                "retrieved_value": 1,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "n_categories",
+            "question": "Cardinality of the main categorical axis: few or many?",
+            "answer": "few",
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": "few",
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": "few",
+                "catalog_value": "few",
+                "retrieved_value": "few",
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "reference_cmp",
+            "question": "Are values measured against a baseline / target / before-after comparison?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": true,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": true,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "two_quantitative",
+            "question": "Are there two numeric variables to relate?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "flow",
+            "question": "Is it a transfer source-to-target between nodes or stages?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "hierarchical",
+            "question": "Are categories nested inside categories?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "spatial",
+            "question": "Is it geographic?",
+            "answer": true,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": true,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": true,
+                "catalog_value": false,
+                "retrieved_value": true,
+                "record_count": 12
+              }
+            ]
+          },
+          {
+            "field": "single_value",
+            "question": "Is it one headline number rather than a distribution?",
+            "answer": false,
+            "provenance": [
+              {
+                "source": "catalog",
+                "target_id": "precipitation_history",
+                "value": false,
+                "fields": [
+                  "date",
+                  "year",
+                  "month",
+                  "precipitation_in"
+                ]
+              },
+              {
+                "source": "retrieved_data",
+                "target_id": "precipitation_history",
+                "value": false,
+                "record_count": 12,
+                "record_fields": [
+                  "county",
+                  "date",
+                  "fips_county_code",
+                  "month",
+                  "precipitation_in",
+                  "series",
+                  "state_abbr",
+                  "year"
+                ]
+              }
+            ],
+            "resolution": [
+              {
+                "target_id": "precipitation_history",
+                "selected_source": "retrieved_data",
+                "selected_value": false,
+                "catalog_value": false,
+                "retrieved_value": false,
+                "record_count": 12
+              }
+            ]
+          }
+        ],
+        "compact": {
+          "temporal": true,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "few",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": true,
+          "single_value": false
+        },
+        "record_evidence": {
+          "precipitation_history": {
+            "temporal": true,
+            "spatial": true,
+            "two_quantitative": false,
+            "single_value": false,
+            "part_to_whole": false,
+            "n_categories": "few",
+            "n_series": 1,
+            "reference_cmp": false,
+            "hierarchical": false,
+            "flow": false,
+            "record_count": 12,
+            "record_fields": [
+              "county",
+              "date",
+              "fips_county_code",
+              "month",
+              "precipitation_in",
+              "series",
+              "state_abbr",
+              "year"
+            ],
+            "numeric_fields": [
+              "fips_county_code",
+              "month",
+              "precipitation_in",
+              "year"
+            ],
+            "relationship_numeric_fields": [
+              "precipitation_in"
+            ],
+            "categorical_fields": [
+              "county",
+              "series",
+              "state_abbr"
+            ],
+            "temporal_distinct_counts": {
+              "date": 12,
+              "month": 12,
+              "year": 1
+            }
+          }
+        }
+      },
+      "chart_selection": {
+        "method": "phase2_special_routing_then_cascade_v1",
+        "selection_status": "chart_category_elected",
+        "special_routes": [],
+        "chartable_target_ids": [
+          "precipitation_history"
+        ],
+        "chart_shape_signature": {
+          "temporal": true,
+          "part_to_whole": false,
+          "n_series": 1,
+          "n_categories": "few",
+          "reference_cmp": false,
+          "two_quantitative": false,
+          "flow": false,
+          "hierarchical": false,
+          "spatial": true,
+          "single_value": false
+        },
+        "stage1_cascade_trace": [
+          {
+            "order": 1,
+            "condition": "flow == yes",
+            "field": "flow",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 2,
+            "condition": "two_quantitative == yes",
+            "field": "two_quantitative",
+            "value": false,
+            "matched": false,
+            "category_id": null
+          },
+          {
+            "order": 3,
+            "condition": "temporal == yes",
+            "field": "temporal",
+            "value": true,
+            "matched": true,
+            "category_id": "trend_evolution"
+          }
+        ],
+        "elected_category": {
+          "category_id": "trend_evolution",
+          "category_number": 3,
+          "label": "Trend & Evolution",
+          "signature_rule": "temporal = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "temporal",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+          ]
+        },
+        "eligible_categories": [
+          {
+            "category_id": "trend_evolution",
+            "category_number": 3,
+            "label": "Trend & Evolution",
+            "signature_rule": "temporal = yes",
+            "score": 100,
+            "matched_signature_fields": [
+              {
+                "field": "temporal",
+                "value": true
+              },
+              {
+                "field": "n_series",
+                "value": 1
+              },
+              {
+                "field": "n_categories",
+                "value": "few"
+              },
+              {
+                "field": "part_to_whole",
+                "value": false
+              }
+            ],
+            "reasons": [
+              "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+            ]
+          }
+        ],
+        "recommended_subtypes": [
+          {
+            "subtype": "Line Graph",
+            "score": 96,
+            "reason": "a temporal axis with one continuous value series is present.",
+            "catalog_fit": "Continuous value over time, one or more series.",
+            "rank": 1
+          },
+          {
+            "subtype": "Area Chart",
+            "score": 86,
+            "reason": "single time series can emphasize magnitude or accumulation.",
+            "catalog_fit": "Single series over time emphasizing magnitude or accumulation.",
+            "rank": 2
+          },
+          {
+            "subtype": "Stepped Line",
+            "score": 68,
+            "reason": "use when observations are discrete readings or held states.",
+            "catalog_fit": "Value changes in discrete steps and holds between them.",
+            "rank": 3
+          }
+        ],
+        "all_subtypes_in_elected_category": [
+          {
+            "name": "Line Graph",
+            "fit": "Continuous value over time, one or more series."
+          },
+          {
+            "name": "Stepped Line",
+            "fit": "Value changes in discrete steps and holds between them."
+          },
+          {
+            "name": "Area Chart",
+            "fit": "Single series over time emphasizing magnitude or accumulation."
+          },
+          {
+            "name": "Layered Area",
+            "fit": "Several time series overlaid with translucent areas."
+          },
+          {
+            "name": "Stacked Area",
+            "fit": "Several time series over time summing to a total."
+          },
+          {
+            "name": "Bump Chart",
+            "fit": "Rank positions changing over time."
+          }
+        ],
+        "category_reference_subtypes": [
+          {
+            "name": "Line Graph",
+            "fit": "Continuous value over time, one or more series."
+          },
+          {
+            "name": "Stepped Line",
+            "fit": "Value changes in discrete steps and holds between them."
+          },
+          {
+            "name": "Area Chart",
+            "fit": "Single series over time emphasizing magnitude or accumulation."
+          },
+          {
+            "name": "Layered Area",
+            "fit": "Several time series overlaid with translucent areas."
+          },
+          {
+            "name": "Stacked Area",
+            "fit": "Several time series over time summing to a total."
+          },
+          {
+            "name": "Bump Chart",
+            "fit": "Rank positions changing over time."
+          }
+        ],
+        "assembly_recommendation": null,
+        "framework_compatibility": {
+          "method": "deterministic_selection_time_filter",
+          "status": "pending_discovered_framework_slot",
+          "reason": "Phase 2 keeps compatibility as a deterministic selection-time check, but this standalone Step 1 artifact does not yet receive the selected discovered framework slot/capacity. No multi-agent draft checker is used here."
+        }
+      },
+      "next_step_recommendation": {
+        "status": "ready_for_shape_or_chart_selection",
+        "chart_data_candidates": [
+          "map_or_spatial_context",
+          "historical_time_series"
+        ],
+        "elected_chart_category": {
+          "category_id": "trend_evolution",
+          "category_number": 3,
+          "label": "Trend & Evolution",
+          "signature_rule": "temporal = yes",
+          "score": 100,
+          "matched_signature_fields": [
+            {
+              "field": "temporal",
+              "value": true
+            },
+            {
+              "field": "n_series",
+              "value": 1
+            },
+            {
+              "field": "n_categories",
+              "value": "few"
+            },
+            {
+              "field": "part_to_whole",
+              "value": false
+            }
+          ],
+          "reasons": [
+            "Phase 2 fixed cascade selected this category at step 3: temporal == yes."
+          ]
+        },
+        "chart_subtype_candidates": [
+          {
+            "subtype": "Line Graph",
+            "score": 96,
+            "reason": "a temporal axis with one continuous value series is present.",
+            "catalog_fit": "Continuous value over time, one or more series.",
+            "rank": 1
+          },
+          {
+            "subtype": "Area Chart",
+            "score": 86,
+            "reason": "single time series can emphasize magnitude or accumulation.",
+            "catalog_fit": "Single series over time emphasizing magnitude or accumulation.",
+            "rank": 2
+          },
+          {
+            "subtype": "Stepped Line",
+            "score": 68,
+            "reason": "use when observations are discrete readings or held states.",
+            "catalog_fit": "Value changes in discrete steps and holds between them.",
+            "rank": 3
+          }
+        ],
+        "blockers": [],
+        "handoff_note": "The data-shape signature and chart recommendations were refreshed from the retained retrieved rows."
+      }
+    },
+    "class_policy": {
+      "A": "Class A factual/numeric content comes from routed retrieval. Current river status requires a timestamped authoritative observation; the local annual table is labeled historical and cannot supply current or threshold claims.",
+      "B": "Class B source-backed KG evidence may support general narrative context. It cannot supply chart values, local observations, or chart-routing fields.",
+      "C": "Approved Class C templates supply action guidance; unreviewed KG evidence has no action authority."
+    }
+  },
+  "fact_packet": {
+    "schema": "clearvis_fact_packet_v1",
+    "raw_request_sha256": "28517fece3137678634897be2ce4fff45512082da0f5412a22666ccb2016eb22",
+    "facts": [
+      {
+        "fact_id": "request.topic",
+        "kind": "topic",
+        "label": "Topic",
+        "value": "rainfall",
+        "unit": null,
+        "display": "Rainfall",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "topic"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.location",
+        "kind": "location",
+        "label": "Location",
+        "value": {
+          "raw": "Jefferson County, Alabama",
+          "type": "county",
+          "name": "Jefferson",
+          "state_abbr": "AL"
+        },
+        "unit": null,
+        "display": "Jefferson County, AL",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "location"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.type",
+        "kind": "request_type",
+        "label": "Requested communication",
+        "value": "history_report",
+        "unit": null,
+        "display": "history report",
+        "source_ref": "phase3_step1_record",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "request.requested_time",
+        "kind": "requested_time",
+        "label": "Requested time scope",
+        "value": "historical",
+        "unit": null,
+        "display": "historical record (2024)",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": [
+          "2024"
+        ]
+      },
+      {
+        "fact_id": "request.communication_intent",
+        "kind": "communication_intent",
+        "label": "Requested audience and editorial emphasis",
+        "value": {
+          "schema": "riskscribe_communication_intent_v1",
+          "audiences": [
+            "general_public",
+            "emergency_planners"
+          ],
+          "communication_goals": [
+            "public_awareness",
+            "emergency_planning",
+            "actionable_safety"
+          ],
+          "analytical_focus": [
+            "monthly_totals",
+            "multi_year_trend",
+            "wet_dry_extremes",
+            "key_insights"
+          ],
+          "guidance_topics": [
+            "extreme_wet_conditions",
+            "extreme_dry_conditions"
+          ],
+          "svi_themes": [],
+          "presentation": [
+            "public_friendly"
+          ],
+          "evidence": [
+            {
+              "field": "audiences",
+              "value": "general_public",
+              "text": "public-facing"
+            },
+            {
+              "field": "audiences",
+              "value": "emergency_planners",
+              "text": "emergency management"
+            },
+            {
+              "field": "communication_goals",
+              "value": "public_awareness",
+              "text": "emergency management awareness"
+            },
+            {
+              "field": "communication_goals",
+              "value": "emergency_planning",
+              "text": "emergency management"
+            },
+            {
+              "field": "communication_goals",
+              "value": "actionable_safety",
+              "text": "actionable safety guidelines"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "monthly_totals",
+              "text": "monthly rainfall totals"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "multi_year_trend",
+              "text": "multi-year trends"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "wet_dry_extremes",
+              "text": "unusually wet or dry months"
+            },
+            {
+              "field": "analytical_focus",
+              "value": "key_insights",
+              "text": "Highlight"
+            },
+            {
+              "field": "guidance_topics",
+              "value": "extreme_wet_conditions",
+              "text": "extreme wet and dry conditions"
+            },
+            {
+              "field": "guidance_topics",
+              "value": "extreme_dry_conditions",
+              "text": "extreme wet and dry conditions"
+            },
+            {
+              "field": "presentation",
+              "value": "public_friendly",
+              "text": "public-facing"
+            }
+          ],
+          "unmapped_text_retained_in_raw_request": true,
+          "method": "llm_proposal_deterministically_validated",
+          "llm_validation": {
+            "accepted": {
+              "audiences": [
+                "general_public"
+              ],
+              "communication_goals": [
+                "public_awareness",
+                "actionable_safety"
+              ],
+              "analytical_focus": [
+                "multi_year_trend"
+              ],
+              "guidance_topics": [
+                "extreme_dry_conditions",
+                "extreme_wet_conditions"
+              ],
+              "presentation": [
+                "public_friendly"
+              ]
+            },
+            "rejected": {
+              "audiences": [
+                "residents"
+              ]
+            },
+            "policy": "controlled_value_and_explicit_source_phrase_required"
+          }
+        },
+        "unit": null,
+        "display": "Controlled communication intent retained from the user request.",
+        "source_ref": "user_requirement",
+        "provenance_class": "A",
+        "claim_tags": [
+          "request_scope"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [],
+        "numeric_tokens": []
+      },
+      {
+        "fact_id": "observation.period",
+        "kind": "observation_period",
+        "label": "Observation period",
+        "value": {
+          "start": "2024-01-01",
+          "end": "2024-12-01"
+        },
+        "unit": null,
+        "display": "Jan 2024 to Dec 2024",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_scope",
+          "freshness"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "-01",
+          "-12",
+          "2024"
+        ],
+        "numeric_tokens": [
+          "-01",
+          "-12",
+          "2024"
+        ]
+      },
+      {
+        "fact_id": "hero.value",
+        "kind": "hero_value",
+        "label": "Precipitation total over selected period",
+        "value": 51.22,
+        "unit": "in",
+        "display": "Precipitation total over selected period: 51.22 in",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "observation_value"
+        ],
+        "narratable": true,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "51.2",
+          "51.22"
+        ],
+        "numeric_tokens": [
+          "51.2",
+          "51.22"
+        ]
+      },
+      {
+        "fact_id": "rainfall.multi_year_trend",
+        "kind": "derived_multi_year_trend",
+        "label": "Multi-year annual rainfall trend",
+        "value": {
+          "annual_totals": [
+            {
+              "year": 2020,
+              "total_in": 70.32
+            },
+            {
+              "year": 2021,
+              "total_in": 69.97
+            },
+            {
+              "year": 2022,
+              "total_in": 60.04
+            },
+            {
+              "year": 2023,
+              "total_in": 47.85
+            },
+            {
+              "year": 2024,
+              "total_in": 51.22
+            },
+            {
+              "year": 2025,
+              "total_in": 49.2
+            }
+          ],
+          "least_squares_slope_in_per_year": -4.97,
+          "direction": "downward"
+        },
+        "unit": "in/year",
+        "display": "Annual rainfall totals from 2020 to 2025 had a downward least-squares slope of 4.97 in/year (range 47.85-70.32 in).",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_comparison",
+          "multi_year_trend",
+          "trend"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history"
+        ],
+        "value_numeric_tokens": [
+          "-4.97",
+          "-5",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "47.85",
+          "47.9",
+          "49.2",
+          "51.2",
+          "51.22",
+          "60",
+          "60.04",
+          "69.97",
+          "70",
+          "70.3",
+          "70.32"
+        ],
+        "numeric_tokens": [
+          "-4.97",
+          "-5",
+          "-70.32",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "4.97",
+          "47.85",
+          "47.9",
+          "49.2",
+          "51.2",
+          "51.22",
+          "60",
+          "60.04",
+          "69.97",
+          "70",
+          "70.3",
+          "70.32"
+        ]
+      },
+      {
+        "fact_id": "rainfall.wet_dry_departures",
+        "kind": "derived_same_month_departures",
+        "label": "Largest wet and dry monthly departures",
+        "value": {
+          "target_year": 2024,
+          "comparison_years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2025
+          ],
+          "largest_positive_departure": {
+            "month": 9,
+            "month_name": "September",
+            "target_total_in": 6.34,
+            "comparison_mean_in": 2.12,
+            "departure_in": 4.22,
+            "absolute_departure_in": 4.22
+          },
+          "largest_negative_departure": {
+            "month": 10,
+            "month_name": "October",
+            "target_total_in": 0.1,
+            "comparison_mean_in": 3.85,
+            "departure_in": -3.75,
+            "absolute_departure_in": 3.75
+          },
+          "classification": "descriptive_departure_not_official_anomaly"
+        },
+        "unit": "in",
+        "display": "Largest 2024 same-month departures from the other available years: September +4.22 in; October -3.75 in.",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "historical_comparison",
+          "wet_dry_departure"
+        ],
+        "narratable": true,
+        "derived_from": [
+          "source.precipitation_history"
+        ],
+        "value_numeric_tokens": [
+          "-3.75",
+          "-3.8",
+          "0.1",
+          "10",
+          "2.1",
+          "2.12",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "3.75",
+          "3.8",
+          "3.85",
+          "3.9",
+          "4.2",
+          "4.22",
+          "6.3",
+          "6.34",
+          "9"
+        ],
+        "numeric_tokens": [
+          "+4.22",
+          "-3.75",
+          "-3.8",
+          "0.1",
+          "10",
+          "2.1",
+          "2.12",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "3.75",
+          "3.8",
+          "3.85",
+          "3.9",
+          "4.2",
+          "4.22",
+          "6.3",
+          "6.34",
+          "9"
+        ]
+      },
+      {
+        "fact_id": "source.precipitation_history",
+        "kind": "source",
+        "label": "Source for precipitation_history",
+        "value": {
+          "type": "postgres",
+          "table": "flai.tblmonthlyprecipitation",
+          "query_role": "chart30_diverse_read_only_export"
+        },
+        "unit": null,
+        "display": "flai.tblmonthlyprecipitation",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "source"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "0"
+        ],
+        "numeric_tokens": [
+          "0"
+        ]
+      },
+      {
+        "fact_id": "records.precipitation_history.count",
+        "kind": "record_count",
+        "label": "Retrieved precipitation_history record count",
+        "value": 12,
+        "unit": "records",
+        "display": "12 retrieved records",
+        "source_ref": "precipitation_history",
+        "provenance_class": "A",
+        "claim_tags": [
+          "record_count"
+        ],
+        "narratable": false,
+        "derived_from": [],
+        "value_numeric_tokens": [
+          "12"
+        ],
+        "numeric_tokens": [
+          "12"
+        ]
+      }
+    ],
+    "data_target_hashes": {
+      "precipitation_history": "b77b16b92f5ba4788c5cb1f8085dbbb9120c38b091282347d8ad74550e3c6448"
+    },
+    "knowledge_graph_snapshot_sha256": "e998e5887a29ac2e519be04340cd1845cfdba547da71761e076f682c352d9cf0",
+    "knowledge_graph_evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa",
+    "kg_narratable_fact_ids": [],
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "public_awareness",
+        "emergency_planning",
+        "actionable_safety"
+      ],
+      "analytical_focus": [
+        "monthly_totals",
+        "multi_year_trend",
+        "wet_dry_extremes",
+        "key_insights"
+      ],
+      "guidance_topics": [
+        "extreme_wet_conditions",
+        "extreme_dry_conditions"
+      ],
+      "svi_themes": [],
+      "presentation": [
+        "public_friendly"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-facing"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "public_awareness",
+          "text": "emergency management awareness"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "actionable_safety",
+          "text": "actionable safety guidelines"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "monthly_totals",
+          "text": "monthly rainfall totals"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "multi_year_trend",
+          "text": "multi-year trends"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "wet_dry_extremes",
+          "text": "unusually wet or dry months"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "Highlight"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_wet_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_dry_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-facing"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "general_public"
+          ],
+          "communication_goals": [
+            "public_awareness",
+            "actionable_safety"
+          ],
+          "analytical_focus": [
+            "multi_year_trend"
+          ],
+          "guidance_topics": [
+            "extreme_dry_conditions",
+            "extreme_wet_conditions"
+          ],
+          "presentation": [
+            "public_friendly"
+          ]
+        },
+        "rejected": {
+          "audiences": [
+            "residents"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    },
+    "intent_evidence_sha256": "960eea6784c44f31bc7fd2f4f651a9f5edff8f14ff9e6de10021aad8dda40190",
+    "intent_required_context_fact_ids": [
+      "rainfall.multi_year_trend",
+      "rainfall.wet_dry_departures"
+    ],
+    "freshness_gate": {
+      "requested_current": false,
+      "status": "unknown",
+      "current_claim_allowed": false,
+      "observed_at": null,
+      "observation_period": "{'start': '2024-01-01', 'end': '2024-12-01'}",
+      "observation_period_value": {
+        "start": "2024-01-01",
+        "end": "2024-12-01"
+      },
+      "observation_period_display": "Jan 2024 to Dec 2024",
+      "target_id": "precipitation_history",
+      "downgraded": false,
+      "reason": null
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2024)",
+      "date": null,
+      "years": [
+        2024
+      ],
+      "source": "explicit_year"
+    },
+    "effective_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2024)",
+      "date": null,
+      "years": [
+        2024
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "allowed_claim_tags": [
+      "freshness",
+      "historical_comparison",
+      "historical_scope",
+      "location",
+      "multi_year_trend",
+      "observation_value",
+      "request_scope",
+      "topic",
+      "trend",
+      "wet_dry_departure"
+    ],
+    "forbidden_claims": [
+      "alarming",
+      "critical",
+      "current",
+      "currently",
+      "dangerous",
+      "emergency",
+      "live",
+      "normal",
+      "now",
+      "real-time",
+      "safe",
+      "today"
+    ],
+    "narrative_policy": {
+      "raw_records_visible_to_llm": false,
+      "only_narratable_facts_visible_to_llm": true,
+      "numbers_units_dates_locations_are_immutable": true,
+      "official_threshold_claims_require_official_threshold_facts": true,
+      "guidance_is_not_authored_by_narrative_llm": true,
+      "kg_context_cannot_supply_chart_values": true,
+      "kg_context_must_be_framed_as_general_source_context": true,
+      "kg_context_cannot_be_localized_without_explicit_source_scope": true,
+      "communication_intent_controls_emphasis_not_facts": true,
+      "intent_derived_facts_require_locked_source_records": true
+    },
+    "packet_sha256": "fc440d970e414f33bd8c6f2dbbc37ecc5ebd8b41c0b5d5eb96ffad1f9fde22db"
+  },
+  "narrative_contract": {
+    "authority": "openai_llm",
+    "method": "responses_api_structured_output_single_planner",
+    "model": "gpt-5.4-mini",
+    "prompt_version": "fact_cited_narrative_v14_bounded_intent",
+    "response_id": "resp_02947adb4eb55610006aa310eb030487d19d61bbe551be297a",
+    "attempt_count": 1,
+    "generation_elapsed_seconds": 3.185,
+    "usage": {
+      "input_tokens": 3167,
+      "output_tokens": 280,
+      "total_tokens": 3447
+    },
+    "fact_packet_sha256": "fc440d970e414f33bd8c6f2dbbc37ecc5ebd8b41c0b5d5eb96ffad1f9fde22db",
+    "prompt_context_sha256": "bc8c452d04e327c62e054e04fce466b88af25977ceefd85a40258b8a777ae4f8",
+    "plan": {
+      "angle": "Jefferson County, AL rainfall mixed in 2024",
+      "headline": {
+        "role": "headline",
+        "text": "Jefferson County, AL rainfall mixed in 2024",
+        "fact_ids": [
+          "request.location",
+          "observation.period",
+          "rainfall.multi_year_trend"
+        ],
+        "claim_tags": [
+          "location",
+          "historical_scope",
+          "multi_year_trend"
+        ],
+        "treatment": "display"
+      },
+      "kpi_label": {
+        "role": "kpi_label",
+        "text": "Precipitation total over selected period",
+        "fact_ids": [
+          "hero.value"
+        ],
+        "claim_tags": [
+          "observation_value"
+        ],
+        "treatment": "display"
+      },
+      "context_blocks": [
+        {
+          "role": "context",
+          "text": "Annual rainfall totals from 2020 to 2025 had a downward least-squares slope of 4.97 in/year (range 47.85-70.32 in).",
+          "fact_ids": [
+            "rainfall.multi_year_trend"
+          ],
+          "claim_tags": [
+            "historical_comparison",
+            "multi_year_trend",
+            "trend"
+          ],
+          "treatment": "caption"
+        },
+        {
+          "role": "context",
+          "text": "Largest 2024 same-month departures from the other available years: September +4.22 in; October -3.75 in.",
+          "fact_ids": [
+            "rainfall.wet_dry_departures"
+          ],
+          "claim_tags": [
+            "historical_comparison",
+            "wet_dry_departure"
+          ],
+          "treatment": "caption"
+        }
+      ],
+      "omitted_fact_ids": [
+        "request.topic"
+      ]
+    },
+    "plan_sha256": "28e744498df16e280d57b53154aab38cb915d887b225e6f5356e4cb05705fad7",
+    "validation": {
+      "status": "pass",
+      "method": "fact_id_claim_tag_numeric_token_verifier_v1",
+      "fact_packet_sha256": "fc440d970e414f33bd8c6f2dbbc37ecc5ebd8b41c0b5d5eb96ffad1f9fde22db",
+      "block_count": 4,
+      "cited_fact_ids": [
+        "hero.value",
+        "observation.period",
+        "rainfall.multi_year_trend",
+        "rainfall.wet_dry_departures",
+        "request.location"
+      ],
+      "forbidden_claim_scan": "pass",
+      "numeric_grounding_scan": "pass",
+      "validator_action": "accept_or_reject_only"
+    },
+    "raw_records_received": false,
+    "protective_guidance_change_authority": false,
+    "multi_agent_checker_used": false
+  },
+  "story_spec": {
+    "reading_order": [
+      "hook_situation",
+      "evidence",
+      "context",
+      "action",
+      "source"
+    ],
+    "roles": [
+      {
+        "role_id": 1,
+        "role": "hook_situation",
+        "communicative_job": "what, where, when",
+        "filled_by": "hazard + location + time + hero value",
+        "blocks": [
+          {
+            "block_id": "hook_headline",
+            "block_type": "headline",
+            "content": "Jefferson County, AL rainfall mixed in 2024",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "request.location",
+              "observation.period",
+              "rainfall.multi_year_trend"
+            ],
+            "claim_tags": [
+              "location",
+              "historical_scope",
+              "multi_year_trend"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "hook_kpi",
+            "block_type": "kpi",
+            "content": {
+              "status": "bound",
+              "label": "Precipitation total over selected period",
+              "value": 51.22,
+              "unit": "in",
+              "source_target": "precipitation_history",
+              "provenance_class": "A",
+              "record_count": 12,
+              "fact_ids": [
+                "hero.value"
+              ]
+            },
+            "source": "precipitation_history",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "hero.value"
+            ],
+            "claim_tags": [
+              "observation_value"
+            ],
+            "presentation": "display",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 2,
+        "role": "evidence",
+        "communicative_job": "why believe it / how much",
+        "filled_by": "retrieved Class A data plus Phase 2 chart subtype; map if spatial",
+        "blocks": [
+          {
+            "block_id": "evidence_chart",
+            "block_type": "chart",
+            "chart_subtype": "Line Graph",
+            "source_targets": [
+              "precipitation_history"
+            ],
+            "provenance_class": "A",
+            "status": "bound",
+            "reason": "Phase 2 chart subtype from the retrieved data shape."
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 3,
+        "role": "context",
+        "communicative_job": "how unusual is this",
+        "filled_by": "verified Class A observations and source-backed Class B general context when available",
+        "blocks": [
+          {
+            "block_id": "context_narrative_1",
+            "block_type": "annotation",
+            "content": "Annual rainfall totals from 2020 to 2025 had a downward least-squares slope of 4.97 in/year (range 47.85-70.32 in).",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "rainfall.multi_year_trend"
+            ],
+            "claim_tags": [
+              "historical_comparison",
+              "multi_year_trend",
+              "trend"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          },
+          {
+            "block_id": "context_narrative_2",
+            "block_type": "annotation",
+            "content": "Largest 2024 same-month departures from the other available years: September +4.22 in; October -3.75 in.",
+            "source": "verified_narrative_plan",
+            "provenance_class": "A",
+            "status": "bound",
+            "fact_ids": [
+              "rainfall.wet_dry_departures"
+            ],
+            "claim_tags": [
+              "historical_comparison",
+              "wet_dry_departure"
+            ],
+            "presentation": "caption",
+            "narrative_authority": "openai_llm"
+          }
+        ],
+        "status": "bound",
+        "optional": true
+      },
+      {
+        "role_id": 4,
+        "role": "action",
+        "communicative_job": "what to do",
+        "filled_by": "approved Class C guidance template",
+        "blocks": [
+          {
+            "block_id": "action_guidance",
+            "block_type": "checklist",
+            "items": [
+              "During flooding, move to higher ground and never walk, swim, or drive through floodwater.",
+              "During drought, conserve water and follow local water-use restrictions.",
+              "Follow local emergency alerts, evacuation instructions, and fire-safety directions."
+            ],
+            "heading": "Wet and dry weather safety",
+            "guidance_mode": "protective",
+            "source": "approved_template_library",
+            "source_labels": [
+              "FEMA Ready.gov",
+              "NOAA/NWS"
+            ],
+            "source_urls": [
+              "https://www.ready.gov/floods",
+              "https://www.weather.gov/wrn/drought-sm"
+            ],
+            "template_id": "TPL-RAIN-10",
+            "template_label": "Public wet- and dry-condition safety guidance set",
+            "provenance_class": "C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      },
+      {
+        "role_id": 5,
+        "role": "source",
+        "communicative_job": "who says so",
+        "filled_by": "agency/source attribution",
+        "blocks": [
+          {
+            "block_id": "source_footer",
+            "block_type": "footer",
+            "content": "Sources: flai.tblmonthlyprecipitation, FEMA Ready.gov, NOAA/NWS",
+            "source_tables": [
+              "flai.tblmonthlyprecipitation"
+            ],
+            "knowledge_graph_sources": [],
+            "guidance_sources": [
+              "FEMA Ready.gov",
+              "NOAA/NWS"
+            ],
+            "provenance_class": "A+C",
+            "status": "bound"
+          }
+        ],
+        "status": "bound"
+      }
+    ],
+    "communication_intent": {
+      "schema": "riskscribe_communication_intent_v1",
+      "audiences": [
+        "general_public",
+        "emergency_planners"
+      ],
+      "communication_goals": [
+        "public_awareness",
+        "emergency_planning",
+        "actionable_safety"
+      ],
+      "analytical_focus": [
+        "monthly_totals",
+        "multi_year_trend",
+        "wet_dry_extremes",
+        "key_insights"
+      ],
+      "guidance_topics": [
+        "extreme_wet_conditions",
+        "extreme_dry_conditions"
+      ],
+      "svi_themes": [],
+      "presentation": [
+        "public_friendly"
+      ],
+      "evidence": [
+        {
+          "field": "audiences",
+          "value": "general_public",
+          "text": "public-facing"
+        },
+        {
+          "field": "audiences",
+          "value": "emergency_planners",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "public_awareness",
+          "text": "emergency management awareness"
+        },
+        {
+          "field": "communication_goals",
+          "value": "emergency_planning",
+          "text": "emergency management"
+        },
+        {
+          "field": "communication_goals",
+          "value": "actionable_safety",
+          "text": "actionable safety guidelines"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "monthly_totals",
+          "text": "monthly rainfall totals"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "multi_year_trend",
+          "text": "multi-year trends"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "wet_dry_extremes",
+          "text": "unusually wet or dry months"
+        },
+        {
+          "field": "analytical_focus",
+          "value": "key_insights",
+          "text": "Highlight"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_wet_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "guidance_topics",
+          "value": "extreme_dry_conditions",
+          "text": "extreme wet and dry conditions"
+        },
+        {
+          "field": "presentation",
+          "value": "public_friendly",
+          "text": "public-facing"
+        }
+      ],
+      "unmapped_text_retained_in_raw_request": true,
+      "method": "llm_proposal_deterministically_validated",
+      "llm_validation": {
+        "accepted": {
+          "audiences": [
+            "general_public"
+          ],
+          "communication_goals": [
+            "public_awareness",
+            "actionable_safety"
+          ],
+          "analytical_focus": [
+            "multi_year_trend"
+          ],
+          "guidance_topics": [
+            "extreme_dry_conditions",
+            "extreme_wet_conditions"
+          ],
+          "presentation": [
+            "public_friendly"
+          ]
+        },
+        "rejected": {
+          "audiences": [
+            "residents"
+          ]
+        },
+        "policy": "controlled_value_and_explicit_source_phrase_required"
+      }
+    },
+    "intent_coverage": {
+      "context_fact_ids": [
+        "rainfall.multi_year_trend",
+        "rainfall.wet_dry_departures"
+      ],
+      "guidance_template_id": "TPL-RAIN-10",
+      "policy": "Intent selects emphasis and approved guidance; only locked facts supply data claims."
+    },
+    "time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2024)",
+      "date": null,
+      "years": [
+        2024
+      ],
+      "source": "explicit_year",
+      "requested_bucket": "historical",
+      "freshness_status": "unknown",
+      "current_claim_allowed": false,
+      "downgraded": false
+    },
+    "requested_time_context": {
+      "status": "present",
+      "bucket": "historical",
+      "label": "historical record (2024)",
+      "date": null,
+      "years": [
+        2024
+      ],
+      "source": "explicit_year"
+    },
+    "guidance_trace": {
+      "kg": {
+        "status": "snapshot_missing",
+        "source": "knowledge_graph",
+        "provenance_class": "B",
+        "evidence_sha256": "a856c86e09c37f084093c647d07b848922476d9ff076e1a13dffc982c9cd17fa",
+        "concept_count": 0,
+        "use": "general narrative context only",
+        "action_authority": false,
+        "reason": "The frozen retrieval override contains no KG snapshot; no live graph query was performed."
+      },
+      "fallback": {
+        "status": "used",
+        "template_id": "TPL-RAIN-10",
+        "guidance_mode": "protective",
+        "selection_reason": "The user explicitly requested wet- and dry-condition safety guidance."
+      }
+    },
+    "fact_packet_sha256": "fc440d970e414f33bd8c6f2dbbc37ecc5ebd8b41c0b5d5eb96ffad1f9fde22db",
+    "narrative_plan_sha256": "28e744498df16e280d57b53154aab38cb915d887b225e6f5356e4cb05705fad7",
+    "narrative_authority": "openai_llm"
+  },
+  "completeness_audit": {
+    "method": "mileti_sorensen_required_warning_elements_v1",
+    "status": "pass",
+    "checks": [
+      {
+        "element": "source",
+        "status": "present"
+      },
+      {
+        "element": "hazard",
+        "status": "present"
+      },
+      {
+        "element": "location",
+        "status": "present"
+      },
+      {
+        "element": "time",
+        "status": "present"
+      },
+      {
+        "element": "protective_guidance",
+        "status": "present"
+      }
+    ],
+    "missing": [],
+    "action": "ready"
+  },
+  "target_profile": {
+    "method": "phase3_count_proxy_mixed_profile_v1",
+    "block_counts": {
+      "visual_count": 3,
+      "text_count": 2,
+      "count_chart": 1,
+      "kpi_count": 1,
+      "footer_count": 1
+    },
+    "continuous": {
+      "visual_to_text": {
+        "raw_value": 1.5,
+        "z": 3.094584094628141,
+        "corpus_mean": 0.40101324362670904,
+        "corpus_std": 0.35513229654382683,
+        "corpus_n": 410
+      },
+      "count_chart": {
+        "raw_value": 1.0,
+        "z": 1.303249097472924,
+        "corpus_mean": 0.11951219512195121,
+        "corpus_std": 0.675609756097561,
+        "corpus_n": 410
+      },
+      "count_text": {
+        "raw_value": 2.0,
+        "z": -0.7292753747758133,
+        "corpus_mean": 12.060975609756097,
+        "corpus_std": 13.795852647361011,
+        "corpus_n": 410
+      }
+    },
+    "binary": {
+      "has_map": 0,
+      "has_kpi": 1,
+      "has_footer": 1
+    },
+    "feature_handling_note": "Continuous values are count-based target proxies z-scored against LayoutBank corpus statistics. Binary flags remain native 0/1 and must be compared by the Gower binary branch.",
+    "approximation_note": "The target has no rendered pixel areas yet, so runtime matching uses count/presence features on both the target and LayoutBank profile sides. Area-derived composition features remain offline discovery/profile evidence only.",
+    "layoutbank_stats_source": "src/clearvis/resources/layoutbank/mineru_layout_document_features_410.csv"
+  },
+  "handoff": {
+    "next": "Phase 3 Step 3 framework match",
+    "fact_packet_locked": true,
+    "narrative_plan_verified": true,
+    "multi_agent_checker_used": false,
+    "distance_note": "Use Gower: standardized continuous subset plus native 0/1 binary subset. Do not z-score has_map, has_kpi, or has_footer."
+  },
+  "provenance": {
+    "phase3_step1": "provided_json",
+    "layoutbank_feature_file": "src/clearvis/resources/layoutbank/mineru_layout_document_features_410.csv",
+    "hero_value": {
+      "status": "bound",
+      "label": "Precipitation total over selected period",
+      "value": 51.22,
+      "unit": "in",
+      "source_target": "precipitation_history",
+      "provenance_class": "A",
+      "record_count": 12
+    },
+    "narrative_authority": "openai_llm",
+    "narrative_model": "gpt-5.4-mini",
+    "narrative_fallback_reason": null,
+    "chart_subtype_choice": null
+  }
+}

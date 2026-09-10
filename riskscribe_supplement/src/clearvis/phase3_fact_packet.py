@@ -567,6 +567,21 @@ def build_fact_packet(
             narratable=False,
         )
     )
+    communication_intent = deepcopy(
+        step1_record.get("communication_intent") or {}
+    )
+    facts.append(
+        _fact(
+            "request.communication_intent",
+            kind="communication_intent",
+            label="Requested audience and editorial emphasis",
+            value=communication_intent,
+            display="Controlled communication intent retained from the user request.",
+            source_ref="user_requirement",
+            claim_tags=["request_scope"],
+            narratable=False,
+        )
+    )
 
     if freshness_gate.get("current_claim_allowed") and freshness_gate.get("observed_at"):
         observed_at = str(freshness_gate["observed_at"])
@@ -707,6 +722,37 @@ def build_fact_packet(
                     source_ref=hero_target_id,
                     claim_tags=comparison_tags,
                     derived_from=["source.precipitation_history"],
+                )
+            )
+
+    intent_evidence = retrieval_payload.get("intent_evidence") or {}
+    if intent_evidence:
+        signed = {
+            key: value
+            for key, value in intent_evidence.items()
+            if key != "evidence_sha256"
+        }
+        if sha256_json(signed) != intent_evidence.get("evidence_sha256"):
+            raise ValueError("Intent-evidence hash mismatch.")
+        for item in intent_evidence.get("items") or []:
+            if not isinstance(item, dict) or not item.get("fact_id"):
+                continue
+            facts.append(
+                _fact(
+                    str(item["fact_id"]),
+                    kind=str(item.get("kind") or "derived_intent_evidence"),
+                    label=str(item.get("label") or "Requested evidence"),
+                    value=deepcopy(item.get("value")),
+                    unit=str(item.get("unit") or "").strip() or None,
+                    display=str(item.get("display") or ""),
+                    source_ref=str(item.get("source_ref") or "retrieval"),
+                    claim_tags=[
+                        str(tag) for tag in item.get("claim_tags") or []
+                    ],
+                    derived_from=[
+                        str(fact_id)
+                        for fact_id in item.get("derived_from") or []
+                    ],
                 )
             )
 
@@ -937,6 +983,11 @@ def build_fact_packet(
         "raw_request_sha256": hashlib.sha256(raw_request.encode("utf-8")).hexdigest(),
         "facts": facts,
         "data_target_hashes": data_target_hashes,
+        "communication_intent": communication_intent,
+        "intent_evidence_sha256": intent_evidence.get("evidence_sha256"),
+        "intent_required_context_fact_ids": list(
+            intent_evidence.get("required_context_fact_ids") or []
+        ),
         "freshness_gate": freshness_gate,
         "requested_time_context": deepcopy(requested_time_context),
         "effective_time_context": effective_time,
@@ -948,6 +999,8 @@ def build_fact_packet(
             "numbers_units_dates_locations_are_immutable": True,
             "official_threshold_claims_require_official_threshold_facts": True,
             "guidance_is_not_authored_by_narrative_llm": True,
+            "communication_intent_controls_emphasis_not_facts": True,
+            "intent_derived_facts_require_locked_source_records": True,
         },
     }
     return {

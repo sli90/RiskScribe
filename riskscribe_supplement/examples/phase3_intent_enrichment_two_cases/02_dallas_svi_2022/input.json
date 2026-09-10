@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "case_id": "02_dallas_svi_2022",
+  "requirement": "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.",
+  "retrieval_override_file": "retrieval_override.json",
+  "options": {
+    "retrieve_data": false,
+    "retrieve_knowledge_graph": false,
+    "require_gazetteer": false,
+    "use_llm_step1": true,
+    "use_llm_narrative": true
+  }
+}

@@ -126,22 +126,34 @@ function firstBlockContent(first: any): string {
   return "";
 }
 
+function blockContentItems(block: any): string[] {
+  if (!block) return [];
+  if (block.block_type === "kpi") return [];
+  if (Array.isArray(block.items)) {
+    return block.items
+      .filter((item: unknown) => typeof item === "string" && item.trim())
+      .map((item: string) => item.trim());
+  }
+  const content = typeof block.content === "object" ? "" : firstBlockContent(block).trim();
+  return content ? [content] : [];
+}
+
 function buildStoryRoles(raw: any): StoryRole[] {
-  const roles = raw.step2.story_spec.roles ?? [];
+    const roles = raw.step2.story_spec.roles ?? [];
   return roles.map((role: any) => {
     const blocks = role.blocks ?? [];
     const first = blocks[0];
+    const contentItems = blocks.flatMap(blockContentItems);
     let detail: string | undefined;
     if (role.role === "hook_situation") {
       const kpi = blocks[1];
       const c = kpi?.content;
       if (c && typeof c === "object") {
-        detail = c.value !== undefined ? `KPI = ${c.label}, ${c.value}${c.unit ?? ""}` : c.reason;
+        const unit = c.unit ? (c.unit === "%" ? c.unit : ` ${c.unit}`) : "";
+        detail = c.value !== undefined ? `KPI = ${c.label}, ${c.value}${unit}` : c.reason;
       }
     } else if (role.role === "evidence") {
       if (first?.provenance_class) detail = `provenance class ${first.provenance_class}`;
-    } else if (role.role === "action") {
-      if (first?.items) detail = first.items[1] ?? first.template_id;
     } else if (role.role === "context") {
       if (blocks.length === 0) detail = "no thresholds / references exist for this topic";
     }
@@ -150,8 +162,9 @@ function buildStoryRoles(raw: any): StoryRole[] {
       id: role.role,
       label: role.role,
       job: role.communicative_job,
-      blockTypes: blocks.map((b: any) => b.block_type),
-      content: firstBlockContent(first),
+      blockTypes: Array.from(new Set<string>(blocks.map((b: any) => b.block_type))),
+      content: contentItems[0] ?? "",
+      contentItems,
       detail,
       status: role.status,
       required: !role.optional,

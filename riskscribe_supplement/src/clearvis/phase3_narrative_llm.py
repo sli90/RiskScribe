@@ -15,7 +15,7 @@ from .phase3_fact_packet import sha256_json, validate_fact_packet
 
 
 DEFAULT_NARRATIVE_MODEL = "gpt-5.4-mini"
-NARRATIVE_PROMPT_VERSION = "fact_cited_narrative_v12_metric_semantics"
+NARRATIVE_PROMPT_VERSION = "fact_cited_narrative_v14_bounded_intent"
 
 
 class NarrativeBlock(BaseModel):
@@ -51,6 +51,18 @@ say current, today, now, real-time, or live unless a cited fact explicitly has
 the current_observation claim tag. Never describe a threshold as official unless
 the cited fact has official_threshold. Never say above or below a threshold
 unless a cited fact has threshold_relation.
+
+The supplied communication_intent is a controlled summary of what the user
+wants emphasized. Use it to choose wording and priorities, but never cite it as
+evidence or turn it into a factual claim. Context facts listed in
+context_policy.required_context_fact_ids have priority and must be cited.
+When two required context fact IDs are supplied, return two context blocks and
+cite one required fact in each block. Do not omit a required fact to make the
+narrative shorter.
+When a required fact contains several requested themes or indicators, preserve
+every named item and value across the context blocks. If the request has an
+explicit year, include that year in the headline. Express a percentile as an
+ordinal percentile, never as a share or as a value that "tops" a percentage.
 
 The headline should be short enough to render as large display type: normally
 3 to 9 words and never more than 96 characters. Prefer a meaningful subject and
@@ -155,6 +167,34 @@ def _narrative_blocks(plan: NarrativePlan) -> list[NarrativeBlock]:
     return blocks
 
 
+def _required_context_fact_ids(
+    packet: dict[str, Any],
+    available_fact_ids: set[str],
+) -> list[str]:
+    required = [
+        fact_id
+        for fact_id in (
+            "comparison.series_summary",
+            "multi_source.summary",
+            "infrastructure.category_availability",
+            "gauge.threshold_relation",
+        )
+        if fact_id in available_fact_ids
+    ]
+    for fact_id in packet.get("intent_required_context_fact_ids") or []:
+        fact_id = str(fact_id)
+        if fact_id in available_fact_ids and fact_id not in required:
+            required.append(fact_id)
+    kg_context_fact_ids = [
+        str(fact_id)
+        for fact_id in packet.get("kg_narratable_fact_ids") or []
+        if str(fact_id) in available_fact_ids
+    ]
+    if len(required) < 2 and kg_context_fact_ids:
+        required.append(kg_context_fact_ids[0])
+    return required[:2]
+
+
 def narrative_prompt_context(packet: dict[str, Any]) -> dict[str, Any]:
     validate_fact_packet(packet)
     facts = []
@@ -180,16 +220,11 @@ def narrative_prompt_context(packet: dict[str, Any]) -> dict[str, Any]:
         if str(fact["fact_id"])
         not in {"request.topic", "request.location", "request.type", "hero.value"}
     ]
-    required_context_fact_ids = [
-        fact_id
-        for fact_id in (
-            "comparison.series_summary",
-            "multi_source.summary",
-            "infrastructure.category_availability",
-            "gauge.threshold_relation",
-        )
-        if any(fact.get("fact_id") == fact_id for fact in facts)
-    ]
+    required_context_fact_ids = _required_context_fact_ids(
+        packet,
+        {str(fact["fact_id"]) for fact in facts},
+    )
+    communication_intent = packet.get("communication_intent") or {}
     return {
         "fact_packet_sha256": packet["packet_sha256"],
         "facts": facts,
@@ -197,14 +232,27 @@ def narrative_prompt_context(packet: dict[str, Any]) -> dict[str, Any]:
         "forbidden_claims": packet.get("forbidden_claims") or [],
         "freshness_gate": packet.get("freshness_gate") or {},
         "constraints": packet.get("narrative_policy") or {},
+        "communication_intent": {
+            key: list(communication_intent.get(key) or [])
+            for key in (
+                "audiences",
+                "communication_goals",
+                "analytical_focus",
+                "guidance_topics",
+                "svi_themes",
+                "presentation",
+            )
+        },
         "context_policy": {
             "context_evidence_fact_ids": context_evidence_fact_ids,
             "required_context_fact_ids": required_context_fact_ids,
             "context_blocks_must_be_empty": not context_evidence_fact_ids,
             "instruction": (
-                "Cite every required_context_fact_id in context. After that, leave any "
-                "remaining context slot empty unless it cites other context evidence. "
-                "Never create context from only request metadata or hero.value."
+                "Cite every required_context_fact_id in context. If there are two, "
+                "return two context blocks and cite one required fact in each. After "
+                "that, leave any remaining context slot empty unless it cites other "
+                "context evidence. Never create context from only request metadata "
+                "or hero.value."
             ),
         },
     }
@@ -393,6 +441,14 @@ def validate_narrative_plan(
                 failures.append(
                     f"{block_name}.numeric_percentile_missing_metric_name"
                 )
+            if block.role in {"headline", "kpi_label"} and "%" in block.text:
+                failures.append(
+                    f"{block_name}.percentile_must_not_use_percent_symbol"
+                )
+            if re.search(r"\btops?\s+\d", lowered):
+                failures.append(
+                    f"{block_name}.percentile_cannot_top_numeric_ceiling"
+                )
         for phrase in forbidden_claims:
             scan_text = lowered
             if phrase == "critical" and "request.topic" in block.fact_ids:
@@ -568,6 +624,69 @@ def validate_narrative_plan(
         and "multi_source.summary" not in context_cited_ids
     ):
         failures.append("multi_source_context_must_cite:multi_source.summary")
+    for required_fact_id in _required_context_fact_ids(
+        packet,
+        set(facts),
+    ):
+        if required_fact_id not in context_cited_ids:
+            failures.append(
+                "required_context_must_cite:" + required_fact_id
+            )
+    explicit_years = [
+        str(year)
+        for year in (packet.get("requested_time_context") or {}).get("years") or []
+    ]
+    if explicit_years and "observation.period" in facts:
+        cited_text = " ".join(block.text for block in blocks)
+        if "observation.period" not in cited_ids:
+            failures.append("explicit_year_scope_must_cite:observation.period")
+        for year in explicit_years:
+            if year not in cited_text:
+                failures.append("explicit_year_scope_missing_year:" + year)
+
+    def normalized_story_text(value: str) -> str:
+        return re.sub(
+            r"\s+",
+            " ",
+            value.casefold().replace("&", " and "),
+        ).strip()
+
+    context_text_by_fact = {
+        fact_id: " ".join(
+            block.text
+            for block in plan.context_blocks
+            if fact_id in block.fact_ids
+        )
+        for fact_id in (
+            "svi.requested_theme_percentiles",
+            "svi.requested_theme_highlights",
+        )
+        if fact_id in facts
+    }
+    for fact_id, context_text in context_text_by_fact.items():
+        normalized_context = normalized_story_text(context_text)
+        context_numbers = {
+            _normalized_number(token) for token in _text_numbers(context_text)
+        }
+        for item in facts[fact_id].get("value") or []:
+            if not isinstance(item, dict):
+                continue
+            label_fields = (
+                ("theme",)
+                if fact_id == "svi.requested_theme_percentiles"
+                else ("indicator",)
+            )
+            for label_field in label_fields:
+                label = str(item.get(label_field) or "")
+                if label and normalized_story_text(label) not in normalized_context:
+                    failures.append(f"{fact_id}.missing_item:{label}")
+            percentile = item.get("percentile")
+            if percentile is not None and _normalized_number(
+                str(percentile)
+            ) not in context_numbers:
+                failures.append(
+                    f"{fact_id}.missing_percentile:{percentile}"
+                )
     if "multi_source.summary" in facts:
         multi_source_context = " ".join(
             block.text.strip()
@@ -643,6 +762,27 @@ def _baseline_plan(packet: dict[str, Any]) -> NarrativePlan:
             headline_text = f"{topic['display']} Record | {location['display']}"
         headline_tags.append("historical_scope")
         headline_ids.append("observation.period")
+    period_year_match = re.search(
+        r"\b((?:19|20)\d{2})\b",
+        str((historical or {}).get("display") or ""),
+    )
+    period_year = period_year_match.group(1) if period_year_match else None
+    if facts.get("rainfall.multi_year_trend") and period_year:
+        headline_text = f"{location['display']} Rainfall in {period_year}"
+        headline_tags = ["topic", "location", "historical_scope"]
+        headline_ids = [
+            "request.topic",
+            "request.location",
+            "observation.period",
+        ]
+    if facts.get("svi.requested_theme_percentiles") and period_year:
+        headline_text = f"{location['display']}: {period_year} SVI Profile"
+        headline_tags = ["topic", "location", "historical_scope"]
+        headline_ids = [
+            "request.topic",
+            "request.location",
+            "observation.period",
+        ]
     multi_source = facts.get("multi_source.summary")
     if multi_source:
         headline_text = f"Multi-Source Risk Evidence | {location['display']}"
@@ -795,7 +935,28 @@ def _baseline_plan(packet: dict[str, Any]) -> NarrativePlan:
                 treatment="callout",
             )
         )
-    elif len(context) < 2:
+    existing_context_fact_ids = {
+        fact_id
+        for block in context
+        for fact_id in block.fact_ids
+    }
+    for fact_id in _required_context_fact_ids(packet, set(facts)):
+        if len(context) >= 2 or fact_id in existing_context_fact_ids:
+            continue
+        intent_fact = facts.get(fact_id)
+        if not intent_fact:
+            continue
+        context.append(
+            NarrativeBlock(
+                role="context",
+                text=str(intent_fact["display"]),
+                fact_ids=[fact_id],
+                claim_tags=list(intent_fact.get("claim_tags") or []),
+                treatment="callout",
+            )
+        )
+        existing_context_fact_ids.add(fact_id)
+    if not relation and len(context) < 2:
         time_fact = facts.get("observation.time") or historical
         gauge = facts.get("gauge.identity")
         if time_fact and gauge:
@@ -903,7 +1064,8 @@ def generate_llm_narrative(
                         "Return a complete repaired plan. Remove unsupported wording, copy every "
                         "number exactly from cited facts, cite only existing narratable fact_ids, "
                         "ensure every claim_tag is supported by those cited facts, and remove every "
-                        "cited fact_id from omitted_fact_ids."
+                        "cited fact_id from omitted_fact_ids. Cite every fact ID listed in "
+                        "fact_context.context_policy.required_context_fact_ids in context."
                     ),
                 }
             )

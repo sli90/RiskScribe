@@ -52,6 +52,16 @@ def pick(rankings: list[dict], key: str, wanted: str | None, label: str) -> dict
                      f"{[str(i.get(key)) for i in rankings]}")
 
 
+def retrieval_limit_for_story_intent(step1: dict) -> int:
+    """Fetch enough monthly rows when the request needs multi-year evidence."""
+
+    intent = (step1.get("record") or {}).get("communication_intent") or {}
+    focus = set(intent.get("analytical_focus") or [])
+    if focus.intersection({"multi_year_trend", "wet_dry_extremes"}):
+        return 240
+    return 50
+
+
 def render_phase4(out: dict, render_dir: str) -> None:
     from clearvis.data_retriever import load_env_file
     from clearvis.phase4_renderer import render_phase4_from_files
@@ -78,9 +88,11 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
                                "selected_variant_id": variant}}
     override = retrieval_override_for(request)
     out["step1"] = step1 = build_phase3_step1(request, use_llm=False, require_gazetteer=False)
+    retrieval_limit = retrieval_limit_for_story_intent(step1)
     prepared = prepare_phase2_retrieval(
         raw_request=request, step1_payload=step1,
         retrieve_data=retrieve and override is None,
+        retrieval_limit=retrieval_limit,
         retrieval_override=override, chart_subtype_choice=None)
     phase2 = prepared["retrieval_payload"]
     if chart is not None:
@@ -88,6 +100,7 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
         prepared = prepare_phase2_retrieval(
             raw_request=request, step1_payload=step1,
             retrieve_data=retrieve and override is None,
+            retrieval_limit=retrieval_limit,
             retrieval_override=override, chart_subtype_choice=chart)
         phase2 = prepared["retrieval_payload"]
     out["phase2"] = phase2

@@ -137,6 +137,24 @@ APPROVED_GUIDANCE_TEMPLATES: dict[str, dict[str, Any]] = {
         "source": "approved_template_library",
         "provenance_class": "C",
     },
+    "TPL-RAIN-10": {
+        "topics": ["rainfall"],
+        "label": "Public wet- and dry-condition safety guidance set",
+        "heading": "Wet and dry weather safety",
+        "guidance_mode": "protective",
+        "messages": [
+            "During flooding, move to higher ground and never walk, swim, or drive through floodwater.",
+            "During drought, conserve water and follow local water-use restrictions.",
+            "Follow local emergency alerts, evacuation instructions, and fire-safety directions.",
+        ],
+        "source": "approved_template_library",
+        "source_labels": ["FEMA Ready.gov", "NOAA/NWS"],
+        "source_urls": [
+            "https://www.ready.gov/floods",
+            "https://www.weather.gov/wrn/drought-sm",
+        ],
+        "provenance_class": "C",
+    },
     "TPL-RAIN-06": {
         "topics": ["rainfall"],
         "label": "Historical county rainfall totals interpretation set",
@@ -280,6 +298,23 @@ APPROVED_GUIDANCE_TEMPLATES: dict[str, dict[str, Any]] = {
             "The historical release does not replace current local information.",
         ],
         "source": "approved_template_library",
+        "provenance_class": "C",
+    },
+    "TPL-SVI-02": {
+        "topics": ["social_vulnerability"],
+        "label": "CDC/ATSDR SVI emergency-planning use set",
+        "heading": "Planning uses",
+        "guidance_mode": "planning",
+        "messages": [
+            "Use SVI to identify communities that may need added support before, during, and after emergencies.",
+            "Use household and transportation indicators when planning evacuation support.",
+            "Use socioeconomic indicators when estimating outreach, shelter, and supply needs.",
+        ],
+        "source": "approved_template_library",
+        "source_labels": ["CDC/ATSDR SVI"],
+        "source_urls": [
+            "https://www.atsdr.cdc.gov/place-health/php/svi/index.html",
+        ],
         "provenance_class": "C",
     },
     "TPL-INF-01": {
@@ -545,6 +580,18 @@ def prepare_phase2_retrieval(
         source_retrieval_payload,
         requested_time_context,
     )
+    retrieval_payload = apply_requested_content_scope(
+        retrieval_payload,
+        step1_record,
+    )
+    intent_evidence = build_intent_evidence(
+        source_retrieval_payload,
+        retrieval_payload,
+        step1_record,
+        requested_time_context,
+    )
+    if intent_evidence:
+        retrieval_payload["intent_evidence"] = intent_evidence
     retrieval_payload = refresh_retrieved_shape_and_chart_selection(
         retrieval_payload
     )
@@ -706,6 +753,406 @@ def apply_requested_time_scope(
         "targets": target_audits,
     }
     return scoped
+
+
+def _normalized_theme(value: Any) -> str:
+    text = str(value or "").casefold().replace("&", " and ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _intent_values(record: dict[str, Any], field: str) -> list[str]:
+    intent = record.get("communication_intent") or {}
+    values = intent.get(field) if isinstance(intent, dict) else []
+    return [str(value) for value in values or [] if str(value).strip()]
+
+
+def apply_requested_content_scope(
+    retrieval_payload: dict[str, Any],
+    step1_record: dict[str, Any],
+) -> dict[str, Any]:
+    """Filter records only when the request names a supported content scope."""
+
+    requested_themes = _intent_values(step1_record, "svi_themes")
+    if not requested_themes:
+        return retrieval_payload
+
+    scoped = deepcopy(retrieval_payload)
+    target = retrieval_targets(scoped).get("social_vulnerability_historical")
+    if not isinstance(target, dict):
+        return scoped
+    records = [row for row in target.get("records") or [] if isinstance(row, dict)]
+    requested_keys = {_normalized_theme(theme) for theme in requested_themes}
+    selected = [
+        row
+        for row in records
+        if _normalized_theme(row.get("theme") or row.get("category"))
+        in requested_keys
+    ]
+    audit = {
+        "method": "explicit_svi_theme_filter_v1",
+        "requested_themes": requested_themes,
+        "original_record_count": len(records),
+        "selected_record_count": len(selected),
+        "retained_records_are_unmodified": True,
+    }
+    target["records"] = selected
+    target["content_scope"] = deepcopy(audit)
+    summary = target.setdefault("summary", {})
+    if isinstance(summary, dict):
+        summary["record_count"] = len(selected)
+    if records and not selected:
+        target["status"] = "unavailable"
+        if isinstance(summary, dict):
+            summary["unavailable_reason"] = (
+                "No retrieved SVI records match the explicitly requested themes."
+            )
+    scoped["content_scope"] = audit
+    return scoped
+
+
+def _requested_location_keys(step1_record: dict[str, Any]) -> set[str]:
+    locations = [
+        step1_record.get("location"),
+        *(step1_record.get("additional_locations") or []),
+    ]
+    return {
+        str(location.get("name") or "").casefold()
+        for location in locations
+        if isinstance(location, dict) and location.get("name")
+    }
+
+
+def _rows_for_requested_locations(
+    rows: list[dict[str, Any]],
+    step1_record: dict[str, Any],
+) -> list[dict[str, Any]]:
+    requested = _requested_location_keys(step1_record)
+    if not requested:
+        return rows
+    selected = [
+        row
+        for row in rows
+        if str(row.get("county") or row.get("series") or "").casefold()
+        in requested
+    ]
+    return selected or rows
+
+
+def _least_squares_slope(points: list[tuple[int, float]]) -> float | None:
+    if len(points) < 2:
+        return None
+    mean_x = statistics.fmean(year for year, _value in points)
+    mean_y = statistics.fmean(value for _year, value in points)
+    denominator = sum((year - mean_x) ** 2 for year, _value in points)
+    if denominator <= 0:
+        return None
+    return sum(
+        (year - mean_x) * (value - mean_y)
+        for year, value in points
+    ) / denominator
+
+
+def _rainfall_intent_evidence(
+    source_payload: dict[str, Any],
+    scoped_payload: dict[str, Any],
+    step1_record: dict[str, Any],
+    requested_time_context: dict[str, Any],
+) -> list[dict[str, Any]]:
+    focus = set(_intent_values(step1_record, "analytical_focus"))
+    if not focus.intersection({"multi_year_trend", "wet_dry_extremes"}):
+        return []
+
+    source_target = retrieval_targets(source_payload).get("precipitation_history") or {}
+    scoped_target = retrieval_targets(scoped_payload).get("precipitation_history") or {}
+    source_rows = _rows_for_requested_locations(
+        [row for row in source_target.get("records") or [] if isinstance(row, dict)],
+        step1_record,
+    )
+    scoped_rows = _rows_for_requested_locations(
+        [row for row in scoped_target.get("records") or [] if isinstance(row, dict)],
+        step1_record,
+    )
+    series = {
+        str(row.get("series") or row.get("county") or "").casefold()
+        for row in source_rows
+        if str(row.get("series") or row.get("county") or "").strip()
+    }
+    if not source_rows or len(series) > 1:
+        return []
+
+    requested_years = [
+        int(year)
+        for year in requested_time_context.get("years") or []
+        if str(year).isdigit()
+    ]
+    scoped_years = sorted(
+        {
+            key[0]
+            for row in scoped_rows
+            if (key := _record_calendar_key(row)) is not None
+        }
+    )
+    target_year = requested_years[0] if len(requested_years) == 1 else None
+    if target_year is None and len(scoped_years) == 1:
+        target_year = scoped_years[0]
+
+    monthly_totals: dict[tuple[int, int], float] = {}
+    for row in source_rows:
+        key = _record_calendar_key(row)
+        value = safe_float(row.get("precipitation_in"))
+        if key is None or value is None:
+            continue
+        year, month, _day = key
+        monthly_totals[(year, month)] = monthly_totals.get((year, month), 0.0) + value
+
+    months_by_year: dict[int, set[int]] = {}
+    for year, month in monthly_totals:
+        months_by_year.setdefault(year, set()).add(month)
+    complete_years = {
+        year for year, months in months_by_year.items() if len(months) == 12
+    }
+    annual_totals = {
+        year: sum(
+            value
+            for (record_year, _month), value in monthly_totals.items()
+            if record_year == year
+        )
+        for year in complete_years
+    }
+
+    items: list[dict[str, Any]] = []
+    if "multi_year_trend" in focus and len(annual_totals) >= 2:
+        points = sorted(annual_totals.items())
+        slope = _least_squares_slope(points)
+        if slope is not None:
+            rounded_totals = [
+                {"year": year, "total_in": round(total, 2)}
+                for year, total in points
+            ]
+            direction = "upward" if slope > 0 else "downward" if slope < 0 else "flat"
+            article = "an" if direction == "upward" else "a"
+            minimum = min(total for _year, total in points)
+            maximum = max(total for _year, total in points)
+            display = (
+                f"Annual rainfall totals from {points[0][0]} to {points[-1][0]} had "
+                f"{article} {direction} least-squares slope of {abs(slope):.2f} in/year "
+                f"(range {minimum:.2f}-{maximum:.2f} in)."
+            )
+            items.append(
+                {
+                    "fact_id": "rainfall.multi_year_trend",
+                    "kind": "derived_multi_year_trend",
+                    "label": "Multi-year annual rainfall trend",
+                    "value": {
+                        "annual_totals": rounded_totals,
+                        "least_squares_slope_in_per_year": round(slope, 2),
+                        "direction": direction,
+                    },
+                    "unit": "in/year",
+                    "display": display,
+                    "source_ref": "precipitation_history",
+                    "claim_tags": [
+                        "historical_comparison",
+                        "multi_year_trend",
+                        "trend",
+                    ],
+                    "derived_from": ["source.precipitation_history"],
+                }
+            )
+
+    if "wet_dry_extremes" in focus and target_year is not None:
+        departures: list[dict[str, Any]] = []
+        baseline_years = sorted(year for year in annual_totals if year != target_year)
+        for month in range(1, 13):
+            target_value = monthly_totals.get((target_year, month))
+            baseline_values = [
+                monthly_totals[(year, month)]
+                for year in baseline_years
+                if (year, month) in monthly_totals
+            ]
+            if target_value is None or not baseline_values:
+                continue
+            baseline_mean = statistics.fmean(baseline_values)
+            departures.append(
+                {
+                    "month": month,
+                    "month_name": datetime(2000, month, 1).strftime("%B"),
+                    "target_total_in": round(target_value, 2),
+                    "comparison_mean_in": round(baseline_mean, 2),
+                    "departure_in": round(target_value - baseline_mean, 2),
+                }
+            )
+        if departures:
+            high = max(departures, key=lambda item: item["departure_in"])
+            low = min(departures, key=lambda item: item["departure_in"])
+            high_value = {
+                **high,
+                "absolute_departure_in": round(abs(high["departure_in"]), 2),
+            }
+            low_value = {
+                **low,
+                "absolute_departure_in": round(abs(low["departure_in"]), 2),
+            }
+            display = (
+                f"Largest {target_year} same-month departures from the other "
+                f"available years: {high['month_name']} {high['departure_in']:+.2f} in; "
+                f"{low['month_name']} {low['departure_in']:+.2f} in."
+            )
+            items.append(
+                {
+                    "fact_id": "rainfall.wet_dry_departures",
+                    "kind": "derived_same_month_departures",
+                    "label": "Largest wet and dry monthly departures",
+                    "value": {
+                        "target_year": target_year,
+                        "comparison_years": baseline_years,
+                        "largest_positive_departure": high_value,
+                        "largest_negative_departure": low_value,
+                        "classification": "descriptive_departure_not_official_anomaly",
+                    },
+                    "unit": "in",
+                    "display": display,
+                    "source_ref": "precipitation_history",
+                    "claim_tags": [
+                        "historical_comparison",
+                        "wet_dry_departure",
+                    ],
+                    "derived_from": ["source.precipitation_history"],
+                }
+            )
+    return items
+
+
+def _percentile_percent(value: Any) -> float | None:
+    numeric = safe_float(value)
+    if numeric is None:
+        return None
+    return round(numeric * 100.0 if 0.0 <= numeric <= 1.0 else numeric, 2)
+
+
+def _svi_intent_evidence(
+    scoped_payload: dict[str, Any],
+    step1_record: dict[str, Any],
+) -> list[dict[str, Any]]:
+    requested_themes = _intent_values(step1_record, "svi_themes")
+    if not requested_themes:
+        return []
+    target = retrieval_targets(scoped_payload).get("social_vulnerability_historical") or {}
+    rows = [row for row in target.get("records") or [] if isinstance(row, dict)]
+    theme_summaries: list[dict[str, Any]] = []
+    indicator_highlights: list[dict[str, Any]] = []
+    for requested_theme in requested_themes:
+        theme_rows = [
+            row
+            for row in rows
+            if _normalized_theme(row.get("theme") or row.get("category"))
+            == _normalized_theme(requested_theme)
+        ]
+        theme_row = next(
+            (row for row in theme_rows if not str(row.get("indicator") or "").strip()),
+            None,
+        )
+        theme_percentile = _percentile_percent((theme_row or {}).get("percentile"))
+        if theme_percentile is not None:
+            theme_summaries.append(
+                {"theme": requested_theme, "percentile": theme_percentile}
+            )
+        ranked_indicators = [
+            (_percentile_percent(row.get("percentile")), row)
+            for row in theme_rows
+            if str(row.get("indicator") or "").strip()
+        ]
+        ranked_indicators = [
+            (value, row)
+            for value, row in ranked_indicators
+            if value is not None
+        ]
+        if ranked_indicators:
+            value, row = max(ranked_indicators, key=lambda item: item[0])
+            indicator_highlights.append(
+                {
+                    "theme": requested_theme,
+                    "indicator": str(row.get("indicator")),
+                    "percentile": value,
+                }
+            )
+
+    items: list[dict[str, Any]] = []
+    if theme_summaries:
+        display = "Requested theme percentiles: " + "; ".join(
+            f"{item['theme']} {item['percentile']:.2f}%"
+            for item in theme_summaries
+        ) + "."
+        items.append(
+            {
+                "fact_id": "svi.requested_theme_percentiles",
+                "kind": "requested_svi_theme_summary",
+                "label": "Requested SVI theme percentiles",
+                "value": theme_summaries,
+                "unit": "%",
+                "display": display,
+                "source_ref": "social_vulnerability_historical",
+                "claim_tags": ["svi_theme_percentile", "requested_scope"],
+                "derived_from": ["source.social_vulnerability_historical"],
+            }
+        )
+    if indicator_highlights:
+        display = "Highest indicator percentile in each requested theme: " + "; ".join(
+            f"{item['indicator']} {item['percentile']:.2f}%"
+            for item in indicator_highlights
+        ) + "."
+        items.append(
+            {
+                "fact_id": "svi.requested_theme_highlights",
+                "kind": "requested_svi_indicator_highlights",
+                "label": "Highest indicator in each requested SVI theme",
+                "value": indicator_highlights,
+                "unit": "%",
+                "display": display,
+                "source_ref": "social_vulnerability_historical",
+                "claim_tags": ["indicator_percentile", "requested_scope"],
+                "derived_from": ["source.social_vulnerability_historical"],
+            }
+        )
+    return items
+
+
+def build_intent_evidence(
+    source_payload: dict[str, Any],
+    scoped_payload: dict[str, Any],
+    step1_record: dict[str, Any],
+    requested_time_context: dict[str, Any],
+) -> dict[str, Any] | None:
+    """Derive narratable Class A facts required by explicit user intent."""
+
+    items = [
+        *_rainfall_intent_evidence(
+            source_payload,
+            scoped_payload,
+            step1_record,
+            requested_time_context,
+        ),
+        *_svi_intent_evidence(scoped_payload, step1_record),
+    ]
+    if not items:
+        return None
+    source_hashes = {
+        target_id: sha256_json((target or {}).get("records") or [])
+        for target_id, target in retrieval_targets(source_payload).items()
+        if isinstance(target, dict) and target.get("status") == "ok"
+    }
+    unsigned = {
+        "schema": "riskscribe_intent_evidence_v1",
+        "items": items,
+        "required_context_fact_ids": [item["fact_id"] for item in items[:2]],
+        "source_record_hashes": source_hashes,
+        "policy": {
+            "raw_values_rewritten": False,
+            "derivations_are_deterministic": True,
+            "communication_intent_is_not_factual_evidence": True,
+        },
+    }
+    return {**unsigned, "evidence_sha256": sha256_json(unsigned)}
 
 
 def ok_target_items(payload: dict[str, Any]) -> list[tuple[str, dict[str, Any]]]:
@@ -2083,6 +2530,25 @@ def build_action_blocks(
         guidance_mode, selection_reason = river_guidance_mode(retrieval_payload)
     chart_selection = retrieval_payload.get("chart_selection") or {}
     assembly = chart_selection.get("assembly_recommendation") or {}
+    intent = record.get("communication_intent") or {}
+    guidance_topics = set(intent.get("guidance_topics") or [])
+    communication_goals = set(intent.get("communication_goals") or [])
+    explicit_template_id = None
+    if record.get("topic") == "rainfall" and guidance_topics.intersection(
+        {"extreme_wet_conditions", "extreme_dry_conditions"}
+    ):
+        explicit_template_id = "TPL-RAIN-10"
+        selection_reason = (
+            "The user explicitly requested wet- and dry-condition safety guidance."
+        )
+    elif record.get("topic") == "social_vulnerability" and (
+        "emergency_planning" in communication_goals
+        or "community_understanding" in communication_goals
+    ):
+        explicit_template_id = "TPL-SVI-02"
+        selection_reason = (
+            "The user explicitly requested emergency-planning and community-use context."
+        )
     precipitation = retrieval_targets(retrieval_payload).get("precipitation_history") or {}
     precipitation_series = {
         str(
@@ -2099,7 +2565,10 @@ def build_action_blocks(
             or ""
         ).strip()
     }
-    if str(assembly.get("subtype") or "").lower() == "multi-panel":
+    if explicit_template_id:
+        template = dict(APPROVED_GUIDANCE_TEMPLATES[explicit_template_id])
+        template["template_id"] = explicit_template_id
+    elif str(assembly.get("subtype") or "").lower() == "multi-panel":
         template = dict(APPROVED_GUIDANCE_TEMPLATES["TPL-MULTI-01"])
         template["template_id"] = "TPL-MULTI-01"
         selection_reason = "Phase 2 multi-panel assembly recommendation."
@@ -2212,6 +2681,8 @@ def build_action_blocks(
             "heading": template.get("heading") or "Recommended actions",
             "guidance_mode": template.get("guidance_mode") or "general",
             "source": template["source"],
+            "source_labels": template.get("source_labels") or [],
+            "source_urls": template.get("source_urls") or [],
             "template_id": template["template_id"],
             "template_label": template["label"],
             "provenance_class": template["provenance_class"],
@@ -2228,16 +2699,36 @@ def build_action_blocks(
     }
 
 
-def source_footer_block(retrieval_payload: dict[str, Any]) -> dict[str, Any] | None:
-    sources = table_sources(retrieval_payload)
+def source_footer_block(
+    retrieval_payload: dict[str, Any],
+    action_blocks: list[dict[str, Any]] | None = None,
+) -> dict[str, Any] | None:
+    table_source_labels = table_sources(retrieval_payload)
+    guidance_source_labels = list(
+        dict.fromkeys(
+            str(label)
+            for block in action_blocks or []
+            for label in block.get("source_labels") or []
+            if str(label).strip()
+        )
+    )
+    sources = [*table_source_labels, *guidance_source_labels]
     if not sources:
         return None
     return {
         "block_id": "source_footer",
         "block_type": "footer",
         "content": "Sources: " + ", ".join(sources),
-        "source_tables": sources,
-        "provenance_class": "A",
+        "source_tables": table_source_labels,
+        "guidance_sources": guidance_source_labels,
+        "provenance_class": "+".join(
+            source_class
+            for source_class, present in (
+                ("A", bool(table_source_labels)),
+                ("C", bool(guidance_source_labels)),
+            )
+            if present
+        ),
         "status": "bound",
     }
 
@@ -2261,6 +2752,73 @@ def topic_label(topic: str | None) -> str:
         "social_vulnerability": "Social Vulnerability",
         "critical_infrastructure": "Critical Infrastructure",
     }.get(topic or "", str(topic or "Hazard").replace("_", " ").title())
+
+
+def bind_evidence_summaries(
+    evidence_blocks: list[dict[str, Any]],
+    fact_packet: dict[str, Any],
+) -> None:
+    """Add concise Class A coverage details to each bound chart block."""
+
+    facts = {
+        str(fact.get("fact_id")): fact
+        for fact in fact_packet.get("facts") or []
+        if isinstance(fact, dict) and fact.get("fact_id")
+    }
+    period_fact = facts.get("observation.time") or facts.get("observation.period")
+    hero_fact = facts.get("hero.value")
+
+    for block in evidence_blocks:
+        if block.get("block_type") != "chart" or block.get("status") != "bound":
+            continue
+        target_ids = [str(item) for item in block.get("source_targets") or []]
+        fact_ids: list[str] = []
+        count_displays: list[str] = []
+        for target_id in target_ids:
+            fact_id = f"records.{target_id}.count"
+            fact = facts.get(fact_id)
+            if not fact:
+                continue
+            count_displays.append(str(fact.get("display") or "").strip())
+            fact_ids.append(fact_id)
+
+        chart_name = str(block.get("chart_subtype") or "Chart")
+        coverage_parts = [item for item in count_displays if item]
+        if (
+            period_fact
+            and str(period_fact.get("source_ref") or "") in target_ids
+            and period_fact.get("display")
+        ):
+            coverage_parts.append(
+                f"observation coverage: {period_fact['display']}"
+            )
+            fact_ids.append(str(period_fact["fact_id"]))
+
+        sentences: list[str] = []
+        if coverage_parts:
+            sentences.append(f"{chart_name} based on " + "; ".join(coverage_parts) + ".")
+        else:
+            sentences.append(f"{chart_name} over the retrieved Class A records.")
+        if (
+            hero_fact
+            and str(hero_fact.get("source_ref") or "") in target_ids
+            and hero_fact.get("display")
+        ):
+            label = str(hero_fact.get("label") or "Key value").strip()
+            value = hero_fact.get("value")
+            unit = str(hero_fact.get("unit") or "").strip()
+            if isinstance(value, (int, float, str)):
+                separator = ", " if ":" in label else ": "
+                unit_suffix = unit if unit == "%" else f" {unit}" if unit else ""
+                hero_display = f"{label}{separator}{value}{unit_suffix}"
+            else:
+                hero_display = str(hero_fact["display"]).rstrip(".")
+            sentences.append(hero_display + ".")
+            fact_ids.append(str(hero_fact["fact_id"]))
+
+        block["content"] = " ".join(sentences)
+        block["fact_ids"] = list(dict.fromkeys(fact_ids))
+        block["evidence_summary_policy"] = "fact_packet_class_a_only_v1"
 
 
 def build_story_spec(
@@ -2345,6 +2903,7 @@ def build_story_spec(
         step1_record,
         raw_request,
     )
+    bind_evidence_summaries(evidence_blocks, fact_packet)
     context_blocks = build_context_blocks(retrieval_payload)
     narrative_context = narrative_plan.get("context_blocks") or []
     used_narrative_context: set[int] = set()
@@ -2384,7 +2943,7 @@ def build_story_spec(
             }
         )
     action_blocks, guidance_trace = build_action_blocks(step1_record, retrieval_payload)
-    footer = source_footer_block(retrieval_payload)
+    footer = source_footer_block(retrieval_payload, action_blocks)
     source_blocks = [footer] if footer else []
 
     roles = [
@@ -2433,6 +2992,21 @@ def build_story_spec(
     story_spec = {
         "reading_order": [role["role"] for role in roles],
         "roles": roles,
+        "communication_intent": deepcopy(
+            step1_record.get("communication_intent") or {}
+        ),
+        "intent_coverage": {
+            "context_fact_ids": list(
+                fact_packet.get("intent_required_context_fact_ids") or []
+            ),
+            "guidance_template_id": (
+                (action_blocks[0] if action_blocks else {}).get("template_id")
+            ),
+            "policy": (
+                "Intent selects emphasis and approved guidance; only locked facts "
+                "supply data claims."
+            ),
+        },
         "time_context": time_context,
         "requested_time_context": requested_time_context,
         "guidance_trace": guidance_trace,
@@ -2715,6 +3289,7 @@ def build_phase3_step2(
             "override_used": retrieval_override_used,
             "source_payload_sha256": sha256_json(source_retrieval_payload),
             "selection_scope": deepcopy(retrieval_payload.get("selection_scope") or {}),
+            "content_scope": deepcopy(retrieval_payload.get("content_scope") or {}),
             "payload": retrieval_payload,
             "class_policy": {
                 "A": (

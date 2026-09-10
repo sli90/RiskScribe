@@ -279,7 +279,7 @@ ACTION_RULES: list[tuple[str, str, str]] = [
     ("trend", "operation", r"\btrend\b|\bover time\b|\bchange\b|\bpattern\b|\btimeline\b"),
     ("forecast", "time", r"\bforecast\b|\bpredict(?:ion)?\b|\bexpected\b|\bprojected\b|\bnext\b|\bfuture\b|\btomorrow\b"),
     ("history", "time", r"\bhistory\b|\bhistorical\b|\bpast\b|\brecord\b|\bevents?\b"),
-    ("current_status", "time", r"\bcurrent\b|\bnow\b|\btoday\b|\blatest\b|\bstatus\b|\breal[- ]?time\b"),
+    ("current_status", "time", r"\bcurrent\b|\bnow\b|\btoday\b|\blatest\b|\breal[- ]?time\b"),
     ("distribution", "shape", r"\bdistribution\b|\bshare\b|\bpercent(?:age)?\b|\bcomposition\b|\bpart[- ]?to[- ]?whole\b"),
     ("map", "shape", r"\bmap\b|\bwhere\b|\blocation\b|\bspatial\b|\bgeographic\b|\bnear\b|\bnearby\b"),
     ("alert", "rhetoric", r"\balert\b|\bwarning\b|\burgent\b|\brisk\b|\bdanger\b|\bthreshold\b"),
@@ -289,7 +289,7 @@ ACTION_RULES: list[tuple[str, str, str]] = [
 
 TIME_RULES: list[tuple[str, str]] = [
     ("forecast", r"\bforecast\b|\bpredict(?:ion)?\b|\bexpected\b|\bprojected\b|\bnext\b|\bfuture\b|\btomorrow\b"),
-    ("current", r"\bcurrent\b|\bnow\b|\btoday\b|\blatest\b|\bstatus\b|\breal[- ]?time\b"),
+    ("current", r"\bcurrent\b|\bnow\b|\btoday\b|\blatest\b|\breal[- ]?time\b"),
     ("recent", r"\brecent\b|\blast\s+\d+\s+(?:hour|day|week|month|year)s?\b"),
     ("historical", r"\bhistory\b|\bhistorical\b|\bpast\b|\brecord\b|\bprevious\b"),
 ]
@@ -650,12 +650,13 @@ def current_status_requested(
     if not time_signals or time_signals.intersection({"current", "recent"}):
         return True
     status_words = {
-        "status",
         "current",
         "now",
         "today",
         "threshold",
         "alert",
+        "gauge",
+        "river gauge",
         "river level",
         "stage",
     }

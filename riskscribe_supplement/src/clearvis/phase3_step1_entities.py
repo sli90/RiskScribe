@@ -1,9 +1,10 @@
 """RiskScribe Phase 3 Step 1 entity parser.
 
-Phase 3 Step 1 is intentionally narrow: convert a raw user request into a
-validated {topic, location, request_type} record. An LLM may propose extracted
-fields, but every accepted field is checked against controlled vocabularies or
-the PostGIS county gazetteer before the output is marked validated.
+Phase 3 Step 1 converts a raw user request into a validated
+{topic, location, request_type, communication_intent} record. An LLM may
+propose extracted fields, but every accepted field is checked against
+controlled vocabularies, explicit request evidence, or the PostGIS county
+gazetteer before the output is marked validated.
 """
 
 from __future__ import annotations
@@ -21,6 +22,19 @@ try:
     from .data_retriever import connect_postgres, load_env_file, resolve_county
 except ImportError:
     from data_retriever import connect_postgres, load_env_file, resolve_county
+
+try:
+    from .phase3_communication_intent import (
+        extract_communication_intent,
+        llm_intent_schema_instruction,
+        validate_communication_intent,
+    )
+except ImportError:
+    from phase3_communication_intent import (
+        extract_communication_intent,
+        llm_intent_schema_instruction,
+        validate_communication_intent,
+    )
 
 try:
     from .paths import DATA_CATALOG_PATH, OUTPUTS_DIR, portable_path
@@ -470,6 +484,7 @@ GENERIC_DATA_TARGET_TRIGGERS = {
     "recent",
     "history",
     "trend",
+    "status",
 }
 
 
@@ -482,7 +497,13 @@ def load_data_catalog_targets(catalog_path: Path = DEFAULT_DATA_CATALOG) -> list
 
 def extract_requested_data_targets(raw_request: str) -> list[dict[str, Any]]:
     requested: list[dict[str, Any]] = []
+    normalized_request = normalize_text(raw_request)
     for target in load_data_catalog_targets():
+        if target.get("retrieval_kind") == "forecast" and not re.search(
+            r"\b(?:forecast|predict|prediction|expected|projected|future|next|tomorrow)\b",
+            normalized_request,
+        ):
+            continue
         triggers = [str(trigger) for trigger in target.get("action_triggers") or []]
         matched = [trigger for trigger in triggers if alias_match(raw_request, [trigger])]
         if not matched:
@@ -528,22 +549,34 @@ def validate_topic(value: Any, raw_request: str) -> dict[str, Any] | None:
 
 def validate_request_type(value: Any, raw_request: str) -> dict[str, Any] | None:
     scored: list[dict[str, Any]] = []
+    normalized_request = normalize_text(raw_request)
+    status_update_supported = not normalized_request or bool(
+        re.search(
+            r"\b(?:current|currently|now|today|latest|most recent|newest|"
+            r"status update|river status|gauge status|flood status)\b|"
+            r"\bstatus (?:of|for) (?:the )?(?:river|gauge|flood|storm)\b",
+            normalized_request,
+        )
+    )
     candidates = [value, raw_request]
     for candidate in candidates:
         clean = normalize_text(candidate)
         if clean in REQUEST_TYPE_TEMPLATES:
             spec = REQUEST_TYPE_TEMPLATES[clean]
-            scored.append(
-                {
-                    "value": clean,
-                    "label": spec["label"],
-                    "matched_alias": clean,
-                    "score": spec["priority"] + 10,
-                }
-            )
+            if clean != "status_update" or status_update_supported:
+                scored.append(
+                    {
+                        "value": clean,
+                        "label": spec["label"],
+                        "matched_alias": clean,
+                        "score": spec["priority"] + 10,
+                    }
+                )
         for request_type, spec in REQUEST_TYPE_TEMPLATES.items():
             matched_alias = alias_match(candidate, spec["aliases"])
             if matched_alias:
+                if request_type == "status_update" and not status_update_supported:
+                    continue
                 scored.append(
                     {
                         "value": request_type,
@@ -566,6 +599,7 @@ def deterministic_extract(raw_request: str) -> dict[str, Any]:
         "location": extract_location_candidates(raw_request, source="keyword"),
         "request_type": request_type["value"] if request_type else None,
         "requested_data_targets": extract_requested_data_targets(raw_request),
+        "communication_intent": extract_communication_intent(raw_request),
         "method": "keyword",
     }
 
@@ -576,7 +610,11 @@ def phase3_llm_system_prompt() -> str:
         "Extract only fields explicitly supported by the user text. Return only JSON with "
         "this shape: {\"topic\":\"raw hazard phrase or null\","
         "\"location\":\"raw county/place phrase or null\","
-        "\"request_type\":\"raw request/template phrase or null\"}. "
+        "\"request_type\":\"raw request/template phrase or null\","
+        + llm_intent_schema_instruction()
+        + "}. "
+        "Communication intent controls later emphasis; it is not factual evidence. "
+        "Include only values explicitly supported by the request. "
         "Do not select charts, data targets, layout frameworks, or guidance text."
     )
 
@@ -734,7 +772,7 @@ def build_phase3_step1(
         request_sources.append(("keyword", fallback.get("request_type")))
         request_validation = None
         for source, candidate in request_sources:
-            request_validation = validate_request_type(candidate, raw_request if source == "keyword" else "")
+            request_validation = validate_request_type(candidate, raw_request)
             if request_validation:
                 request_validation["source"] = source
                 break
@@ -753,10 +791,15 @@ def build_phase3_step1(
             with closing(conn):
                 pass
 
+    communication_intent = validate_communication_intent(
+        (llm_payload or {}).get("communication_intent"),
+        raw_request,
+    )
     record = {
         "topic": topic_validation["value"] if topic_validation else None,
         "location": locations[0] if locations else None,
         "request_type": request_validation["value"] if request_validation else None,
+        "communication_intent": communication_intent,
     }
     if len(locations) > 1:
         record["additional_locations"] = locations[1:]
@@ -772,7 +815,7 @@ def build_phase3_step1(
     status = "validated" if not blockers else "needs_clarification"
     return {
         "pipeline": "riskscribe_phase3_step1_entity_parser",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "generated_at": now_utc(),
         "raw_request": raw_request,
         "status": status,
@@ -791,6 +834,9 @@ def build_phase3_step1(
                 "topic": (llm_payload or {}).get("topic"),
                 "location": (llm_payload or {}).get("location"),
                 "request_type": (llm_payload or {}).get("request_type"),
+                "communication_intent": (llm_payload or {}).get(
+                    "communication_intent"
+                ),
             }
             if llm_payload
             else None,
@@ -823,6 +869,24 @@ def build_phase3_step1(
                 value=record["request_type"],
                 evidence=(request_validation or {}).get("matched_alias"),
                 controlled_vocabulary="phase3_request_type_template_v1",
+            ),
+            "communication_intent": validation_summary(
+                field="communication_intent",
+                status="validated",
+                source=communication_intent.get("method"),
+                value={
+                    key: communication_intent.get(key) or []
+                    for key in (
+                        "audiences",
+                        "communication_goals",
+                        "analytical_focus",
+                        "guidance_topics",
+                        "svi_themes",
+                        "presentation",
+                    )
+                },
+                evidence=communication_intent.get("evidence") or [],
+                controlled_vocabulary="riskscribe_communication_intent_v1",
             ),
         },
         "content_policy": CONTENT_POLICY,

@@ -1,0 +1,193 @@
+{
+  "case_id": "02_dallas_svi_2022",
+  "request_type": "risk_brief",
+  "communication_intent": {
+    "schema": "riskscribe_communication_intent_v1",
+    "audiences": [
+      "general_public",
+      "residents",
+      "emergency_planners"
+    ],
+    "communication_goals": [
+      "emergency_planning",
+      "community_understanding"
+    ],
+    "analytical_focus": [
+      "theme_summary",
+      "key_insights"
+    ],
+    "guidance_topics": [],
+    "svi_themes": [
+      "Socioeconomic Status",
+      "Household Characteristics",
+      "Housing Type & Transportation"
+    ],
+    "presentation": [
+      "public_friendly",
+      "clear"
+    ],
+    "evidence": [
+      {
+        "field": "audiences",
+        "value": "general_public",
+        "text": "public-friendly"
+      },
+      {
+        "field": "audiences",
+        "value": "residents",
+        "text": "residents"
+      },
+      {
+        "field": "audiences",
+        "value": "emergency_planners",
+        "text": "emergency planners"
+      },
+      {
+        "field": "communication_goals",
+        "value": "emergency_planning",
+        "text": "emergency planners"
+      },
+      {
+        "field": "communication_goals",
+        "value": "community_understanding",
+        "text": "better understand"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "theme_summary",
+        "text": "themes"
+      },
+      {
+        "field": "analytical_focus",
+        "value": "key_insights",
+        "text": "key insights"
+      },
+      {
+        "field": "presentation",
+        "value": "public_friendly",
+        "text": "public-friendly"
+      },
+      {
+        "field": "presentation",
+        "value": "clear",
+        "text": "clear"
+      },
+      {
+        "field": "svi_themes",
+        "value": "Socioeconomic Status",
+        "text": "Socioeconomic Status"
+      },
+      {
+        "field": "svi_themes",
+        "value": "Household Characteristics",
+        "text": "Household Characteristics"
+      },
+      {
+        "field": "svi_themes",
+        "value": "Housing Type & Transportation",
+        "text": "Housing Type & Transportation"
+      }
+    ],
+    "unmapped_text_retained_in_raw_request": true,
+    "method": "llm_proposal_deterministically_validated",
+    "llm_validation": {
+      "accepted": {
+        "audiences": [
+          "emergency_planners",
+          "general_public",
+          "residents"
+        ],
+        "communication_goals": [
+          "community_understanding"
+        ],
+        "analytical_focus": [
+          "key_insights"
+        ],
+        "presentation": [
+          "clear",
+          "public_friendly"
+        ],
+        "svi_themes": [
+          "Household Characteristics",
+          "Housing Type & Transportation",
+          "Socioeconomic Status"
+        ]
+      },
+      "rejected": {
+        "communication_goals": [
+          "public_awareness"
+        ],
+        "guidance_topics": [
+          "Socioeconomic Status",
+          "Household Characteristics",
+          "Housing Type & Transportation"
+        ]
+      },
+      "policy": "controlled_value_and_explicit_source_phrase_required"
+    }
+  },
+  "source_record_count": 20,
+  "selected_record_count": 18,
+  "chart_category": "Categorical Comparison",
+  "rank_1_chart": "Horizontal Bar",
+  "narrative_authority": "openai_llm",
+  "narrative_model": "gpt-5.4-mini",
+  "narrative_attempt_count": 2,
+  "headline": "Dallas County, AL No Vehicle at 100th percentile",
+  "kpi": {
+    "status": "bound",
+    "label": "No Vehicle percentile",
+    "value": 100.0,
+    "unit": "%",
+    "source_target": "social_vulnerability_historical",
+    "provenance_class": "A",
+    "release_year": 2022,
+    "fact_ids": [
+      "hero.value",
+      "svi.requested_theme_highlights"
+    ]
+  },
+  "context": [
+    "Annual record for 2022: Socioeconomic Status 86.36%, Household Characteristics 81.82%, Housing Type & Transportation 59.09%.",
+    "Highest indicator percentiles by theme are Housing Cost Burden 92.42%, Aged 17 & Younger 89.39%, and No Vehicle 100.0%."
+  ],
+  "action": {
+    "block_id": "action_guidance",
+    "block_type": "checklist",
+    "items": [
+      "Use SVI to identify communities that may need added support before, during, and after emergencies.",
+      "Use household and transportation indicators when planning evacuation support.",
+      "Use socioeconomic indicators when estimating outreach, shelter, and supply needs."
+    ],
+    "heading": "Planning uses",
+    "guidance_mode": "planning",
+    "source": "approved_template_library",
+    "source_labels": [
+      "CDC/ATSDR SVI"
+    ],
+    "source_urls": [
+      "https://www.atsdr.cdc.gov/place-health/php/svi/index.html"
+    ],
+    "template_id": "TPL-SVI-02",
+    "template_label": "CDC/ATSDR SVI emergency-planning use set",
+    "provenance_class": "C",
+    "status": "bound"
+  },
+  "source": {
+    "block_id": "source_footer",
+    "block_type": "footer",
+    "content": "Sources: flai.tblsvi, CDC/ATSDR SVI",
+    "source_tables": [
+      "flai.tblsvi"
+    ],
+    "knowledge_graph_sources": [],
+    "guidance_sources": [
+      "CDC/ATSDR SVI"
+    ],
+    "provenance_class": "A+C",
+    "status": "bound"
+  },
+  "fact_packet_sha256": "aa8ca9b87c1fa6036a2732d676e9ffb1767157ebb1855d98be797b4396dd2f77",
+  "status": "story_spec_ready",
+  "completeness_audit": "pass"
+}
