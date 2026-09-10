@@ -758,7 +758,7 @@ check("map pill: lit states for rendered/seen/rendering entries", async () => {
     assert(await dot.isVisible(), "dot not visible for unseen rendered entry");
     assert(((await pill.getAttribute("class")) || "").includes("ring-2"), "pill missing ring-2 class");
 
-    // 2. mark seen -> count stays, dot clears
+    // 2. mark seen -> badge and dot both clear (badge counts unseen only)
     await page.goto(RS, { waitUntil: "load" });
     await page.locator("textarea").waitFor({ timeout: 15_000 });
     await page.evaluate(() => {
@@ -766,8 +766,7 @@ check("map pill: lit states for rendered/seen/rendering entries", async () => {
     });
     await page.goto(`${MAP}/`, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    assert(await count.isVisible(), "count not visible after marking seen");
-    assert((await count.textContent()) === "1", `count text was ${await count.textContent()}`);
+    assert(await count.isHidden(), "count still visible after marking seen");
     assert(await dot.isHidden(), "dot not hidden after marking seen");
 
     // 3. a rendering entry (bad renderUrl, stays pending within the test window) -> amber dot
