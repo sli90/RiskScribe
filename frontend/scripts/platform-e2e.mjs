@@ -262,7 +262,7 @@ check("hub UI: exactly two cards, no stray text", async () => {
   await withPage(async (page) => {
     await page.goto(`${BASE}/`, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    await assertVisibleOnce(page, "AI Map & Geospatial Assistant");
+    await assertVisibleOnce(page, "FLAI-Geo: Geospatial Intelligence");
     await assertVisibleOnce(page, "RiskScribe · Infographic Generator");
     const text = await page.locator("body").innerText();
     assert(!text.includes("Knowledge Graph"), "found stray 'Knowledge Graph' text");
