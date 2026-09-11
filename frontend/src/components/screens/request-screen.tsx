@@ -8,6 +8,7 @@ import { useWizardStore } from "@/store/wizard-store";
 
 // Requirement-style prompts, tested against the real pipeline — keep verbatim.
 const EXAMPLE_PROMPTS = [
+  "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, from 2022 to 2025. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness.",
   "Create a planning brief on the land cover distribution in Mobile County, Alabama, breaking down the forest, wetland, developed and open-water shares for a public planning audience reviewing land-use policy.",
   "Prepare a report on the monthly rainfall totals Jefferson County, Alabama received from 2022 to 2025, highlighting the overall trend and any unusually wet or dry months emergency managers should note.",
   "Summarize the social vulnerability indicators for Dallas County, Alabama from the 2022 SVI release, covering the household, housing and socioeconomic themes that matter to local emergency planners.",
