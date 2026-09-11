@@ -9,7 +9,13 @@ export async function GET(_req: Request, ctx: { params: Promise<{ slug: string[]
   if (!file.startsWith(ROOT + path.sep)) return new Response("not found", { status: 404 });
   try {
     const body = await readFile(file);
-    const type = file.endsWith(".svg") ? "image/svg+xml" : file.endsWith(".json") ? "application/json" : "application/octet-stream";
+    const type = file.endsWith(".svg")
+      ? "image/svg+xml"
+      : file.endsWith(".png")
+        ? "image/png"
+        : file.endsWith(".json")
+          ? "application/json"
+          : "application/octet-stream";
     return new Response(body, { headers: { "content-type": type, "cache-control": "public, max-age=31536000, immutable" } });
   } catch {
     return new Response("not found", { status: 404 });
