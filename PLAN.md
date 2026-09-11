@@ -33,3 +33,18 @@ Plan: `docs/superpowers/plans/2026-09-09-flai-riskscribe-platform.md`. FLAI_PLAT
 | P7 | Full-stack verification | `docker compose up` on the FLAI branch: `/`, `/map/`, `/riskscribe` → 200; Jefferson rainfall run retrieves 12 rows from the shared `flai_map` DB (schema parity confirmed, no second DB needed); kg-context returns paths through nginx | done |
 | P8 | **[needs mentor]** Requirement-style prompt from map context | Turn the map's detected county + data types into a requirement-style prompt instead of prefilling the raw chat question (the offline parser may reject conversational phrasing) | blocked |
 | P9 | **[needs Fabricio]** Narrative year-scope verifier | `phase3_narrative_llm.py` rejects any narrative that does not literally contain every year named in the request (`explicit_year_scope_missing_year`). When the data covers less than the requested range (e.g. flood events "2020 to 2025" with events only from 2024), even the honest deterministic narrative fails and the whole run 400s. The wrapper now retries deterministically and then with the year scope cleared (visible as `narrative_fallback` in Debug); the verifier itself should only require years that fall inside the observed period. | blocked |
+
+## Mentor batch 2 (2026-09-10)
+
+| # | Item | Status |
+|---|------|--------|
+| M1 | Integrate Fabricio's `AAAI-27` commits (enriched story profiles, KPI semantics); rebuild, bump submodule | done |
+| M2 | Final decoration step (`backend/decorate_infographic.py`, port of the mentor's script; `RISKSCRIBE_DECORATE=1`), Decorated/Original toggle, **Download PNG/SVG**; FLAI branch `riskscribe-platform-decoration` turns the flag on | done |
+| M3 | Hub: RiskScribe card shows a real rendered infographic | done |
+| M4 | Map renamed **FLAI-Geo: Geospatial Intelligence** (hub card, map header with CIROH icon, README) | done |
+| M5 | Dataset coverage sweep (6 topics × 6 counties via the live stack): land cover, rainfall, SVI, infrastructure bind; flood events failed only on the narrative year-scope verifier (fixed by the runner fallback below); river gauges degrade offline because `flood_inundation_noaa` is a live NOAA source | done |
+| M6 | Mentor demo prompts: map chat example + RiskScribe first sample with a pre-rendered, decorated asset | done |
+| M7 | Water-themed page background (`.cv-water`), fills the empty area under the Request hero | done |
+| M8 | Map: precipitation range bug (seed loader skipped inch-only rows), forecast cache warm at startup (0.5 s → 0.01 s), gzip + simplified floodplain file, chat parses the floodplain file only for floodplain questions, scrollable layer sidebar | done |
+| M9 | Runner: LLM narrative that fails verification falls back to the deterministic narrative, then to a cleared year scope (recorded as `narrative_fallback`); explicit year ranges fetch exactly that span so KPI/trend text matches the chart window | done |
+| M10 | **[needs Fabricio]** KPI/trend window: before M9 the trend sentence used every retrieved row ("2020 to 2025") while the chart showed the requested 2022–2025; the wrapper now aligns retrieval to the request, but the KPI code should compute on the observation window it reports | blocked |
