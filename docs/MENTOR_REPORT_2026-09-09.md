@@ -54,3 +54,10 @@ RiskScribe currently receives the raw chat question. Its offline parser accepts 
 - Map is now **FLAI-Geo: Geospatial Intelligence** (CIROH icon); precipitation range bug fixed (seed loader), forecast layer instant (cache warmed at start), floodplain file gzipped and only parsed for floodplain questions, sidebar scrolls.
 - Your two demo prompts are in place (map chat example; RiskScribe first sample with a pre-rendered, decorated infographic). Hub card shows a real infographic. Step pages have a light-blue wave background.
 - Dataset check: land cover, rainfall, SVI and flood events bind for all six test counties; river gauges need the live NOAA feed.
+
+## Update 2026-09-11
+
+- Research page lists the two MDPI papers, the Research Square preprint and the AAAI 2027 submission (authors shown: Fabricio, Shenglin, Margulan, Jiaqi; "et al." marks omitted co-authors).
+- RiskScribe suggests only your two demo prompts; both are pre-rendered and decorated, and Preview now shows the decorated infographic only (PNG/SVG downloads remain).
+- Map: chat keeps two example questions; forecast layer fixed (it was never added once the cached response arrived before the map style); CIROH logo circular; sidebar scroll; nav pills fit the sidebar.
+- For Fabricio (PLAN.md M14): the SVI render draws a line chart although "Vertical Bar" was selected.
