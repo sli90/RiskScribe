@@ -103,10 +103,10 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                 </p>
               ) : (
                 e.renderUrl && (
-                  <a href={e.renderUrl} target="_blank" rel="noreferrer">
-                    {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG */}
+                  <a href={e.decoratedUrl ?? e.renderUrl} target="_blank" rel="noreferrer">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated image */}
                     <img
-                      src={e.renderUrl}
+                      src={e.decoratedUrl ?? e.renderUrl}
                       alt={`Infographic for: ${e.request}`}
                       className="w-full rounded-lg border border-[#e5e7eb] hover:border-[#bfdbfe]"
                     />
@@ -123,7 +123,7 @@ export function HistoryDrawer({ onClose }: { onClose: () => void }) {
                 </button>
                 {e.status !== "rendering" && e.renderUrl && (
                   <a
-                    href={e.renderUrl}
+                    href={e.decoratedUrl ?? e.renderUrl}
                     target="_blank"
                     rel="noreferrer"
                     className="text-[11.5px] font-semibold text-[#1d4ed8] hover:underline"

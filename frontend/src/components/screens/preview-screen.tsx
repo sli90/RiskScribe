@@ -321,6 +321,12 @@ function RenderProgressCard({ elapsedMs }: { elapsedMs: number }) {
   );
 }
 
+// url like ".../<slug>/infographic.svg" or ".../<slug>/decorated.png" -> "<slug>"
+function slugFromRenderUrl(url: string): string {
+  const parts = url.split("/").filter(Boolean);
+  return parts[parts.length - 2] || "infographic";
+}
+
 export function PreviewScreen() {
   const {
     result,
@@ -330,13 +336,17 @@ export function PreviewScreen() {
     renderInfographic,
     rendering,
     renderUrl,
+    decoratedUrl,
     renderStartedAt,
     error,
   } = useWizardStore();
   const [approvedClicked, setApprovedClicked] = useState(false);
+  const [showDecorated, setShowDecorated] = useState(true);
   // a finished or in-flight render implies the preview was approved
   const approved = approvedClicked || Boolean(renderUrl) || rendering;
   const elapsedMs = useRenderElapsed(renderStartedAt);
+  const displayedUrl = decoratedUrl && showDecorated ? decoratedUrl : renderUrl;
+  const slug = renderUrl ? slugFromRenderUrl(renderUrl) : "infographic";
 
   if (!result) return <EmptyState onBack={goBack} />;
 
@@ -372,7 +382,7 @@ export function PreviewScreen() {
             <div className="mb-2 flex items-center justify-between">
               <span className="font-serif text-[15px] font-semibold text-[#172554]">Rendered infographic</span>
               <a
-                href={renderUrl}
+                href={displayedUrl ?? renderUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="text-xs font-semibold text-[#1d4ed8] underline"
@@ -380,8 +390,50 @@ export function PreviewScreen() {
                 Open full size
               </a>
             </div>
-            {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated SVG, next/image can't optimize it */}
-            <img src={renderUrl} alt="Rendered infographic" className="w-full rounded-lg" />
+            {decoratedUrl && (
+              <div className="mb-3 inline-flex rounded-lg bg-[#f3f4f6] p-0.5 text-xs font-semibold">
+                <button
+                  type="button"
+                  onClick={() => setShowDecorated(true)}
+                  className={cn(
+                    "rounded-md px-3 py-1.5",
+                    showDecorated ? "bg-white text-[#172554] shadow-sm" : "text-gray-500",
+                  )}
+                >
+                  Decorated
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowDecorated(false)}
+                  className={cn(
+                    "rounded-md px-3 py-1.5",
+                    !showDecorated ? "bg-white text-[#172554] shadow-sm" : "text-gray-500",
+                  )}
+                >
+                  Original SVG
+                </button>
+              </div>
+            )}
+            {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated image, next/image can't optimize it */}
+            <img src={displayedUrl ?? renderUrl} alt="Rendered infographic" className="w-full rounded-lg" />
+            <div className="mt-3 flex gap-2.5">
+              {decoratedUrl && (
+                <a
+                  href={decoratedUrl}
+                  download={`riskscribe-${slug}.png`}
+                  className="rounded-lg border border-[#d1d5db] bg-white px-3.5 py-2 text-[12.5px] font-semibold text-[#172554] hover:bg-[#f3f4f6]"
+                >
+                  Download PNG
+                </a>
+              )}
+              <a
+                href={renderUrl}
+                download={`riskscribe-${slug}.svg`}
+                className="rounded-lg border border-[#d1d5db] bg-white px-3.5 py-2 text-[12.5px] font-semibold text-[#172554] hover:bg-[#f3f4f6]"
+              >
+                Download SVG
+              </a>
+            </div>
           </div>
         )}
 

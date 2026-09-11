@@ -7,6 +7,7 @@ export interface HistoryEntry {
   ts: number;
   status: string;
   renderUrl?: string;
+  decoratedUrl?: string;
 }
 
 const KEY = "clearvis-history";
@@ -24,7 +25,7 @@ export function loadHistory(): HistoryEntry[] {
 // Upsert keyed by request text; newest first.
 export function recordHistory(
   request: string,
-  patch: { status?: string; renderUrl?: string },
+  patch: { status?: string; renderUrl?: string; decoratedUrl?: string },
 ): void {
   try {
     const list = loadHistory();
@@ -34,6 +35,7 @@ export function recordHistory(
       ts: Date.now(),
       status: patch.status ?? prev?.status ?? "",
       renderUrl: patch.renderUrl ?? prev?.renderUrl,
+      decoratedUrl: patch.decoratedUrl ?? prev?.decoratedUrl,
     };
     localStorage.setItem(
       KEY,

@@ -45,6 +45,7 @@ interface WizardState {
   showDebug: boolean;
   rendering: boolean;
   renderUrl: string | null;
+  decoratedUrl: string | null;
   // wall-clock start of the in-flight render; lives in the store so the
   // Preview progress card survives navigating away and back mid-render
   renderStartedAt: number | null;
@@ -83,6 +84,7 @@ const initialState = {
   showDebug: false,
   rendering: false,
   renderUrl: null as string | null,
+  decoratedUrl: null as string | null,
   renderStartedAt: null as number | null,
   handoff: null as Handoff | null,
   showMapContext: false,
@@ -96,12 +98,12 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     set((s) =>
       value === s.request
         ? { request: value, error: null }
-        : { request: value, error: null, entities: null, result: null, renderUrl: null },
+        : { request: value, error: null, entities: null, result: null, renderUrl: null, decoratedUrl: null },
     ),
   setShowDebug: (value) => set({ showDebug: value }),
   setEntities: (entities) => set({ entities }),
   setHandoff: (handoff) =>
-    set({ handoff, showMapContext: true, request: handoff.question, entities: null, result: null, renderUrl: null, error: null, currentStep: "request", maxReachedIndex: 0 }),
+    set({ handoff, showMapContext: true, request: handoff.question, entities: null, result: null, renderUrl: null, decoratedUrl: null, error: null, currentStep: "request", maxReachedIndex: 0 }),
   setShowMapContext: (showMapContext) => set({ showMapContext }),
 
   goToStep: (step) => {
@@ -203,6 +205,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         loading: false,
         status: next.status,
         renderUrl: null,
+        decoratedUrl: null,
       });
     } catch (e) {
       set({
@@ -227,6 +230,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         loading: false,
         status: next.status,
         renderUrl: null,
+        decoratedUrl: null,
       });
     } catch (e) {
       set({
@@ -251,6 +255,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         loading: false,
         status: next.status,
         renderUrl: null,
+        decoratedUrl: null,
       });
     } catch (e) {
       set({
@@ -280,8 +285,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     ) {
       set({ rendering: true, error: null, renderStartedAt: Date.now() });
       await new Promise((resolve) => setTimeout(resolve, 5000));
-      recordHistory(request, { status: "rendered", renderUrl: withBase(demo.url) });
-      set({ renderUrl: withBase(demo.url), rendering: false, renderStartedAt: null });
+      recordHistory(request, { status: "rendered", renderUrl: withBase(demo.url), decoratedUrl: demo.decoratedUrl ? withBase(demo.decoratedUrl) : undefined });
+      set({ renderUrl: withBase(demo.url), decoratedUrl: demo.decoratedUrl ? withBase(demo.decoratedUrl) : null, rendering: false, renderStartedAt: null });
       return;
     }
 
@@ -289,7 +294,7 @@ export const useWizardStore = create<WizardState>((set, get) => ({
     recordHistory(request, { status: "rendering", renderUrl: withBase(`/api/renders/${id}/infographic.svg`) });
     set({ rendering: true, error: null, renderStartedAt: Date.now() });
     try {
-      const url = await realRenderInfographic(
+      const { url, decoratedUrl } = await realRenderInfographic(
         request,
         {
           selected_chart_subtype: result.selectedChartSubtypeId,
@@ -298,8 +303,8 @@ export const useWizardStore = create<WizardState>((set, get) => ({
         },
         id,
       );
-      recordHistory(request, { status: "rendered", renderUrl: url });
-      set({ renderUrl: url, rendering: false, renderStartedAt: null });
+      recordHistory(request, { status: "rendered", renderUrl: url, decoratedUrl });
+      set({ renderUrl: url, decoratedUrl: decoratedUrl ?? null, rendering: false, renderStartedAt: null });
     } catch (e) {
       recordHistory(request, { status: "render_failed" });
       set({

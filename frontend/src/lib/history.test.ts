@@ -59,6 +59,13 @@ test("refreshPendingRenders returns false when nothing is pending", async () => 
   assert.equal(changed, false);
 });
 
+test("recordHistory keeps decoratedUrl across a later patch that omits it", () => {
+  reset();
+  recordHistory("req f", { status: "rendered", renderUrl: "/x/f.svg", decoratedUrl: "/x/f.png" });
+  recordHistory("req f", { status: "rendered", renderUrl: "/x/f.svg" });
+  assert.equal(loadHistory()[0].decoratedUrl, "/x/f.png");
+});
+
 test("unseenRenderedCount counts only rendered entries newer than the seen mark; markHistorySeen zeroes it", () => {
   reset();
   localStorage.setItem(SEEN_KEY, String(Date.now() - 1000));
