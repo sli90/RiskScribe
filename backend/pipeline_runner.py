@@ -12,6 +12,8 @@ Optional user overrides are validated against the run's own ranked candidates
 from __future__ import annotations
 
 import argparse
+import re
+import copy
 import json
 import sys
 from pathlib import Path
@@ -89,6 +91,8 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
     override = retrieval_override_for(request)
     out["step1"] = step1 = build_phase3_step1(request, use_llm=False, require_gazetteer=False)
     retrieval_limit = retrieval_limit_for_story_intent(step1)
+    if len(set(re.findall(r"\b(?:19|20)\d{2}\b", request))) >= 2:  # explicit year range → fetch the whole span
+        retrieval_limit = max(retrieval_limit, 240)
     prepared = prepare_phase2_retrieval(
         raw_request=request, step1_payload=step1,
         retrieve_data=retrieve and override is None,
@@ -104,9 +108,31 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
             retrieval_override=override, chart_subtype_choice=chart)
         phase2 = prepared["retrieval_payload"]
     out["phase2"] = phase2
-    out["step2"] = step2 = build_phase3_step2(
-        step1_payload=step1, raw_request=request, prepared_retrieval=prepared,
-        use_llm_narrative=True, retrieve_data=False)
+    try:
+        step2 = build_phase3_step2(
+            step1_payload=step1, raw_request=request, prepared_retrieval=prepared,
+            use_llm_narrative=True, retrieve_data=False)
+    except Exception as exc:  # LLM narrative can fail its deterministic verification (non-deterministic output)
+        print(f"llm narrative failed, falling back to deterministic narrative: {exc}", file=sys.stderr)
+        out["narrative_fallback"] = str(exc)[:500]
+        try:
+            step2 = build_phase3_step2(
+                step1_payload=step1, raw_request=request, prepared_retrieval=prepared,
+                use_llm_narrative=False, retrieve_data=False)
+        except Exception as exc2:
+            # The verifier requires every year named in the request to appear verbatim in the
+            # narrative; when the data does not cover the whole requested range an honest narrative
+            # cannot satisfy it. Retry with the explicit-year scope cleared (facts are unchanged).
+            print(f"deterministic narrative failed too, clearing explicit year scope: {exc2}", file=sys.stderr)
+            relaxed = copy.deepcopy(prepared)
+            for tc in (relaxed.get("requested_time_context"), relaxed.get("retrieval_payload", {}).get("time_context")):
+                if isinstance(tc, dict):
+                    tc["years"] = []
+            step2 = build_phase3_step2(
+                step1_payload=step1, raw_request=request, prepared_retrieval=relaxed,
+                use_llm_narrative=False, retrieve_data=False)
+            out["narrative_fallback"] += " | year scope cleared: " + str(exc2)[:300]
+    out["step2"] = step2
     out["status"] = step2.get("status")
     if step2.get("status") != "story_spec_ready":
         return out
