@@ -755,7 +755,7 @@ check("map pill: lit states for rendered/seen/rendering entries", async () => {
     await page.waitForTimeout(800);
     assert(await count.isVisible(), "count not visible for unseen rendered entry");
     assert((await count.textContent()) === "1", `count text was ${await count.textContent()}`);
-    assert(await dot.isVisible(), "dot not visible for unseen rendered entry");
+    assert(await dot.isHidden(), "dot should be hidden when the count badge shows (badge is the new-signal)");
     assert(((await pill.getAttribute("class")) || "").includes("ring-2"), "pill missing ring-2 class");
 
     // 2. mark seen -> badge and dot both clear (badge counts unseen only)
