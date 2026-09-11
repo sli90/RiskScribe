@@ -341,11 +341,11 @@ export function PreviewScreen() {
     error,
   } = useWizardStore();
   const [approvedClicked, setApprovedClicked] = useState(false);
-  const [showDecorated, setShowDecorated] = useState(true);
   // a finished or in-flight render implies the preview was approved
   const approved = approvedClicked || Boolean(renderUrl) || rendering;
   const elapsedMs = useRenderElapsed(renderStartedAt);
-  const displayedUrl = decoratedUrl && showDecorated ? decoratedUrl : renderUrl;
+  // Final result is the decorated image; the plain SVG shows only when no decoration exists.
+  const displayedUrl = decoratedUrl ?? renderUrl;
   const slug = renderUrl ? slugFromRenderUrl(renderUrl) : "infographic";
 
   if (!result) return <EmptyState onBack={goBack} />;
@@ -390,30 +390,6 @@ export function PreviewScreen() {
                 Open full size
               </a>
             </div>
-            {decoratedUrl && (
-              <div className="mb-3 inline-flex rounded-lg bg-[#f3f4f6] p-0.5 text-xs font-semibold">
-                <button
-                  type="button"
-                  onClick={() => setShowDecorated(true)}
-                  className={cn(
-                    "rounded-md px-3 py-1.5",
-                    showDecorated ? "bg-white text-[#172554] shadow-sm" : "text-gray-500",
-                  )}
-                >
-                  Decorated
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setShowDecorated(false)}
-                  className={cn(
-                    "rounded-md px-3 py-1.5",
-                    !showDecorated ? "bg-white text-[#172554] shadow-sm" : "text-gray-500",
-                  )}
-                >
-                  Original SVG
-                </button>
-              </div>
-            )}
             {/* eslint-disable-next-line @next/next/no-img-element -- runtime-generated image, next/image can't optimize it */}
             <img src={displayedUrl ?? renderUrl} alt="Rendered infographic" className="w-full rounded-lg" />
             <div className="mt-3 flex gap-2.5">

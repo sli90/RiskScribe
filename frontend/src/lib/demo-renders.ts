@@ -8,6 +8,10 @@ export const DEMO_RENDERS: Record<
   string,
   { url: string; chart: string; framework: string; variant: string; decoratedUrl?: string }
 > = {
+  "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, in 2024. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness. Include actionable safety guidelines advising the public on what precautions to take during extreme wet and dry conditions.":
+    { url: "/demo-renders/rainfall-jefferson-2024/infographic.svg", decoratedUrl: "/demo-renders/rainfall-jefferson-2024/decorated.png", chart: "Line Graph", framework: "1", variant: "1-1" },
+  "Summarize the CDC 2022 Social Vulnerability Index (SVI) indicators for Dallas County, Alabama, focusing on the Socioeconomic Status, Household Characteristics, and Housing Type & Transportation themes. Highlight key insights relevant to local emergency planners in a clear, public-friendly manner to help residents better understand their community's social and economic landscape.":
+    { url: "/demo-renders/svi-dallas-2022/infographic.svg", decoratedUrl: "/demo-renders/svi-dallas-2022/decorated.png", chart: "Vertical Bar", framework: "1", variant: "1-1" },
   "Generate a public-facing infographic illustrating monthly rainfall totals for Jefferson County, Alabama, from 2022 to 2025. Highlight overall multi-year trends alongside any unusually wet or dry months critical for emergency management awareness.":
     { url: "/demo-renders/rainfall-jefferson-2022-2025/infographic.svg", decoratedUrl: "/demo-renders/rainfall-jefferson-2022-2025/decorated.png", chart: "Line Graph", framework: "1", variant: "1-1" },
   "Create a planning brief on the land cover distribution in Mobile County, Alabama, breaking down the forest, wetland, developed and open-water shares for a public planning audience reviewing land-use policy.":
