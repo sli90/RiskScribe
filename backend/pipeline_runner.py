@@ -91,8 +91,11 @@ def run(request: str, chart: str | None, framework: str | None, variant: str | N
     override = retrieval_override_for(request)
     out["step1"] = step1 = build_phase3_step1(request, use_llm=False, require_gazetteer=False)
     retrieval_limit = retrieval_limit_for_story_intent(step1)
-    if len(set(re.findall(r"\b(?:19|20)\d{2}\b", request))) >= 2:  # explicit year range → fetch the whole span
-        retrieval_limit = max(retrieval_limit, 240)
+    years = sorted({int(y) for y in re.findall(r"\b(?:19|20)\d{2}\b", request)})
+    if len(years) >= 2:
+        # Explicit year range: fetch exactly that many months (newest-first retrieval), so that
+        # trend/KPI text and the chart describe the same window instead of everything on file.
+        retrieval_limit = 12 * (years[-1] - years[0] + 1)
     prepared = prepare_phase2_retrieval(
         raw_request=request, step1_payload=step1,
         retrieve_data=retrieve and override is None,
