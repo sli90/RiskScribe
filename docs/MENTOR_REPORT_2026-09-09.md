@@ -46,3 +46,11 @@ cd riskscribe/frontend && npm ci && node scripts/platform-e2e.mjs
 ## One open question for you
 
 RiskScribe currently receives the raw chat question. Its offline parser accepts the sample questions, but conversational phrasing may not parse. A next step would be to turn the map's detected county and data types into a requirement-style prompt. This is logged as stage P8 in `PLAN.md` and waits for your input.
+
+## Update 2026-09-10
+
+- **New branch `riskscribe-platform-decoration`** = `riskscribe-platform` + your decoration step turned on (`RISKSCRIBE_DECORATE=1`). Each render is restyled by the image model; Preview shows Decorated / Original SVG and offers **Download PNG / SVG**.
+- Fabricio's story-profile commits are integrated. Two follow-ups for him are logged in `PLAN.md` (M10, M11): the trend/KPI window and a verifier rule that rejects the package's own deterministic wording for some infrastructure requests. The wrapper now falls back to the deterministic narrative when the LLM narrative fails verification, so runs no longer error for that reason.
+- Map is now **FLAI-Geo: Geospatial Intelligence** (CIROH icon); precipitation range bug fixed (seed loader), forecast layer instant (cache warmed at start), floodplain file gzipped and only parsed for floodplain questions, sidebar scrolls.
+- Your two demo prompts are in place (map chat example; RiskScribe first sample with a pre-rendered, decorated infographic). Hub card shows a real infographic. Step pages have a light-blue wave background.
+- Dataset check: land cover, rainfall, SVI and flood events bind for all six test counties; river gauges need the live NOAA feed.
