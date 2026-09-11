@@ -30,6 +30,11 @@ test("toPipelineResult maps the land-cover reference run", () => {
   const context = result.storyRoles.find((r) => r.id === "context");
   assert.ok(context);
   assert.equal(context.status, "not_available");
+  assert.equal(
+    result.storyRoles.find((r) => r.id === "source")?.content,
+    "Sources: RiskScribe data snapshot",
+  );
+  assert.ok(result.dataLayers.every((layer) => layer.source === "RiskScribe data snapshot"));
 
   assert.equal(result.scaffold.regions.length, 5);
   assert.ok(result.scaffold.regions.every((r) => r.bound));

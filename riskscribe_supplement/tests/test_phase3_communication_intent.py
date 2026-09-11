@@ -18,7 +18,10 @@ from clearvis.phase3_narrative_llm import (  # noqa: E402
     validate_narrative_plan,
 )
 from clearvis.phase3_step1_entities import build_phase3_step1  # noqa: E402
-from clearvis.phase3_step2_story_spec import build_phase3_step2  # noqa: E402
+from clearvis.phase3_step2_story_spec import (  # noqa: E402
+    build_phase3_step2,
+    source_footer_block,
+)
 
 
 RAIN_REQUIREMENT = (
@@ -206,6 +209,10 @@ class Phase3CommunicationIntentTests(unittest.TestCase):
         action = roles["action"]["blocks"][0]
         self.assertEqual(action["template_id"], "TPL-RAIN-10")
         self.assertNotIn("Each value is paired", " ".join(action["items"]))
+        self.assertEqual(
+            roles["source"]["blocks"][0]["content"],
+            "Sources: FEMA Ready.gov, NOAA/NWS",
+        )
         validate_fact_packet(result["fact_packet"])
 
     def test_rainfall_trend_excludes_incomplete_calendar_years(self) -> None:
@@ -280,6 +287,10 @@ class Phase3CommunicationIntentTests(unittest.TestCase):
         )
         self.assertNotIn("requested", context_text.casefold())
         self.assertNotIn("%", context_text)
+        self.assertEqual(
+            roles["source"]["blocks"][0]["content"],
+            "Sources: CDC/ATSDR SVI",
+        )
         validate_fact_packet(result["fact_packet"])
 
     def test_percentile_kpi_uses_rank_not_share_notation(self) -> None:
@@ -308,6 +319,53 @@ class Phase3CommunicationIntentTests(unittest.TestCase):
             "public_copy_uses_pipeline_language:requested",
         ):
             validate_narrative_plan(plan, result["fact_packet"])
+
+    def test_source_footer_hides_database_table_names(self) -> None:
+        retrieval_payload = {
+            "data_retrieval": {
+                "targets": {
+                    "social_vulnerability_historical": {
+                        "status": "ok",
+                        "records": [{"percentile": 0.86}],
+                        "source": {
+                            "type": "postgres",
+                            "table": "flai.tblsvi",
+                        },
+                    }
+                }
+            }
+        }
+        footer = source_footer_block(
+            retrieval_payload,
+            [{"source_labels": ["CDC/ATSDR SVI"]}],
+        )
+
+        self.assertIsNotNone(footer)
+        self.assertEqual(footer["content"], "Sources: CDC/ATSDR SVI")
+        self.assertNotIn("flai.", footer["content"])
+        self.assertEqual(footer["source_tables"], ["flai.tblsvi"])
+
+    def test_table_only_source_uses_public_safe_fallback(self) -> None:
+        retrieval_payload = {
+            "data_retrieval": {
+                "targets": {
+                    "land_cover_distribution": {
+                        "status": "ok",
+                        "records": [{"category": "Forest"}],
+                        "source": {
+                            "type": "postgres",
+                            "table": "flai.tbllandcover",
+                        },
+                    }
+                }
+            }
+        }
+        footer = source_footer_block(retrieval_payload, [])
+
+        self.assertIsNotNone(footer)
+        self.assertEqual(footer["content"], "Sources: RiskScribe data snapshot")
+        self.assertNotIn("flai.", footer["content"])
+        self.assertEqual(footer["source_tables"], ["flai.tbllandcover"])
 
 
 if __name__ == "__main__":

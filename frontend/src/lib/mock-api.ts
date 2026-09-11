@@ -214,7 +214,7 @@ function buildStory(scenario: Scenario, entities: EntityFields): StoryRole[] {
         label: "Source",
         job: "who says so",
         blockTypes: ["footer"],
-        content: "Sources: flai.tblandcover",
+        content: "Sources: RiskScribe data snapshot",
         status: "bound",
         required: true,
       },

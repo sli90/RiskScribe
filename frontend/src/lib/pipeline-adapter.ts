@@ -70,26 +70,23 @@ function buildEntities(raw: any): EntityFields {
 
 function buildDataLayers(raw: any, entities: EntityFields): DataLayer[] {
   const targets = raw.phase2.data_retrieval.targets ?? {};
-  const roles = raw.step2.story_spec.roles ?? [];
-  let source = "—";
-  for (const role of roles) {
-    for (const block of role.blocks ?? []) {
-      if (block.source_tables) {
-        source = block.source_tables.join(", ");
-      }
-    }
-  }
   return Object.entries(targets).map(([id, target]: [string, any]) => {
     const records = target.records ?? [];
     const status: DataLayer["status"] =
       target.status === "ok" ? "verified" : records.length ? "partial" : "missing";
+    const sourceMetadata = target.source ?? {};
+    const explicitSource =
+      sourceMetadata.display_name ?? sourceMetadata.dataset_name ?? sourceMetadata.dataset;
+    const agencySource = [sourceMetadata.agency, sourceMetadata.system]
+      .filter(Boolean)
+      .join(" ");
     return {
       id,
       name: humaniseWords(id),
       status,
       records: records.length,
       timeCoverage: entities.timeScope,
-      source,
+      source: (explicitSource ?? agencySource) || "RiskScribe data snapshot",
     };
   });
 }
@@ -129,6 +126,16 @@ function firstBlockContent(first: any): string {
 function blockContentItems(block: any): string[] {
   if (!block) return [];
   if (block.block_type === "kpi") return [];
+  if (block.block_type === "footer" && Array.isArray(block.source_tables)) {
+    const publicLabels = [
+      ...(block.data_sources ?? []),
+      ...(block.knowledge_graph_sources ?? []).map((label: string) => `KG: ${label}`),
+      ...(block.guidance_sources ?? []),
+    ].filter((label): label is string => typeof label === "string" && Boolean(label.trim()));
+    return [
+      `Sources: ${publicLabels.length ? publicLabels.join(", ") : "RiskScribe data snapshot"}`,
+    ];
+  }
   if (Array.isArray(block.items)) {
     return block.items
       .filter((item: unknown) => typeof item === "string" && item.trim())

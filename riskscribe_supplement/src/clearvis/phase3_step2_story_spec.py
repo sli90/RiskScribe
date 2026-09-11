@@ -1176,6 +1176,30 @@ def table_sources(payload: dict[str, Any]) -> list[str]:
     return sources
 
 
+def public_retrieval_sources(payload: dict[str, Any]) -> list[str]:
+    """Return user-facing source labels without exposing storage identifiers."""
+
+    sources: list[str] = []
+    for _target_id, target_payload in ok_target_items(payload):
+        source = target_payload.get("source") or {}
+        explicit_label = str(
+            source.get("display_name")
+            or source.get("dataset_name")
+            or source.get("dataset")
+            or ""
+        ).strip()
+        agency = str(source.get("agency") or "").strip()
+        system = str(source.get("system") or "").strip()
+        label = explicit_label or " ".join(
+            item for item in (agency, system) if item
+        )
+        if label and label.casefold() not in {
+            item.casefold() for item in sources
+        }:
+            sources.append(label)
+    return sources
+
+
 def first_record(target_payload: dict[str, Any]) -> dict[str, Any] | None:
     records = target_payload.get("records") or []
     return records[0] if records else None
@@ -2704,6 +2728,7 @@ def source_footer_block(
     action_blocks: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any] | None:
     table_source_labels = table_sources(retrieval_payload)
+    public_data_source_labels = public_retrieval_sources(retrieval_payload)
     guidance_source_labels = list(
         dict.fromkeys(
             str(label)
@@ -2712,7 +2737,10 @@ def source_footer_block(
             if str(label).strip()
         )
     )
-    sources = [*table_source_labels, *guidance_source_labels]
+    sources = [*public_data_source_labels, *guidance_source_labels]
+    used_snapshot_fallback = not sources and bool(table_source_labels)
+    if used_snapshot_fallback:
+        sources = ["RiskScribe data snapshot"]
     if not sources:
         return None
     return {
@@ -2720,7 +2748,9 @@ def source_footer_block(
         "block_type": "footer",
         "content": "Sources: " + ", ".join(sources),
         "source_tables": table_source_labels,
+        "data_sources": public_data_source_labels,
         "guidance_sources": guidance_source_labels,
+        "display_source_fallback": used_snapshot_fallback,
         "provenance_class": "+".join(
             source_class
             for source_class, present in (
