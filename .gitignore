@@ -1,3 +1,4 @@
 .env
 frontend/.env*.local
 frontend/public/renders/
+__pycache__/
