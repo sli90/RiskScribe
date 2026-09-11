@@ -41,3 +41,19 @@ body {
     repeating-linear-gradient(90deg, #172554 0 1px, transparent 1px 28px);
   opacity: 0.16;
 }
+
+/* Subtle water/wave ground for wizard step pages: light blue wash + a
+   repeating wave-line tile, with a soft highlight so the header stays clean. */
+.cv-water {
+  background-color: #f4f8fc;
+  /* Layer order matters: CSS paints the first background-image on top, so the
+     translucent wave tile and highlight must come before the opaque wash or
+     the wash hides them completely. */
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Cpath d='M0,28 C60,13 60,43 120,28 C180,13 180,43 240,28' stroke='%232563eb' stroke-width='2' fill='none' opacity='0.16'/%3E%3Cpath d='M0,64 C60,49 60,79 120,64 C180,49 180,79 240,64' stroke='%232563eb' stroke-width='2' fill='none' opacity='0.13'/%3E%3Cpath d='M0,100 C60,85 60,115 120,100 C180,85 180,115 240,100' stroke='%232563eb' stroke-width='2' fill='none' opacity='0.1'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 1100px 420px at 50% -120px, rgba(37, 99, 235, 0.06), transparent 70%),
+    linear-gradient(180deg, #f4f8fc 0%, #eef4fa 100%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-size: 240px 120px, 100% 520px, 100% 100%;
+  background-position: top left, top center, top left;
+}

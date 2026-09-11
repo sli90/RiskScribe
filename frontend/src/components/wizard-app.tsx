@@ -37,7 +37,7 @@ export function WizardApp() {
   }, [setHandoff]);
 
   return (
-    <div className="flex min-h-full flex-col bg-[#fbfbfa]">
+    <div className="cv-water flex min-h-screen flex-col">
       <AppHeader />
       <div className="flex flex-1">
         <main className="min-w-0 flex-1"><Screen /></main>
