@@ -401,22 +401,62 @@ def retrieve_svi(conn, county: dict[str, Any] | None, limit: int) -> dict[str, A
     rows = fetch_all(
         conn,
         """
-        SELECT s.release_year::int AS release_year,
-               t.theme,
-               v.svivariable AS indicator,
-               s.svivalue::float AS percentile,
-               s.overallnational::float AS overall_national,
-               s.overallstate::float AS overall_state
-        FROM flai.tblsvi s
-        JOIN flai.tclsvithemes t ON t.idsvitheme = s.idsvitheme
-        LEFT JOIN flai.tclsvivariables v ON v.idsvivariable = s.idsvivariable
-        WHERE s.fips_county_code = %s
-        ORDER BY s.release_year DESC, t.theme, v.svivariable NULLS FIRST
+        WITH ranked_svi AS (
+            SELECT s.release_year::int AS release_year,
+                   s.idsvitheme,
+                   s.idsvivariable,
+                   t.theme,
+                   v.svivariable AS indicator,
+                   s.svivalue::float AS percentile,
+                   s.overallnational::float AS overall_national,
+                   s.overallstate::float AS overall_state,
+                   row_number() OVER (
+                       PARTITION BY s.fips_county_code,
+                                    s.release_year,
+                                    s.idsvitheme,
+                                    s.idsvivariable
+                       ORDER BY s.idsvirecord DESC
+                   ) AS duplicate_rank
+            FROM flai.tblsvi s
+            JOIN flai.tclsvithemes t ON t.idsvitheme = s.idsvitheme
+            LEFT JOIN flai.tclsvivariables v ON v.idsvivariable = s.idsvivariable
+            WHERE s.fips_county_code = %s
+        )
+        SELECT release_year,
+               theme,
+               indicator,
+               percentile,
+               overall_national,
+               overall_state
+        FROM ranked_svi
+        WHERE duplicate_rank = 1
+        ORDER BY release_year DESC, theme, indicator NULLS FIRST
         LIMIT %s;
         """,
         (county["fips_county_code"], limit),
     )
+    rows = deduplicate_svi_rows(rows)
     return ok_payload(target_id, rows, source_table="flai.tblsvi", county=county, query_role="svi_theme_and_variable_rows")
+
+
+def deduplicate_svi_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep one row for each logical SVI indicator, preserving query order.
+
+    Postgres performs this deduplication before applying the row limit.  This
+    second pass protects callers when legacy views or test doubles still return
+    duplicate logical rows.  The SQL orders duplicates newest-first, so keeping
+    the first row also keeps the latest loaded value.
+    """
+
+    deduplicated: list[dict[str, Any]] = []
+    seen: set[tuple[Any, Any, Any]] = set()
+    for row in rows:
+        identity = (row.get("release_year"), row.get("theme"), row.get("indicator"))
+        if identity in seen:
+            continue
+        seen.add(identity)
+        deduplicated.append(row)
+    return deduplicated
 
 
 def retrieve_land_cover(conn, county: dict[str, Any] | None, _limit: int) -> dict[str, Any]:

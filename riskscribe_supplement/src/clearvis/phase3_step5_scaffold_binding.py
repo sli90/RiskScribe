@@ -161,10 +161,6 @@ def flatten_story_blocks(step2_payload: dict[str, Any]) -> list[dict[str, Any]]:
 
 
 def content_payload(block: dict[str, Any]) -> Any:
-    if "content" in block:
-        return block.get("content")
-    if "items" in block:
-        return block.get("items")
     payload = {}
     for key in [
         "chart_subtype",
@@ -184,6 +180,19 @@ def content_payload(block: dict[str, Any]) -> Any:
     ]:
         if key in block:
             payload[key] = block.get(key)
+    block_type = str(block.get("block_type") or "")
+    if block_type in {"chart", "secondary_chart", "mini_chart"} and payload:
+        # Chart rendering needs the structured encoding contract.  Step 2 also
+        # adds a human-readable ``content`` evidence summary; returning that
+        # string first used to discard chart_subtype/source_targets and made
+        # Phase 4 silently draw a line chart.
+        if "content" in block:
+            payload["evidence_summary"] = block.get("content")
+        return payload
+    if "content" in block:
+        return block.get("content")
+    if "items" in block:
+        return block.get("items")
     return payload or None
 
 

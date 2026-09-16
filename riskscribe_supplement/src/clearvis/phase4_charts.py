@@ -5098,7 +5098,12 @@ def render_chart(
         )
     if normalized == "alluvial diagram":
         return render_alluvial(binding, rows, target_id, box, style)
-    return render_line(binding, rows, target_id, target, box, style)
+    if normalized in {"line", "line chart", "line graph"}:
+        return render_line(binding, rows, target_id, target, box, style)
+    raise ValueError(
+        f"Unsupported chart subtype {subtype!r} for {binding.get('binding_id')}; "
+        "refusing to silently render it as a line chart."
+    )
 
 
 def _render_coordinate_map(
