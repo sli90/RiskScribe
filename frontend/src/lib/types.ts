@@ -4,6 +4,7 @@ export type PipelineStatus =
   | "parsing"
   | "validated"
   | "story_spec_ready"
+  | "data_missing"
   | "degraded_needs_review"
   | "framework_matched"
   | "variant_matched"
@@ -38,6 +39,18 @@ export interface DataLayer {
   records: number;
   timeCoverage: string;
   source: string;
+}
+
+export interface MissingDataTarget {
+  id: string;
+  label: string;
+  reason: string;
+}
+
+export interface DataAvailability {
+  status: "available" | "missing";
+  message: string;
+  missingTargets: MissingDataTarget[];
 }
 
 export interface ChartSubtype {
@@ -104,6 +117,7 @@ export interface PipelineResult {
   status: PipelineStatus;
   entities: EntityFields;
   dataLayers: DataLayer[];
+  dataAvailability: DataAvailability;
   chartSubtypes: ChartSubtype[];
   selectedChartSubtypeId: string;
   storyRoles: StoryRole[];

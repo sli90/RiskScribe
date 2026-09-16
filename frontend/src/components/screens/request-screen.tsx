@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Loader2, Search } from "lucide-react";
+import { DataMissingNotice } from "@/components/data-missing-notice";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { useWizardStore } from "@/store/wizard-store";
@@ -32,7 +33,7 @@ function Field({
 }
 
 export function RequestScreen() {
-  const { request, setRequest, entities, submitRequest, retrieveData, loading, error, handoff } =
+  const { request, setRequest, entities, result, submitRequest, retrieveData, loading, error, handoff } =
     useWizardStore();
   const [focused, setFocused] = useState(false);
   // Google-style: clicking the bar shows all suggestions; filtering only kicks
@@ -48,6 +49,7 @@ export function RequestScreen() {
   // error is what distinguishes "the offline parser rejected this" from any
   // other error (e.g. a retrieveData failure after entities already exist).
   const parseFailed = Boolean(error) && !entities;
+  const dataMissing = result?.dataAvailability.status === "missing";
 
   const typedWords = request.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const filteredPrompts = typedSinceFocus
@@ -216,6 +218,9 @@ export function RequestScreen() {
                   Read-only — fields do not feed back into the pipeline
                 </span>
               </div>
+              {dataMissing && result && (
+                <DataMissingNotice availability={result.dataAvailability} page="request" />
+              )}
               <div className="grid grid-cols-3 gap-px overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-[#e5e7eb]">
                 <Field label="Topic" value={entities.topic} />
                 <Field label="Location" value={entities.location} />
@@ -232,7 +237,7 @@ export function RequestScreen() {
                   className="flex items-center gap-2 rounded-lg bg-[#2563eb] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(37,99,235,.35)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-                  Continue to Data <span>→</span>
+                  {dataMissing ? "Review missing data" : "Continue to Data"} <span>→</span>
                 </button>
               </div>
             </div>

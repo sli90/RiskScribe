@@ -483,19 +483,37 @@ export async function runPipeline(
 
   if (missingRequired) {
     return {
-      status: "degraded_needs_review",
+      status: "data_missing",
       entities,
       dataLayers,
-      chartSubtypes,
-      selectedChartSubtypeId: selectedChart.id,
-      storyRoles,
-      targetProfile,
+      dataAvailability: {
+        status: "missing",
+        message: "The database does not contain all records required for this request.",
+        missingTargets: dataLayers
+          .filter((layer) => layer.status === "missing")
+          .map((layer) => ({
+            id: layer.id,
+            label: layer.name,
+            reason: "No records are available for this request.",
+          })),
+      },
+      chartSubtypes: [],
+      selectedChartSubtypeId: "",
+      storyRoles: [],
+      targetProfile: {
+        visual_to_text: 0,
+        count_chart: 0,
+        count_text: 0,
+        has_map: 0,
+        has_kpi: 0,
+        has_footer: 0,
+      },
       frameworks: [],
       selectedFrameworkId: "",
       variants: [],
       selectedVariantId: "",
       scaffold: { regions: [], warnings: ["Required data layer is missing."], coverageOk: false },
-      rawDebug: { scenario, overrides, note: "degraded — layout steps skipped" },
+      rawDebug: { scenario, overrides, note: "data missing — generation stopped before story creation" },
     };
   }
 
@@ -513,6 +531,11 @@ export async function runPipeline(
     status,
     entities,
     dataLayers,
+    dataAvailability: {
+      status: "available",
+      message: "The required data is available.",
+      missingTargets: [],
+    },
     chartSubtypes,
     selectedChartSubtypeId: selectedChart.id,
     storyRoles,

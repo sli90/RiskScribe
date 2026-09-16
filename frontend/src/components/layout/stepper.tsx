@@ -5,12 +5,14 @@ import { WIZARD_STEPS, type WizardStepId } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
 import { Check, Lock } from "lucide-react";
 
-const LOCKABLE_STEPS: WizardStepId[] = ["layout", "preview"];
+const DEGRADED_LOCKABLE_STEPS: WizardStepId[] = ["layout", "preview"];
+const DATA_MISSING_LOCKABLE_STEPS: WizardStepId[] = ["story", "layout", "preview"];
 
 export function Stepper() {
   const { currentStep, maxReachedIndex, goToStep, result } = useWizardStore();
   const currentIndex = WIZARD_STEPS.findIndex((s) => s.id === currentStep);
   const degraded = result?.status === "degraded_needs_review";
+  const dataMissing = result?.dataAvailability.status === "missing";
 
   return (
     <ol aria-label="Workflow steps" className="flex items-center gap-1.5">
@@ -18,13 +20,20 @@ export function Stepper() {
         const isDone = index < currentIndex;
         const isCurrent = step.id === currentStep;
         const isReachable = index <= maxReachedIndex;
-        const isLocked = degraded && LOCKABLE_STEPS.includes(step.id);
+        const isLocked = dataMissing
+          ? DATA_MISSING_LOCKABLE_STEPS.includes(step.id)
+          : Boolean(degraded && DEGRADED_LOCKABLE_STEPS.includes(step.id));
 
         return (
           <li key={step.id} className="flex items-center gap-1.5">
             <button
               type="button"
-              disabled={!isReachable && !isCurrent}
+              disabled={isLocked || (!isReachable && !isCurrent)}
+              aria-label={
+                isLocked
+                  ? `${step.label} — locked because ${dataMissing ? "required data is missing" : "the run needs review"}`
+                  : step.label
+              }
               onClick={() => goToStep(step.id)}
               className={cn(
                 "flex items-center gap-1.5 rounded-full py-[6px] pl-[6px] text-[11px] font-semibold tracking-[0.05em] uppercase transition-colors",

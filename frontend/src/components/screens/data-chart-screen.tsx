@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Lock } from "lucide-react";
+import { DataMissingNotice } from "@/components/data-missing-notice";
 import { cn, withBase } from "@/lib/utils";
 import type { ChartSubtype, DataLayer } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
@@ -101,6 +102,7 @@ function DataStep() {
   if (!result) return null;
 
   const degraded = result.status === "degraded_needs_review";
+  const dataMissing = result.dataAvailability.status === "missing";
   const verified = result.dataLayers.filter((l) => l.status === "verified").length;
   const partial = result.dataLayers.filter((l) => l.status === "partial").length;
   const missing = result.dataLayers.filter((l) => l.status === "missing").length;
@@ -132,7 +134,13 @@ function DataStep() {
         </div>
       </div>
 
-      {degraded ? <DegradedBanner warnings={result.scaffold.warnings} /> : <div className="cv-perforation" />}
+      {dataMissing ? (
+        <DataMissingNotice availability={result.dataAvailability} page="data" />
+      ) : degraded ? (
+        <DegradedBanner warnings={result.scaffold.warnings} />
+      ) : (
+        <div className="cv-perforation" />
+      )}
 
       <div className="overflow-hidden rounded-[10px] border border-[#e5e7eb] bg-white shadow-[0_1px_3px_rgba(17,24,39,.05)]">
         <div className="grid grid-cols-[2.2fr_1.1fr_1fr_.8fr_1.3fr] border-b border-[#e5e7eb] px-6 py-[11px]">
@@ -158,9 +166,11 @@ function DataStep() {
 
       <div className="flex items-center justify-between">
         <span className="text-xs text-gray-400">
-          {degraded
-            ? "Chart and Story remain inspectable; Layout & Preview are locked in the step bar above."
-            : "Retrieved data is read-only — facts are immutable through the pipeline."}
+          {dataMissing
+            ? "Page 3 will halt generation; later workflow pages remain locked."
+            : degraded
+              ? "Chart and Story remain inspectable; Layout & Preview are locked in the step bar above."
+              : "Retrieved data is read-only — facts are immutable through the pipeline."}
         </span>
         <button
           type="button"
@@ -168,7 +178,8 @@ function DataStep() {
           disabled={loading}
           className="flex items-center gap-2 rounded-lg bg-[#2563eb] px-[26px] py-[11px] text-sm font-semibold text-white shadow-[0_2px_6px_rgba(37,99,235,.35)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
         >
-          {degraded ? "Inspect Chart" : "Continue to Chart"} <span>→</span>
+          {dataMissing ? "Review stop on Page 3" : degraded ? "Inspect Chart" : "Continue to Chart"}{" "}
+          <span>→</span>
         </button>
       </div>
     </div>
@@ -296,8 +307,39 @@ function ChartCard({
 }
 
 function ChartStep() {
-  const { result, loading, selectChart, goNext } = useWizardStore();
+  const { result, loading, selectChart, goNext, goBack, error } = useWizardStore();
   if (!result) return null;
+  if (result.dataAvailability.status === "missing") {
+    return (
+      <div className="mx-auto flex max-w-[1040px] flex-col gap-5 px-10 pt-[38px] pb-[52px]">
+        <div className="flex items-center gap-[18px]">
+          <span className="font-serif text-[60px] leading-none font-light text-[#172554] opacity-[0.14]">
+            03
+          </span>
+          <div className="flex flex-col gap-1">
+            <h1 className="font-serif text-[29px] font-semibold tracking-[-0.01em] text-[#172554]">
+              Chart generation
+            </h1>
+            <p className="text-[13px] text-gray-500">
+              The workflow stops here when its evidence cannot be retrieved.
+            </p>
+          </div>
+        </div>
+        <div className="cv-perforation" />
+        <DataMissingNotice availability={result.dataAvailability} page="chart" />
+        {error && <p className="text-sm text-[#b91c1c]">{error}</p>}
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={goBack}
+            className="rounded-lg border border-[#d1d5db] bg-white px-[22px] py-[10px] text-sm font-semibold text-[#172554] hover:bg-[#f3f4f6]"
+          >
+            ← Back to Data
+          </button>
+        </div>
+      </div>
+    );
+  }
   const sorted = [...result.chartSubtypes].sort((a, b) => a.rank - b.rank);
 
   return (

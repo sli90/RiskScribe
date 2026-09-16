@@ -1,6 +1,7 @@
 // Relative imports only (no "@/") so this can run under plain `node --test`.
 import type {
   ChartSubtype,
+  DataAvailability,
   DataLayer,
   EntityFields,
   FrameworkCandidate,
@@ -68,12 +69,48 @@ function buildEntities(raw: any): EntityFields {
   };
 }
 
-function buildDataLayers(raw: any, entities: EntityFields): DataLayer[] {
-  const targets = raw.phase2.data_retrieval.targets ?? {};
-  return Object.entries(targets).map(([id, target]: [string, any]) => {
-    const records = target.records ?? [];
+function buildDataLayers(
+  raw: any,
+  entities: EntityFields,
+  availability: DataAvailability,
+): DataLayer[] {
+  const targets = raw.phase2?.data_retrieval?.targets ?? {};
+  const retrievalPlan = raw.phase2?.retrieval_plan ?? [];
+  const planById = new Map<string, any>(
+    retrievalPlan
+      .filter((item: any) => item?.target_id)
+      .map((item: any) => [String(item.target_id), item]),
+  );
+  const missingById = new Map(availability.missingTargets.map((target) => [target.id, target]));
+  const targetIds = new Set<string>([
+    ...planById.keys(),
+    ...Object.keys(targets),
+    ...missingById.keys(),
+  ]);
+
+  return [...targetIds].map((id) => {
+    const target = targets[id] ?? {};
+    const plan = planById.get(id) ?? {};
+    const missingTarget = missingById.get(id);
+    const records = Array.isArray(target.records) ? target.records : [];
+    const validEmptyResult = [
+      "historical_event_record",
+      "spatial_asset_inventory",
+      "spatial_hazard_layer",
+    ].includes(plan.retrieval_kind);
+    const confirmedMissing = [
+      "not_available",
+      "unavailable",
+      "no_records",
+      "county_not_found",
+      "no_location",
+    ].includes(target.status);
     const status: DataLayer["status"] =
-      target.status === "ok" ? "verified" : records.length ? "partial" : "missing";
+      target.status === "ok" && (records.length || validEmptyResult)
+        ? "verified"
+        : missingTarget || confirmedMissing || (target.status === "ok" && !records.length)
+          ? "missing"
+          : "partial";
     const sourceMetadata = target.source ?? {};
     const explicitSource =
       sourceMetadata.display_name ?? sourceMetadata.dataset_name ?? sourceMetadata.dataset;
@@ -82,7 +119,7 @@ function buildDataLayers(raw: any, entities: EntityFields): DataLayer[] {
       .join(" ");
     return {
       id,
-      name: humaniseWords(id),
+      name: String(target.label ?? plan.label ?? missingTarget?.label ?? humaniseWords(id)),
       status,
       records: records.length,
       timeCoverage: entities.timeScope,
@@ -91,8 +128,30 @@ function buildDataLayers(raw: any, entities: EntityFields): DataLayer[] {
   });
 }
 
+function buildDataAvailability(raw: any): DataAvailability {
+  const availability = raw.data_availability ?? {};
+  const missingTargets = (availability.missing_targets ?? []).map((target: any) => ({
+    id: String(target.id ?? "unknown"),
+    label: String(target.label ?? humaniseWords(String(target.id ?? "unknown"))),
+    reason: String(target.reason ?? "Required records are not available in the database."),
+  }));
+  const missing = availability.status === "missing" || raw.status === "data_missing";
+
+  return {
+    status: missing ? "missing" : "available",
+    message: String(
+      availability.message ??
+        (missing
+          ? "The database does not contain all records required for this request."
+          : "The required data is available."),
+    ),
+    missingTargets,
+  };
+}
+
 function buildCharts(raw: any): { chartSubtypes: ChartSubtype[]; selectedChartSubtypeId: string } {
-  const subtypes = raw.phase2.chart_selection.recommended_subtypes ?? [];
+  const chartSelection = raw.phase2?.chart_selection ?? {};
+  const subtypes = chartSelection.recommended_subtypes ?? [];
   const chartSubtypes: ChartSubtype[] = subtypes.map((s: any) => ({
     id: s.subtype,
     label: s.subtype,
@@ -101,7 +160,7 @@ function buildCharts(raw: any): { chartSubtypes: ChartSubtype[]; selectedChartSu
     reason: s.reason,
   }));
   const selected =
-    raw.phase2.chart_selection.selected_subtype?.subtype ??
+    chartSelection.selected_subtype?.subtype ??
     subtypes.find((s: any) => s.rank === 1)?.subtype ??
     chartSubtypes[0]?.id ??
     "";
@@ -146,7 +205,7 @@ function blockContentItems(block: any): string[] {
 }
 
 function buildStoryRoles(raw: any): StoryRole[] {
-    const roles = raw.step2.story_spec.roles ?? [];
+  const roles = raw.step2?.story_spec?.roles ?? [];
   return roles.map((role: any) => {
     const blocks = role.blocks ?? [];
     const first = blocks[0];
@@ -180,7 +239,17 @@ function buildStoryRoles(raw: any): StoryRole[] {
 }
 
 function buildTargetProfile(raw: any): TargetProfile {
-  const tp = raw.step2.target_profile;
+  const tp = raw.step2?.target_profile;
+  if (!tp) {
+    return {
+      visual_to_text: 0,
+      count_chart: 0,
+      count_text: 0,
+      has_map: 0,
+      has_kpi: 0,
+      has_footer: 0,
+    };
+  }
   return {
     visual_to_text: tp.continuous.visual_to_text.raw_value,
     count_chart: tp.continuous.count_chart.raw_value,
@@ -271,7 +340,8 @@ function buildScaffold(raw: any): { regions: VisualRegion[]; warnings: string[];
 
 export function toPipelineResult(raw: any): PipelineResult {
   const entities = buildEntities(raw);
-  const dataLayers = buildDataLayers(raw, entities);
+  const dataAvailability = buildDataAvailability(raw);
+  const dataLayers = buildDataLayers(raw, entities, dataAvailability);
   const { chartSubtypes, selectedChartSubtypeId } = buildCharts(raw);
   const storyRoles = buildStoryRoles(raw);
   const targetProfile = buildTargetProfile(raw);
@@ -282,7 +352,14 @@ export function toPipelineResult(raw: any): PipelineResult {
   let selectedVariantId = "";
   let scaffold = { regions: [] as VisualRegion[], warnings: [] as string[], coverageOk: false };
 
-  if (raw.step3) {
+  if (dataAvailability.status === "missing") {
+    scaffold.warnings = [
+      dataAvailability.message,
+      ...dataAvailability.missingTargets.map(
+        (target) => `${target.label}: ${target.reason}`,
+      ),
+    ];
+  } else if (raw.step3) {
     ({ frameworks, selectedFrameworkId } = buildFrameworks(raw));
     ({ variants, selectedVariantId } = buildVariants(raw));
     scaffold = buildScaffold(raw);
@@ -299,6 +376,7 @@ export function toPipelineResult(raw: any): PipelineResult {
     status: raw.status as PipelineStatus,
     entities,
     dataLayers,
+    dataAvailability,
     chartSubtypes,
     selectedChartSubtypeId,
     storyRoles,

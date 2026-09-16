@@ -12,6 +12,7 @@ test("toPipelineResult maps the land-cover reference run", () => {
   const result = toPipelineResult(raw);
 
   assert.equal(result.status, "scaffold_bound");
+  assert.equal(result.dataAvailability.status, "available");
 
   assert.equal(result.chartSubtypes.length, 3);
   const treemap = result.chartSubtypes.find((c) => c.label === "Treemap");
@@ -39,6 +40,131 @@ test("toPipelineResult maps the land-cover reference run", () => {
   assert.equal(result.scaffold.regions.length, 5);
   assert.ok(result.scaffold.regions.every((r) => r.bound));
   assert.equal(result.scaffold.coverageOk, true);
+});
+
+test("toPipelineResult safely maps an early data-missing stop", () => {
+  const missing = JSON.parse(JSON.stringify(raw));
+  missing.status = "data_missing";
+  missing.data_availability = {
+    status: "missing",
+    message: "Required rainfall records are not available.",
+    missing_targets: [
+      {
+        id: "rainfall_monthly",
+        label: "Monthly rainfall",
+        reason: "The requested year is outside database coverage.",
+      },
+    ],
+  };
+  missing.phase2.retrieval_plan = [
+    {
+      target_id: "rainfall_monthly",
+      label: "Monthly rainfall",
+      retrieval_kind: "historical_observation",
+      priority: 1,
+    },
+  ];
+  missing.phase2.data_retrieval.targets = {
+    rainfall_monthly: {
+      status: "not_available",
+      records: [],
+      source: { display_name: "Monthly rainfall" },
+    },
+  };
+  delete missing.step2;
+  delete missing.step3;
+  delete missing.step4;
+  delete missing.step45;
+  delete missing.step5;
+
+  const result = toPipelineResult(missing);
+
+  assert.equal(result.status, "data_missing");
+  assert.equal(result.dataAvailability.status, "missing");
+  assert.deepEqual(result.dataAvailability.missingTargets, [
+    {
+      id: "rainfall_monthly",
+      label: "Monthly rainfall",
+      reason: "The requested year is outside database coverage.",
+    },
+  ]);
+  assert.equal(result.dataLayers[0].status, "missing");
+  assert.deepEqual(result.storyRoles, []);
+  assert.deepEqual(result.frameworks, []);
+  assert.deepEqual(result.variants, []);
+  assert.deepEqual(result.scaffold.regions, []);
+  assert.equal(result.scaffold.coverageOk, false);
+});
+
+test("toPipelineResult does not label a connection error as absent data", () => {
+  const transient = JSON.parse(JSON.stringify(raw));
+  transient.phase2.retrieval_plan = [
+    {
+      target_id: "rainfall_monthly",
+      label: "Monthly rainfall",
+      retrieval_kind: "historical_observation",
+      priority: 1,
+    },
+  ];
+  transient.phase2.data_retrieval.targets = {
+    rainfall_monthly: { status: "connection_error", records: [] },
+  };
+
+  const result = toPipelineResult(transient);
+
+  assert.equal(result.dataAvailability.status, "available");
+  assert.equal(result.dataLayers[0].status, "partial");
+});
+
+test("toPipelineResult keeps a missing row when retrieval omitted the planned target", () => {
+  const missing = JSON.parse(JSON.stringify(raw));
+  const targetId = missing.phase2.retrieval_plan[0].target_id;
+  missing.status = "data_missing";
+  missing.data_availability = {
+    status: "missing",
+    message: "A required target was not returned.",
+    missing_targets: [
+      {
+        id: targetId,
+        label: "Land Cover Distribution",
+        reason: "No retrieval result was returned for this required data.",
+      },
+    ],
+  };
+  missing.phase2.data_retrieval.targets = {};
+  delete missing.step2;
+  delete missing.step3;
+  delete missing.step4;
+  delete missing.step45;
+  delete missing.step5;
+
+  const result = toPipelineResult(missing);
+
+  assert.equal(result.dataLayers.length, 1);
+  assert.equal(result.dataLayers[0].name, "Land Cover Distribution");
+  assert.equal(result.dataLayers[0].status, "missing");
+  assert.equal(result.dataLayers[0].records, 0);
+});
+
+test("toPipelineResult treats a verified zero-event result as available", () => {
+  const zeroEvents = JSON.parse(JSON.stringify(raw));
+  zeroEvents.phase2.retrieval_plan = [
+    {
+      target_id: "flood_history",
+      label: "Flood History",
+      retrieval_kind: "historical_event_record",
+      priority: 1,
+    },
+  ];
+  zeroEvents.phase2.data_retrieval.targets = {
+    flood_history: { status: "ok", records: [] },
+  };
+
+  const result = toPipelineResult(zeroEvents);
+
+  assert.equal(result.dataAvailability.status, "available");
+  assert.equal(result.dataLayers[0].status, "verified");
+  assert.equal(result.dataLayers[0].records, 0);
 });
 
 test("toPipelineResult preserves every bound context and action item", () => {

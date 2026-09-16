@@ -2,6 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { Loader2 } from "lucide-react";
+import { DEMO_RENDERS } from "@/lib/demo-renders";
+import {
+  findMatchingPreGeneratedRender,
+  resolveRenderStrategy,
+} from "@/lib/render-policy";
 import { cn } from "@/lib/utils";
 import type { PipelineResult, VisualRegion } from "@/lib/types";
 import { useWizardStore } from "@/store/wizard-store";
@@ -339,6 +344,9 @@ export function PreviewScreen() {
     decoratedUrl,
     renderStartedAt,
     error,
+    request,
+    liveGenerationEnabled,
+    setLiveGenerationEnabled,
   } = useWizardStore();
   const [approvedClicked, setApprovedClicked] = useState(false);
   // a finished or in-flight render implies the preview was approved
@@ -355,6 +363,21 @@ export function PreviewScreen() {
   const variant = result.variants.find((v) => v.id === result.selectedVariantId);
   const verified = result.dataLayers.filter((d) => d.status === "verified").length;
   const total = result.dataLayers.length;
+  const preGeneratedRender = findMatchingPreGeneratedRender(request, result, DEMO_RENDERS);
+  const renderStrategy = resolveRenderStrategy(
+    liveGenerationEnabled,
+    Boolean(preGeneratedRender),
+  );
+  const renderBlocked = renderStrategy === "blocked";
+  const renderButtonLabel = liveGenerationEnabled
+    ? renderUrl
+      ? "Re-render live infographic"
+      : "Generate live infographic"
+    : renderBlocked
+      ? "No pre-generated result available"
+      : renderUrl
+        ? "Reload pre-generated infographic"
+        : "Show pre-generated infographic";
 
   return (
     <div className="mx-auto grid max-w-[1240px] grid-cols-[1.3fr_1fr] items-start gap-9 px-10 pt-[38px] pb-14">
@@ -447,6 +470,49 @@ export function PreviewScreen() {
           </>
         ) : (
           <>
+            <div
+              className={cn(
+                "rounded-[10px] border bg-white p-5 shadow-[0_1px_3px_rgba(17,24,39,.05)]",
+                liveGenerationEnabled ? "border-[#93c5fd]" : "border-[#e5e7eb]",
+              )}
+            >
+              <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col gap-1">
+                  <span className="font-serif text-[15px] font-semibold text-[#172554]">
+                    Real-time generation
+                  </span>
+                  <span className="text-[12.5px] font-semibold text-gray-600">
+                    {liveGenerationEnabled ? "On — generate and decorate now" : "Off — presentation mode"}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={liveGenerationEnabled}
+                  aria-label="Real-time infographic generation"
+                  onClick={() => setLiveGenerationEnabled(!liveGenerationEnabled)}
+                  disabled={rendering}
+                  className={cn(
+                    "relative h-6 w-11 shrink-0 rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563eb] disabled:cursor-not-allowed disabled:opacity-50",
+                    liveGenerationEnabled ? "bg-[#2563eb]" : "bg-gray-300",
+                  )}
+                >
+                  <span
+                    className={cn(
+                      "absolute top-[3px] left-[3px] h-[18px] w-[18px] rounded-full bg-white shadow-sm transition-transform",
+                      liveGenerationEnabled && "translate-x-5",
+                    )}
+                  />
+                </button>
+              </div>
+              <p className="mt-3 border-t border-[#f3f4f6] pt-3 text-[11.5px] leading-[1.5] text-gray-500">
+                {liveGenerationEnabled
+                  ? "Runs the renderer and the decoration step on demand. Keep this tab open for about 3–4 minutes."
+                  : preGeneratedRender
+                    ? "Uses the matching pre-generated result and makes no live generation call."
+                    : "No matching pre-generated result is available. Turn this on to create one now."}
+              </p>
+            </div>
             <InspectorCard
               chartLabel={chart ? `${chart.label} · score ${chart.score}` : "—"}
               frameworkLabel={framework ? `${framework.name} · ${matchScore(framework.distance)}% match` : "—"}
@@ -464,13 +530,17 @@ export function PreviewScreen() {
                   <button
                     type="button"
                     onClick={renderInfographic}
-                    disabled={loading}
+                    disabled={loading || renderBlocked}
                     className="flex items-center justify-center gap-2 rounded-lg bg-[#2563eb] px-4 py-[13px] text-[14.5px] font-bold text-white shadow-[0_2px_8px_rgba(37,99,235,.4)] hover:bg-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-50"
                   >
-                    {renderUrl ? "Re-render infographic" : "Generate infographic"}
+                    {renderButtonLabel}
                   </button>
                   <p className="text-center text-[11.5px] text-gray-400">
-                    Rendering takes a few minutes (LLM decoration)
+                    {liveGenerationEnabled
+                      ? "Live rendering includes the LLM decoration step."
+                      : renderBlocked
+                        ? "Enable real-time generation to continue."
+                        : "Presentation mode uses the pre-generated decorated result."}
                   </p>
                   {error && <p className="text-center text-xs text-red-600">{error}</p>}
                 </>
