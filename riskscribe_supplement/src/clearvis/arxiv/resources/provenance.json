@@ -1,0 +1,62 @@
+{
+  "font_license": "fonts/LICENSE_DEJAVU",
+  "integration_adaptations": [
+    "Removed grammar generation and all grammar search switches from the engine; reference-only finite search.",
+    "Moved bundled DejaVu fonts under package resources.",
+    "Raw and resolved schemas allow urn:riskscribe:user-supplied: source receipts; these are not claims of independently verified HTTPS data.",
+    "Question descriptions now describe runtime user intake instead of fixture catalog pairing.",
+    "Workflow validates arbitrary frozen manifests without importing development-only absolute paths, credentials, or question catalog.",
+    "Escape arbitrary content IDs when serializing SVG attributes; IDs and reference bindings remain exact in metadata.",
+    "Optional PNG exports preserve the native declared canvas dimensions; display scaling is left to the UI.",
+    "Removed trailing spaces from two font license lines without changing its wording."
+  ],
+  "package_resource_sha256": {
+    "evidence/nasa_global.csv": "a7b1939db2e7e484c798e925e0f07f8184356c52ac0e7ce264adcd0f25e81253",
+    "evidence/nasa_zonal.csv": "aed658e38791951f46f5d5a84554ba4f71e4fb5b569f90715429a261f40b8e21",
+    "evidence/noaa_ch4.csv": "300060bad1b895ebb37ef3caab71ca934b4395d06a6f7bab196443de9c41cd71",
+    "evidence/noaa_co2.csv": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+    "evidence/noaa_n2o.csv": "99c9bee98ea209c91c9d4c86700748d557903edc6aeb2c01af4830889fe93c17",
+    "evidence/noaa_precip.csv": "372e96ce044cefc52c333449438cbcfd4c4fed61d76d9730d3580b5d7ef26138",
+    "evidence/research_cases.json": "11e1cff5e3038b749983bda623877714a376000390ba8cbfc4bbaf098c44135f",
+    "evidence/source_catalog.json": "27335b9d74d095944bf2e9da91531b4d76e23265fc650f3bf338e88115f9b1f8",
+    "evidence/wb_forest.json": "ba765724c077cd0857637a2a61f3b761bbd976c9968a4c0341e2ab9a1622c1cb",
+    "evidence/wb_population.json": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+    "fonts/DejaVuSans-Bold.ttf": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+    "fonts/DejaVuSans.ttf": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "fonts/LICENSE_DEJAVU": "a6ed0d41ebee3ca53d22f4d55be20d64291a4f5fa8e303468839993343a830eb",
+    "manifest.schema.json": "5490ba19a8f473e672cd792c7ee3ccdf5b45620fb7d269db1cf7ab4631e7c516",
+    "reference_templates.audit.json": "b1243c0f8c7feb3d66e59361fda470eff75c77ddecc115132c57ec259d0f1bab",
+    "reference_templates.json.gz": "9ebf2a9d6687746334f2d4c34209db9929634cb1ce9378ceccb8bd7ac6436d2e",
+    "resolved_manifest.schema.json": "f103cf48baa5820996d864f58a7773cd01330c6abef5ed56ea91d5139cdc828a",
+    "storytelling_references.json": "92b04b767ad515a09f6b6f34a5a2c351527b851e95399170020994304eb9f957"
+  },
+  "reference_bank": {
+    "artwork_included": false,
+    "compiled_templates": 1519,
+    "compiler_audit": "reference_templates.audit.json",
+    "compression": "gzip level 9, mtime 0; decompression reproduces original bytes",
+    "original_byte_sha256": "d5a9c9b978c578dd21036340f8c75682a1a4d224c1977884b9b4de10d6507d29",
+    "source_references": 1510
+  },
+  "research_source_license": "No separate license supplied with the user-owned research method; existing repository license remains unchanged.",
+  "runtime_external_files_required": false,
+  "schema_version": "1.0",
+  "source_files_sha256": {
+    "Step1_content_manifest/manifest.schema.json": "0fd482e04400996a5e54de00d5a133640715b26d16cf9fe98402d5cae99673ac",
+    "Step2_chart_selection/resolved_manifest.schema.json": "b9f47342a785203685139793ae5aa05ae158290aed3e3aaf88bf0bfcccd352cd",
+    "Step3_reference_templates/outputs/reference_templates.audit.json": "b1243c0f8c7feb3d66e59361fda470eff75c77ddecc115132c57ec259d0f1bab",
+    "Step3_reference_templates/outputs/reference_templates.json": "d5a9c9b978c578dd21036340f8c75682a1a4d224c1977884b9b4de10d6507d29",
+    "input_cases/storytelling_references.json": "92b04b767ad515a09f6b6f34a5a2c351527b851e95399170020994304eb9f957",
+    "shared/assets/fonts/DejaVuSans-Bold.ttf": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+    "shared/assets/fonts/DejaVuSans.ttf": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "shared/assets/fonts/LICENSE_DEJAVU": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+    "shared/riskscribe_layout/__init__.py": "0ec1336643fe872462487c3df7623b3a701ecb4664a9111464ba843b7175ba7f",
+    "shared/riskscribe_layout/chart_selection.py": "8876ff5c3c6dfbd31a32301502d6646fd4da7a6e761cc856c944436093907cfb",
+    "shared/riskscribe_layout/engine.py": "ff62ac1b96f786709a4a8cd70443fc6da74d362860954b85992b986aafe29528",
+    "shared/riskscribe_layout/render.py": "d7f260441786cdeb6c31e048fd55c8eb53a494d90511a3c5840152b3ebefef07",
+    "shared/riskscribe_layout/templates.py": "d2d2cd30c8709a74411483697880b5466b17b0fb8189b9717d22164550927145",
+    "shared/riskscribe_layout/typography.py": "f59a024d15b380dfa8123100f31ecdc3fa169b03e7325983d3bbccc261c45be2",
+    "shared/story_contract.py": "eb4adc9b67e934ca17e69ef7b98ea8e2e357d3ce4f43af9925770fa4465435de"
+  },
+  "source_revision": "RiskScribe arXiv method v7, title-and-content-only, 2026-11-28"
+}

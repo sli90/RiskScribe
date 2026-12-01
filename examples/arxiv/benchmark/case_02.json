@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_02",
+  "requirement": "Use two chart boxes and four text boxes to distinguish methane concentration from differences between consecutive annual means in 2015-2024. Keep ppb units and the separate NOAA growth-rate definition explicit. Output canvas: 1600 x 1200 pixels (landscape); no automatic canvas enlargement.",
+  "title": "Methane level and annual change answer different questions",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2014-2024 source values; 2015-2024 display",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1600,
+    "height": 1200,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "evidence",
+      "chart2"
+    ],
+    "context": [
+      "context",
+      "growth_definition"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "level_versus_change",
+    "style_name": "Level versus change",
+    "communication_goal": "Separate the amount present from a difference between adjacent annual means.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 4
+    },
+    "reading_sequence": [
+      "chart1",
+      "evidence",
+      "context",
+      "chart2",
+      "growth_definition",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "chart1",
+        "purpose": "Establish the annual methane level."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Anchor both views in the same endpoint."
+      },
+      {
+        "item_id": "context",
+        "purpose": "Differentiate the two statistical quantities."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Compare differences between adjacent annual means."
+      },
+      {
+        "item_id": "growth_definition",
+        "purpose": "Prevent conflating two source statistics."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Preserve the statistical definition in reuse."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_title_end_1",
+      "item_id": "evidence",
+      "field": "title",
+      "fact_key": "end",
+      "value": 1929.47,
+      "formatted_value": "1929.47",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "c0da382ffc700ffaeb26b5287f25f9f078d70a3a8ca0af69ef9664a3371e0413"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_end_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "end",
+      "value": 1929.47,
+      "formatted_value": "1929.47",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "c0da382ffc700ffaeb26b5287f25f9f078d70a3a8ca0af69ef9664a3371e0413"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_last_change_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "last_change",
+      "value": 8.01,
+      "formatted_value": "8.01",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "4316614969b593ef17f79af0796cac6d85f8ec4a8c08dc3b7cbbc3b39a34c919"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_peak_4",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "peak",
+      "value": 16.16,
+      "formatted_value": "16.16",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "max",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "4316614969b593ef17f79af0796cac6d85f8ec4a8c08dc3b7cbbc3b39a34c919"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global methane concentration (ppb)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppb"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 1834.19
+          },
+          {
+            "year": 2016,
+            "value": 1843.19
+          },
+          {
+            "year": 2017,
+            "value": 1849.62
+          },
+          {
+            "year": 2018,
+            "value": 1857.33
+          },
+          {
+            "year": 2019,
+            "value": 1866.63
+          },
+          {
+            "year": 2020,
+            "value": 1878.78
+          },
+          {
+            "year": 2021,
+            "value": 1894.85
+          },
+          {
+            "year": 2022,
+            "value": 1911.01
+          },
+          {
+            "year": 2023,
+            "value": 1921.46
+          },
+          {
+            "year": 2024,
+            "value": 1929.47
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select every year 2015-2024.",
+      "table_sha256": "c0da382ffc700ffaeb26b5287f25f9f078d70a3a8ca0af69ef9664a3371e0413",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Methane reached 1929.47 ppb",
+      "text": "The 2024 annual mean was 1929.47 ppb, 8.01 ppb above 2023. The largest adjacent-year difference displayed for 2015-2024 was 16.16 ppb."
+    },
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "One concentration record, two questions",
+      "text": "The level describes methane present in dry air. The adjacent-year difference asks how much that annual mean changed. Both quantities use ppb, but they describe different comparisons."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Change in annual mean methane (ppb)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppb difference"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 11.61
+          },
+          {
+            "year": 2016,
+            "value": 9.0
+          },
+          {
+            "year": 2017,
+            "value": 6.43
+          },
+          {
+            "year": 2018,
+            "value": 7.71
+          },
+          {
+            "year": 2019,
+            "value": 9.3
+          },
+          {
+            "year": 2020,
+            "value": 12.15
+          },
+          {
+            "year": 2021,
+            "value": 16.07
+          },
+          {
+            "year": 2022,
+            "value": 16.16
+          },
+          {
+            "year": 2023,
+            "value": 10.45
+          },
+          {
+            "year": 2024,
+            "value": 8.01
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "analytical_intent": {
+        "task": "deviation",
+        "basis": "Compare signed differences from a declared reference, retaining zero and negative values; differences are not parts of a whole."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "For each year y, calculate mean[y]-mean[y-1]. This differs from NOAA's separately estimated within-year growth rate.",
+      "table_sha256": "4316614969b593ef17f79af0796cac6d85f8ec4a8c08dc3b7cbbc3b39a34c919",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "growth_definition",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "An annual-mean difference is not NOAA’s growth estimate",
+      "text": "Here each difference subtracts the preceding calendar-year mean. NOAA also publishes a separately estimated within-year growth statistic; the displayed differences do not reproduce that statistic."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Keep the definition next to the difference",
+      "text": "When sharing the change view, call it a difference between consecutive annual means. Use the level view to discuss atmospheric concentration; neither view directly measures annual emissions."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_ch4",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_ch4.csv",
+      "sha256": "300060bad1b895ebb37ef3caab71ca934b4395d06a6f7bab196443de9c41cd71",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"ae2-660a7dba58c6c\"",
+        "Content-Length": "2786",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2786,
+      "title": "Global marine-surface annual mean methane",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1984; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+      "notes": "Annual mean concentration, not emissions or NOAA's separately estimated annual growth rate. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "chart1",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "context"
+      ],
+      [
+        "context",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "growth_definition"
+      ],
+      [
+        "growth_definition",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA GML CH4. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "I need a 1600 x 1200 pixel landscape infographic with two chart boxes and four text boxes about global methane in 2015-2024. Could you distinguish concentration levels from the differences between consecutive annual means, using the preceding 2014 value where needed, and keep ppb units and NOAA’s separate growth-rate definition clear? Please keep the canvas size fixed.",
+  "content_manifest_sha256": "105318399c8b16d2ff5a0ea38d62f8f3dde8d22cad75758a57184deac79149a6"
+}

@@ -1,0 +1,4238 @@
+{
+  "central_variant_rejections": [
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251",
+      "target_slots": 8
+    },
+    {
+      "reason": "protected_central_visual_prevents_requested_slot_count",
+      "reference_id": "GOV-469",
+      "target_slots": 3
+    },
+    {
+      "reason": "protected_central_visual_prevents_requested_slot_count",
+      "reference_id": "GOV-469",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031",
+      "target_slots": 8
+    },
+    {
+      "reason": "protected_central_visual_prevents_requested_slot_count",
+      "reference_id": "HEA-128",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432",
+      "target_slots": 8
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 3
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 4
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 5
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 6
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 7
+    },
+    {
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113",
+      "target_slots": 8
+    },
+    {
+      "reason": "protected_central_visual_prevents_requested_slot_count",
+      "reference_id": "SCI-122",
+      "target_slots": 3
+    },
+    {
+      "reason": "protected_central_visual_prevents_requested_slot_count",
+      "reference_id": "SCI-122",
+      "target_slots": 4
+    },
+    {
+      "reason": "insufficient_separable_regions_for_requested_slot_count",
+      "reference_id": "SCI-122",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209",
+      "target_slots": 8
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 3
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 4
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 5
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 6
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 7
+    },
+    {
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216",
+      "target_slots": 8
+    }
+  ],
+  "claim_scope": "Prototype geometry adapter; capacity and generated quality are unvalidated.",
+  "compiled_count": 1519,
+  "compiled_reference_count": 1510,
+  "input_sha256": {
+    "descriptors": "75dd0d96f3301a74b005e03130ae4a698f852c8e9af2fd517edaa684593f8ff4",
+    "freeze": "50443bbcc9cc32985ebd6ab6548ba288fd76ec053d88cfbf7fd72576ea033230",
+    "retrieval": "77be3b898542fa43f18e095ec683832e5ffbbe4c23da4c31c3b58690b5c29199",
+    "structure": "69808f0dbb45a278988aaf1cab3be1a0babe664aca31631dcbd686b4ac1d0324"
+  },
+  "manual_certification": false,
+  "organization_counts": {
+    "illustration_centered_composition": 12,
+    "mixed_sections": 751,
+    "regular_columns": 641,
+    "repeated_panels_grid": 38,
+    "text_visual_composition": 77
+  },
+  "parameters": {
+    "central_scaffold_minimum_iou": 0.8,
+    "maximum_slots": 8,
+    "minimum_gap_fraction_of_body_axis": 0.003,
+    "minimum_slots": 3
+  },
+  "reference_organization_counts": {
+    "illustration_centered_composition": 3,
+    "mixed_sections": 751,
+    "regular_columns": 641,
+    "repeated_panels_grid": 38,
+    "text_visual_composition": 77
+  },
+  "rejected_count": 521,
+  "rejection_counts": {
+    "central_scaffold_has_no_matching_detected_body_visual": 11,
+    "central_visual_not_separable_from_overlapping_annotation_rectangles": 3,
+    "fewer_than_three_body_rectangles": 88,
+    "fewer_than_three_separable_macro_regions": 108,
+    "unknown_is_abstention_not_a_supported_structural_category": 311
+  },
+  "rejections": [
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-010"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-013"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-017"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-018"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-021"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-023"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-024"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-025"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-027"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-055"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-056"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-057"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-063"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-066"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-067"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-069"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-079"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-092"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-094"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-107"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "BUS-116"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-128"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-138"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-140"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "BUS-141"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-142"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "BUS-144"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "EDU-004"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-008"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-013"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-019"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-024"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-031"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "EDU-039"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "EDU-052"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-054"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-056"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-062"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-087"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-094"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-103"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "EDU-106"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-111"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-112"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-114"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "EDU-128"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-149"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-154"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-155"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-157"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-159"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-164"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-169"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-173"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-174"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-175"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-176"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-180"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "EDU-195"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "EDU-202"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "EDU-203"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-001"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-003"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-008"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-011"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-012"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-013"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-015"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-019"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-023"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-032"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-039"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-047"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-048"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-052"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-053"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-056"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-057"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-058"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-064"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-066"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-067"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-095"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-107"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-110"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-111"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-116"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-120"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-131"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-135"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-142"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-143"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-144"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-146"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-163"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-175"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-178"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-185"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-187"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-198"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-204"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-211"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-218"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-219"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-222"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-225"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-226"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-230"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-235"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-238"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-241"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-244"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-245"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-249"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "GOV-251"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-253"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-254"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-255"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-259"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-262"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-264"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-265"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-267"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-268"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-269"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-272"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-283"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-285"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-292"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-300"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-301"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-302"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-317"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-319"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-322"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-325"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-329"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-336"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-337"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-339"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-340"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-341"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-350"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-352"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-358"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-367"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-371"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-375"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-378"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-379"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-380"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-385"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-387"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-391"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-408"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-416"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-418"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-425"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-426"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-428"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-440"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-441"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-442"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-458"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-461"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-475"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-477"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-478"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-484"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-489"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-491"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-492"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-499"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-505"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-510"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-514"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-517"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-524"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-525"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-528"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-535"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "GOV-536"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-542"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-553"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-555"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-560"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-562"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-564"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "GOV-565"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-568"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "GOV-575"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-004"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-007"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-011"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-013"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-014"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-015"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-023"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-024"
+    },
+    {
+      "all_reasons": [
+        "central_visual_not_separable_from_overlapping_annotation_rectangles"
+      ],
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "HEA-031"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-043"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-044"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-053"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-056"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-057"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-069"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-077"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-079"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-089"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-091"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-093"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-095"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-096"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-097"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-100"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-106"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-110"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-119"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-124"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-126"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-129"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-139"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-144"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-147"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-148"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-150"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-153"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-154"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-160"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-162"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-163"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-165"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-167"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-172"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-173"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-175"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-177"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-182"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-184"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-195"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-200"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-211"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-212"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-214"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-218"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-221"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-223"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-242"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-252"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-253"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-254"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-255"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-259"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-262"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-265"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-266"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-267"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-270"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-272"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-282"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-283"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-286"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-287"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-288"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-292"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-295"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-301"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-302"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-305"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-313"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-314"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-315"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-316"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-317"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-329"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-332"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-337"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-340"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-351"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-354"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-358"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-361"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-364"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-366"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-367"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-369"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-370"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-372"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-376"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-380"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-381"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-382"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-392"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-394"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-395"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-400"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-412"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "HEA-432"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-433"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-438"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-441"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-448"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-449"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-454"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-457"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-461"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-466"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-468"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-476"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-479"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-483"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-486"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-496"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-497"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-499"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-503"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-510"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-511"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-512"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-518"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-519"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-522"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-524"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-528"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-529"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-537"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-538"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-539"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-540"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-541"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-542"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-543"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-544"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-548"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-557"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-558"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-563"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-567"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-568"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-570"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-572"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-578"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-579"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-581"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-584"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-586"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-588"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-592"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-594"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-597"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-598"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-599"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-600"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-602"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-605"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-606"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-607"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-610"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-612"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-617"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-618"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-621"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-622"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-623"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-625"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-627"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-628"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-631"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-632"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-633"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-636"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-638"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-642"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-643"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-645"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-647"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-648"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-651"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-661"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-662"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-663"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-671"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "HEA-676"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-678"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-680"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-682"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-684"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-687"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-693"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "HEA-701"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "HEA-704"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-002"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-006"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-007"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-008"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-014"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-019"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-032"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-033"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-035"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-056"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-061"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-066"
+    },
+    {
+      "all_reasons": [
+        "central_visual_not_separable_from_overlapping_annotation_rectangles"
+      ],
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "RIS-075"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-081"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-086"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-089"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-099"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "RIS-109"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-110"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-117"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-119"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-123"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-124"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-133"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-140"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-142"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-144"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-148"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-150"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-155"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-165"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-167"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-168"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-169"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-170"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-173"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-181"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "RIS-182"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-184"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-186"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-188"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-189"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-191"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-194"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-197"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-199"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-200"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-201"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-206"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-209"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-216"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-231"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-233"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-236"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-238"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-242"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-245"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-247"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-248"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-250"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-252"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-253"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-259"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "RIS-260"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-267"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-269"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-270"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-274"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-275"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-276"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "RIS-279"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "RIS-284"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-002"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-008"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-016"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-019"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-023"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-027"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-033"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-037"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-038"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-045"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-046"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-047"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-048"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-050"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-051"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-054"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-059"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-065"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-067"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-071"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-073"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-082"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-087"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-090"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-092"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-093"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-110"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-111"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-113"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-118"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-124"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-126"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-131"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-132"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-133"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_body_rectangles"
+      ],
+      "reason": "fewer_than_three_body_rectangles",
+      "reference_id": "SCI-135"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-139"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-145"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-150"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-155"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-168"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-169"
+    },
+    {
+      "all_reasons": [
+        "central_visual_not_separable_from_overlapping_annotation_rectangles"
+      ],
+      "reason": "central_visual_not_separable_from_overlapping_annotation_rectangles",
+      "reference_id": "SCI-171"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-172"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-175"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-181"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-182"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-205"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-206"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-209"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-211"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-213"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-214"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-215"
+    },
+    {
+      "all_reasons": [
+        "central_scaffold_has_no_matching_detected_body_visual"
+      ],
+      "reason": "central_scaffold_has_no_matching_detected_body_visual",
+      "reference_id": "SCI-216"
+    },
+    {
+      "all_reasons": [
+        "fewer_than_three_separable_macro_regions"
+      ],
+      "reason": "fewer_than_three_separable_macro_regions",
+      "reference_id": "SCI-218"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-229"
+    },
+    {
+      "all_reasons": [
+        "unknown_is_abstention_not_a_supported_structural_category"
+      ],
+      "reason": "unknown_is_abstention_not_a_supported_structural_category",
+      "reference_id": "SCI-239"
+    }
+  ],
+  "schema": "riskscribe_reference_adapter_v2_five_organizations",
+  "slot_counts": {
+    "3": 101,
+    "4": 102,
+    "5": 104,
+    "6": 116,
+    "7": 109,
+    "8": 987
+  },
+  "slot_counts_by_organization": {
+    "illustration_centered_composition": {
+      "4": 1,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 2
+    },
+    "mixed_sections": {
+      "3": 21,
+      "4": 33,
+      "5": 51,
+      "6": 50,
+      "7": 58,
+      "8": 538
+    },
+    "regular_columns": {
+      "3": 62,
+      "4": 57,
+      "5": 44,
+      "6": 50,
+      "7": 41,
+      "8": 387
+    },
+    "repeated_panels_grid": {
+      "3": 1,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "8": 33
+    },
+    "text_visual_composition": {
+      "3": 17,
+      "4": 11,
+      "5": 5,
+      "6": 11,
+      "7": 6,
+      "8": 27
+    }
+  },
+  "source_bank": "/Users/shenglinli/repos/infographic-layout-structure/data/raw/my_corpus/six_domain_frozen_evaluation_20261110",
+  "source_count": 2031,
+  "source_organization_counts": {
+    "illustration_centered_composition": 18,
+    "mixed_sections": 797,
+    "regular_columns": 762,
+    "repeated_panels_grid": 39,
+    "text_visual_composition": 104,
+    "unknown": 311
+  },
+  "supported_organizations": [
+    "regular_columns",
+    "mixed_sections",
+    "text_visual_composition",
+    "repeated_panels_grid",
+    "illustration_centered_composition"
+  ],
+  "templates_sha256": "0272dffe7f3038e187ab033ae38a87b1845bf3932c66c67baabb9da800a0cd9d"
+}

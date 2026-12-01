@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_15",
+  "requirement": "Create two chart boxes and four text boxes comparing national forest shares in 2024 and explaining Brazil’s forest/nonforest partition. Preserve the land-area denominator and the coarse indicator definition. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Forest share describes land composition, not forest area",
+  "audience": "General adult readers",
+  "geography": "Six selected countries; Brazil composition",
+  "time_scope": "2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2",
+      "evidence"
+    ],
+    "context": [
+      "context",
+      "scope"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "partition_and_scale",
+    "style_name": "Partition and scale",
+    "communication_goal": "Explain a two-part land partition without confusing proportional and absolute area.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 4
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "scope",
+      "chart2",
+      "evidence",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the source indicator and denominator."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Compare national forest percentages."
+      },
+      {
+        "item_id": "scope",
+        "purpose": "Prevent a proportional-to-absolute inference."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Explain Brazil’s exhaustive forest/complement partition."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Explain the displayed partition and derived complement."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Keep the classification within available evidence."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_text_forest_1",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "forest",
+      "value": 58.54684057,
+      "formatted_value": "58.55",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Forest"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "0f47d3ad93980c198daa0237235faa3cdeca8472a4995c56dad7f7ac330041f3"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_other_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "other",
+      "value": 41.45315943,
+      "formatted_value": "41.45",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Not classified as forest"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "0f47d3ad93980c198daa0237235faa3cdeca8472a4995c56dad7f7ac330041f3"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The denominator is national land area",
+      "text": "The World Bank disseminates the FAO forest indicator as a percentage of each country’s land area. A percentage describes a proportion; it does not supply a forest-area total."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Forest area in 2024 (% of land area)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% of land area"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Brazil",
+            "value": 58.546841
+          },
+          {
+            "category": "China",
+            "value": 24.023962
+          },
+          {
+            "category": "India",
+            "value": 24.436043
+          },
+          {
+            "category": "Japan",
+            "value": 68.340741
+          },
+          {
+            "category": "Nigeria",
+            "value": 18.947528
+          },
+          {
+            "category": "United States",
+            "value": 33.776409
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select 2024 AG.LND.FRST.ZS values for six countries; round to six decimals.",
+      "table_sha256": "8ecefca53afeb244755c6b0138977674dc91182b7d4fcf301647a7e0de2de6a8",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "scope",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A higher forest share need not mean more forest area",
+      "text": "Countries have different total land areas. Ranking their percentages cannot establish a ranking of forest area in square kilometres without an additional compatible land-area dataset."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Brazil land area: forest and complement",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% of Brazil land area"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Forest",
+            "value": 58.54684057
+          },
+          {
+            "category": "Not classified as forest",
+            "value": 41.45315943
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "analytical_intent": {
+        "task": "part_to_whole",
+        "basis": "Display explicitly constructed mutually exclusive and exhaustive parts of the declared common denominator.",
+        "denominator": "% of Brazil land area",
+        "complete_partition": true,
+        "expected_total": 100
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Forest share is the published 2024 percentage; complement equals 100 minus that percentage. Complement is not disaggregated.",
+      "table_sha256": "0f47d3ad93980c198daa0237235faa3cdeca8472a4995c56dad7f7ac330041f3",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Brazil’s partition closes at the declared whole",
+      "text": "Brazil’s 2024 forest share was 58.55%, leaving 41.45% not classified as forest. The second part is calculated as the complement of the published forest share."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Do not invent categories inside the complement",
+      "text": "The complement combines all land outside the indicator’s forest category. This dataset does not divide it into cropland, grassland or built land; use a suitable land-cover dataset for that question."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_forest",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_forest.json",
+      "sha256": "ba765724c077cd0857637a2a61f3b761bbd976c9968a4c0341e2ab9a1622c1cb",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 32754,
+      "title": "World Development Indicators: forest area (% of land area), AG.LND.FRST.ZS",
+      "publisher": "World Bank; underlying FAOSTAT / Food and Agriculture Organization of the United Nations",
+      "units": "percent of land area",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+      "notes": "Official World Bank dissemination of FAO data; CC BY 4.0. Complement is land not classified as forest, not a breakdown of cropland, settlements or other classes. Percentage-point changes are not percent changes. It is not a county-level land-cover dataset."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "scope"
+      ],
+      [
+        "scope",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank / FAO forest area. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Please make a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and four text boxes about 2024 forest shares in Brazil, China, India, Japan, Nigeria and the United States. Can you also explain Brazil’s forest and nonforest partition, retain each country’s land-area denominator, and clarify the limits of this coarse indicator?",
+  "content_manifest_sha256": "b1b681b4e5d8378db5589c4e1c16475495b36313e61694c59a7bd5389668aea7"
+}

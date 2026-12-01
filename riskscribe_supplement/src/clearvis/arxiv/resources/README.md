@@ -1,0 +1,10 @@
+This folder contains the minimum offline assets for the RiskScribe arXiv reference-only renderer.
+
+- `reference_templates.json.gz` decompresses to the exact 37,102,174 bytes of the v7 Step 3 template bank (SHA256 `d5a9c9b978c578dd21036340f8c75682a1a4d224c1977884b9b4de10d6507d29`). It contains 1,519 templates derived from 1,510 source references across five supported organizations. Only geometry, structure, and provenance are included; no original artwork is needed at runtime.
+- `reference_templates.audit.json` retains the original compiler's source hashes, rejection reasons, organization counts, parameters, and source provenance. Its original development path is historical metadata, never a runtime dependency. `layout/templates.py` retains the geometry compiler for independently reproducing this bank from the four frozen source artifacts identified in that audit.
+- `manifest.schema.json` and `resolved_manifest.schema.json` preserve the raw-intent and locked-chart contracts. Runtime adaptations permit honest `urn:riskscribe:user-supplied:` source identifiers and describe arbitrary user questions rather than the authored development catalog.
+- `fonts/` contains DejaVu Sans regular and bold and their license. The renderer measures and embeds these same glyph outlines. It fails on unsupported glyphs instead of substituting fonts. Complex-script shaping remains outside this method's scope.
+- `storytelling_references.json` is the frozen research-reference catalog used by story validation; it is not a claim that a generated story has received human evaluation.
+- `provenance.json` records the source-file hashes and all integration adaptations.
+
+The runtime executes no LLM or network calls and reads no environment or credential files. The engine contains no grammar fallback. A request with no verified reference fit produces a failure report and no SVG. Geographic/time scope and source receipts are preserved in metadata; the visible composition contains the main title and required body content. A subsequent decoration stage must respect the emitted geometry and content locks.

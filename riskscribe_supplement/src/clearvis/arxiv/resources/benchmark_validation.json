@@ -1,0 +1,400 @@
+{
+  "all_grammar_counts_zero": true,
+  "all_reference_searches_complete": true,
+  "all_same_published_winners": true,
+  "all_svg_and_layout_reproducible": true,
+  "case_count": 20,
+  "completed_run_count": 40,
+  "fixture_origin": "RiskScribe_arXiv/method/Step1_content_manifest/outputs/cases",
+  "method": "Original twenty v7 development fixtures replayed twice through the packaged reference-only runtime; development checks are not a held-out or human study.",
+  "records": [
+    {
+      "case_id": "case_01",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "e9ae944676500128cf02311b5f379a06fc8b2d10180bbb60ac215ee8c9a713cd",
+      "layout_sha256": "2861e654ed95dacf36a2af424a309c2b605b549e41613b1ae1ed40307d21e11b",
+      "original_reference_id": "GOV-207",
+      "reference_id": "GOV-207",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "6375b3e874b3c1b4b21583a103c6fa95b02f91887aec78f4cf8462c843d2cf02",
+      "svg_verified": true,
+      "template_id": "GOV-207__body_slices_v2"
+    },
+    {
+      "case_id": "case_02",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "6a619266d82f03ec0a10c721e287eb39941ac7b1f163879bc5c28df36ef2391d",
+      "layout_sha256": "7e80b588ed5b72b1fc6331de54268d673fc4b99d2f42a251017e081b910a99a2",
+      "original_reference_id": "HEA-060",
+      "reference_id": "HEA-060",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "011fbff90a1fd141d7c1facba1729c1162789987da61a022eac876f163a5c292",
+      "svg_verified": true,
+      "template_id": "HEA-060__body_slices_v2"
+    },
+    {
+      "case_id": "case_03",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "bf746e524ac4526cd3f5b5515c0d1f633f3322e630373eabfdd81b747ea04dc0",
+      "layout_sha256": "7d8fba1d0953fe9108b7e2f94ac437a74f348f18d4efab8168876e7a7110b1bc",
+      "original_reference_id": "GOV-361",
+      "reference_id": "GOV-361",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "3944961aea62c9152a852fe6b35f204979cff07520c56d497e6b493976379b55",
+      "svg_verified": true,
+      "template_id": "GOV-361__body_slices_v2"
+    },
+    {
+      "case_id": "case_04",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "f21a39ef4a044b9ef486c2d8b955d38c944f155192af7a64a66b823ccf2212e0",
+      "layout_sha256": "4f1e09ecb0db656cc065ce24dfa1845262b98a169b192408eab931438b5811ef",
+      "original_reference_id": "EDU-138",
+      "reference_id": "EDU-138",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "3c682d01730e635f28d9405ac96a1f2ded3dba5c956912f9bbdb5cc0eb322d14",
+      "svg_verified": true,
+      "template_id": "EDU-138__body_slices_v2"
+    },
+    {
+      "case_id": "case_05",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "754a73b8f15ebc5616c556f5fa10cb1b8c4c51f17132f42f1f3905cb94fa4f3d",
+      "layout_sha256": "71ea62e0f698fcef8a9cecd092223424530056823412858970544300ce104dc8",
+      "original_reference_id": "HEA-698",
+      "reference_id": "HEA-698",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "c47648f3fbbacccb35a1694b93bb00b234d942f2f8a33ddf65cc9f1ae84069d3",
+      "svg_verified": true,
+      "template_id": "HEA-698__body_slices_v2"
+    },
+    {
+      "case_id": "case_06",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "f80230f5018e31b8a8070b842913fcddaeab209f30f2e070312296b3222c8cab",
+      "layout_sha256": "7fb141816f46c56b08c0530851ea179eb02ceaab279b8907a08f409bca9b9cb5",
+      "original_reference_id": "HEA-321",
+      "reference_id": "HEA-321",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "0391cedaeceb5658218cee24f393204146d2fad26815424e730bf56f72cdc704",
+      "svg_verified": true,
+      "template_id": "HEA-321__body_slices_v2"
+    },
+    {
+      "case_id": "case_07",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "92492e466ad22e9dfbd20d3d2671562053dac8d384fd302f1c9a577f053d813e",
+      "layout_sha256": "655bf06307f1b5fe4b1842d16457c4e3331221ab446ad3878776e335f79bffda",
+      "original_reference_id": "RIS-077",
+      "reference_id": "RIS-077",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "e5c11f5b00e3776c44be3ac8ee4680c843d46e37a56ffd457c646fe6a83e0caf",
+      "svg_verified": true,
+      "template_id": "RIS-077__body_slices_v2"
+    },
+    {
+      "case_id": "case_08",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "a07a9a6c60ee5ba64f114d18bec47cbeee47c7c3c5a5b040a9836dd2a83bb33f",
+      "layout_sha256": "2e3ecb11115930ade6e9901385b9be43059bdd335c8e27aa374f1b8610ba9e81",
+      "original_reference_id": "GOV-469",
+      "reference_id": "GOV-469",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "414b37fcb30d3929009ddbd0f2010f9702e50aadedd6d5b0427c64f178e7c2d5",
+      "svg_verified": true,
+      "template_id": "GOV-469__central_visual_n6_v2"
+    },
+    {
+      "case_id": "case_09",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "4a9e9001b84762644f8de79750aedde90a67f0f3e9f44b534342694e04500a41",
+      "layout_sha256": "aa3e62ef37b2b62f0cef22f0ba4703b2dcb9f64e405696ed0814fb7ee49ad20b",
+      "original_reference_id": "HEA-192",
+      "reference_id": "HEA-192",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "70c42429151a62dfd0276737c1dec7f677da33d8c586cc3b6b5a95305b1ad340",
+      "svg_verified": true,
+      "template_id": "HEA-192__body_slices_v2"
+    },
+    {
+      "case_id": "case_10",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "2ce6a0932a1c3ca94e1e602b6499461b8d09c0435c24463eaec43b78f8c24150",
+      "layout_sha256": "9eb115456c1445e10b8ee814d5356cdc1c531060faccc50c090fcf96c7b70b7e",
+      "original_reference_id": "GOV-518",
+      "reference_id": "GOV-518",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "ee80cbbf8d12bc762c638ed0ce57174d749beeb31bf7136613095922fe183aee",
+      "svg_verified": true,
+      "template_id": "GOV-518__body_slices_v2"
+    },
+    {
+      "case_id": "case_11",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "b110d0ccfde3c2a038d578f605e9039d4951275297c2efb61f68bfd79cb931cd",
+      "layout_sha256": "02747dfd5fdb796a5fbeaf799c0396bc11cff0107e81a1c5d6c670cc159c38c0",
+      "original_reference_id": "GOV-228",
+      "reference_id": "GOV-228",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "f536132f418ce4200ff06345d9c542f7a9fadcab2d55330aa0356d317c3c64aa",
+      "svg_verified": true,
+      "template_id": "GOV-228__body_slices_v2"
+    },
+    {
+      "case_id": "case_12",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "9478efaaa2b08b7e79a0726644d5acc5bbae744172749ec12f4372a688194b0e",
+      "layout_sha256": "dcc731a7a9a25aa5727698b000f1f761da41277a8bcaf83c209781cca9f05d0b",
+      "original_reference_id": "RIS-077",
+      "reference_id": "RIS-077",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "fd085a3a7bc6486fae8fc869f96252377afbb9a9f494ce3f309ba4ac8a852226",
+      "svg_verified": true,
+      "template_id": "RIS-077__body_slices_v2"
+    },
+    {
+      "case_id": "case_13",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "22f998f993e76f13cb858c38ca7b16d8a343927dc8e0c491257c70347101beaf",
+      "layout_sha256": "3bf8e328a7d2335cf7dc8bde4513127055b050a58de0209f3a88f35216a44bdf",
+      "original_reference_id": "SCI-094",
+      "reference_id": "SCI-094",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "5897864ea58a0466648f71a5fb2dbd08c74790a07e345ae409f17fd44ff50f37",
+      "svg_verified": true,
+      "template_id": "SCI-094__body_slices_v2"
+    },
+    {
+      "case_id": "case_14",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "a229d8767c7529264484303fb0e7cf0413f1e9b7c8ac1b6a572d08b52d59d825",
+      "layout_sha256": "e5a5517a41dc67e0fab24dcaf4a9fc3734e97c85e234c8797581ce27b07f91bd",
+      "original_reference_id": "HEA-525",
+      "reference_id": "HEA-525",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "14063f6554aacdc60ddb2b7922404989933c783fdcfee0f8ccef52158616329c",
+      "svg_verified": true,
+      "template_id": "HEA-525__body_slices_v2"
+    },
+    {
+      "case_id": "case_15",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "c09337889cb1bb0f27d24134b66ed2313c2e690cf0085f1c8a9b3e6f55781a69",
+      "layout_sha256": "a82484a9001b99e0a143c4fe6b5e2f632befede8c6fb059a465d4172d9391391",
+      "original_reference_id": "HEA-146",
+      "reference_id": "HEA-146",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "cf29af2d5dd3e4c07444ef611ad851efcfbe83cd8ccd4ee1491ab8106a8cf60c",
+      "svg_verified": true,
+      "template_id": "HEA-146__body_slices_v2"
+    },
+    {
+      "case_id": "case_16",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "70bed0c8b6400f27be831e064636def651d3d8cbbfe61ba80664181c86c7ab98",
+      "layout_sha256": "bb567b7dc16420bc0cb63e864ad8daa849f87be57a026bee8412030e9afc3614",
+      "original_reference_id": "RIS-021",
+      "reference_id": "RIS-021",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "0f6dcb100f69870b4a034f30e7036b8fe09263f6b9549299b6577194e4152063",
+      "svg_verified": true,
+      "template_id": "RIS-021__body_slices_v2"
+    },
+    {
+      "case_id": "case_17",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "cac17e40343e379265b1445ce37f628cfea8a85d289430d9e4db926629aafe5b",
+      "layout_sha256": "544dc52f920e0435933062dbe7d4f660ceff8c6b726a1e72514d16e8d6889e5c",
+      "original_reference_id": "HEA-186",
+      "reference_id": "HEA-186",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "972c5affea112bb6ced54c9eb96d5fb6bbe1b89f897eaab18d9fc90b362c34fb",
+      "svg_verified": true,
+      "template_id": "HEA-186__body_slices_v2"
+    },
+    {
+      "case_id": "case_18",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "c751d060cadaac65a9bd297f656f66187fc0da38bd805221de3fb130bedcdff2",
+      "layout_sha256": "7b0923b0e0ec78f7a6a31776d3996cd7d50a6b7583373e69e7d788712a6edd01",
+      "original_reference_id": "EDU-075",
+      "reference_id": "EDU-075",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "93872baeadbad6ce7f7dfb77a161cb419962351e3e903c04ec54d03992d7de82",
+      "svg_verified": true,
+      "template_id": "EDU-075__body_slices_v2"
+    },
+    {
+      "case_id": "case_19",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "406b237bb2cdb19ffcdf840a71da3729e19137f9079e6ab6819a114c5d248017",
+      "layout_sha256": "53e1e8f81f1c47a9422e9b1469e9f83aba7c594cf8180eb0667d1a00c2c1b42f",
+      "original_reference_id": "HEA-583",
+      "reference_id": "HEA-583",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "984f7864456e41615e1f6ab126e243c243a098d6e90e834ce326204f82fbaf3e",
+      "svg_verified": true,
+      "template_id": "HEA-583__body_slices_v2"
+    },
+    {
+      "case_id": "case_20",
+      "evaluated_grammar_count": 0,
+      "input_sha256": "f6b76291bba2a715e8d1415508d9a330098bc41d22151437681001deaabcdd07",
+      "layout_sha256": "ae170251b1b4337ab72b91200c6de2416f0c309132e7a642fceb455b26d41181",
+      "original_reference_id": "EDU-075",
+      "reference_id": "EDU-075",
+      "reference_search_complete": true,
+      "reproducible_layout": true,
+      "reproducible_svg": true,
+      "same_published_winner": true,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "svg_sha256": "5334bc77e76b52b8a6077cf6878f8b10854918d27607d3cb34145d9a893f2cfa",
+      "svg_verified": true,
+      "template_id": "EDU-075__body_slices_v2"
+    }
+  ],
+  "reference_bank_sha256": "d5a9c9b978c578dd21036340f8c75682a1a4d224c1977884b9b4de10d6507d29",
+  "runtime_versions": {
+    "fonttools": "4.69.1",
+    "jsonschema": "4.26.0",
+    "openai": "3.61.0",
+    "python": "3.13.6"
+  },
+  "schema_version": "1.0"
+}

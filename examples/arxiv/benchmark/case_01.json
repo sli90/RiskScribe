@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_01",
+  "requirement": "Explain global CO2 accumulation from 2000 to 2024 using two chart boxes and three text boxes. Link sampled annual concentrations to five-year means and distinguish concentration from emissions. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "CO2 accumulated while the calendar moved on",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "evidence",
+      "chart2"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "temporal_progression",
+    "style_name": "Temporal progression",
+    "communication_goal": "Read a concentration history before interpreting its multi-year summaries.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 3
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "evidence",
+      "chart2",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the observed quantity before the trend."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show sampled annual accumulation in ppm."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Connect endpoint change to the later period summary."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Summarize complete non-overlapping five-year periods."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Give a bounded way to reuse the comparison."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_title_increase_1",
+      "item_id": "evidence",
+      "field": "title",
+      "fact_key": "increase",
+      "value": 53.83000000000004,
+      "formatted_value": "53.83",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2000
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_start_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "start",
+      "value": 368.96,
+      "formatted_value": "368.96",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2000
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_end_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "end",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_recent_4",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "recent",
+      "value": 417.272,
+      "formatted_value": "417.27",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "2020-2024"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "eb992e47a69397c8cf76cb456dced9c2670c4b6115a6007f7715d5cc08607a3e"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Concentration describes atmospheric abundance",
+      "text": "NOAA reports global marine-surface annual mean CO2 concentration. Parts per million describe how much CO2 is present in dry air, rather than how much was emitted during a year."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global CO2 (ppm): sampled annual means",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppm"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 368.96
+          },
+          {
+            "year": 2002,
+            "value": 372.58
+          },
+          {
+            "year": 2004,
+            "value": 376.94
+          },
+          {
+            "year": 2006,
+            "value": 381.15
+          },
+          {
+            "year": 2008,
+            "value": 385.02
+          },
+          {
+            "year": 2010,
+            "value": 388.75
+          },
+          {
+            "year": 2012,
+            "value": 392.65
+          },
+          {
+            "year": 2014,
+            "value": 397.34
+          },
+          {
+            "year": 2016,
+            "value": 403.07
+          },
+          {
+            "year": 2018,
+            "value": 407.61
+          },
+          {
+            "year": 2020,
+            "value": 412.44
+          },
+          {
+            "year": 2022,
+            "value": 417.08
+          },
+          {
+            "year": 2024,
+            "value": 422.79
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations.",
+      "table_sha256": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The endpoints are 53.83 ppm apart",
+      "text": "The annual mean rose from 368.96 ppm in 2000 to 422.79 ppm in 2024. The later five-year mean, for 2020-2024, was 417.27 ppm."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global CO2 (ppm): five-year means",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppm"
+          }
+        ],
+        "rows": [
+          {
+            "category": "2000-2004",
+            "value": 372.838
+          },
+          {
+            "category": "2005-2009",
+            "value": 382.91
+          },
+          {
+            "category": "2010-2014",
+            "value": 392.952
+          },
+          {
+            "category": "2015-2019",
+            "value": 405.124
+          },
+          {
+            "category": "2020-2024",
+            "value": 417.272
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Arithmetic mean of all five annual means in each labeled non-overlapping period; round to six decimal places.",
+      "table_sha256": "eb992e47a69397c8cf76cb456dced9c2670c4b6115a6007f7715d5cc08607a3e",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Compare periods with the same averaging rule",
+      "text": "Use the sampled annual series to locate observations and the five-year means to compare broader periods. Keep concentration and emissions distinct when explaining what changed."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_co2",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_co2.csv",
+      "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+        "ETag": "\"9d1-660a7dba113b4\"",
+        "Content-Length": "2513",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2513,
+      "title": "Global marine-surface annual mean carbon dioxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppm (micromol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA GML CO2. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you make a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and three text boxes explaining global CO2 accumulation from 2000 to 2024? Connect sampled annual concentrations with five-year means, and explain why atmospheric concentration is different from annual emissions. Keep the canvas at that exact size.",
+  "content_manifest_sha256": "73f045f462e9e732b31dbbc02c496d388c95c5941dfa0b98d508e5a7fc3e79a8"
+}

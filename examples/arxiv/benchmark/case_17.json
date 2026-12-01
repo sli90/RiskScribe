@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_17",
+  "requirement": "Use two chart boxes and six text boxes to explain contiguous-U.S. annual precipitation and five-year means. Connect 2024 to complete periods while preserving geography, units and limits for storm interpretation. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Annual precipitation and period averages answer different questions",
+  "audience": "General adult readers",
+  "geography": "Contiguous United States",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "annual",
+      "chart2",
+      "periods"
+    ],
+    "context": [
+      "context",
+      "averaging",
+      "storm_scope"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "observation_to_aggregation",
+    "style_name": "Observation to aggregation",
+    "communication_goal": "Move from one annual total to period summaries and then to geographic limits.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 6
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "annual",
+      "averaging",
+      "chart2",
+      "periods",
+      "storm_scope",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the quantity and spatial support."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show recent annual precipitation variation."
+      },
+      {
+        "item_id": "annual",
+        "purpose": "Anchor the recent record in its endpoint."
+      },
+      {
+        "item_id": "averaging",
+        "purpose": "Explain the aggregation before comparing periods."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Compare complete five-year means."
+      },
+      {
+        "item_id": "periods",
+        "purpose": "Quantify the selected period comparison without implying a trend test."
+      },
+      {
+        "item_id": "storm_scope",
+        "purpose": "Separate annual climate summaries from event measurements."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Set the scope of an appropriate follow-up."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "annual_title_annual_1",
+      "item_id": "annual",
+      "field": "title",
+      "fact_key": "annual",
+      "value": 31.64,
+      "formatted_value": "31.64",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f3fbb88a63125ede2e0833a96eb1ff45434ac4d4e198c9d2509bb213c125fc4a"
+      }
+    },
+    {
+      "assertion_id": "annual_text_annual_2",
+      "item_id": "annual",
+      "field": "text",
+      "fact_key": "annual",
+      "value": 31.64,
+      "formatted_value": "31.64",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f3fbb88a63125ede2e0833a96eb1ff45434ac4d4e198c9d2509bb213c125fc4a"
+      }
+    },
+    {
+      "assertion_id": "periods_text_early_3",
+      "item_id": "periods",
+      "field": "text",
+      "fact_key": "early",
+      "value": 30.002,
+      "formatted_value": "30.00",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "2000-2004"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "3aebcee44432edec39d5a6204d6f7067c297faefda9ceb1d5fb30268cfbb4cae"
+      }
+    },
+    {
+      "assertion_id": "periods_text_late_4",
+      "item_id": "periods",
+      "field": "text",
+      "fact_key": "late",
+      "value": 30.082,
+      "formatted_value": "30.08",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "2020-2024"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "3aebcee44432edec39d5a6204d6f7067c297faefda9ceb1d5fb30268cfbb4cae"
+      }
+    },
+    {
+      "assertion_id": "periods_text_difference_5",
+      "item_id": "periods",
+      "field": "text",
+      "fact_key": "difference",
+      "value": 0.08000000000000185,
+      "formatted_value": "0.08",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "category": "2020-2024"
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "category": "2000-2004"
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "3aebcee44432edec39d5a6204d6f7067c297faefda9ceb1d5fb30268cfbb4cae"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The measure covers the contiguous United States",
+      "text": "NOAA’s series describes annual precipitation averaged over the contiguous United States. Inches refer to a calendar-year precipitation amount for this geographic summary, not a local station measurement."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Contiguous-U.S. annual precipitation",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "inches"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 34.58
+          },
+          {
+            "year": 2016,
+            "value": 31.41
+          },
+          {
+            "year": 2017,
+            "value": 32.29
+          },
+          {
+            "year": 2018,
+            "value": 34.62
+          },
+          {
+            "year": 2019,
+            "value": 34.82
+          },
+          {
+            "year": 2020,
+            "value": 30.38
+          },
+          {
+            "year": 2021,
+            "value": 30.41
+          },
+          {
+            "year": 2022,
+            "value": 28.45
+          },
+          {
+            "year": 2023,
+            "value": 29.53
+          },
+          {
+            "year": 2024,
+            "value": 31.64
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select January-December values for 2015-2024, in inches.",
+      "table_sha256": "f3fbb88a63125ede2e0833a96eb1ff45434ac4d4e198c9d2509bb213c125fc4a",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "annual",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The 2024 annual value was 31.64 inches",
+      "text": "The source reports 31.64 inches for 2024. This single annual value is one observation in the displayed recent series and does not describe precipitation timing within the year."
+    },
+    {
+      "id": "averaging",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A period mean summarizes all years in its interval",
+      "text": "Each five-year value is the arithmetic mean of every annual observation in the labeled interval. Averaging summarizes levels while concealing some year-to-year variation."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Five-year mean annual precipitation",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "inches per calendar year"
+          }
+        ],
+        "rows": [
+          {
+            "category": "2000-2004",
+            "value": 30.002
+          },
+          {
+            "category": "2005-2009",
+            "value": 30.518
+          },
+          {
+            "category": "2010-2014",
+            "value": 30.164
+          },
+          {
+            "category": "2015-2019",
+            "value": 33.544
+          },
+          {
+            "category": "2020-2024",
+            "value": 30.082
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Arithmetic mean of the five January-December annual precipitation values in each labeled period; round to six decimals.",
+      "table_sha256": "3aebcee44432edec39d5a6204d6f7067c297faefda9ceb1d5fb30268cfbb4cae",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "periods",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The endpoint period means were close",
+      "text": "The 2000-2004 mean was 30.00 inches and the 2020-2024 mean was 30.08 inches, a difference of 0.08 inches. These are means of annual totals."
+    },
+    {
+      "id": "storm_scope",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Annual totals do not measure individual storms",
+      "text": "An annual area average does not identify storm intensity, duration or local flooding. Similar annual totals can accompany different timing and spatial patterns."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Match local questions with local observations",
+      "text": "Use this page for the stated national annual comparison. Investigating a local rainfall or flood event requires observations at the relevant place, time scale and measurement definition."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_precip",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "raw_file": "input_cases/sources/noaa_precip.csv",
+      "sha256": "372e96ce044cefc52c333449438cbcfd4c4fed61d76d9730d3580b5d7ef26138",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "text/csv;charset=UTF-8"
+      },
+      "bytes": 413,
+      "title": "Climate at a Glance: contiguous U.S. January-December precipitation",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "units": "inches",
+      "coverage": "Contiguous United States, calendar-year area-average precipitation, 2000-2024",
+      "documentation_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024",
+      "notes": "Raw CSV header declares January-December precipitation and inches. Climate at a Glance/nClimDiv provides regional climate aggregates. This is not an individual storm, location-specific forecast or flood-risk estimate. Pilot five-year means are not 30-year climate normals."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "annual"
+      ],
+      [
+        "annual",
+        "averaging"
+      ],
+      [
+        "averaging",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "periods"
+      ],
+      [
+        "periods",
+        "storm_scope"
+      ],
+      [
+        "storm_scope",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA NCEI precipitation. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Could you explain contiguous-U.S. annual precipitation and complete five-year means over 2000-2024, connecting the recent annual series and the 2024 value to those periods? Use two chart boxes and six text boxes in a fixed 1200 x 1600 pixel portrait infographic, keep inches and geography explicit, and explain why annual summaries do not measure individual storms.",
+  "content_manifest_sha256": "18c78453bd60f65624d975b40eefbe42b80ded444ac4a2f51e1e36dd0bb8a4a5"
+}

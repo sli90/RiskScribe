@@ -4,33 +4,23 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "riskscribe-supplement"
-version = "1.0.0"
-description = "Reproducible LayoutBank discovery and fact-locked infographic generation pipeline."
-readme = "README.md"
-requires-python = ">=3.12,<3.13"
+version = "1.1.0"
+description = "RiskScribe reference-only requirement-to-SVG runtime with frozen evidence and deterministic layout."
+readme = {text = "RiskScribe converts a requirement and source tables into a validated content manifest, deterministic chart and reference-layout selection, and a verified informative SVG. The active runtime has no grammar fallback or decoration stage. See the repository README and docs/arxiv_pipeline.md for installation, source coverage, replay, and validation. Historical research modules and their original requirements.txt are retained separately.", content-type = "text/markdown"}
+requires-python = ">=3.11"
 dependencies = [
-  "anthropic==0.120.2",
-  "CairoSVG==2.9.0",
-  "google-genai==2.14.0",
-  "matplotlib==3.9.2",
-  "numpy==1.26.4",
-  "openai==2.50.0",
-  "pandas==2.2.2",
-  "pillow==12.3.0",
-  "psycopg2-binary==2.9.12",
-  "pydantic==2.13.4",
-  "scikit-learn==1.8.0",
-  "scipy==1.13.1",
-  "seaborn==0.13.2"
+  "fonttools==4.69.1",
+  "jsonschema==4.26.0",
+  "openai==3.61.0"
 ]
 
+[project.optional-dependencies]
+preview = ["CairoSVG==2.9.1"]
+test = ["pytest==9.2.0"]
+
 [project.scripts]
-riskscribe-run = "clearvis.final_runner:main"
-riskscribe-job = "clearvis.job_runner:main"
-riskscribe-intake = "clearvis.step1_pipeline:main"
-riskscribe-render = "clearvis.phase4_renderer:main"
-riskscribe-review = "clearvis.phase5_background_media_review:main"
-riskscribe-layoutbank82 = "clearvis.layoutbank82_runner:main"
+riskscribe-run = "clearvis.arxiv.cli:main"
+riskscribe-arxiv = "clearvis.arxiv.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -40,4 +30,14 @@ include = ["clearvis*", "layoutbank*"]
 clearvis = [
   "resources/*.json",
   "resources/layoutbank/*.csv"
+]
+"clearvis.arxiv" = [
+  "resources/*.json",
+  "resources/*.gz",
+  "resources/*.md",
+  "resources/fonts/*.ttf",
+  "resources/fonts/LICENSE_DEJAVU",
+  "resources/evidence/*.json",
+  "resources/evidence/*.csv",
+  "resources/evidence/*.md"
 ]

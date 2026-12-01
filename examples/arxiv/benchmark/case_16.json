@@ -1,0 +1,683 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_16",
+  "requirement": "Use two chart boxes and five text boxes to compare forest-share changes from 2000 to 2024. Show selected histories and distinguish percentage-point change from percent change or event attribution. Output canvas: 1600 x 1200 pixels (landscape); no automatic canvas enlargement.",
+  "title": "Forest-share changes differ across countries",
+  "audience": "General adult readers",
+  "geography": "Six selected countries; trend subset of three",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1600,
+    "height": 1200,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "brazil",
+      "china",
+      "chart2",
+      "nigeria"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "diverging_changes",
+    "style_name": "Diverging changes",
+    "communication_goal": "Explain positive and negative changes in a shared proportional indicator.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 5
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "brazil",
+      "china",
+      "chart2",
+      "nigeria",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the change measure before reading its signs."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Compare signed percentage-point changes."
+      },
+      {
+        "item_id": "brazil",
+        "purpose": "Interpret the first negative change."
+      },
+      {
+        "item_id": "china",
+        "purpose": "Interpret the contrasting positive change."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Supply selected country histories behind the endpoints."
+      },
+      {
+        "item_id": "nigeria",
+        "purpose": "Connect the second negative change to the common frame."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Limit causal attribution while suggesting a relevant next step."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "brazil_title_brazil_1",
+      "item_id": "brazil",
+      "field": "title",
+      "fact_key": "brazil",
+      "value": -8.5399,
+      "formatted_value": "-8.54",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Brazil"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    },
+    {
+      "assertion_id": "brazil_text_brazil_2",
+      "item_id": "brazil",
+      "field": "text",
+      "fact_key": "brazil",
+      "value": -8.5399,
+      "formatted_value": "-8.54",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Brazil"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    },
+    {
+      "assertion_id": "china_title_china_3",
+      "item_id": "china",
+      "field": "title",
+      "fact_key": "china",
+      "value": 5.170489,
+      "formatted_value": "5.17",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "China"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    },
+    {
+      "assertion_id": "china_text_china_4",
+      "item_id": "china",
+      "field": "text",
+      "fact_key": "china",
+      "value": 5.170489,
+      "formatted_value": "5.17",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "China"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    },
+    {
+      "assertion_id": "nigeria_title_nigeria_5",
+      "item_id": "nigeria",
+      "field": "title",
+      "fact_key": "nigeria",
+      "value": -3.343533,
+      "formatted_value": "-3.34",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Nigeria"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    },
+    {
+      "assertion_id": "nigeria_text_nigeria_6",
+      "item_id": "nigeria",
+      "field": "text",
+      "fact_key": "nigeria",
+      "value": -3.343533,
+      "formatted_value": "-3.34",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Nigeria"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Subtracting shares produces percentage points",
+      "text": "Each endpoint difference subtracts the 2000 forest percentage from the 2024 percentage. The result is in percentage points, not percent change relative to the starting forest share."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Forest-share change, 2000-2024",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "percentage points"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Brazil",
+            "value": -8.5399
+          },
+          {
+            "category": "China",
+            "value": 5.170489
+          },
+          {
+            "category": "India",
+            "value": 1.702548
+          },
+          {
+            "category": "Japan",
+            "value": 0.093827
+          },
+          {
+            "category": "Nigeria",
+            "value": -3.343533
+          },
+          {
+            "category": "United States",
+            "value": 0.646235
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Subtract forest percentage in 2000 from 2024; unit is percentage points; round to six decimals.",
+      "table_sha256": "9f771a906d28c04f09c9c94ed6c6b61495a0c747efbc198235b7b808052996b8",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "brazil",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Brazil’s share changed by -8.54 percentage points",
+      "text": "The endpoint difference for Brazil is -8.54 percentage points. Its selected history adds context to the endpoints while retaining the same national land-area denominator."
+    },
+    {
+      "id": "china",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "China’s share changed by 5.17 percentage points",
+      "text": "China’s endpoint difference is 5.17 percentage points. A positive change in this indicator describes a larger reported forest share; it does not by itself explain the mechanisms."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Selected forest shares (% of land area)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% of land area"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 67.086741,
+            "series": "Brazil"
+          },
+          {
+            "year": 2002,
+            "value": 66.234088,
+            "series": "Brazil"
+          },
+          {
+            "year": 2004,
+            "value": 65.381437,
+            "series": "Brazil"
+          },
+          {
+            "year": 2006,
+            "value": 64.528784,
+            "series": "Brazil"
+          },
+          {
+            "year": 2008,
+            "value": 63.676132,
+            "series": "Brazil"
+          },
+          {
+            "year": 2010,
+            "value": 62.82348,
+            "series": "Brazil"
+          },
+          {
+            "year": 2012,
+            "value": 62.365076,
+            "series": "Brazil"
+          },
+          {
+            "year": 2014,
+            "value": 61.906672,
+            "series": "Brazil"
+          },
+          {
+            "year": 2016,
+            "value": 61.362997,
+            "series": "Brazil"
+          },
+          {
+            "year": 2018,
+            "value": 60.734051,
+            "series": "Brazil"
+          },
+          {
+            "year": 2020,
+            "value": 60.105105,
+            "series": "Brazil"
+          },
+          {
+            "year": 2022,
+            "value": 59.325972,
+            "series": "Brazil"
+          },
+          {
+            "year": 2024,
+            "value": 58.546841,
+            "series": "Brazil"
+          },
+          {
+            "year": 2000,
+            "value": 18.853473,
+            "series": "China"
+          },
+          {
+            "year": 2002,
+            "value": 19.356454,
+            "series": "China"
+          },
+          {
+            "year": 2004,
+            "value": 19.859423,
+            "series": "China"
+          },
+          {
+            "year": 2006,
+            "value": 20.362393,
+            "series": "China"
+          },
+          {
+            "year": 2008,
+            "value": 20.865361,
+            "series": "China"
+          },
+          {
+            "year": 2010,
+            "value": 21.368329,
+            "series": "China"
+          },
+          {
+            "year": 2012,
+            "value": 21.780926,
+            "series": "China"
+          },
+          {
+            "year": 2014,
+            "value": 22.193523,
+            "series": "China"
+          },
+          {
+            "year": 2016,
+            "value": 22.587373,
+            "series": "China"
+          },
+          {
+            "year": 2018,
+            "value": 22.962471,
+            "series": "China"
+          },
+          {
+            "year": 2020,
+            "value": 23.337569,
+            "series": "China"
+          },
+          {
+            "year": 2022,
+            "value": 23.680766,
+            "series": "China"
+          },
+          {
+            "year": 2024,
+            "value": 24.023962,
+            "series": "China"
+          },
+          {
+            "year": 2000,
+            "value": 22.291061,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2002,
+            "value": 22.012429,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2004,
+            "value": 21.733808,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2006,
+            "value": 21.455175,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2008,
+            "value": 21.176554,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2010,
+            "value": 20.897922,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2012,
+            "value": 20.619289,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2014,
+            "value": 20.340657,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2016,
+            "value": 20.062035,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2018,
+            "value": 19.783403,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2020,
+            "value": 19.504782,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2022,
+            "value": 19.22616,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2024,
+            "value": 18.947528,
+            "series": "Nigeria"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "wb_forest"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations. Select Brazil, China and Nigeria; round to six decimals.",
+      "table_sha256": "c3cd9b571184a813ad208408b2f6220a9db09ee5d64d5643afdc10a3ea05b9c5",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "nigeria",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Nigeria’s share changed by -3.34 percentage points",
+      "text": "Nigeria’s forest-share difference is -3.34 percentage points over the same endpoint years. Comparing the same unit and period keeps this contrast aligned with the other countries."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_forest"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Use separate evidence to explain forest change",
+      "text": "National indicator histories do not attribute changes to particular fires, policies or land-use decisions. Bring in appropriate event or process data before making those explanations."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_forest",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_forest.json",
+      "sha256": "ba765724c077cd0857637a2a61f3b761bbd976c9968a4c0341e2ab9a1622c1cb",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 32754,
+      "title": "World Development Indicators: forest area (% of land area), AG.LND.FRST.ZS",
+      "publisher": "World Bank; underlying FAOSTAT / Food and Agriculture Organization of the United Nations",
+      "units": "percent of land area",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+      "notes": "Official World Bank dissemination of FAO data; CC BY 4.0. Complement is land not classified as forest, not a breakdown of cropland, settlements or other classes. Percentage-point changes are not percent changes. It is not a county-level land-cover dataset."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "brazil"
+      ],
+      [
+        "brazil",
+        "china"
+      ],
+      [
+        "china",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "nigeria"
+      ],
+      [
+        "nigeria",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank / FAO forest area. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "How did forest shares change from 2000 to 2024 in Brazil, China, India, Japan, Nigeria and the United States? Answer with two chart boxes and five text boxes on a fixed 1600 x 1200 pixel landscape infographic, include the selected histories for Brazil, China and Nigeria, and distinguish percentage-point changes from percentage changes or explanations based on specific events.",
+  "content_manifest_sha256": "0c87e56b1bbb7b8b9ef24d24fdb400a3f1b8767cc661070d127a35d6d3b7ab98"
+}

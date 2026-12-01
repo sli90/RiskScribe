@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_09",
+  "requirement": "Use two chart boxes and six text boxes to relate 2024 latitude-band temperature anomalies to the northernmost-band and global histories. Preserve north-to-south labels, regional baselines and aggregation limits. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Latitude bands tell different temperature stories",
+  "audience": "General adult readers",
+  "geography": "Global latitude bands",
+  "time_scope": "2000-2024 trends; 2024 band comparison",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2",
+      "arctic",
+      "global",
+      "gap"
+    ],
+    "context": [
+      "context",
+      "scope"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "spatial_overview_to_detail",
+    "style_name": "Spatial overview to detail",
+    "communication_goal": "Move from latitude-band overview to a selected regional-versus-global comparison.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 6
+    },
+    "reading_sequence": [
+      "context",
+      "scope",
+      "chart1",
+      "chart2",
+      "arctic",
+      "global",
+      "gap",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the spatial partitions and their references."
+      },
+      {
+        "item_id": "scope",
+        "purpose": "Limit geographic extrapolation."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Provide the spatial overview in north-to-south order."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Compare northern-band and global histories."
+      },
+      {
+        "item_id": "arctic",
+        "purpose": "Identify the selected northern endpoint."
+      },
+      {
+        "item_id": "global",
+        "purpose": "Provide the global comparison and domain distinction."
+      },
+      {
+        "item_id": "gap",
+        "purpose": "Interpret the calculated regional-global difference."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Guide an appropriately scoped follow-up."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "arctic_title_arctic_1",
+      "item_id": "arctic",
+      "field": "title",
+      "fact_key": "arctic",
+      "value": 2.88,
+      "formatted_value": "2.88",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "64N-90N"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "25c1b747e241ccda745bc1df8e0d6e71daf2627658b2ebb4dd2dbfe4c8becf88"
+      }
+    },
+    {
+      "assertion_id": "arctic_text_arctic_2",
+      "item_id": "arctic",
+      "field": "text",
+      "fact_key": "arctic",
+      "value": 2.88,
+      "formatted_value": "2.88",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "64N-90N"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "25c1b747e241ccda745bc1df8e0d6e71daf2627658b2ebb4dd2dbfe4c8becf88"
+      }
+    },
+    {
+      "assertion_id": "global_title_global_3",
+      "item_id": "global",
+      "field": "title",
+      "fact_key": "global",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024,
+          "series": "Global"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "d9620d53ae2ee0ac8e2f68abde5f956fb9c2a27fd02295d4e3d3592655285f1d"
+      }
+    },
+    {
+      "assertion_id": "global_text_global_4",
+      "item_id": "global",
+      "field": "text",
+      "fact_key": "global",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024,
+          "series": "Global"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "d9620d53ae2ee0ac8e2f68abde5f956fb9c2a27fd02295d4e3d3592655285f1d"
+      }
+    },
+    {
+      "assertion_id": "gap_title_gap_5",
+      "item_id": "gap",
+      "field": "title",
+      "fact_key": "gap",
+      "value": 1.5999999999999999,
+      "formatted_value": "1.60",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "category": "64N-90N"
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "year": 2024,
+              "series": "Global"
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "25c1b747e241ccda745bc1df8e0d6e71daf2627658b2ebb4dd2dbfe4c8becf88",
+        "chart2": "d9620d53ae2ee0ac8e2f68abde5f956fb9c2a27fd02295d4e3d3592655285f1d"
+      }
+    },
+    {
+      "assertion_id": "gap_text_gap_6",
+      "item_id": "gap",
+      "field": "text",
+      "fact_key": "gap",
+      "value": 1.5999999999999999,
+      "formatted_value": "1.60",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "category": "64N-90N"
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "year": 2024,
+              "series": "Global"
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "25c1b747e241ccda745bc1df8e0d6e71daf2627658b2ebb4dd2dbfe4c8becf88",
+        "chart2": "d9620d53ae2ee0ac8e2f68abde5f956fb9c2a27fd02295d4e3d3592655285f1d"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Latitude bands cover different regions",
+      "text": "NASA’s bands cover unequal geographic areas and mixtures of land and ocean. Each anomaly uses the band’s own 1951-1980 reference; EQU marks the Equator."
+    },
+    {
+      "id": "scope",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A band average cannot resolve a local site",
+      "text": "These summaries do not describe every community, ecosystem or weather event within a band. Spatial averaging can conceal variation that would require finer-scale observations."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "2024 latitude-band anomalies",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "category": "64N-90N",
+            "value": 2.88
+          },
+          {
+            "category": "44N-64N",
+            "value": 1.95
+          },
+          {
+            "category": "24N-44N",
+            "value": 1.65
+          },
+          {
+            "category": "EQU-24N",
+            "value": 1.21
+          },
+          {
+            "category": "24S-EQU",
+            "value": 1.17
+          },
+          {
+            "category": "44S-24S",
+            "value": 0.88
+          },
+          {
+            "category": "64S-44S",
+            "value": 0.54
+          },
+          {
+            "category": "90S-64S",
+            "value": 0.71
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select the eight non-overlapping latitude-band columns in north-to-south order for 2024.",
+      "table_sha256": "25c1b747e241ccda745bc1df8e0d6e71daf2627658b2ebb4dd2dbfe4c8becf88",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "64N-90N and global annual anomalies",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 0.98,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2002,
+            "value": 1.27,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2004,
+            "value": 0.48,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2006,
+            "value": 1.77,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2008,
+            "value": 1.55,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2010,
+            "value": 2.25,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2012,
+            "value": 2.12,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2014,
+            "value": 2.05,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2016,
+            "value": 3.23,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2018,
+            "value": 2.14,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2020,
+            "value": 2.85,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2022,
+            "value": 2.34,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2024,
+            "value": 2.88,
+            "series": "64N-90N"
+          },
+          {
+            "year": 2000,
+            "value": 0.39,
+            "series": "Global"
+          },
+          {
+            "year": 2002,
+            "value": 0.63,
+            "series": "Global"
+          },
+          {
+            "year": 2004,
+            "value": 0.53,
+            "series": "Global"
+          },
+          {
+            "year": 2006,
+            "value": 0.64,
+            "series": "Global"
+          },
+          {
+            "year": 2008,
+            "value": 0.54,
+            "series": "Global"
+          },
+          {
+            "year": 2010,
+            "value": 0.72,
+            "series": "Global"
+          },
+          {
+            "year": 2012,
+            "value": 0.64,
+            "series": "Global"
+          },
+          {
+            "year": 2014,
+            "value": 0.75,
+            "series": "Global"
+          },
+          {
+            "year": 2016,
+            "value": 1.01,
+            "series": "Global"
+          },
+          {
+            "year": 2018,
+            "value": 0.85,
+            "series": "Global"
+          },
+          {
+            "year": 2020,
+            "value": 1.01,
+            "series": "Global"
+          },
+          {
+            "year": 2022,
+            "value": 0.89,
+            "series": "Global"
+          },
+          {
+            "year": 2024,
+            "value": 1.28,
+            "series": "Global"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations. Select 64N-90N and Glob.",
+      "table_sha256": "d9620d53ae2ee0ac8e2f68abde5f956fb9c2a27fd02295d4e3d3592655285f1d",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "arctic",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The northernmost band departed by 2.88 degrees C",
+      "text": "The 64N-90N band had a 2.88 degree C anomaly in 2024. This regional average describes the band as a whole rather than every location within it."
+    },
+    {
+      "id": "global",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The corresponding global anomaly was 1.28 degrees C",
+      "text": "NASA’s global anomaly for 2024 was 1.28 degrees C. The global series and the northern-band series use different spatial domains, even though the reference years match."
+    },
+    {
+      "id": "gap",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The anomaly difference was 1.60 degrees C",
+      "text": "Subtracting the global anomaly from the northern-band anomaly gives 1.60 degrees C. This compares departures from baselines; it is not an absolute-temperature gap."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Retain latitude and baseline in every quotation",
+      "text": "When sharing the northern-band result, name its latitude range and anomaly reference. Use finer-scale data for local questions instead of treating the band average as a local measurement."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "nasa_zonal",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+      "raw_file": "input_cases/sources/nasa_zonal.csv",
+      "sha256": "aed658e38791951f46f5d5a84554ba4f71e4fb5b569f90715429a261f40b8e21",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+        "ETag": "\"27c9-65fec66f4aa27\"",
+        "Content-Length": "10185",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 10185,
+      "title": "GISTEMP v4 zonal annual temperature anomalies",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "units": "degrees C relative to 1951-1980",
+      "coverage": "Global, hemispheric and latitude-zone annual values since 1880; cases end in 2024",
+      "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+      "notes": "Latitude bands and hemispheres have different areas. Values are anomalies, not absolute temperatures, and must not be summed. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "scope"
+      ],
+      [
+        "scope",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "arctic"
+      ],
+      [
+        "arctic",
+        "global"
+      ],
+      [
+        "global",
+        "gap"
+      ],
+      [
+        "gap",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NASA GISTEMP v4 zonal. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you explain how the 2024 temperature anomalies vary across latitude bands, alongside the northernmost-band and global histories from 2000 to 2024? Please use two chart boxes and six text boxes on a fixed 1200 x 1600 pixel portrait infographic, preserve north-to-south labels and regional reference periods, and explain the limits of regional averages for local interpretation.",
+  "content_manifest_sha256": "50159ea62b4dfd5acfb334b14abbc73c4472334729dfa2ce36424e1b65eaf1bc"
+}

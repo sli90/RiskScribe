@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_06",
+  "requirement": "Use two chart boxes and two text boxes to move from sampled annual global temperature anomalies to complete decade means. Preserve NASA’s 1951-1980 baseline and distinguish sampling from averaging. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Temperature history looks different when decades are averaged",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "1980-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "overview_to_summary",
+    "style_name": "Overview to summary",
+    "communication_goal": "Explain how temporal aggregation changes the question without changing the source measure.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 2
+    },
+    "reading_sequence": [
+      "chart1",
+      "context",
+      "chart2",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "chart1",
+        "purpose": "Give a sampled overview of annual anomalies."
+      },
+      {
+        "item_id": "context",
+        "purpose": "Interpret complete-decade summaries in their shared baseline."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Summarize complete decades from the same source."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Prevent confusing sampled observations with a full record or a different baseline."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "context_text_early_1",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "early",
+      "value": 0.247,
+      "formatted_value": "0.25",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "1980-1989"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "9b032d04e0b8de7f78e019974856478ee7fd6b2cc8cfc3ed2275dbede43e5596"
+      }
+    },
+    {
+      "assertion_id": "context_text_late_2",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "late",
+      "value": 0.804,
+      "formatted_value": "0.80",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "2010-2019"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "9b032d04e0b8de7f78e019974856478ee7fd6b2cc8cfc3ed2275dbede43e5596"
+      }
+    },
+    {
+      "assertion_id": "context_text_difference_3",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "difference",
+      "value": 0.557,
+      "formatted_value": "0.56",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "category": "2010-2019"
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "category": "1980-1989"
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "9b032d04e0b8de7f78e019974856478ee7fd6b2cc8cfc3ed2275dbede43e5596"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global annual anomaly (degrees C)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "year": 1980,
+            "value": 0.26
+          },
+          {
+            "year": 1984,
+            "value": 0.16
+          },
+          {
+            "year": 1988,
+            "value": 0.39
+          },
+          {
+            "year": 1992,
+            "value": 0.22
+          },
+          {
+            "year": 1996,
+            "value": 0.33
+          },
+          {
+            "year": 2000,
+            "value": 0.39
+          },
+          {
+            "year": 2004,
+            "value": 0.53
+          },
+          {
+            "year": 2008,
+            "value": 0.54
+          },
+          {
+            "year": 2012,
+            "value": 0.64
+          },
+          {
+            "year": 2016,
+            "value": 1.01
+          },
+          {
+            "year": 2020,
+            "value": 1.01
+          },
+          {
+            "year": 2024,
+            "value": 1.28
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select every fourth year 1980-2024 (12 points).",
+      "table_sha256": "27a29efe4b116e7b1335833cda45186c8d15748eac19e98da002457291b4546b",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_global"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Decade means summarize complete groups of years",
+      "text": "The 1980-1989 mean anomaly was 0.25 degrees C; the 2010-2019 mean was 0.80, a 0.56 degree C difference using unrounded means. Both use NASA’s 1951-1980 reference."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Complete decade mean anomaly",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "category": "1980-1989",
+            "value": 0.247
+          },
+          {
+            "category": "1990-1999",
+            "value": 0.384
+          },
+          {
+            "category": "2000-2009",
+            "value": 0.587
+          },
+          {
+            "category": "2010-2019",
+            "value": 0.804
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Arithmetic mean of ten supplied J-D annual values for 1980-1989, 1990-1999, 2000-2009 and 2010-2019; no incomplete decade included.",
+      "table_sha256": "9b032d04e0b8de7f78e019974856478ee7fd6b2cc8cfc3ed2275dbede43e5596",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "nasa_global"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Separate the sampled path from the period average",
+      "text": "The annual view shows selected years; the decade view averages every supplied annual value in each complete decade. Retain the baseline, which is not a preindustrial reference."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "nasa_global",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "raw_file": "input_cases/sources/nasa_global.csv",
+      "sha256": "a7b1939db2e7e484c798e925e0f07f8184356c52ac0e7ce264adcd0f25e81253",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+        "ETag": "\"3257-65fec66f3cb7f\"",
+        "Content-Length": "12887",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 12887,
+      "title": "GISTEMP v4 global land-ocean temperature index",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "units": "degrees C relative to the corresponding 1951-1980 mean",
+      "coverage": "Global monthly and annual values since 1880; cases end in 2024",
+      "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+      "notes": "Use J-D for calendar-year anomalies. Monthly values refer to the corresponding calendar-month baseline. Missing *** values are never imputed. This is not a preindustrial baseline. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "chart1",
+        "context"
+      ],
+      [
+        "context",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NASA GISTEMP v4. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Please create a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and two text boxes about global temperature anomalies from 1980 to 2024. Can you move from sampled annual observations to complete decade means, preserve NASA’s 1951-1980 reference, and explain the difference between sampling and averaging?",
+  "content_manifest_sha256": "a5c55b8c44263036e6e444224d0741cd59fb596d2d2ba7d00b59e35d66d5340c"
+}

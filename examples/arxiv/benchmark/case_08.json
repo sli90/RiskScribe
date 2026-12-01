@@ -1,0 +1,536 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_08",
+  "requirement": "Use two chart boxes and four text boxes for a paired hemisphere comparison. Connect sampled histories to 2024 endpoints, and explain why anomaly differences are not absolute temperature differences. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Two hemispheres depart from two regional baselines",
+  "audience": "General adult readers",
+  "geography": "Northern and Southern Hemispheres",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "north",
+      "chart2",
+      "south"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "paired_regional_comparison",
+    "style_name": "Paired regional comparison",
+    "communication_goal": "Compare regional departures while preserving each region’s own baseline.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 4
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "north",
+      "chart2",
+      "south",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Explain what is shared and what is region-specific."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Pair sampled hemisphere histories."
+      },
+      {
+        "item_id": "north",
+        "purpose": "Read the northern endpoint in temporal context."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Contrast the two 2024 regional endpoints."
+      },
+      {
+        "item_id": "south",
+        "purpose": "Read the southern endpoint with the correct reference."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Define appropriate regional comparison and aggregation limits."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "north_title_north_1",
+      "item_id": "north",
+      "field": "title",
+      "fact_key": "north",
+      "value": 1.65,
+      "formatted_value": "1.65",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Northern hemisphere"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "fb0b4e8ee73e6f3294eeff3aebf4332525e79684128d9d46614213a07d76fb40"
+      }
+    },
+    {
+      "assertion_id": "north_text_north_2",
+      "item_id": "north",
+      "field": "text",
+      "fact_key": "north",
+      "value": 1.65,
+      "formatted_value": "1.65",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Northern hemisphere"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "fb0b4e8ee73e6f3294eeff3aebf4332525e79684128d9d46614213a07d76fb40"
+      }
+    },
+    {
+      "assertion_id": "south_title_south_3",
+      "item_id": "south",
+      "field": "title",
+      "fact_key": "south",
+      "value": 0.92,
+      "formatted_value": "0.92",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Southern hemisphere"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "fb0b4e8ee73e6f3294eeff3aebf4332525e79684128d9d46614213a07d76fb40"
+      }
+    },
+    {
+      "assertion_id": "south_text_south_4",
+      "item_id": "south",
+      "field": "text",
+      "fact_key": "south",
+      "value": 0.92,
+      "formatted_value": "0.92",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Southern hemisphere"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "fb0b4e8ee73e6f3294eeff3aebf4332525e79684128d9d46614213a07d76fb40"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Each hemisphere has its own reference mean",
+      "text": "NASA’s zonal series use the same reference years, 1951-1980, but each hemisphere has its own regional mean. An anomaly describes a departure from that regional reference."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Hemisphere annual anomalies",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 0.5,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2002,
+            "value": 0.71,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2004,
+            "value": 0.66,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2006,
+            "value": 0.82,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2008,
+            "value": 0.68,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2010,
+            "value": 0.9,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2012,
+            "value": 0.8,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2014,
+            "value": 0.92,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2016,
+            "value": 1.3,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2018,
+            "value": 1.03,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2020,
+            "value": 1.34,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2022,
+            "value": 1.15,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2024,
+            "value": 1.65,
+            "series": "Northern hemisphere"
+          },
+          {
+            "year": 2000,
+            "value": 0.29,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2002,
+            "value": 0.55,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2004,
+            "value": 0.41,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2006,
+            "value": 0.47,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2008,
+            "value": 0.41,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2010,
+            "value": 0.55,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2012,
+            "value": 0.49,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2014,
+            "value": 0.58,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2016,
+            "value": 0.73,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2018,
+            "value": 0.66,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2020,
+            "value": 0.67,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2022,
+            "value": 0.62,
+            "series": "Southern hemisphere"
+          },
+          {
+            "year": 2024,
+            "value": 0.92,
+            "series": "Southern hemisphere"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations. Use NHem and SHem columns.",
+      "table_sha256": "12fbe09c3cecb663a9e7531bc819f19385fa96e5c34071f4929d2feb727ce444",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "north",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The Northern Hemisphere departure was 1.65 degrees C",
+      "text": "In 2024, the Northern Hemisphere anomaly was 1.65 degrees C. The sampled history supplies context for that endpoint without showing every intervening annual value."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "2024 hemisphere anomalies",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Northern hemisphere",
+            "value": 1.65
+          },
+          {
+            "category": "Southern hemisphere",
+            "value": 0.92
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select NHem and SHem values for 2024.",
+      "table_sha256": "fb0b4e8ee73e6f3294eeff3aebf4332525e79684128d9d46614213a07d76fb40",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "south",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The Southern Hemisphere departure was 0.92 degrees C",
+      "text": "The Southern Hemisphere anomaly was 0.92 degrees C in 2024. It is measured against the southern reference mean, not against the Northern Hemisphere’s absolute temperature."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "nasa_zonal"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Compare departures without adding regional anomalies",
+      "text": "Keep the regional baseline attached to each value. Do not add the anomalies or replace NASA’s published global estimate with a simple average of these two regional values."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "nasa_zonal",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+      "raw_file": "input_cases/sources/nasa_zonal.csv",
+      "sha256": "aed658e38791951f46f5d5a84554ba4f71e4fb5b569f90715429a261f40b8e21",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+        "ETag": "\"27c9-65fec66f4aa27\"",
+        "Content-Length": "10185",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 10185,
+      "title": "GISTEMP v4 zonal annual temperature anomalies",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "units": "degrees C relative to 1951-1980",
+      "coverage": "Global, hemispheric and latitude-zone annual values since 1880; cases end in 2024",
+      "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+      "notes": "Latitude bands and hemispheres have different areas. Values are anomalies, not absolute temperatures, and must not be summed. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "north"
+      ],
+      [
+        "north",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "south"
+      ],
+      [
+        "south",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NASA GISTEMP v4 zonal. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "I want to compare Northern and Southern Hemisphere temperature anomalies from 2000 to 2024. Can you connect their sampled histories to the 2024 endpoints in two chart boxes and four text boxes on a fixed 1200 x 1600 pixel portrait infographic, explaining why differences in regional anomalies are not differences in absolute temperature?",
+  "content_manifest_sha256": "d85b3a2afe74e47bbdaaf7742d8b1bfcd68362b80cff93800a4a753523ae1ffa"
+}

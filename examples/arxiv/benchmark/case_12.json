@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_12",
+  "requirement": "Use two chart boxes and five text boxes to explain shares of the combined 2024 population of six selected countries. Pair percentages with counts and keep the selected-country denominator explicit. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "A population share changes when the selected whole changes",
+  "audience": "General adult readers",
+  "geography": "Six explicitly selected countries",
+  "time_scope": "2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "shares",
+      "chart2",
+      "total"
+    ],
+    "context": [
+      "context",
+      "denominator_shift"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "denominator_explainer",
+    "style_name": "Denominator explainer",
+    "communication_goal": "Make the selected whole explicit before interpreting population shares.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 5
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "shares",
+      "chart2",
+      "total",
+      "denominator_shift",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Define the exact common denominator."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Display the complete partition of the selected-country total."
+      },
+      {
+        "item_id": "shares",
+        "purpose": "Read two contributions within the declared partition."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Show the population counts supporting the partition."
+      },
+      {
+        "item_id": "total",
+        "purpose": "Expose the numeric denominator behind the percentages."
+      },
+      {
+        "item_id": "denominator_shift",
+        "purpose": "Explain denominator sensitivity without inventing a scenario result."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Preserve selection scope in future reuse."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "shares_text_india_1",
+      "item_id": "shares",
+      "field": "text",
+      "fact_key": "india",
+      "value": 38.50098465,
+      "formatted_value": "38.50",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "India"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "e7fa64e5f9f10a8a7d92d2c86f98ca26c3cc6a383a043621a2fd5de442ce0d79"
+      }
+    },
+    {
+      "assertion_id": "shares_text_china_2",
+      "item_id": "shares",
+      "field": "text",
+      "fact_key": "china",
+      "value": 37.38754339,
+      "formatted_value": "37.39",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "China"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "e7fa64e5f9f10a8a7d92d2c86f98ca26c3cc6a383a043621a2fd5de442ce0d79"
+      }
+    },
+    {
+      "assertion_id": "total_title_total_3",
+      "item_id": "total",
+      "field": "title",
+      "fact_key": "total",
+      "value": 3768.56801,
+      "formatted_value": "3,768.57",
+      "format_spec": ",.2f",
+      "derivation": {
+        "op": "sum",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "99351a9a57466775b5125a3d7d2bca9c2f4583c957bbb058bb25bac90d6fc910"
+      }
+    },
+    {
+      "assertion_id": "total_text_total_4",
+      "item_id": "total",
+      "field": "text",
+      "fact_key": "total",
+      "value": 3768.56801,
+      "formatted_value": "3,768.57",
+      "format_spec": ",.2f",
+      "derivation": {
+        "op": "sum",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "99351a9a57466775b5125a3d7d2bca9c2f4583c957bbb058bb25bac90d6fc910"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Name the selected whole before reading a share",
+      "text": "The denominator combines Brazil, China, India, Japan, Nigeria and the United States. It is a selected-country total, not the world population and not a single country’s population."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Share of selected six-country population (%)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% of selected six-country total"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Brazil",
+            "value": 5.62544108
+          },
+          {
+            "category": "China",
+            "value": 37.38754339
+          },
+          {
+            "category": "India",
+            "value": 38.50098465
+          },
+          {
+            "category": "Japan",
+            "value": 3.28972094
+          },
+          {
+            "category": "Nigeria",
+            "value": 6.17421465
+          },
+          {
+            "category": "United States",
+            "value": 9.02209529
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "part_to_whole",
+        "basis": "Display explicitly constructed mutually exclusive and exhaustive parts of the declared common denominator.",
+        "denominator": "% of selected six-country total",
+        "complete_partition": true,
+        "expected_total": 100
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Compute 100*population[country,2024]/sum(population[the six countries,2024]); retain eight decimals. Denominator is not world population.",
+      "table_sha256": "e7fa64e5f9f10a8a7d92d2c86f98ca26c3cc6a383a043621a2fd5de442ce0d79",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "shares",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "India and China occupy different shares of this whole",
+      "text": "India accounts for 38.50% and China for 37.39% of the combined population shown. Both shares use exactly the same selected-country denominator."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Population behind the shares (millions)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "million persons"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Brazil",
+            "value": 211.998573
+          },
+          {
+            "category": "China",
+            "value": 1408.975
+          },
+          {
+            "category": "India",
+            "value": 1450.935791
+          },
+          {
+            "category": "Japan",
+            "value": 123.975371
+          },
+          {
+            "category": "Nigeria",
+            "value": 232.679478
+          },
+          {
+            "category": "United States",
+            "value": 340.003797
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Divide the six 2024 population counts by 1,000,000 and round to six decimals.",
+      "table_sha256": "99351a9a57466775b5125a3d7d2bca9c2f4583c957bbb058bb25bac90d6fc910",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "total",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The denominator contains 3,768.57 million people",
+      "text": "Adding the six displayed population estimates gives 3,768.57 million people. The count view shows the quantities behind the shares, with only display rounding applied to this sentence."
+    },
+    {
+      "id": "denominator_shift",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Removing a country would change every remaining share",
+      "text": "A percentage depends on both its numerator and its denominator. Changing membership of the selected set changes the total, even if a remaining country’s population estimate stays the same."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Carry the country list with the percentage",
+      "text": "Label reused percentages as shares of the selected-country total. Use a compatible world-population denominator before making a claim about a country’s share of the world."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_population",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_population.json",
+      "sha256": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 29669,
+      "title": "World Development Indicators: population, total (SP.POP.TOTL)",
+      "publisher": "World Bank; underlying UN, national statistical office and Eurostat sources",
+      "units": "persons",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "notes": "Official disseminator rather than a single primary measurement agency. Source attribution lists UN World Population Prospects, national statistical offices, Eurostat and UN statistics. CC BY 4.0. Snapshot estimates may be revised. Selected-country sums are not world population."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "shares"
+      ],
+      [
+        "shares",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "total"
+      ],
+      [
+        "total",
+        "denominator_shift"
+      ],
+      [
+        "denominator_shift",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank population. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you explain each country’s share of the combined 2024 population of Brazil, China, India, Japan, Nigeria and the United States? I want two chart boxes and five text boxes on a fixed 1200 x 1600 pixel portrait infographic, pairing percentages with population counts and making clear that the denominator is this selected set rather than the world.",
+  "content_manifest_sha256": "e6f56e2e40f81d1e6314d3b1fee291a638bbc4d9db955d8fec1bc05095e54973"
+}

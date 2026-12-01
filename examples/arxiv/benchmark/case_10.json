@@ -1,0 +1,647 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_10",
+  "requirement": "Use three chart boxes and four text boxes to examine matched-year CO2 and global temperature observations. Retain both timelines and distinguish descriptive association from a causal estimate. Output canvas: 1600 x 1200 pixels (landscape); no automatic canvas enlargement.",
+  "title": "What a paired CO2–temperature record can show",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1600,
+    "height": 1200,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "evidence",
+      "chart2",
+      "chart3"
+    ],
+    "context": [
+      "context",
+      "causal_limit"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "association_audit",
+    "style_name": "Association audit",
+    "communication_goal": "Show a paired relationship while preserving time and causal limits.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 3,
+      "texts": 4
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "evidence",
+      "chart2",
+      "causal_limit",
+      "chart3",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Explain the observational join before interpreting the relationship."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Inspect matched-year quantitative association."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Anchor the relationship view in a traceable pair."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Restore the CO2 time sequence."
+      },
+      {
+        "item_id": "causal_limit",
+        "purpose": "Explain why the displayed association is not a causal model."
+      },
+      {
+        "item_id": "chart3",
+        "purpose": "Restore the temperature time sequence."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Direct readers to the complementary views and appropriate limit."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_title_co2_1",
+      "item_id": "evidence",
+      "field": "title",
+      "fact_key": "co2",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417"
+      }
+    },
+    {
+      "assertion_id": "evidence_title_temp_2",
+      "item_id": "evidence",
+      "field": "title",
+      "fact_key": "temp",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart3",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart3": "3c13ea6d005291bd615d1269d23f1f0e52ff1250c890fcec7d28546801c61516"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_co2_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "co2",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_temp_4",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "temp",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart3",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart3": "3c13ea6d005291bd615d1269d23f1f0e52ff1250c890fcec7d28546801c61516"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Join observations by the same calendar year",
+      "text": "Each paired observation matches a NOAA CO2 annual mean with NASA’s global annual temperature anomaly for the same year. The quantities retain their distinct units and statistical meanings."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Matched-year CO2 and temperature",
+      "table": {
+        "columns": [
+          {
+            "name": "co2_ppm",
+            "type": "number",
+            "unit": "ppm"
+          },
+          {
+            "name": "temperature_anomaly",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          },
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          }
+        ],
+        "rows": [
+          {
+            "co2_ppm": 368.96,
+            "temperature_anomaly": 0.39,
+            "year": 2000
+          },
+          {
+            "co2_ppm": 372.58,
+            "temperature_anomaly": 0.63,
+            "year": 2002
+          },
+          {
+            "co2_ppm": 376.94,
+            "temperature_anomaly": 0.53,
+            "year": 2004
+          },
+          {
+            "co2_ppm": 381.15,
+            "temperature_anomaly": 0.64,
+            "year": 2006
+          },
+          {
+            "co2_ppm": 385.02,
+            "temperature_anomaly": 0.54,
+            "year": 2008
+          },
+          {
+            "co2_ppm": 388.75,
+            "temperature_anomaly": 0.72,
+            "year": 2010
+          },
+          {
+            "co2_ppm": 392.65,
+            "temperature_anomaly": 0.64,
+            "year": 2012
+          },
+          {
+            "co2_ppm": 397.34,
+            "temperature_anomaly": 0.75,
+            "year": 2014
+          },
+          {
+            "co2_ppm": 403.07,
+            "temperature_anomaly": 1.01,
+            "year": 2016
+          },
+          {
+            "co2_ppm": 407.61,
+            "temperature_anomaly": 0.85,
+            "year": 2018
+          },
+          {
+            "co2_ppm": 412.44,
+            "temperature_anomaly": 1.01,
+            "year": 2020
+          },
+          {
+            "co2_ppm": 417.08,
+            "temperature_anomaly": 0.89,
+            "year": 2022
+          },
+          {
+            "co2_ppm": 422.79,
+            "temperature_anomaly": 1.28,
+            "year": 2024
+          }
+        ]
+      },
+      "encoding": {
+        "x": "co2_ppm",
+        "y": "temperature_anomaly"
+      },
+      "source_ids": [
+        "noaa_co2",
+        "nasa_global"
+      ],
+      "analytical_intent": {
+        "task": "relationship",
+        "basis": "Inspect association between two quantitative measurements matched on the same observational unit; temporal identity is auxiliary and no causal estimate is implied."
+      },
+      "field_semantics": {
+        "co2_ppm": {
+          "semantic_type": "quantitative"
+        },
+        "temperature_anomaly": {
+          "semantic_type": "quantitative"
+        },
+        "year": {
+          "semantic_type": "temporal"
+        }
+      },
+      "transformations": "Inner join by calendar year; retain even years 2000-2024. x is CO2 ppm and y is temperature anomaly. No regression fitted.",
+      "table_sha256": "6633a56d7a57367cc7742ee65925ebbedfdbf8b4064a1042944b2b29b30057e5",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The final pair is 422.79 ppm and 1.28 degrees C",
+      "text": "For 2024, CO2 averaged 422.79 ppm and the global temperature anomaly was 1.28 degrees C. These coordinates identify a matched observation, not a fitted response coefficient."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global CO2 (ppm)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppm"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 368.96
+          },
+          {
+            "year": 2002,
+            "value": 372.58
+          },
+          {
+            "year": 2004,
+            "value": 376.94
+          },
+          {
+            "year": 2006,
+            "value": 381.15
+          },
+          {
+            "year": 2008,
+            "value": 385.02
+          },
+          {
+            "year": 2010,
+            "value": 388.75
+          },
+          {
+            "year": 2012,
+            "value": 392.65
+          },
+          {
+            "year": 2014,
+            "value": 397.34
+          },
+          {
+            "year": 2016,
+            "value": 403.07
+          },
+          {
+            "year": 2018,
+            "value": 407.61
+          },
+          {
+            "year": 2020,
+            "value": 412.44
+          },
+          {
+            "year": 2022,
+            "value": 417.08
+          },
+          {
+            "year": 2024,
+            "value": 422.79
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations.",
+      "table_sha256": "bcf1d4b2884dda1a827663db64a3840876d7206d2e1243b2d55732c0ea2ee417",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "causal_limit",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A common time path is not causal identification",
+      "text": "The paired observations also share time. This descriptive comparison does not control other influences or estimate how much temperature would change under an intervention on CO2."
+    },
+    {
+      "id": "chart3",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global temperature anomaly",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 0.39
+          },
+          {
+            "year": 2002,
+            "value": 0.63
+          },
+          {
+            "year": 2004,
+            "value": 0.53
+          },
+          {
+            "year": 2006,
+            "value": 0.64
+          },
+          {
+            "year": 2008,
+            "value": 0.54
+          },
+          {
+            "year": 2010,
+            "value": 0.72
+          },
+          {
+            "year": 2012,
+            "value": 0.64
+          },
+          {
+            "year": 2014,
+            "value": 0.75
+          },
+          {
+            "year": 2016,
+            "value": 1.01
+          },
+          {
+            "year": 2018,
+            "value": 0.85
+          },
+          {
+            "year": 2020,
+            "value": 1.01
+          },
+          {
+            "year": 2022,
+            "value": 0.89
+          },
+          {
+            "year": 2024,
+            "value": 1.28
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations.",
+      "table_sha256": "3c13ea6d005291bd615d1269d23f1f0e52ff1250c890fcec7d28546801c61516",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Read the pairing beside both histories",
+      "text": "Use the two timelines to retain calendar context when inspecting the paired relationship. A causal claim requires an independently justified analysis beyond the observations displayed on this page."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "nasa_global",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "raw_file": "input_cases/sources/nasa_global.csv",
+      "sha256": "a7b1939db2e7e484c798e925e0f07f8184356c52ac0e7ce264adcd0f25e81253",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+        "ETag": "\"3257-65fec66f3cb7f\"",
+        "Content-Length": "12887",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 12887,
+      "title": "GISTEMP v4 global land-ocean temperature index",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "units": "degrees C relative to the corresponding 1951-1980 mean",
+      "coverage": "Global monthly and annual values since 1880; cases end in 2024",
+      "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+      "notes": "Use J-D for calendar-year anomalies. Monthly values refer to the corresponding calendar-month baseline. Missing *** values are never imputed. This is not a preindustrial baseline. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+    },
+    {
+      "source_id": "noaa_co2",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_co2.csv",
+      "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+        "ETag": "\"9d1-660a7dba113b4\"",
+        "Content-Length": "2513",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2513,
+      "title": "Global marine-surface annual mean carbon dioxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppm (micromol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "causal_limit"
+      ],
+      [
+        "causal_limit",
+        "chart3"
+      ],
+      [
+        "chart3",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NASA GISTEMP v4; NOAA GML CO2. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Could you make a fixed 1600 x 1200 pixel landscape infographic examining matched-year global CO2 and temperature observations from 2000 to 2024? Use three chart boxes and four text boxes to show the paired observations and both timelines, and distinguish a descriptive association from a causal estimate.",
+  "content_manifest_sha256": "c3bb810edf3703b1e56e49931acd1f3df1b234aa61ccae345db261772bf14d23"
+}

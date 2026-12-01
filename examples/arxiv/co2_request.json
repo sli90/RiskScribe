@@ -1,0 +1,26 @@
+{
+  "request": "Explain global atmospheric CO2 from 2000 to 2024 using two charts and three text boxes. Compare annual observations with five-year means and distinguish concentration from emissions. Use a portrait canvas.",
+  "orientation": "portrait",
+  "plan": {
+    "title": "Atmospheric CO2 across years and periods",
+    "audience": "General readers",
+    "geography": "Global marine surface",
+    "time_scope": "2000-2024",
+    "style_name": "From observations to period summaries",
+    "communication_goal": "Explain atmospheric concentration using annual observations and complete period means.",
+    "items": [
+      {"id":"context","kind":"text","role":"context","title":"Concentration measures atmospheric abundance","text":"NOAA reports global marine-surface annual mean CO2 concentration. Concentration describes the amount present in dry air, rather than the amount emitted during a year.","purpose":"Define the observed quantity before presenting the trend."},
+      {"id":"annual","kind":"chart","title":"Annual atmospheric concentration","table_id":"noaa_co2_annual","x":"year","y":"value","task":"trend","basis":"The ordered years describe change in a measured concentration over time.","transform":{"type":"identity"},"purpose":"Show every annual observation in the requested period."},
+      {"id":"finding","kind":"text","role":"evidence","title":"Compare the endpoints","text":"The annual mean increased from {{start}} ppm to {{end}} ppm, a difference of {{change}} ppm.","purpose":"State a locally verified numerical finding."},
+      {"id":"periods","kind":"chart","title":"Concentration averaged within complete periods","table_id":"noaa_co2_annual","x":"period","y":"value","task":"compare_values","basis":"Compare nonoverlapping period summaries as labeled groups, not parts of a whole.","transform":{"type":"period_mean","year_field":"year","value_field":"value","start":2000,"end":2024,"period":5},"purpose":"Compare complete period averages with the annual observations."},
+      {"id":"action","kind":"text","role":"action","title":"Use a consistent comparison","text":"Use annual observations to locate changes and period means to compare broader intervals. Keep atmospheric concentration distinct from emissions when explaining the evidence.","purpose":"Give bounded interpretation guidance without making causal claims."}
+    ],
+    "facts": [
+      {"id":"start","format_spec":".2f","derivation":{"op":"lookup","chart_id":"annual","field":"value","filter":{"year":2000}}},
+      {"id":"end","format_spec":".2f","derivation":{"op":"lookup","chart_id":"annual","field":"value","filter":{"year":2024}}},
+      {"id":"change","format_spec":".2f","derivation":{"op":"difference","operands":[{"op":"lookup","chart_id":"annual","field":"value","filter":{"year":2024}},{"op":"lookup","chart_id":"annual","field":"value","filter":{"year":2000}}]}}
+    ],
+    "reading_sequence":["context","annual","finding","periods","action"],
+    "adjacency_groups":[]
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_18",
+  "requirement": "Create two chart boxes and six text boxes explaining departures from the chosen 2015-2024 contiguous-U.S. precipitation mean. Pair this custom reference with bounded 2000-2024 extrema and label both scope limits. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "A precipitation departure is only as clear as its reference",
+  "audience": "General adult readers",
+  "geography": "Contiguous United States",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "departure",
+      "chart2",
+      "range"
+    ],
+    "context": [
+      "context",
+      "window",
+      "normal"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "reference_frame_audit",
+    "style_name": "Reference frame audit",
+    "communication_goal": "Make reference periods and bounded extrema explicit before interpreting departures.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 6
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "departure",
+      "chart2",
+      "range",
+      "window",
+      "normal",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Declare the custom reference and its numeric value."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show signed departures from the declared recent mean."
+      },
+      {
+        "item_id": "departure",
+        "purpose": "Interpret the signed endpoint departure."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Place the latest total between bounded annual extrema."
+      },
+      {
+        "item_id": "range",
+        "purpose": "Report the bounded range with its search interval."
+      },
+      {
+        "item_id": "window",
+        "purpose": "Prevent expanding a bounded search into an all-time claim."
+      },
+      {
+        "item_id": "normal",
+        "purpose": "Keep a custom averaging window distinct from a climate-normal product."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Make reference transparency a reusable communication rule."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "context_text_reference_1",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "reference",
+      "value": 31.813,
+      "formatted_value": "31.81",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart2",
+            "filter": {
+              "category": "2024"
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d58668662ce76603a1712a7ba4c0bfde99bc051fb41f48532f71ebfa50db3db0",
+        "chart2": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be"
+      }
+    },
+    {
+      "assertion_id": "departure_title_departure_2",
+      "item_id": "departure",
+      "field": "title",
+      "fact_key": "departure",
+      "value": -0.173,
+      "formatted_value": "-0.17",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d58668662ce76603a1712a7ba4c0bfde99bc051fb41f48532f71ebfa50db3db0"
+      }
+    },
+    {
+      "assertion_id": "departure_text_departure_3",
+      "item_id": "departure",
+      "field": "text",
+      "fact_key": "departure",
+      "value": -0.173,
+      "formatted_value": "-0.17",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d58668662ce76603a1712a7ba4c0bfde99bc051fb41f48532f71ebfa50db3db0"
+      }
+    },
+    {
+      "assertion_id": "range_title_minimum_4",
+      "item_id": "range",
+      "field": "title",
+      "fact_key": "minimum",
+      "value": 27.52,
+      "formatted_value": "27.52",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "min",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be"
+      }
+    },
+    {
+      "assertion_id": "range_title_maximum_5",
+      "item_id": "range",
+      "field": "title",
+      "fact_key": "maximum",
+      "value": 34.82,
+      "formatted_value": "34.82",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "max",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be"
+      }
+    },
+    {
+      "assertion_id": "range_text_minimum_6",
+      "item_id": "range",
+      "field": "text",
+      "fact_key": "minimum",
+      "value": 27.52,
+      "formatted_value": "27.52",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "min",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be"
+      }
+    },
+    {
+      "assertion_id": "range_text_maximum_7",
+      "item_id": "range",
+      "field": "text",
+      "fact_key": "maximum",
+      "value": 34.82,
+      "formatted_value": "34.82",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "max",
+        "chart_id": "chart2",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "This page chooses a recent reference mean",
+      "text": "The departure view subtracts the 2015-2024 mean of 31.81 inches from each displayed annual total. That chosen window defines zero for this comparison."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Annual departure from 2015-2024 mean",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "inches relative to 2015-2024 sample mean"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 2.767
+          },
+          {
+            "year": 2016,
+            "value": -0.403
+          },
+          {
+            "year": 2017,
+            "value": 0.477
+          },
+          {
+            "year": 2018,
+            "value": 2.807
+          },
+          {
+            "year": 2019,
+            "value": 3.007
+          },
+          {
+            "year": 2020,
+            "value": -1.433
+          },
+          {
+            "year": 2021,
+            "value": -1.403
+          },
+          {
+            "year": 2022,
+            "value": -3.363
+          },
+          {
+            "year": 2023,
+            "value": -2.283
+          },
+          {
+            "year": 2024,
+            "value": -0.173
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "analytical_intent": {
+        "task": "deviation",
+        "basis": "Compare signed differences from a declared reference, retaining zero and negative values; differences are not parts of a whole."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Compute the arithmetic mean of annual totals for 2015-2024, then subtract it from each of those ten annual totals; round to six decimals.",
+      "table_sha256": "d58668662ce76603a1712a7ba4c0bfde99bc051fb41f48532f71ebfa50db3db0",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "departure",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The 2024 departure was -0.17 inches",
+      "text": "The 2024 total differed from the chosen recent mean by -0.17 inches. A negative departure means below this reference, not negative precipitation."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Selected annual totals within 2000-2024",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "inches"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Minimum (2012)",
+            "value": 27.52
+          },
+          {
+            "category": "2024",
+            "value": 31.64
+          },
+          {
+            "category": "Maximum (2019)",
+            "value": 34.82
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Find the minimum and maximum across all 25 annual values 2000-2024 and retain 2024. These are extrema of this bounded period, not all-time records.",
+      "table_sha256": "1d89cab69cac8a41bab63d16eae95c0c12e97e22e93f7e0296408a786aac58be",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "range",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The bounded annual range was 27.52 to 34.82 inches",
+      "text": "Within the source window from 2000 through 2024, the selected minimum and maximum annual totals were 27.52 and 34.82 inches. These extrema apply only to that window."
+    },
+    {
+      "id": "window",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A window minimum is not an all-time record",
+      "text": "The endpoint comparison searches only the stated years. Calling its extremes all-time records would require checking a longer compatible series that this page does not evaluate."
+    },
+    {
+      "id": "normal",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The chosen mean is not a thirty-year normal",
+      "text": "This reference was calculated from the ten named annual values for this comparison. It is not presented as an official thirty-year climate normal."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Keep the reference in the headline or caption",
+      "text": "Retain the chosen years whenever quoting a departure. Changing the reference mean changes the departure value, so comparisons need an explicitly shared reference."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_precip",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "raw_file": "input_cases/sources/noaa_precip.csv",
+      "sha256": "372e96ce044cefc52c333449438cbcfd4c4fed61d76d9730d3580b5d7ef26138",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "text/csv;charset=UTF-8"
+      },
+      "bytes": 413,
+      "title": "Climate at a Glance: contiguous U.S. January-December precipitation",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "units": "inches",
+      "coverage": "Contiguous United States, calendar-year area-average precipitation, 2000-2024",
+      "documentation_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024",
+      "notes": "Raw CSV header declares January-December precipitation and inches. Climate at a Glance/nClimDiv provides regional climate aggregates. This is not an individual storm, location-specific forecast or flood-risk estimate. Pilot five-year means are not 30-year climate normals."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "departure"
+      ],
+      [
+        "departure",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "range"
+      ],
+      [
+        "range",
+        "window"
+      ],
+      [
+        "window",
+        "normal"
+      ],
+      [
+        "normal",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA NCEI precipitation. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you show contiguous-U.S. annual precipitation departures from the chosen 2015-2024 mean alongside the minimum and maximum within 2000-2024? Please use two chart boxes and six text boxes on an exactly 1200 x 1600 pixel portrait infographic, label both time windows, and explain that the chosen reference and bounded extremes are not an official thirty-year normal or all-time records.",
+  "content_manifest_sha256": "1be9237ed5cda59b311d6e31c88a137148195b53b2bd8fca36d2d945f3e60085"
+}

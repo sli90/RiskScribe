@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_14",
+  "requirement": "Use two chart boxes and three text boxes to compare Japan and Nigeria from 2000 to 2024. Pair population levels with absolute endpoint changes and avoid attributing change to demographic components absent from the tables. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Japan and Nigeria moved in different population directions",
+  "audience": "General adult readers",
+  "geography": "Japan and Nigeria",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "evidence",
+      "chart2"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "contrast_then_limits",
+    "style_name": "Contrast then limits",
+    "communication_goal": "Contrast observed population changes without inventing their component causes.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 3
+    },
+    "reading_sequence": [
+      "chart1",
+      "evidence",
+      "chart2",
+      "context",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "chart1",
+        "purpose": "Show the two population histories."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Identify the contrast and its units."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Compare signed absolute endpoint changes."
+      },
+      {
+        "item_id": "context",
+        "purpose": "Explain what demographic information is absent."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Specify a defensible next analytical step."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_text_japan_1",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "japan",
+      "value": -2.867629,
+      "formatted_value": "-2.87",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Japan"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "c0fd032658c1d07c32d4792ffdfc3655b137ca4319c4ff6d6dd5fe1413d4df37"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_nigeria_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "nigeria",
+      "value": 106.296984,
+      "formatted_value": "106.30",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "Nigeria"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "c0fd032658c1d07c32d4792ffdfc3655b137ca4319c4ff6d6dd5fe1413d4df37"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Population (millions): Japan and Nigeria",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "million persons"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 126.843,
+            "series": "Japan"
+          },
+          {
+            "year": 2002,
+            "value": 127.445,
+            "series": "Japan"
+          },
+          {
+            "year": 2004,
+            "value": 127.761,
+            "series": "Japan"
+          },
+          {
+            "year": 2006,
+            "value": 127.854,
+            "series": "Japan"
+          },
+          {
+            "year": 2008,
+            "value": 128.063,
+            "series": "Japan"
+          },
+          {
+            "year": 2010,
+            "value": 128.07,
+            "series": "Japan"
+          },
+          {
+            "year": 2012,
+            "value": 127.629,
+            "series": "Japan"
+          },
+          {
+            "year": 2014,
+            "value": 127.276,
+            "series": "Japan"
+          },
+          {
+            "year": 2016,
+            "value": 127.076,
+            "series": "Japan"
+          },
+          {
+            "year": 2018,
+            "value": 126.811,
+            "series": "Japan"
+          },
+          {
+            "year": 2020,
+            "value": 126.261,
+            "series": "Japan"
+          },
+          {
+            "year": 2022,
+            "value": 125.124989,
+            "series": "Japan"
+          },
+          {
+            "year": 2024,
+            "value": 123.975371,
+            "series": "Japan"
+          },
+          {
+            "year": 2000,
+            "value": 126.382494,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2002,
+            "value": 133.471989,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2004,
+            "value": 141.057045,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2006,
+            "value": 149.077334,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2008,
+            "value": 157.595014,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2010,
+            "value": 166.642886,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2012,
+            "value": 176.200625,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2014,
+            "value": 185.896915,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2016,
+            "value": 195.4437,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2018,
+            "value": 204.938755,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2020,
+            "value": 213.996181,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2022,
+            "value": 223.150896,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2024,
+            "value": 232.679478,
+            "series": "Nigeria"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Select every second calendar year from 2000 through 2024 (13 points); no interpolation or smoothing. Lines connect sampled observations. Divide persons by 1,000,000 and round to six decimals.",
+      "table_sha256": "5da6b9471ce154faa9a34506bfeb22da4c4e3692766fcb2d183f374364dfab2d",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The endpoint changes have opposite signs",
+      "text": "Japan’s population changed by -2.87 million people between 2000 and 2024; Nigeria’s changed by 106.30 million. These are differences in totals, not percentage changes."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Population change, 2000-2024 (millions)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "million-person difference"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Japan",
+            "value": -2.867629
+          },
+          {
+            "category": "Nigeria",
+            "value": 106.296984
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Subtract 2000 from 2024 population and divide by 1,000,000; negative changes retained.",
+      "table_sha256": "c0fd032658c1d07c32d4792ffdfc3655b137ca4319c4ff6d6dd5fe1413d4df37",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Totals do not separate births, deaths and migration",
+      "text": "The displayed tables report population totals and their differences. They do not decompose those differences into births, deaths or migration, so the comparison cannot assign causal contributions."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Keep the period and scale matched",
+      "text": "Compare the same endpoint years and retain millions of people as the unit. Add separately sourced demographic components before explaining why either country’s total changed."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_population",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_population.json",
+      "sha256": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 29669,
+      "title": "World Development Indicators: population, total (SP.POP.TOTL)",
+      "publisher": "World Bank; underlying UN, national statistical office and Eurostat sources",
+      "units": "persons",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "notes": "Official disseminator rather than a single primary measurement agency. Source attribution lists UN World Population Prospects, national statistical offices, Eurostat and UN statistics. CC BY 4.0. Snapshot estimates may be revised. Selected-country sums are not world population."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "chart1",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "context"
+      ],
+      [
+        "context",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank population. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you compare Japan’s and Nigeria’s populations between 2000 and 2024 using two chart boxes and three text boxes? Keep the infographic at exactly 1200 x 1600 pixels in portrait orientation, pair population levels with absolute endpoint changes, and avoid assigning those changes to births, deaths or migration when the tables do not provide that breakdown.",
+  "content_manifest_sha256": "c91c67fd18c2a673cd31f6e45fb4083f4b3f1cc0b1b9bc4cd97ba3936d532aef"
+}

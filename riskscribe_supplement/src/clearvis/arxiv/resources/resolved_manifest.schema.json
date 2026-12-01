@@ -1,0 +1,877 @@
+{
+  "$defs": {
+    "chart": {
+      "additionalProperties": false,
+      "properties": {
+        "analytical_intent": {
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "task": {
+                    "const": "part_to_whole"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "denominator",
+                  "complete_partition"
+                ]
+              }
+            }
+          ],
+          "properties": {
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "complete_partition": {
+              "const": true,
+              "description": "Declared parts are mutually exclusive and exhaustive for one common denominator."
+            },
+            "denominator": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "expected_total": {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            "task": {
+              "enum": [
+                "trend",
+                "compare_values",
+                "relationship",
+                "part_to_whole",
+                "deviation"
+              ]
+            }
+          },
+          "required": [
+            "task",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "chart_constraints": {
+          "additionalProperties": false,
+          "properties": {
+            "allowed_types": {
+              "items": {
+                "enum": [
+                  "bar",
+                  "line",
+                  "scatter",
+                  "donut"
+                ]
+              },
+              "minItems": 1,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "allowed_types",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "chart_selection": {
+          "additionalProperties": false,
+          "properties": {
+            "intent_task": {
+              "enum": [
+                "trend",
+                "compare_values",
+                "relationship",
+                "part_to_whole",
+                "deviation"
+              ]
+            },
+            "selected_type": {
+              "enum": [
+                "bar",
+                "line",
+                "scatter",
+                "donut"
+              ]
+            },
+            "selection_reason": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "table_sha256": {
+              "$ref": "#/$defs/hash"
+            },
+            "version": {
+              "const": "deterministic-chart-selection-v1"
+            }
+          },
+          "required": [
+            "version",
+            "selected_type",
+            "table_sha256",
+            "intent_task",
+            "selection_reason"
+          ],
+          "type": "object"
+        },
+        "chart_type": {
+          "enum": [
+            "bar",
+            "line",
+            "scatter",
+            "donut"
+          ]
+        },
+        "encoding": {
+          "additionalProperties": false,
+          "properties": {
+            "orientation": {
+              "const": "horizontal",
+              "description": "Explicit display constraint supported only for bars."
+            },
+            "series": {
+              "type": "string"
+            },
+            "x": {
+              "type": "string"
+            },
+            "y": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ],
+          "type": "object"
+        },
+        "field_semantics": {
+          "additionalProperties": {
+            "additionalProperties": false,
+            "properties": {
+              "order": {
+                "items": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "semantic_type": {
+                "enum": [
+                  "quantitative",
+                  "temporal",
+                  "nominal",
+                  "ordinal"
+                ]
+              }
+            },
+            "required": [
+              "semantic_type"
+            ],
+            "type": "object"
+          },
+          "minProperties": 2,
+          "type": "object"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "const": "chart"
+        },
+        "role": {
+          "const": "evidence"
+        },
+        "source_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "table": {
+          "additionalProperties": false,
+          "properties": {
+            "columns": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "enum": [
+                      "number",
+                      "string"
+                    ]
+                  },
+                  "unit": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "type",
+                  "unit"
+                ],
+                "type": "object"
+              },
+              "minItems": 2,
+              "type": "array"
+            },
+            "rows": {
+              "items": {
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "columns",
+            "rows"
+          ],
+          "type": "object"
+        },
+        "table_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "title": {
+          "type": "string"
+        },
+        "transformations": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "uncertainty_policy": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "role",
+        "title",
+        "table",
+        "encoding",
+        "source_ids",
+        "table_sha256",
+        "analytical_intent",
+        "field_semantics",
+        "transformations",
+        "uncertainty_policy",
+        "chart_type",
+        "chart_selection"
+      ],
+      "type": "object"
+    },
+    "derivation": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "chart_id": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "field": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "filter": {
+              "additionalProperties": {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean"
+                ]
+              },
+              "type": "object"
+            },
+            "op": {
+              "enum": [
+                "lookup",
+                "sum",
+                "mean",
+                "min",
+                "max"
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "chart_id",
+            "field"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "enum": [
+                "difference",
+                "ratio_percent"
+              ]
+            },
+            "operands": {
+              "items": {
+                "$ref": "#/$defs/derivation"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+            }
+          },
+          "required": [
+            "op",
+            "operands"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "text": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "const": "text"
+        },
+        "role": {
+          "enum": [
+            "context",
+            "evidence",
+            "action"
+          ]
+        },
+        "source_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "text": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "text_origin": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "role",
+        "title",
+        "text",
+        "source_ids"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://riskscribe.local/schemas/resolved-content-manifest-v3.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "audience": {
+      "type": "string"
+    },
+    "canvas": {
+      "additionalProperties": false,
+      "description": "Only landscape 1600 x 1200 or portrait 1200 x 1600 pixels are supported; automatic enlargement is disabled.",
+      "oneOf": [
+        {
+          "properties": {
+            "height": {
+              "const": 1200
+            },
+            "width": {
+              "const": 1600
+            }
+          }
+        },
+        {
+          "properties": {
+            "height": {
+              "const": 1600
+            },
+            "width": {
+              "const": 1200
+            }
+          }
+        }
+      ],
+      "properties": {
+        "gap": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "height": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "margin": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "width": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "margin",
+        "gap"
+      ],
+      "type": "object"
+    },
+    "case_id": {
+      "pattern": "^[a-zA-Z0-9_-]+$",
+      "type": "string"
+    },
+    "chart_selection": {
+      "additionalProperties": false,
+      "properties": {
+        "decision_report_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "input_manifest_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "raw_content_manifest_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "version": {
+          "const": "deterministic-chart-selection-v1"
+        }
+      },
+      "required": [
+        "version",
+        "input_manifest_sha256",
+        "raw_content_manifest_sha256",
+        "decision_report_sha256"
+      ],
+      "type": "object"
+    },
+    "claim_provenance": {
+      "type": "object"
+    },
+    "content": {
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/text"
+          },
+          {
+            "$ref": "#/$defs/chart"
+          }
+        ]
+      },
+      "maxItems": 8,
+      "minItems": 3,
+      "type": "array"
+    },
+    "content_manifest_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "content_policy": {
+      "type": "object"
+    },
+    "factual_assertions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "assertion_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "derivation": {
+            "$ref": "#/$defs/derivation"
+          },
+          "evidence_table_sha256": {
+            "additionalProperties": {
+              "$ref": "#/$defs/hash"
+            },
+            "minProperties": 1,
+            "type": "object"
+          },
+          "fact_key": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field": {
+            "enum": [
+              "title",
+              "text"
+            ]
+          },
+          "format_spec": {
+            "pattern": "^(,)?(\\.\\d{1,2})?[fg]$|^d$",
+            "type": "string"
+          },
+          "formatted_value": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "item_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_ids": {
+            "$ref": "#/$defs/ids"
+          },
+          "value": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "assertion_id",
+          "item_id",
+          "field",
+          "fact_key",
+          "value",
+          "formatted_value",
+          "format_spec",
+          "derivation",
+          "source_ids",
+          "evidence_table_sha256"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "geography": {
+      "type": "string"
+    },
+    "layout_request": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "selection_mode": {
+                "const": "automatic"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "allowed_reference_organizations": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "selection_mode": {
+                "const": "restricted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "allowed_reference_organizations": {
+                "type": "array"
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "allowed_reference_organizations": {
+          "items": {
+            "enum": [
+              "regular_columns",
+              "mixed_sections",
+              "text_visual_composition",
+              "repeated_panels_grid",
+              "illustration_centered_composition"
+            ]
+          },
+          "minItems": 1,
+          "type": [
+            "array",
+            "null"
+          ],
+          "uniqueItems": true
+        },
+        "selection_mode": {
+          "enum": [
+            "automatic",
+            "restricted"
+          ]
+        }
+      },
+      "required": [
+        "selection_mode",
+        "allowed_reference_organizations"
+      ],
+      "type": "object"
+    },
+    "question": {
+      "description": "Exact user question or requirement retained by the runtime adapter; never executable content by itself.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "relationships": {
+      "additionalProperties": false,
+      "properties": {
+        "groups": {
+          "items": {
+            "$ref": "#/$defs/ids"
+          },
+          "type": "array"
+        },
+        "reading_order": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "groups",
+        "reading_order"
+      ],
+      "type": "object"
+    },
+    "requirement": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "source_footer": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "properties": {
+          "raw_file": {
+            "type": "string"
+          },
+          "retrieved_date": {
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+            "type": "string"
+          },
+          "sha256": {
+            "$ref": "#/$defs/hash"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "url": {
+            "pattern": "^(?:https://|urn:riskscribe:user-supplied:)",
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_id",
+          "url",
+          "raw_file",
+          "sha256",
+          "retrieved_date",
+          "publisher",
+          "title"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "story_design": {
+      "additionalProperties": false,
+      "properties": {
+        "beats": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "item_id": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "purpose": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "item_id",
+              "purpose"
+            ],
+            "type": "object"
+          },
+          "maxItems": 8,
+          "minItems": 3,
+          "type": "array"
+        },
+        "communication_goal": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "declared_counts": {
+          "additionalProperties": false,
+          "properties": {
+            "charts": {
+              "maximum": 3,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "texts": {
+              "maximum": 6,
+              "minimum": 2,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "charts",
+            "texts"
+          ],
+          "type": "object"
+        },
+        "reading_sequence": {
+          "$ref": "#/$defs/ids"
+        },
+        "reference_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "style_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "style_name": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "style_id",
+        "style_name",
+        "communication_goal",
+        "reference_ids",
+        "declared_counts",
+        "beats",
+        "reading_sequence"
+      ],
+      "type": "object"
+    },
+    "story_roles": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "$ref": "#/$defs/ids"
+        },
+        "context": {
+          "$ref": "#/$defs/ids"
+        },
+        "evidence": {
+          "$ref": "#/$defs/ids"
+        },
+        "hook_situation": {
+          "$ref": "#/$defs/ids"
+        },
+        "source": {
+          "$ref": "#/$defs/ids"
+        }
+      },
+      "required": [
+        "hook_situation",
+        "evidence",
+        "context",
+        "action",
+        "source"
+      ],
+      "type": "object"
+    },
+    "study_status": {
+      "type": "string"
+    },
+    "time_scope": {
+      "type": "string"
+    },
+    "title": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "typography": {
+      "additionalProperties": false,
+      "properties": {
+        "body_font_sizes": {
+          "items": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "minimum_body_font": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "body_font_sizes",
+        "minimum_body_font"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "requirement",
+    "title",
+    "canvas",
+    "typography",
+    "story_roles",
+    "content",
+    "sources",
+    "relationships",
+    "source_footer",
+    "content_manifest_sha256",
+    "chart_selection",
+    "layout_request",
+    "story_design",
+    "factual_assertions",
+    "question"
+  ],
+  "title": "RiskScribe resolved content manifest after deterministic chart selection",
+  "type": "object"
+}

@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_03",
+  "requirement": "Create one chart box and five text boxes for a question-led explanation of global N2O concentration from 2002 to 2024. Explain the unit, endpoint difference, relative change and limits of source attribution. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "How much did atmospheric nitrous oxide change?",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2002-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "evidence",
+      "relative_change"
+    ],
+    "context": [
+      "context",
+      "scope"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "question_evidence_qualified_answer",
+    "style_name": "Question evidence qualified answer",
+    "communication_goal": "Answer a bounded change question while separating absolute and relative increases.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 1,
+      "texts": 5
+    },
+    "reading_sequence": [
+      "context",
+      "scope",
+      "chart1",
+      "evidence",
+      "relative_change",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Explain the unit in the question."
+      },
+      {
+        "item_id": "scope",
+        "purpose": "Bound the conclusion to the measured quantity."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Provide the central concentration history for the question."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Answer the absolute-change question."
+      },
+      {
+        "item_id": "relative_change",
+        "purpose": "Answer the relative-change question with its denominator."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Turn the explanation into a comparison rule."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_title_increase_1",
+      "item_id": "evidence",
+      "field": "title",
+      "fact_key": "increase",
+      "value": 20.78000000000003,
+      "formatted_value": "20.78",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2002
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_start_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "start",
+      "value": 316.94,
+      "formatted_value": "316.94",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2002
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_end_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "end",
+      "value": 337.72,
+      "formatted_value": "337.72",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_increase_4",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "increase",
+      "value": 20.78000000000003,
+      "formatted_value": "20.78",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "difference",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2002
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    },
+    {
+      "assertion_id": "relative_change_title_percent_5",
+      "item_id": "relative_change",
+      "field": "title",
+      "fact_key": "percent",
+      "value": 6.556446015018635,
+      "formatted_value": "6.56",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "ratio_percent",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2002
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    },
+    {
+      "assertion_id": "relative_change_text_percent_6",
+      "item_id": "relative_change",
+      "field": "text",
+      "fact_key": "percent",
+      "value": 6.556446015018635,
+      "formatted_value": "6.56",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "ratio_percent",
+        "operands": [
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2024
+            },
+            "field": "value"
+          },
+          {
+            "op": "lookup",
+            "chart_id": "chart1",
+            "filter": {
+              "year": 2002
+            },
+            "field": "value"
+          }
+        ]
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "What does a part per billion describe?",
+      "text": "A ppb concentration expresses the amount of nitrous oxide relative to dry air. NOAA’s global marine-surface record describes atmospheric abundance; it is not an emissions inventory."
+    },
+    {
+      "id": "scope",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A global record cannot locate an emission source",
+      "text": "The table contains a global concentration series. It does not assign the observed change to countries, industries or activities, so this page cannot make those attributions."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global N2O concentration (ppb)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppb"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2002,
+            "value": 316.94
+          },
+          {
+            "year": 2004,
+            "value": 318.25
+          },
+          {
+            "year": 2006,
+            "value": 319.82
+          },
+          {
+            "year": 2008,
+            "value": 321.5
+          },
+          {
+            "year": 2010,
+            "value": 323.18
+          },
+          {
+            "year": 2012,
+            "value": 325.05
+          },
+          {
+            "year": 2014,
+            "value": 327.09
+          },
+          {
+            "year": 2016,
+            "value": 328.95
+          },
+          {
+            "year": 2018,
+            "value": 330.9
+          },
+          {
+            "year": 2020,
+            "value": 333.01
+          },
+          {
+            "year": 2022,
+            "value": 335.63
+          },
+          {
+            "year": 2024,
+            "value": 337.72
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select even calendar years 2002-2024; no interpolation or smoothing.",
+      "table_sha256": "f1409a2bc8720ca9408b48a2dfae3826593c91abbf1b041ef966d70689ecf835",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The endpoint increase was 20.78 ppb",
+      "text": "The selected annual means begin at 316.94 ppb in 2002 and end at 337.72 ppb in 2024. Their difference is 20.78 ppb."
+    },
+    {
+      "id": "relative_change",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "That change was 6.56% of the starting value",
+      "text": "Dividing the endpoint difference by the 2002 concentration gives 6.56%. This relative increase uses the initial concentration as its denominator, not the later concentration."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Carry ppb and the starting year into comparisons",
+      "text": "Compare concentration histories with compatible units and time windows. Retain the reference year when quoting a percentage increase so readers know which quantity formed the denominator."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_n2o",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_n2o.csv",
+      "sha256": "99c9bee98ea209c91c9d4c86700748d557903edc6aeb2c01af4830889fe93c17",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"997-660a7dba7fe40\"",
+        "Content-Length": "2455",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2455,
+      "title": "Global marine-surface annual mean nitrous oxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 2001; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_n2o/",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "scope"
+      ],
+      [
+        "scope",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "relative_change"
+      ],
+      [
+        "relative_change",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA GML N2O. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "How did global nitrous oxide concentration change from 2002 to 2024? Please answer with one chart box and five text boxes on a fixed 1200 x 1600 pixel portrait infographic, explaining ppb, the endpoint difference, the percentage change and why this global record cannot identify particular emission sources.",
+  "content_manifest_sha256": "8a562c6e783de1a9092c9ffb17393509982120b6fa132c4cba618985b9adaf5a"
+}

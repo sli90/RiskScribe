@@ -1,10 +1,25 @@
 # RiskScribe
 
-RiskScribe is a research project on **automated, fact-locked infographic generation** for hazard communication and planning briefs. **ClearVis** is the guided product workflow on top of that pipeline.
+RiskScribe turns a short requirement and source evidence into a verified, informative SVG. The active `riskscribe-arXiv` runtime implements the deterministic method developed for the RiskScribe research:
 
-> Type a plain-language request → confirm place, topic, and data → choose a compatible chart and layout → review a bound scaffold ready for future rendering.
+**Requirement → validated content manifest → chart selection → content measurement → reference retrieval → constrained fit → informative SVG.**
 
-## Quick start (frontend)
+An LLM proposes the story and its evidence bindings. Local code checks the manifest, calculates numerical assertions from exact tables, locks chart choices, and evaluates every compatible reference layout. The renderer preserves text, data, roles, and the fixed canvas. Missing evidence or an infeasible fit produces an explicit failure report. Grammar fallback and decoration are disabled.
+
+## Run locally
+
+Use Python 3.11 or later. From the repository root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ./riskscribe_supplement
+cp .env.example .env
+```
+
+Set `OPENAI_API_KEY` in the root `.env` for new natural-language requests. `RISKSCRIBE_INTAKE_MODEL` defaults to `gpt-6.2-astra` and can be changed to an API model available to your account. Keys stay on the server. Saved plans and frozen manifests can be replayed without an LLM call.
+
+Start the UI:
 
 ```bash
 cd frontend
@@ -12,62 +27,88 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000). Enter the requirement, choose an orientation, and optionally provide source tables. The Next.js server invokes the Python runner; no separate Python web server is required. It discovers the root `.venv` automatically. Set `RISKSCRIBE_PYTHON` in the server environment to use another interpreter.
 
-Use one of the example prompts in the UI (land cover, rainfall comparison, or public warning) to walk through the full wizard. The MVP uses a **mock pipeline** so you can exercise the UX without a live backend.
+Optional PNG previews use an installed `rsvg-convert` or CairoSVG:
 
-## Repository contents
+```bash
+python -m pip install -e './riskscribe_supplement[preview]'
+```
 
-| Path | Description |
-| ---- | ----------- |
-| [`frontend/`](frontend/) | ClearVis web UI (Next.js) — guided wizard MVP |
-| [`LayoutBank/`](LayoutBank/) | Offline framework-bank construction pipeline |
-| [`INPUT_OUTPUT.pdf`](INPUT_OUTPUT.pdf) | ClearVis input/output and UI handoff |
-| [`docs/`](docs/) | Figma frames, screenshots, framework-selection walkthrough, draft API contract |
-| [`PLAN.md`](PLAN.md) | Implementation plan and stage status |
-| [`riskscribe_workflow.png`](riskscribe_workflow.png) | System architecture diagram |
+SVG generation works without a rasterizer. `backend/requirements-arxiv.txt` is an alternative pinned environment including the optional CairoSVG dependency. System Cairo libraries may be needed for CairoSVG.
 
-## What ClearVis does
+## Command line
 
-ClearVis walks a user through a constrained workflow:
+From the repository root, with the environment activated:
 
-1. **Request** — plain-language prompt + detected fields (topic, location, request type, time scope, audience)  
-2. **Data** — retrieved sources, coverage, record counts, verification status  
-3. **Chart** — recommended chart subtype plus compatible alternatives only  
-4. **Story** — 5-role provenance binding (hook, evidence, context, action, source)  
-5. **Layout** — top-3 LayoutBank frameworks by fit distance (rank 1 recommended) and ranked variants  
-6. **Preview** — bound scaffold regions, inspector, unresolved warnings, approve/regenerate  
+```bash
+python backend/arxiv_runner.py \
+  --request "Explain the global atmospheric CO2 trend from 2000 through 2024 with one chart and two text boxes." \
+  --output-dir outputs/co2-new
+```
 
-Design: `docs/figma/` (Figma frames) · current build: `docs/screenshots/` · plan and status: `PLAN.md`
+The output directory must be new or empty. Every invocation prints one result JSON object. `riskscribe-arxiv` and `riskscribe-run` invoke the same active CLI after installation.
 
-Beyond the UI, the pipeline continues (see `riskscribe_supplement/`):
+Replay the supplied example request and story plan without an API call:
 
-7. Generate the first SVG/PNG draft using immutable content and bounded mutable decoration  
-8. Run independent semantic and visual reviews against predefined metrics and thresholds  
-9. Apply bounded corrections to mutable presentation elements, for up to two review rounds  
-10. Review the final status, unresolved findings, and immutable-content verification  
-11. Export the approved SVG/PNG and its provenance and review reports  
+```bash
+python backend/arxiv_runner.py \
+  --input-file examples/arxiv/co2_request.json \
+  --output-dir outputs/co2-example
+```
 
-### Product principles
+Replay a frozen content manifest:
 
-- **Facts are immutable** — values, units, place, and time stay locked to evidence  
-- **Decoration is generative** — style/icons only within the selected framework  
-- **Choice is constrained** — only ranked compatible charts, frameworks, and variants  
-- **Missing evidence degrades the run** — status `degraded_needs_review` blocks layout matching  
+```bash
+python backend/arxiv_runner.py \
+  --manifest outputs/co2-example/manifest.json \
+  --output-dir outputs/co2-replay
+```
 
-See [`frontend/README.md`](frontend/README.md) for stack details, project layout, and backend handoff notes.
+Use `--tables tables.json` for source tables, `--plan plan.json` to replay an intake plan with the same requirement and evidence, and `--no-preview` to produce SVG without PNG.
 
-## LayoutBank
+## Evidence and supported scope
 
-Offline pipeline that mines real government-style infographics into a reusable layout framework bank used at runtime for deterministic framework/variant ranking.
+The bundled catalog contains eight dated public-source snapshots: NOAA CO2, methane, nitrous oxide, and contiguous-U.S. precipitation; NASA global and zonal temperature anomalies; and World Bank selected-country population and forest area. Source URLs, retrieval dates, units, coverage, and raw-file hashes are retained. Scope checks reject unsupported geography, missing observations, incompatible temporal resolution, and requests for live data.
 
-See [`LayoutBank/README.md`](LayoutBank/README.md) and [`LayoutBank/RUN_PIPELINE.md`](LayoutBank/RUN_PIPELINE.md).
+Other topics require supplied JSON tables. Supplied data are recorded as user supplied; source authenticity is not independently certified. The active resolver does not automatically connect to a live database or substitute an unrelated example when evidence is missing.
 
-## Docs
+The current method supports:
 
-- UI handoff: [`INPUT_OUTPUT.pdf`](INPUT_OUTPUT.pdf)  
-- Architecture: [`riskscribe_workflow.png`](riskscribe_workflow.png)  
+- Three to eight body blocks: one to three charts and two to six text paragraphs.
+- Five semantic roles: hook/situation, evidence, context, action/interpretation, and source. Roles may own multiple blocks; the source role is metadata.
+- Line, bar, scatter, and donut charts, subject to data and analytical-intent validation.
+- Fixed portrait `1200 × 1600` or landscape `1600 × 1200` canvases.
+- A frozen bank of 1,519 templates from 1,510 references across five source organizations.
+
+Completed runs include `infographic.svg`, optional `infographic.png`, frozen raw/resolved manifests, chart decisions, measurements, retrieval and fit traces, validation reports, stable hashes, and `decoration_handoff.json`. The handoff locks foreground geometry and content for a future stage; it does not run decoration.
+
+## Validation and repository layout
+
+```bash
+python -m pip install -e './riskscribe_supplement[test]'
+python -m pytest riskscribe_supplement/tests/test_arxiv_*.py
+python backend/verify_arxiv_benchmark.py --output-dir outputs/benchmark --repeat 2
+cd frontend
+npm test
+npm run lint
+npm run build
+```
+
+The packaged core replays all twenty original development cases with the same selected templates. Two runs of each case produce identical SVG/layout hashes, complete reference searches, and zero grammar candidates. All twenty exact reviewed manifests are included in `examples/arxiv/benchmark/`, so the verification command above works from a public clone without an LLM or external research files. It compares input bytes, winning templates, and SVG/layout hashes with `riskscribe_supplement/src/clearvis/arxiv/resources/benchmark_validation.json` and writes `outputs/benchmark/benchmark_report.json`. These are mechanical development checks, not a held-out study or evidence of improved reader comprehension.
+
+| Path | Role |
+| --- | --- |
+| `riskscribe_supplement/src/clearvis/arxiv/` | Active intake, evidence, deterministic layout, and rendering runtime |
+| `backend/arxiv_runner.py` | CLI bridge used by the web application |
+| `backend/pipeline_runner.py` | Compatibility wrapper delegating to the active runner |
+| `frontend/` | Requirement entry, run status, informative preview, and artifact downloads |
+| `examples/arxiv/` | Replayable request examples |
+| [`docs/arxiv_pipeline.md`](docs/arxiv_pipeline.md) | Stage contracts, input formats, outputs, and reproduction details |
+| `LayoutBank/` and other supplement research modules | Retained historical research and discovery code |
+
+Historical framework selectors, decorators, and their documentation remain in the repository for research context. They are outside the active application and console entry points. Their original Python 3.12 dependency environment remains in `riskscribe_supplement/requirements.txt`.
 
 ## License
 
-MIT (see project license details where present).
+See the repository and supplement license files. The bundled DejaVu fonts retain their license in `riskscribe_supplement/src/clearvis/arxiv/resources/fonts/LICENSE_DEJAVU`; source-data notices and provenance accompany the evidence catalog.

@@ -1,0 +1,681 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_20",
+  "requirement": "Create three chart boxes and five text boxes for a research briefing on 2015-2024 global CO2, global temperature anomaly and contiguous-U.S. annual precipitation. Keep their units and geographies separate and state limits for risk interpretation. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Three environmental records do not make one risk score",
+  "audience": "General adult readers",
+  "geography": "Global CO2 and temperature; contiguous-U.S. precipitation",
+  "time_scope": "2015-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2",
+      "chart3",
+      "co2",
+      "temperature",
+      "precipitation"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "multi_indicator_synthesis",
+    "style_name": "Multi indicator synthesis",
+    "communication_goal": "Synthesize a shared calendar while retaining incompatible units and spatial domains.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 3,
+      "texts": 5
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "chart2",
+      "chart3",
+      "co2",
+      "temperature",
+      "precipitation",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Establish the limited common frame."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show atmospheric concentration over the shared calendar."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Show global temperature departures over that calendar."
+      },
+      {
+        "item_id": "chart3",
+        "purpose": "Show U.S. precipitation while preserving its different domain."
+      },
+      {
+        "item_id": "co2",
+        "purpose": "State the concentration endpoint and its scope."
+      },
+      {
+        "item_id": "temperature",
+        "purpose": "State the temperature endpoint with its reference."
+      },
+      {
+        "item_id": "precipitation",
+        "purpose": "State the precipitation endpoint with its geographic scope."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Conclude the synthesis with a specific boundary on inference."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "co2_title_co2_1",
+      "item_id": "co2",
+      "field": "title",
+      "fact_key": "co2",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9e45c9024bb3e690e7f8ec0beb037a405824fb46391936225a3a92fe1ad27809"
+      }
+    },
+    {
+      "assertion_id": "co2_text_co2_2",
+      "item_id": "co2",
+      "field": "text",
+      "fact_key": "co2",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9e45c9024bb3e690e7f8ec0beb037a405824fb46391936225a3a92fe1ad27809"
+      }
+    },
+    {
+      "assertion_id": "temperature_title_temperature_3",
+      "item_id": "temperature",
+      "field": "title",
+      "fact_key": "temperature",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "0bc9983013896079a9d9e839da3fbad52ec9bda1cbe0c18f60542b9c658db719"
+      }
+    },
+    {
+      "assertion_id": "temperature_text_temperature_4",
+      "item_id": "temperature",
+      "field": "text",
+      "fact_key": "temperature",
+      "value": 1.28,
+      "formatted_value": "1.28",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "0bc9983013896079a9d9e839da3fbad52ec9bda1cbe0c18f60542b9c658db719"
+      }
+    },
+    {
+      "assertion_id": "precipitation_title_precipitation_5",
+      "item_id": "precipitation",
+      "field": "title",
+      "fact_key": "precipitation",
+      "value": 31.64,
+      "formatted_value": "31.64",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart3",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart3": "266469d65710e40b8181671e6377e61cfc72b0b79913b7a5033c5227bd73ed6b"
+      }
+    },
+    {
+      "assertion_id": "precipitation_text_precipitation_6",
+      "item_id": "precipitation",
+      "field": "text",
+      "fact_key": "precipitation",
+      "value": 31.64,
+      "formatted_value": "31.64",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart3",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "evidence_table_sha256": {
+        "chart3": "266469d65710e40b8181671e6377e61cfc72b0b79913b7a5033c5227bd73ed6b"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2",
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The calendar is shared; the quantities are not",
+      "text": "These records cover the same calendar years but measure different things: atmospheric concentration, temperature departure and annual precipitation. Two are global summaries; precipitation covers the contiguous United States."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global CO2 annual mean (ppm)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppm"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 399.65
+          },
+          {
+            "year": 2016,
+            "value": 403.07
+          },
+          {
+            "year": 2017,
+            "value": 405.22
+          },
+          {
+            "year": 2018,
+            "value": 407.61
+          },
+          {
+            "year": 2019,
+            "value": 410.07
+          },
+          {
+            "year": 2020,
+            "value": 412.44
+          },
+          {
+            "year": 2021,
+            "value": 414.7
+          },
+          {
+            "year": 2022,
+            "value": 417.08
+          },
+          {
+            "year": 2023,
+            "value": 419.35
+          },
+          {
+            "year": 2024,
+            "value": 422.79
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select 2015-2024 annual means.",
+      "table_sha256": "9e45c9024bb3e690e7f8ec0beb037a405824fb46391936225a3a92fe1ad27809",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Global temperature anomaly (degrees C)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "degrees C vs 1951-1980"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 0.9
+          },
+          {
+            "year": 2016,
+            "value": 1.01
+          },
+          {
+            "year": 2017,
+            "value": 0.91
+          },
+          {
+            "year": 2018,
+            "value": 0.85
+          },
+          {
+            "year": 2019,
+            "value": 0.98
+          },
+          {
+            "year": 2020,
+            "value": 1.01
+          },
+          {
+            "year": 2021,
+            "value": 0.85
+          },
+          {
+            "year": 2022,
+            "value": 0.89
+          },
+          {
+            "year": 2023,
+            "value": 1.17
+          },
+          {
+            "year": 2024,
+            "value": 1.28
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "nasa_global"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select J-D annual anomalies, 2015-2024.",
+      "table_sha256": "0bc9983013896079a9d9e839da3fbad52ec9bda1cbe0c18f60542b9c658db719",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "chart3",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Contiguous-U.S. precipitation (inches)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "inches per calendar year"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 34.58
+          },
+          {
+            "year": 2016,
+            "value": 31.41
+          },
+          {
+            "year": 2017,
+            "value": 32.29
+          },
+          {
+            "year": 2018,
+            "value": 34.62
+          },
+          {
+            "year": 2019,
+            "value": 34.82
+          },
+          {
+            "year": 2020,
+            "value": 30.38
+          },
+          {
+            "year": 2021,
+            "value": 30.41
+          },
+          {
+            "year": 2022,
+            "value": 28.45
+          },
+          {
+            "year": 2023,
+            "value": 29.53
+          },
+          {
+            "year": 2024,
+            "value": 31.64
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_precip"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select January-December annual totals, 2015-2024.",
+      "table_sha256": "266469d65710e40b8181671e6377e61cfc72b0b79913b7a5033c5227bd73ed6b",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "co2",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2",
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Atmospheric CO2 averaged 422.79 ppm",
+      "text": "The 2024 global marine-surface CO2 mean was 422.79 ppm. It describes atmospheric concentration, not the year’s emissions or a local exposure measurement."
+    },
+    {
+      "id": "temperature",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2",
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Global temperature departed by 1.28 degrees C",
+      "text": "NASA’s 2024 global anomaly was 1.28 degrees C relative to 1951-1980. The anomaly is a difference from a baseline rather than an absolute temperature."
+    },
+    {
+      "id": "precipitation",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2",
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "U.S. precipitation averaged 31.64 inches",
+      "text": "The contiguous-U.S. annual precipitation value was 31.64 inches in 2024. Its geography and measurement scale differ from the two global records on this page."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "nasa_global",
+        "noaa_co2",
+        "noaa_precip"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Do not combine unlike records into a local risk score",
+      "text": "Read each record with its own unit, geography and reference. These descriptive data do not form a validated composite risk index; local impact questions require appropriate local evidence and justified relationships."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "nasa_global",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "raw_file": "input_cases/sources/nasa_global.csv",
+      "sha256": "a7b1939db2e7e484c798e925e0f07f8184356c52ac0e7ce264adcd0f25e81253",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+        "ETag": "\"3257-65fec66f3cb7f\"",
+        "Content-Length": "12887",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 12887,
+      "title": "GISTEMP v4 global land-ocean temperature index",
+      "publisher": "NASA Goddard Institute for Space Studies",
+      "units": "degrees C relative to the corresponding 1951-1980 mean",
+      "coverage": "Global monthly and annual values since 1880; cases end in 2024",
+      "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+      "notes": "Use J-D for calendar-year anomalies. Monthly values refer to the corresponding calendar-month baseline. Missing *** values are never imputed. This is not a preindustrial baseline. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+    },
+    {
+      "source_id": "noaa_co2",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_co2.csv",
+      "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+        "ETag": "\"9d1-660a7dba113b4\"",
+        "Content-Length": "2513",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2513,
+      "title": "Global marine-surface annual mean carbon dioxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppm (micromol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+    },
+    {
+      "source_id": "noaa_precip",
+      "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "raw_file": "input_cases/sources/noaa_precip.csv",
+      "sha256": "372e96ce044cefc52c333449438cbcfd4c4fed61d76d9730d3580b5d7ef26138",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "text/csv;charset=UTF-8"
+      },
+      "bytes": 413,
+      "title": "Climate at a Glance: contiguous U.S. January-December precipitation",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "units": "inches",
+      "coverage": "Contiguous United States, calendar-year area-average precipitation, 2000-2024",
+      "documentation_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024",
+      "notes": "Raw CSV header declares January-December precipitation and inches. Climate at a Glance/nClimDiv provides regional climate aggregates. This is not an individual storm, location-specific forecast or flood-risk estimate. Pilot five-year means are not 30-year climate normals."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "chart3"
+      ],
+      [
+        "chart3",
+        "co2"
+      ],
+      [
+        "co2",
+        "temperature"
+      ],
+      [
+        "temperature",
+        "precipitation"
+      ],
+      [
+        "precipitation",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NASA GISTEMP v4; NOAA GML CO2; NOAA NCEI precipitation. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "I need a research briefing on global CO2, global temperature anomalies and contiguous-U.S. annual precipitation for 2015-2024. Can you make it a fixed 1200 x 1600 pixel portrait infographic with three chart boxes and five text boxes, keep the different units and geographies separate, and explain why these records do not by themselves form a local risk score?",
+  "content_manifest_sha256": "ac871d8189819d26270c5d08698145faaf5b64377721262e79a8eb2cf3d48893"
+}

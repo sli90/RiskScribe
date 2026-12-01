@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_11",
+  "requirement": "Create one chart box and two text boxes comparing 2024 population estimates for six named countries. State the selection scope and explain why total population does not describe per-person risk. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "How large are these selected populations?",
+  "audience": "General adult readers",
+  "geography": "Brazil, China, India, Japan, Nigeria, United States",
+  "time_scope": "2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "ranked_snapshot",
+    "style_name": "Ranked snapshot",
+    "communication_goal": "Compare selected population totals while avoiding per-capita interpretations.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 1,
+      "texts": 2
+    },
+    "reading_sequence": [
+      "chart1",
+      "context",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "chart1",
+        "purpose": "Compare named-country population totals in millions."
+      },
+      {
+        "item_id": "context",
+        "purpose": "State the bounded set and its numeric range."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Separate total population from unsupported risk comparisons."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "context_text_largest_1",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "largest",
+      "value": 1450.935791,
+      "formatted_value": "1,450.94",
+      "format_spec": ",.2f",
+      "derivation": {
+        "op": "max",
+        "chart_id": "chart1",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "dcb8f0bac9714d794f81ccdeaa42a42156281444508c5a741ddcedf9e9d2d745"
+      }
+    },
+    {
+      "assertion_id": "context_text_smallest_2",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "smallest",
+      "value": 123.975371,
+      "formatted_value": "123.98",
+      "format_spec": ",.2f",
+      "derivation": {
+        "op": "min",
+        "chart_id": "chart1",
+        "filter": {},
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "dcb8f0bac9714d794f81ccdeaa42a42156281444508c5a741ddcedf9e9d2d745"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "2024 population (millions)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "million persons"
+          }
+        ],
+        "rows": [
+          {
+            "category": "India",
+            "value": 1450.935791
+          },
+          {
+            "category": "China",
+            "value": 1408.975
+          },
+          {
+            "category": "United States",
+            "value": 340.003797
+          },
+          {
+            "category": "Nigeria",
+            "value": 232.679478
+          },
+          {
+            "category": "Brazil",
+            "value": 211.998573
+          },
+          {
+            "category": "Japan",
+            "value": 123.975371
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select 2024 values for six named countries, divide persons by 1,000,000, round to six decimals, sort descending.",
+      "table_sha256": "dcb8f0bac9714d794f81ccdeaa42a42156281444508c5a741ddcedf9e9d2d745",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The comparison covers a selected country set",
+      "text": "Among these six selected countries, the largest estimate is 1,450.94 million people and the smallest is 123.98 million. The view does not rank every country in the world."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Use a denominator before discussing per-person outcomes",
+      "text": "Population totals describe scale. They do not establish exposure, vulnerability or per-person risk; such questions require compatible outcome measurements and an explicitly chosen denominator."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_population",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_population.json",
+      "sha256": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 29669,
+      "title": "World Development Indicators: population, total (SP.POP.TOTL)",
+      "publisher": "World Bank; underlying UN, national statistical office and Eurostat sources",
+      "units": "persons",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "notes": "Official disseminator rather than a single primary measurement agency. Source attribution lists UN World Population Prospects, national statistical offices, Eurostat and UN statistics. CC BY 4.0. Snapshot estimates may be revised. Selected-country sums are not world population."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "chart1",
+        "context"
+      ],
+      [
+        "context",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank population. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "How do the 2024 population estimates compare for Brazil, China, India, Japan, Nigeria and the United States? Please use one chart box and two text boxes on an exactly 1200 x 1600 pixel portrait infographic, make clear that these are selected countries, and explain why total population does not measure per-person risk.",
+  "content_manifest_sha256": "a4c23ab66ce0127e024b7fa329dc643991085250b53b1583a0b6f86229bb5d9b"
+}

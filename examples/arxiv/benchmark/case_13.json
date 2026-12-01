@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_13",
+  "requirement": "Use two chart boxes and two text boxes to compare cumulative population changes from 2000 to 2024. Link endpoint percentages to selected indexed histories and distinguish cumulative change from an annual rate. Output canvas: 1600 x 1200 pixels (landscape); no automatic canvas enlargement.",
+  "title": "Population growth depends on the starting population",
+  "audience": "General adult readers",
+  "geography": "Six selected countries; indexed subset of three",
+  "time_scope": "2000-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1600,
+    "height": 1200,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart2",
+      "chart1"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "baseline_sensitive_comparison",
+    "style_name": "Baseline sensitive comparison",
+    "communication_goal": "Compare proportional growth using each country’s own initial population.",
+    "reference_ids": [
+      "segel_heer_2010",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 2
+    },
+    "reading_sequence": [
+      "chart2",
+      "context",
+      "chart1",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "chart2",
+        "purpose": "Show selected indexed paths from the common starting year."
+      },
+      {
+        "item_id": "context",
+        "purpose": "Interpret contrasting cumulative changes against separate starting values."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Compare cumulative endpoint percentage changes."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Bound interpretation of cumulative percentage changes."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "context_text_nigeria_1",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "nigeria",
+      "value": 84.107364,
+      "formatted_value": "84.11",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Nigeria"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d2f27e9356da889e2585f4d9b8e4be91eab8049d9df253d3b3aa2b41d7c0759f"
+      }
+    },
+    {
+      "assertion_id": "context_text_us_2",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "us",
+      "value": 20.499324,
+      "formatted_value": "20.50",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "United States"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d2f27e9356da889e2585f4d9b8e4be91eab8049d9df253d3b3aa2b41d7c0759f"
+      }
+    },
+    {
+      "assertion_id": "context_text_japan_3",
+      "item_id": "context",
+      "field": "text",
+      "fact_key": "japan",
+      "value": -2.26077,
+      "formatted_value": "-2.26",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "category": "Japan"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "d2f27e9356da889e2585f4d9b8e4be91eab8049d9df253d3b3aa2b41d7c0759f"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Selected population indices: 2000 = 100",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "index (2000=100)"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2000,
+            "value": 100.0,
+            "series": "Japan"
+          },
+          {
+            "year": 2002,
+            "value": 100.474602,
+            "series": "Japan"
+          },
+          {
+            "year": 2004,
+            "value": 100.723729,
+            "series": "Japan"
+          },
+          {
+            "year": 2006,
+            "value": 100.797048,
+            "series": "Japan"
+          },
+          {
+            "year": 2008,
+            "value": 100.961819,
+            "series": "Japan"
+          },
+          {
+            "year": 2010,
+            "value": 100.967338,
+            "series": "Japan"
+          },
+          {
+            "year": 2012,
+            "value": 100.619664,
+            "series": "Japan"
+          },
+          {
+            "year": 2014,
+            "value": 100.341367,
+            "series": "Japan"
+          },
+          {
+            "year": 2016,
+            "value": 100.183692,
+            "series": "Japan"
+          },
+          {
+            "year": 2018,
+            "value": 99.974772,
+            "series": "Japan"
+          },
+          {
+            "year": 2020,
+            "value": 99.541165,
+            "series": "Japan"
+          },
+          {
+            "year": 2022,
+            "value": 98.645561,
+            "series": "Japan"
+          },
+          {
+            "year": 2024,
+            "value": 97.73923,
+            "series": "Japan"
+          },
+          {
+            "year": 2000,
+            "value": 100.0,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2002,
+            "value": 105.609555,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2004,
+            "value": 111.611221,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2006,
+            "value": 117.957266,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2008,
+            "value": 124.69687,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2010,
+            "value": 131.855988,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2012,
+            "value": 139.418538,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2014,
+            "value": 147.090716,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2016,
+            "value": 154.644598,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2018,
+            "value": 162.157549,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2020,
+            "value": 169.324227,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2022,
+            "value": 176.567884,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2024,
+            "value": 184.107364,
+            "series": "Nigeria"
+          },
+          {
+            "year": 2000,
+            "value": 100.0,
+            "series": "United States"
+          },
+          {
+            "year": 2002,
+            "value": 101.936042,
+            "series": "United States"
+          },
+          {
+            "year": 2004,
+            "value": 103.771901,
+            "series": "United States"
+          },
+          {
+            "year": 2006,
+            "value": 105.747577,
+            "series": "United States"
+          },
+          {
+            "year": 2008,
+            "value": 107.772671,
+            "series": "United States"
+          },
+          {
+            "year": 2010,
+            "value": 109.645444,
+            "series": "United States"
+          },
+          {
+            "year": 2012,
+            "value": 111.403605,
+            "series": "United States"
+          },
+          {
+            "year": 2014,
+            "value": 113.146737,
+            "series": "United States"
+          },
+          {
+            "year": 2016,
+            "value": 114.952711,
+            "series": "United States"
+          },
+          {
+            "year": 2018,
+            "value": 116.432793,
+            "series": "United States"
+          },
+          {
+            "year": 2020,
+            "value": 117.513209,
+            "series": "United States"
+          },
+          {
+            "year": 2022,
+            "value": 118.370233,
+            "series": "United States"
+          },
+          {
+            "year": 2024,
+            "value": 120.499324,
+            "series": "United States"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Divide each country's selected even-year population by its own 2000 population and multiply by 100; round to six decimals.",
+      "table_sha256": "dc3e8b94b7310fc1bd1bdea574e4a45461f5bcd843bda0fdf5ccec9745fd791b",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Each percentage starts from its own population",
+      "text": "Between 2000 and 2024, population changed 84.11% in Nigeria, 20.50% in the United States and -2.26% in Japan. Each denominator is that country’s 2000 population."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Population change, 2000-2024 (%)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% change from 2000"
+          }
+        ],
+        "rows": [
+          {
+            "category": "Brazil",
+            "value": 21.82546
+          },
+          {
+            "category": "China",
+            "value": 11.589164
+          },
+          {
+            "category": "India",
+            "value": 37.149505
+          },
+          {
+            "category": "Japan",
+            "value": -2.26077
+          },
+          {
+            "category": "Nigeria",
+            "value": 84.107364
+          },
+          {
+            "category": "United States",
+            "value": 20.499324
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value",
+        "orientation": "horizontal"
+      },
+      "source_ids": [
+        "wb_population"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Compute 100*(population[2024]/population[2000]-1), rounded to six decimals.",
+      "table_sha256": "d2f27e9356da889e2585f4d9b8e4be91eab8049d9df253d3b3aa2b41d7c0759f",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "wb_population"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Do not read cumulative change as an annual rate",
+      "text": "These endpoint percentages span the full period. They are neither annual growth rates nor numbers of people added; use the original population counts for comparisons of absolute change."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wb_population",
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "raw_file": "input_cases/sources/wb_population.json",
+      "sha256": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+        "Content-Type": "application/json;charset=utf-8",
+        "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+      },
+      "bytes": 29669,
+      "title": "World Development Indicators: population, total (SP.POP.TOTL)",
+      "publisher": "World Bank; underlying UN, national statistical office and Eurostat sources",
+      "units": "persons",
+      "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+      "documentation_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "notes": "Official disseminator rather than a single primary measurement agency. Source attribution lists UN World Population Prospects, national statistical offices, Eurostat and UN statistics. CC BY 4.0. Snapshot estimates may be revised. Selected-country sums are not world population."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "chart2",
+        "context"
+      ],
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "World Bank population. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Could you compare cumulative population changes from 2000 to 2024 for Brazil, China, India, Japan, Nigeria and the United States, with indexed histories for Japan, Nigeria and the United States? Use two chart boxes and two text boxes on a fixed 1600 x 1200 pixel landscape infographic, connect the endpoint percentages to the histories, and distinguish cumulative change from an annual growth rate.",
+  "content_manifest_sha256": "5a9a0f6c3e0163add776e9d072e0f129963db256b604bba46e46e45b781526f2"
+}

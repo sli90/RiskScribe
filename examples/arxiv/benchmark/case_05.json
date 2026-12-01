@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_05",
+  "requirement": "Arrange three chart boxes and three text boxes as a parallel comparison of CO2, methane and N2O in 2015-2024. Retain separate physical units and avoid combining these quantities into a total. Output canvas: 1200 x 1600 pixels (portrait); no automatic canvas enlargement.",
+  "title": "Read the unit before comparing greenhouse gases",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2015-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1200,
+    "height": 1600,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2",
+      "evidence",
+      "chart3"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "parallel_units",
+    "style_name": "Parallel units",
+    "communication_goal": "Use repeated views to compare each gas with its own history.",
+    "reference_ids": [
+      "hullman_et_al_2013",
+      "bach_et_al_2018",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 3,
+      "texts": 3
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "chart2",
+      "evidence",
+      "chart3",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Introduce the repeated structure and different units."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show CO2 with its ppm scale."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Show methane with its ppb scale."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Read the three endpoints with their units intact."
+      },
+      {
+        "item_id": "chart3",
+        "purpose": "Show N2O with its ppb scale."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Specify a valid comparison and its limit."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_text_co2_1",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "co2",
+      "value": 422.79,
+      "formatted_value": "422.79",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart1",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "evidence_table_sha256": {
+        "chart1": "9e45c9024bb3e690e7f8ec0beb037a405824fb46391936225a3a92fe1ad27809"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_ch4_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "ch4",
+      "value": 1929.47,
+      "formatted_value": "1929.47",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "c0da382ffc700ffaeb26b5287f25f9f078d70a3a8ca0af69ef9664a3371e0413"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_n2o_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "n2o",
+      "value": 337.72,
+      "formatted_value": "337.72",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart3",
+        "filter": {
+          "year": 2024
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart3": "6d051346629138e3803c7382edb9fa7f0708f29291756feb3a425294f0e8fd83"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "A shared calendar does not create a shared unit",
+      "text": "All views use NOAA global marine-surface annual means over the same calendar years. CO2 is expressed in ppm; methane and nitrous oxide are expressed in ppb."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "CO2 annual concentration (ppm)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppm"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 399.65
+          },
+          {
+            "year": 2016,
+            "value": 403.07
+          },
+          {
+            "year": 2017,
+            "value": 405.22
+          },
+          {
+            "year": 2018,
+            "value": 407.61
+          },
+          {
+            "year": 2019,
+            "value": 410.07
+          },
+          {
+            "year": 2020,
+            "value": 412.44
+          },
+          {
+            "year": 2021,
+            "value": 414.7
+          },
+          {
+            "year": 2022,
+            "value": 417.08
+          },
+          {
+            "year": 2023,
+            "value": 419.35
+          },
+          {
+            "year": 2024,
+            "value": 422.79
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select all annual mean values for 2015-2024.",
+      "table_sha256": "9e45c9024bb3e690e7f8ec0beb037a405824fb46391936225a3a92fe1ad27809",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "CH4 annual concentration (ppb)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppb"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 1834.19
+          },
+          {
+            "year": 2016,
+            "value": 1843.19
+          },
+          {
+            "year": 2017,
+            "value": 1849.62
+          },
+          {
+            "year": 2018,
+            "value": 1857.33
+          },
+          {
+            "year": 2019,
+            "value": 1866.63
+          },
+          {
+            "year": 2020,
+            "value": 1878.78
+          },
+          {
+            "year": 2021,
+            "value": 1894.85
+          },
+          {
+            "year": 2022,
+            "value": 1911.01
+          },
+          {
+            "year": 2023,
+            "value": 1921.46
+          },
+          {
+            "year": 2024,
+            "value": 1929.47
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_ch4"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select all annual mean values for 2015-2024.",
+      "table_sha256": "c0da382ffc700ffaeb26b5287f25f9f078d70a3a8ca0af69ef9664a3371e0413",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Three endpoints retain three physical meanings",
+      "text": "The 2024 annual means were 422.79 ppm CO2, 1929.47 ppb methane and 337.72 ppb nitrous oxide. Each value belongs with its own labeled scale."
+    },
+    {
+      "id": "chart3",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "N2O annual concentration (ppb)",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "ppb"
+          }
+        ],
+        "rows": [
+          {
+            "year": 2015,
+            "value": 328.17
+          },
+          {
+            "year": 2016,
+            "value": 328.95
+          },
+          {
+            "year": 2017,
+            "value": 329.74
+          },
+          {
+            "year": 2018,
+            "value": 330.9
+          },
+          {
+            "year": 2019,
+            "value": 331.88
+          },
+          {
+            "year": 2020,
+            "value": 333.01
+          },
+          {
+            "year": 2021,
+            "value": 334.29
+          },
+          {
+            "year": 2022,
+            "value": 335.63
+          },
+          {
+            "year": 2023,
+            "value": 336.7
+          },
+          {
+            "year": 2024,
+            "value": 337.72
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_n2o"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Select all annual mean values for 2015-2024.",
+      "table_sha256": "6d051346629138e3803c7382edb9fa7f0708f29291756feb3a425294f0e8fd83",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Compare histories within each gas",
+      "text": "Check the unit and axis before comparing views. Do not add ppm and ppb values, or use the displayed heights to rank the gases’ climate effects."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_ch4",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_ch4.csv",
+      "sha256": "300060bad1b895ebb37ef3caab71ca934b4395d06a6f7bab196443de9c41cd71",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"ae2-660a7dba58c6c\"",
+        "Content-Length": "2786",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2786,
+      "title": "Global marine-surface annual mean methane",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1984; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+      "notes": "Annual mean concentration, not emissions or NOAA's separately estimated annual growth rate. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    },
+    {
+      "source_id": "noaa_co2",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_co2.csv",
+      "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+        "ETag": "\"9d1-660a7dba113b4\"",
+        "Content-Length": "2513",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2513,
+      "title": "Global marine-surface annual mean carbon dioxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppm (micromol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+    },
+    {
+      "source_id": "noaa_n2o",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_n2o.csv",
+      "sha256": "99c9bee98ea209c91c9d4c86700748d557903edc6aeb2c01af4830889fe93c17",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"997-660a7dba7fe40\"",
+        "Content-Length": "2455",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2455,
+      "title": "Global marine-surface annual mean nitrous oxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 2001; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_n2o/",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "chart3"
+      ],
+      [
+        "chart3",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA GML CH4; NOAA GML CO2; NOAA GML N2O. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Can you show global CO2, methane and nitrous oxide side by side for 2015-2024 using three chart boxes and three text boxes? I want a fixed 1200 x 1600 pixel portrait infographic that keeps each gas’s physical unit visible and explains why these quantities should not be combined into one total.",
+  "content_manifest_sha256": "2d75c7cd4a4dc7c64d49b31532fdf15a676ffb85259c43879215eca39bc35370"
+}

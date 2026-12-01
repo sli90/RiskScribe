@@ -1,0 +1,189 @@
+[
+  {
+    "case_id": "case_01",
+    "question": "Can you make a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and three text boxes explaining global CO2 accumulation from 2000 to 2024? Connect sampled annual concentrations with five-year means, and explain why atmospheric concentration is different from annual emissions. Keep the canvas at that exact size.",
+    "source_ids": [
+      "noaa_co2"
+    ],
+    "geography": "Global",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_02",
+    "question": "I need a 1600 x 1200 pixel landscape infographic with two chart boxes and four text boxes about global methane in 2015-2024. Could you distinguish concentration levels from the differences between consecutive annual means, using the preceding 2014 value where needed, and keep ppb units and NOAA\u2019s separate growth-rate definition clear? Please keep the canvas size fixed.",
+    "source_ids": [
+      "noaa_ch4"
+    ],
+    "geography": "Global",
+    "time_scope": "2014-2024 source values; 2015-2024 display"
+  },
+  {
+    "case_id": "case_03",
+    "question": "How did global nitrous oxide concentration change from 2002 to 2024? Please answer with one chart box and five text boxes on a fixed 1200 x 1600 pixel portrait infographic, explaining ppb, the endpoint difference, the percentage change and why this global record cannot identify particular emission sources.",
+    "source_ids": [
+      "noaa_n2o"
+    ],
+    "geography": "Global",
+    "time_scope": "2002-2024"
+  },
+  {
+    "case_id": "case_04",
+    "question": "Could you compare global CO2, methane and nitrous oxide concentration changes from 2001 to 2024 in a 1600 x 1200 pixel landscape infographic? Use two chart boxes and three text boxes, explain the common starting index, and make clear why relative concentration changes do not rank warming contributions. Keep those exact canvas dimensions.",
+    "source_ids": [
+      "noaa_ch4",
+      "noaa_co2",
+      "noaa_n2o"
+    ],
+    "geography": "Global",
+    "time_scope": "2001-2024"
+  },
+  {
+    "case_id": "case_05",
+    "question": "Can you show global CO2, methane and nitrous oxide side by side for 2015-2024 using three chart boxes and three text boxes? I want a fixed 1200 x 1600 pixel portrait infographic that keeps each gas\u2019s physical unit visible and explains why these quantities should not be combined into one total.",
+    "source_ids": [
+      "noaa_ch4",
+      "noaa_co2",
+      "noaa_n2o"
+    ],
+    "geography": "Global",
+    "time_scope": "2015-2024"
+  },
+  {
+    "case_id": "case_06",
+    "question": "Please create a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and two text boxes about global temperature anomalies from 1980 to 2024. Can you move from sampled annual observations to complete decade means, preserve NASA\u2019s 1951-1980 reference, and explain the difference between sampling and averaging?",
+    "source_ids": [
+      "nasa_global"
+    ],
+    "geography": "Global",
+    "time_scope": "1980-2024"
+  },
+  {
+    "case_id": "case_07",
+    "question": "Could you compare the monthly global temperature anomalies for 2023 and 2024 with the annual record for 2015-2024? Use two chart boxes and five text boxes on an exactly 1200 x 1600 pixel portrait infographic, keep months in calendar order, and explain the distinct monthly and annual reference periods without treating anomalies as absolute temperatures.",
+    "source_ids": [
+      "nasa_global"
+    ],
+    "geography": "Global",
+    "time_scope": "2015-2024 annual; 2023-2024 monthly"
+  },
+  {
+    "case_id": "case_08",
+    "question": "I want to compare Northern and Southern Hemisphere temperature anomalies from 2000 to 2024. Can you connect their sampled histories to the 2024 endpoints in two chart boxes and four text boxes on a fixed 1200 x 1600 pixel portrait infographic, explaining why differences in regional anomalies are not differences in absolute temperature?",
+    "source_ids": [
+      "nasa_zonal"
+    ],
+    "geography": "Northern and Southern Hemispheres",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_09",
+    "question": "Can you explain how the 2024 temperature anomalies vary across latitude bands, alongside the northernmost-band and global histories from 2000 to 2024? Please use two chart boxes and six text boxes on a fixed 1200 x 1600 pixel portrait infographic, preserve north-to-south labels and regional reference periods, and explain the limits of regional averages for local interpretation.",
+    "source_ids": [
+      "nasa_zonal"
+    ],
+    "geography": "Global latitude bands",
+    "time_scope": "2000-2024 trends; 2024 band comparison"
+  },
+  {
+    "case_id": "case_10",
+    "question": "Could you make a fixed 1600 x 1200 pixel landscape infographic examining matched-year global CO2 and temperature observations from 2000 to 2024? Use three chart boxes and four text boxes to show the paired observations and both timelines, and distinguish a descriptive association from a causal estimate.",
+    "source_ids": [
+      "nasa_global",
+      "noaa_co2"
+    ],
+    "geography": "Global",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_11",
+    "question": "How do the 2024 population estimates compare for Brazil, China, India, Japan, Nigeria and the United States? Please use one chart box and two text boxes on an exactly 1200 x 1600 pixel portrait infographic, make clear that these are selected countries, and explain why total population does not measure per-person risk.",
+    "source_ids": [
+      "wb_population"
+    ],
+    "geography": "Brazil, China, India, Japan, Nigeria, United States",
+    "time_scope": "2024"
+  },
+  {
+    "case_id": "case_12",
+    "question": "Can you explain each country\u2019s share of the combined 2024 population of Brazil, China, India, Japan, Nigeria and the United States? I want two chart boxes and five text boxes on a fixed 1200 x 1600 pixel portrait infographic, pairing percentages with population counts and making clear that the denominator is this selected set rather than the world.",
+    "source_ids": [
+      "wb_population"
+    ],
+    "geography": "Six explicitly selected countries",
+    "time_scope": "2024"
+  },
+  {
+    "case_id": "case_13",
+    "question": "Could you compare cumulative population changes from 2000 to 2024 for Brazil, China, India, Japan, Nigeria and the United States, with indexed histories for Japan, Nigeria and the United States? Use two chart boxes and two text boxes on a fixed 1600 x 1200 pixel landscape infographic, connect the endpoint percentages to the histories, and distinguish cumulative change from an annual growth rate.",
+    "source_ids": [
+      "wb_population"
+    ],
+    "geography": "Six selected countries; indexed subset of three",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_14",
+    "question": "Can you compare Japan\u2019s and Nigeria\u2019s populations between 2000 and 2024 using two chart boxes and three text boxes? Keep the infographic at exactly 1200 x 1600 pixels in portrait orientation, pair population levels with absolute endpoint changes, and avoid assigning those changes to births, deaths or migration when the tables do not provide that breakdown.",
+    "source_ids": [
+      "wb_population"
+    ],
+    "geography": "Japan and Nigeria",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_15",
+    "question": "Please make a fixed 1200 x 1600 pixel portrait infographic with two chart boxes and four text boxes about 2024 forest shares in Brazil, China, India, Japan, Nigeria and the United States. Can you also explain Brazil\u2019s forest and nonforest partition, retain each country\u2019s land-area denominator, and clarify the limits of this coarse indicator?",
+    "source_ids": [
+      "wb_forest"
+    ],
+    "geography": "Six selected countries; Brazil composition",
+    "time_scope": "2024"
+  },
+  {
+    "case_id": "case_16",
+    "question": "How did forest shares change from 2000 to 2024 in Brazil, China, India, Japan, Nigeria and the United States? Answer with two chart boxes and five text boxes on a fixed 1600 x 1200 pixel landscape infographic, include the selected histories for Brazil, China and Nigeria, and distinguish percentage-point changes from percentage changes or explanations based on specific events.",
+    "source_ids": [
+      "wb_forest"
+    ],
+    "geography": "Six selected countries; trend subset of three",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_17",
+    "question": "Could you explain contiguous-U.S. annual precipitation and complete five-year means over 2000-2024, connecting the recent annual series and the 2024 value to those periods? Use two chart boxes and six text boxes in a fixed 1200 x 1600 pixel portrait infographic, keep inches and geography explicit, and explain why annual summaries do not measure individual storms.",
+    "source_ids": [
+      "noaa_precip"
+    ],
+    "geography": "Contiguous United States",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_18",
+    "question": "Can you show contiguous-U.S. annual precipitation departures from the chosen 2015-2024 mean alongside the minimum and maximum within 2000-2024? Please use two chart boxes and six text boxes on an exactly 1200 x 1600 pixel portrait infographic, label both time windows, and explain that the chosen reference and bounded extremes are not an official thirty-year normal or all-time records.",
+    "source_ids": [
+      "noaa_precip"
+    ],
+    "geography": "Contiguous United States",
+    "time_scope": "2000-2024"
+  },
+  {
+    "case_id": "case_19",
+    "question": "Could you compare Brazil\u2019s and Japan\u2019s 2024 forest and nonforest land compositions in two chart boxes and two text boxes? Use a fixed 1600 x 1200 pixel landscape infographic, retain each country\u2019s own land-area denominator, and explain why a difference in percentages does not establish a difference in absolute forest area.",
+    "source_ids": [
+      "wb_forest"
+    ],
+    "geography": "Brazil and Japan",
+    "time_scope": "2024"
+  },
+  {
+    "case_id": "case_20",
+    "question": "I need a research briefing on global CO2, global temperature anomalies and contiguous-U.S. annual precipitation for 2015-2024. Can you make it a fixed 1200 x 1600 pixel portrait infographic with three chart boxes and five text boxes, keep the different units and geographies separate, and explain why these records do not by themselves form a local risk score?",
+    "source_ids": [
+      "nasa_global",
+      "noaa_co2",
+      "noaa_precip"
+    ],
+    "geography": "Global CO2 and temperature; contiguous-U.S. precipitation",
+    "time_scope": "2015-2024"
+  }
+]

@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0",
+  "case_id": "case_04",
+  "requirement": "Use two chart boxes and three text boxes to compare CO2, methane and nitrous oxide concentration changes from 2001 to 2024. Explain the common index and why it does not measure relative warming contributions. Output canvas: 1600 x 1200 pixels (landscape); no automatic canvas enlargement.",
+  "title": "Different gases, a shared starting index",
+  "audience": "General adult readers",
+  "geography": "Global",
+  "time_scope": "2001-2024",
+  "study_status": "Development pilot; not an untouched evaluation set",
+  "canvas": {
+    "width": 1600,
+    "height": 1200,
+    "margin": 48,
+    "gap": 24
+  },
+  "typography": {
+    "body_font_sizes": [
+      24,
+      22,
+      20
+    ],
+    "minimum_body_font": 20
+  },
+  "story_roles": {
+    "hook_situation": [
+      "title"
+    ],
+    "evidence": [
+      "chart1",
+      "chart2",
+      "evidence"
+    ],
+    "context": [
+      "context"
+    ],
+    "action": [
+      "action"
+    ],
+    "source": [
+      "sources"
+    ]
+  },
+  "story_design": {
+    "style_id": "common_start_comparison",
+    "style_name": "Common start comparison",
+    "communication_goal": "Compare proportional changes without equating physical units or climate effects.",
+    "reference_ids": [
+      "hullman_et_al_2013",
+      "hullman_diakopoulos_2011",
+      "ons_chart_text"
+    ],
+    "declared_counts": {
+      "charts": 2,
+      "texts": 3
+    },
+    "reading_sequence": [
+      "context",
+      "chart1",
+      "chart2",
+      "evidence",
+      "action"
+    ],
+    "beats": [
+      {
+        "item_id": "context",
+        "purpose": "Establish the shared reference and separate denominators."
+      },
+      {
+        "item_id": "chart1",
+        "purpose": "Show relative paths from a common indexed origin."
+      },
+      {
+        "item_id": "chart2",
+        "purpose": "Compare endpoint percentage changes."
+      },
+      {
+        "item_id": "evidence",
+        "purpose": "Read the endpoint comparisons in the common frame."
+      },
+      {
+        "item_id": "action",
+        "purpose": "Prevent an unsupported comparison of physical effects."
+      }
+    ]
+  },
+  "layout_request": {
+    "selection_mode": "automatic",
+    "allowed_reference_organizations": null
+  },
+  "factual_assertions": [
+    {
+      "assertion_id": "evidence_text_co2_1",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "co2",
+      "value": 14.091805,
+      "formatted_value": "14.09",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "CO2"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "94fb94e63590634680dbe32841d5465f23210085d3170f973f5c1ddfa3e067dc"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_ch4_2",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "ch4",
+      "value": 8.93206,
+      "formatted_value": "8.93",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "CH4"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "94fb94e63590634680dbe32841d5465f23210085d3170f973f5c1ddfa3e067dc"
+      }
+    },
+    {
+      "assertion_id": "evidence_text_n2o_3",
+      "item_id": "evidence",
+      "field": "text",
+      "fact_key": "n2o",
+      "value": 6.751802,
+      "formatted_value": "6.75",
+      "format_spec": ".2f",
+      "derivation": {
+        "op": "lookup",
+        "chart_id": "chart2",
+        "filter": {
+          "category": "N2O"
+        },
+        "field": "value"
+      },
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "evidence_table_sha256": {
+        "chart2": "94fb94e63590634680dbe32841d5465f23210085d3170f973f5c1ddfa3e067dc"
+      }
+    }
+  ],
+  "content": [
+    {
+      "id": "context",
+      "kind": "text",
+      "role": "context",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "Set each gas to its own starting value",
+      "text": "Each concentration is divided by its own 2001 value and indexed to 100. This makes proportional histories comparable while leaving the original ppm and ppb quantities distinct."
+    },
+    {
+      "id": "chart1",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Annual concentrations indexed to 2001 = 100",
+      "table": {
+        "columns": [
+          {
+            "name": "year",
+            "type": "number",
+            "unit": "year"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "index (2001=100)"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "unit": ""
+          }
+        ],
+        "rows": [
+          {
+            "year": 2001,
+            "value": 100.0,
+            "series": "CO2"
+          },
+          {
+            "year": 2003,
+            "value": 101.233235,
+            "series": "CO2"
+          },
+          {
+            "year": 2005,
+            "value": 102.269477,
+            "series": "CO2"
+          },
+          {
+            "year": 2007,
+            "value": 103.327307,
+            "series": "CO2"
+          },
+          {
+            "year": 2009,
+            "value": 104.298783,
+            "series": "CO2"
+          },
+          {
+            "year": 2011,
+            "value": 105.410584,
+            "series": "CO2"
+          },
+          {
+            "year": 2013,
+            "value": 106.700488,
+            "series": "CO2"
+          },
+          {
+            "year": 2015,
+            "value": 107.84737,
+            "series": "CO2"
+          },
+          {
+            "year": 2017,
+            "value": 109.35046,
+            "series": "CO2"
+          },
+          {
+            "year": 2019,
+            "value": 110.659255,
+            "series": "CO2"
+          },
+          {
+            "year": 2021,
+            "value": 111.908681,
+            "series": "CO2"
+          },
+          {
+            "year": 2023,
+            "value": 113.163505,
+            "series": "CO2"
+          },
+          {
+            "year": 2024,
+            "value": 114.091805,
+            "series": "CO2"
+          },
+          {
+            "year": 2001,
+            "value": 100.0,
+            "series": "CH4"
+          },
+          {
+            "year": 2003,
+            "value": 100.342694,
+            "series": "CH4"
+          },
+          {
+            "year": 2005,
+            "value": 100.167677,
+            "series": "CH4"
+          },
+          {
+            "year": 2007,
+            "value": 100.567393,
+            "series": "CH4"
+          },
+          {
+            "year": 2009,
+            "value": 101.256168,
+            "series": "CH4"
+          },
+          {
+            "year": 2011,
+            "value": 101.793638,
+            "series": "CH4"
+          },
+          {
+            "year": 2013,
+            "value": 102.378533,
+            "series": "CH4"
+          },
+          {
+            "year": 2015,
+            "value": 103.552838,
+            "series": "CH4"
+          },
+          {
+            "year": 2017,
+            "value": 104.423969,
+            "series": "CH4"
+          },
+          {
+            "year": 2019,
+            "value": 105.384303,
+            "series": "CH4"
+          },
+          {
+            "year": 2021,
+            "value": 106.977519,
+            "series": "CH4"
+          },
+          {
+            "year": 2023,
+            "value": 108.479839,
+            "series": "CH4"
+          },
+          {
+            "year": 2024,
+            "value": 108.93206,
+            "series": "CH4"
+          },
+          {
+            "year": 2001,
+            "value": 100.0,
+            "series": "N2O"
+          },
+          {
+            "year": 2003,
+            "value": 100.401441,
+            "series": "N2O"
+          },
+          {
+            "year": 2005,
+            "value": 100.806044,
+            "series": "N2O"
+          },
+          {
+            "year": 2007,
+            "value": 101.28967,
+            "series": "N2O"
+          },
+          {
+            "year": 2009,
+            "value": 101.868125,
+            "series": "N2O"
+          },
+          {
+            "year": 2011,
+            "value": 102.48135,
+            "series": "N2O"
+          },
+          {
+            "year": 2013,
+            "value": 103.028196,
+            "series": "N2O"
+          },
+          {
+            "year": 2015,
+            "value": 103.733089,
+            "series": "N2O"
+          },
+          {
+            "year": 2017,
+            "value": 104.229359,
+            "series": "N2O"
+          },
+          {
+            "year": 2019,
+            "value": 104.905804,
+            "series": "N2O"
+          },
+          {
+            "year": 2021,
+            "value": 105.667594,
+            "series": "N2O"
+          },
+          {
+            "year": 2023,
+            "value": 106.429384,
+            "series": "N2O"
+          },
+          {
+            "year": 2024,
+            "value": 106.751802,
+            "series": "N2O"
+          }
+        ]
+      },
+      "encoding": {
+        "x": "year",
+        "y": "value",
+        "series": "series"
+      },
+      "source_ids": [
+        "noaa_co2",
+        "noaa_ch4",
+        "noaa_n2o"
+      ],
+      "analytical_intent": {
+        "task": "trend",
+        "basis": "Examine evolution of measurements across an explicitly ordered time dimension; no interpolation or additional observations are introduced."
+      },
+      "field_semantics": {
+        "year": {
+          "semantic_type": "temporal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        },
+        "series": {
+          "semantic_type": "nominal"
+        }
+      },
+      "transformations": "Compute concentration[y]/concentration[2001]*100, rounded to six decimals; show odd years 2001-2023 plus 2024.",
+      "table_sha256": "de47a7bcabf40d01159e8cdf65cff65019dc0d8c39c94c5f84310d709f353b49",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "chart2",
+      "kind": "chart",
+      "role": "evidence",
+      "title": "Concentration change, 2001-2024 (%)",
+      "table": {
+        "columns": [
+          {
+            "name": "category",
+            "type": "string",
+            "unit": ""
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "unit": "% change"
+          }
+        ],
+        "rows": [
+          {
+            "category": "CO2",
+            "value": 14.091805
+          },
+          {
+            "category": "CH4",
+            "value": 8.93206
+          },
+          {
+            "category": "N2O",
+            "value": 6.751802
+          }
+        ]
+      },
+      "encoding": {
+        "x": "category",
+        "y": "value"
+      },
+      "source_ids": [
+        "noaa_co2",
+        "noaa_ch4",
+        "noaa_n2o"
+      ],
+      "analytical_intent": {
+        "task": "compare_values",
+        "basis": "Compare separate labeled observations or summaries. Their values may use distinct denominators and are not asserted to partition one whole."
+      },
+      "field_semantics": {
+        "category": {
+          "semantic_type": "nominal"
+        },
+        "value": {
+          "semantic_type": "quantitative"
+        }
+      },
+      "transformations": "Compute 100*(mean[2024]/mean[2001]-1), rounded to six decimals.",
+      "table_sha256": "94fb94e63590634680dbe32841d5465f23210085d3170f973f5c1ddfa3e067dc",
+      "uncertainty_policy": "Point estimates shown; do not infer statistical significance from visual differences."
+    },
+    {
+      "id": "evidence",
+      "kind": "text",
+      "role": "evidence",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "The proportional increases differ",
+      "text": "Between 2001 and 2024, CO2 concentration increased 14.09%, methane 8.93% and nitrous oxide 6.75%. Each percentage uses that gas’s own starting concentration."
+    },
+    {
+      "id": "action",
+      "kind": "text",
+      "role": "action",
+      "source_ids": [
+        "noaa_ch4",
+        "noaa_co2",
+        "noaa_n2o"
+      ],
+      "text_origin": "Authored story specification; quantitative findings deterministically resolved from frozen chart tables.",
+      "title": "An index is not a warming-contribution ranking",
+      "text": "Use the index to compare proportional accumulation. It contains neither radiative efficiency nor atmospheric lifetime, so the largest indexed increase cannot establish the largest warming contribution."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "noaa_ch4",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_ch4.csv",
+      "sha256": "300060bad1b895ebb37ef3caab71ca934b4395d06a6f7bab196443de9c41cd71",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"ae2-660a7dba58c6c\"",
+        "Content-Length": "2786",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2786,
+      "title": "Global marine-surface annual mean methane",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1984; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+      "notes": "Annual mean concentration, not emissions or NOAA's separately estimated annual growth rate. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    },
+    {
+      "source_id": "noaa_co2",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_co2.csv",
+      "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+        "ETag": "\"9d1-660a7dba113b4\"",
+        "Content-Length": "2513",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2513,
+      "title": "Global marine-surface annual mean carbon dioxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppm (micromol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+    },
+    {
+      "source_id": "noaa_n2o",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "raw_file": "input_cases/sources/noaa_n2o.csv",
+      "sha256": "99c9bee98ea209c91c9d4c86700748d557903edc6aeb2c01af4830889fe93c17",
+      "retrieved_date": "2026-11-25",
+      "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+        "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+        "ETag": "\"997-660a7dba7fe40\"",
+        "Content-Length": "2455",
+        "Content-Type": "text/csv"
+      },
+      "bytes": 2455,
+      "title": "Global marine-surface annual mean nitrous oxide",
+      "publisher": "NOAA Global Monitoring Laboratory",
+      "units": "ppb (nmol/mol dry air)",
+      "coverage": "Global marine surface; annual series since 2001; cases end in 2024",
+      "documentation_url": "https://gml.noaa.gov/ccgg/trends_n2o/",
+      "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+    }
+  ],
+  "relationships": {
+    "groups": [],
+    "reading_order": [
+      [
+        "context",
+        "chart1"
+      ],
+      [
+        "chart1",
+        "chart2"
+      ],
+      [
+        "chart2",
+        "evidence"
+      ],
+      [
+        "evidence",
+        "action"
+      ]
+    ]
+  },
+  "source_footer": "NOAA GML CH4; NOAA GML CO2; NOAA GML N2O. Data through 2024. Retrieved 2026-11-25. Source details and raw files in case manifest.",
+  "claim_provenance": {
+    "evidence": "Every quantitative finding in authored prose has an explicit arithmetic-tree assertion bound to exact chart-table hashes and source IDs. Display formatting rounds prose only.",
+    "context": "Source definitions and transformation limits, with source IDs on every paragraph. Years, unit names and baseline labels are metadata.",
+    "action": "Authored interpretation guidance; no measured causal effect, risk outcome or official hazard instruction.",
+    "story_design": "Research-informed development design, not a claim of empirically improved comprehension."
+  },
+  "content_policy": {
+    "preserve_exact_text": true,
+    "preserve_chart_data": true,
+    "no_llm_generated_facts": true,
+    "allow_omission": false,
+    "allow_condensation": false
+  },
+  "question": "Could you compare global CO2, methane and nitrous oxide concentration changes from 2001 to 2024 in a 1600 x 1200 pixel landscape infographic? Use two chart boxes and three text boxes, explain the common starting index, and make clear why relative concentration changes do not rank warming contributions. Keep those exact canvas dimensions.",
+  "content_manifest_sha256": "ce46cfc98ea0f6a1d128658c61c7a6fbc058e15ba79c47d76e301fabd26989bd"
+}

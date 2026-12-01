@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "accessed_date": "2026-11-25",
+  "purpose": "Primary-source evidence for RiskScribe's authored story designs. The operational palette is our implementation choice, not a canonical taxonomy or a validated quality score.",
+  "references": [
+    {
+      "id": "segel_heer_2010",
+      "citation": "Segel, E. and Heer, J. (2010). Narrative Visualization: Telling Stories with Data. IEEE TVCG 16(6), 1139-1148.",
+      "url": "https://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf",
+      "doi": "10.1109/TVCG.2010.179",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary research paper",
+      "read_scope": "Abstract; sections 3, 4 and 5; design-space table and discussion.",
+      "locations": "Section 4, pp.1143-1146 (PDF pages 5-8).",
+      "evidence_type": "Qualitative design-space analysis of 58 examples; nonexhaustive sample.",
+      "supports": "Separates genres, visual narrative tactics and narrative structure; ordering and messaging can guide the reader.",
+      "design_inference": "Freeze the intended reading sequence and topic-specific explanatory blocks before arranging them.",
+      "does_not_support": "No guarantee that our block counts, styles or layouts improve comprehension; the paper's genres are not LayoutBank categories.",
+      "title": "Narrative Visualization: Telling Stories with Data"
+    },
+    {
+      "id": "hullman_diakopoulos_2011",
+      "citation": "Hullman, J. and Diakopoulos, N. (2011). Visualization Rhetoric: Framing Effects in Narrative Visualization. IEEE TVCG 17(12),2231-2240.",
+      "url": "https://compjournalism.com/files/jhullman/vis_rhetoric.pdf",
+      "doi": "10.1109/TVCG.2011.255",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary research paper",
+      "read_scope": "Abstract; section3 editorial layers, method and rhetoric framework; discussion.",
+      "locations": "Sections 3.1-3.2, pp.2233-2234 (PDF pages 3-4); discussion p.2239.",
+      "evidence_type": "Analytical framework and qualitative coding of 51 professional narratives.",
+      "supports": "Data selection, visual mapping, annotations and interaction are editorial layers that influence which interpretations are emphasized.",
+      "design_inference": "Record the story's evidence, baseline, denominator and caveats; inspect titles for unsupported causal or hazard framing.",
+      "does_not_support": "Not a controlled evaluation of RiskScribe or a proof that stronger persuasive wording is appropriate.",
+      "title": "Visualization Rhetoric: Framing Effects in Narrative Visualization"
+    },
+    {
+      "id": "hullman_et_al_2013",
+      "citation": "Hullman, J., Drucker, S., Riche, N.H., Lee, B., Fisher, D. and Adar, E. (2013). A Deeper Understanding of Sequence in Narrative Visualization. IEEE TVCG 19(12),2406-2415.",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/hullman.pdf",
+      "doi": "10.1109/TVCG.2013.119",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary research paper",
+      "read_scope": "Abstract; section3 qualitative sequence analysis; section5.2 experiment and results; section6 limitations.",
+      "locations": "Section 3.2 pp.2408-2409; section 5.2 pp.2412-2414 (PDF pages 7-9).",
+      "evidence_type": "42-example analysis plus sequencing studies; global experiment analyzed 73 of 82 recruited participants.",
+      "supports": "Some parallel sequences improved order memory. The reported global comparison-accuracy and understandability differences were not significant.",
+      "design_inference": "Use consistent transition logic and preserve explicit order; evaluate memory, comparison accuracy and preference separately.",
+      "does_not_support": "Slideshow findings do not establish a comprehension benefit for our static infographics or a universal best sequence.",
+      "title": "A Deeper Understanding of Sequence in Narrative Visualization"
+    },
+    {
+      "id": "bach_et_al_2018",
+      "citation": "Bach, B., Wang, Z., Farinella, M., Murray-Rust, D. and Henry Riche, N. (2018). Design Patterns for Data Comics. CHI 2018, Paper 38,1-12.",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/57948259/Bach2018designpatterns.pdf",
+      "doi": "10.1145/3173574.3173612",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary author manuscript in institutional repository",
+      "read_scope": "Abstract; Data Comics Use Cases; Pattern Design Space; content relation and panel layout dimensions.",
+      "locations": "Article pp.3-6 (repository PDF pages 4-7; first PDF page is repository cover).",
+      "evidence_type": "Pattern analysis and design practice:9 existing and 11 authored comics; panel-layout analysis included 59 infographics.",
+      "supports": "Distinguishes relationships among panel content from the spatial organization of panels; juxtaposition can preserve simultaneous overview.",
+      "design_inference": "Treat story relation and geometric category as different fields. Vary block grouping and count only when the factual narrative warrants it.",
+      "does_not_support": "The pattern catalog is not a causal efficacy ranking or a universal taxonomy of every infographic.",
+      "title": "Design Patterns for Data Comics"
+    },
+    {
+      "id": "ons_chart_text",
+      "citation": "Office for National Statistics. Data visualisation service manual: Chart text.",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/chart-text",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary institutional design guidance",
+      "read_scope": "Overview; chart titles; chart subtitles; sources.",
+      "locations": "Sections Chart titles, Describe the trend, Chart subtitles.",
+      "evidence_type": "Editorial practice guidance, not a new experiment reported on this page.",
+      "supports": "Recommends concise, active, front-loaded titles communicating the main trend, with supporting scope in subtitles.",
+      "design_inference": "Give paragraph and chart headings specific communicative jobs, then measure their complete rendered text.",
+      "does_not_support": "ONS's 15-word chart-title rule is not an established limit for every RiskScribe paragraph heading; unique headings do not prove reader benefit.",
+      "title": "Chart text"
+    },
+    {
+      "id": "ons_principles",
+      "citation": "Office for National Statistics. Data visualisation service manual: Principles.",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/principles",
+      "accessed_date": "2026-11-25",
+      "source_type": "primary institutional design guidance",
+      "read_scope": "Communicative visualization; when to use visualization; important comparisons; simplicity and data selection.",
+      "locations": "Sections When to use data visualisation, Showing the important comparison, Keep charts simple.",
+      "evidence_type": "Institutional guidance for explanatory public communication.",
+      "supports": "Prioritizes communication of main findings, relevant comparisons, audience needs and clear presentation.",
+      "design_inference": "Choose a story question before chart/layout decisions and keep each block relevant to that question.",
+      "does_not_support": "Does not validate our five-category coverage requirement, paragraph-count range or automated suitability objective.",
+      "title": "Principles"
+    }
+  ],
+  "operational_palette": [
+    {
+      "id": "temporal_progression",
+      "label": "Temporal progression",
+      "definition": "Establish time scope, show measured change, then qualify its interpretation.",
+      "reference_ids": [
+        "segel_heer_2010",
+        "hullman_et_al_2013"
+      ]
+    },
+    {
+      "id": "parallel_comparison",
+      "label": "Parallel comparison",
+      "definition": "Repeat the same comparison logic across named measures or entities while preserving units.",
+      "reference_ids": [
+        "hullman_et_al_2013",
+        "bach_et_al_2018"
+      ]
+    },
+    {
+      "id": "question_evidence_answer",
+      "label": "Question, evidence, qualified answer",
+      "definition": "Pose a bounded question, supply the needed chart evidence, and state what can and cannot be concluded.",
+      "reference_ids": [
+        "bach_et_al_2018",
+        "hullman_diakopoulos_2011"
+      ]
+    },
+    {
+      "id": "overview_then_detail",
+      "label": "Overview followed by detail",
+      "definition": "Introduce the population or scope, then focus attention on a supported subcomparison.",
+      "reference_ids": [
+        "segel_heer_2010",
+        "hullman_et_al_2013"
+      ]
+    },
+    {
+      "id": "contrast_and_explanation",
+      "label": "Contrast with explanation",
+      "definition": "Place a measured contrast beside the relevant baseline or interpretive caveat without implying causation.",
+      "reference_ids": [
+        "hullman_diakopoulos_2011",
+        "ons_principles"
+      ]
+    },
+    {
+      "id": "method_and_denominator",
+      "label": "Method and denominator explanation",
+      "definition": "Explain the calculation or denominator before asking readers to interpret the displayed comparison.",
+      "reference_ids": [
+        "hullman_diakopoulos_2011",
+        "ons_chart_text"
+      ]
+    },
+    {
+      "id": "qualified_synthesis",
+      "label": "Qualified synthesis",
+      "definition": "Bring distinct indicators into one story while retaining incompatible geographies, units and limits.",
+      "reference_ids": [
+        "hullman_diakopoulos_2011",
+        "ons_principles"
+      ]
+    }
+  ],
+  "research_boundary": "These labels and their implementation in 20 briefs are RiskScribe design inferences. They are neither the five LayoutBank spatial categories nor the seven genres defined by Segel and Heer. No human outcome study has validated the current palette."
+}

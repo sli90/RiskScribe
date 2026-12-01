@@ -1,0 +1,171 @@
+{
+  "noaa_co2": {
+    "source_id": "noaa_co2",
+    "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+    "raw_file": "noaa_co2.csv",
+    "sha256": "2ede4877d0ab52549aaf60796d26a731a734ed6a66cfe23822757c85f1fa3487",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_gl.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+      "Last-Modified": "Thu, 19 Nov 2026 21:32:00 GMT",
+      "ETag": "\"9d1-660a7dba113b4\"",
+      "Content-Length": "2513",
+      "Content-Type": "text/csv"
+    },
+    "bytes": 2513,
+    "title": "Global marine-surface annual mean carbon dioxide",
+    "publisher": "NOAA Global Monitoring Laboratory",
+    "units": "ppm (micromol/mol dry air)",
+    "coverage": "Global marine surface; annual series since 1979; cases end in 2024",
+    "documentation_url": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+    "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Cite Lan, Tans and Thoning, Trends in globally-averaged CO2, DOI:10.15138/9N0H-ZH07. Historical values can be revised."
+  },
+  "noaa_ch4": {
+    "source_id": "noaa_ch4",
+    "url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+    "raw_file": "noaa_ch4.csv",
+    "sha256": "300060bad1b895ebb37ef3caab71ca934b4395d06a6f7bab196443de9c41cd71",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_annmean_gl.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+      "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+      "ETag": "\"ae2-660a7dba58c6c\"",
+      "Content-Length": "2786",
+      "Content-Type": "text/csv"
+    },
+    "bytes": 2786,
+    "title": "Global marine-surface annual mean methane",
+    "publisher": "NOAA Global Monitoring Laboratory",
+    "units": "ppb (nmol/mol dry air)",
+    "coverage": "Global marine surface; annual series since 1984; cases end in 2024",
+    "documentation_url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+    "notes": "Annual mean concentration, not emissions or NOAA's separately estimated annual growth rate. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+  },
+  "noaa_n2o": {
+    "source_id": "noaa_n2o",
+    "url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+    "raw_file": "noaa_n2o.csv",
+    "sha256": "99c9bee98ea209c91c9d4c86700748d557903edc6aeb2c01af4830889fe93c17",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+      "Last-Modified": "Thu, 19 Nov 2026 21:32:01 GMT",
+      "ETag": "\"997-660a7dba7fe40\"",
+      "Content-Length": "2455",
+      "Content-Type": "text/csv"
+    },
+    "bytes": 2455,
+    "title": "Global marine-surface annual mean nitrous oxide",
+    "publisher": "NOAA Global Monitoring Laboratory",
+    "units": "ppb (nmol/mol dry air)",
+    "coverage": "Global marine surface; annual series since 2001; cases end in 2024",
+    "documentation_url": "https://gml.noaa.gov/ccgg/trends_n2o/",
+    "notes": "Annual mean concentration, not emissions. The unc column is retained in raw data; charts show point estimates. Historical values can be revised."
+  },
+  "nasa_global": {
+    "source_id": "nasa_global",
+    "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "raw_file": "nasa_global.csv",
+    "sha256": "a7b1939db2e7e484c798e925e0f07f8184356c52ac0e7ce264adcd0f25e81253",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+      "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+      "ETag": "\"3257-65fec66f3cb7f\"",
+      "Content-Length": "12887",
+      "Content-Type": "text/csv"
+    },
+    "bytes": 12887,
+    "title": "GISTEMP v4 global land-ocean temperature index",
+    "publisher": "NASA Goddard Institute for Space Studies",
+    "units": "degrees C relative to the corresponding 1951-1980 mean",
+    "coverage": "Global monthly and annual values since 1880; cases end in 2024",
+    "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+    "notes": "Use J-D for calendar-year anomalies. Monthly values refer to the corresponding calendar-month baseline. Missing *** values are never imputed. This is not a preindustrial baseline. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+  },
+  "nasa_zonal": {
+    "source_id": "nasa_zonal",
+    "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+    "raw_file": "nasa_zonal.csv",
+    "sha256": "aed658e38791951f46f5d5a84554ba4f71e4fb5b569f90715429a261f40b8e21",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:06 GMT",
+      "Last-Modified": "Tue, 10 Nov 2026 13:53:24 GMT",
+      "ETag": "\"27c9-65fec66f4aa27\"",
+      "Content-Length": "10185",
+      "Content-Type": "text/csv"
+    },
+    "bytes": 10185,
+    "title": "GISTEMP v4 zonal annual temperature anomalies",
+    "publisher": "NASA Goddard Institute for Space Studies",
+    "units": "degrees C relative to 1951-1980",
+    "coverage": "Global, hemispheric and latitude-zone annual values since 1880; cases end in 2024",
+    "documentation_url": "https://data.giss.nasa.gov/gistemp/data_v4.html",
+    "notes": "Latitude bands and hemispheres have different areas. Values are anomalies, not absolute temperatures, and must not be summed. Cite GISTEMP Team (2026), version 4, and Lenssen et al. (2024), DOI:10.1029/2023JD040179."
+  },
+  "wb_population": {
+    "source_id": "wb_population",
+    "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+    "raw_file": "wb_population.json",
+    "sha256": "0e671cd837382b01c4d309be88f7234b51f5d1109620b5d02ff5f4c37c299375",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/SP.POP.TOTL?date=2000:2024&format=json&per_page=1000",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+      "Content-Type": "application/json;charset=utf-8",
+      "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+    },
+    "bytes": 29669,
+    "title": "World Development Indicators: population, total (SP.POP.TOTL)",
+    "publisher": "World Bank; underlying UN, national statistical office and Eurostat sources",
+    "units": "persons",
+    "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+    "documentation_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+    "notes": "Official disseminator rather than a single primary measurement agency. Source attribution lists UN World Population Prospects, national statistical offices, Eurostat and UN statistics. CC BY 4.0. Snapshot estimates may be revised. Selected-country sums are not world population."
+  },
+  "wb_forest": {
+    "source_id": "wb_forest",
+    "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+    "raw_file": "wb_forest.json",
+    "sha256": "ba765724c077cd0857637a2a61f3b761bbd976c9968a4c0341e2ab9a1622c1cb",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://api.worldbank.org/v2/country/USA;CHN;IND;BRA;NGA;JPN/indicator/AG.LND.FRST.ZS?date=2000:2024&format=json&per_page=1000",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+      "Content-Type": "application/json;charset=utf-8",
+      "Last-Modified": "Wed, 25 Nov 2026 18:30:07 GMT"
+    },
+    "bytes": 32754,
+    "title": "World Development Indicators: forest area (% of land area), AG.LND.FRST.ZS",
+    "publisher": "World Bank; underlying FAOSTAT / Food and Agriculture Organization of the United Nations",
+    "units": "percent of land area",
+    "coverage": "Brazil, China, India, Japan, Nigeria and United States; 2000-2024",
+    "documentation_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "notes": "Official World Bank dissemination of FAO data; CC BY 4.0. Complement is land not classified as forest, not a breakdown of cropland, settlements or other classes. Percentage-point changes are not percent changes. It is not a county-level land-cover dataset."
+  },
+  "noaa_precip": {
+    "source_id": "noaa_precip",
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+    "raw_file": "noaa_precip.csv",
+    "sha256": "372e96ce044cefc52c333449438cbcfd4c4fed61d76d9730d3580b5d7ef26138",
+    "retrieved_date": "2026-11-25",
+    "response_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024.csv",
+    "response_headers": {
+      "Date": "Wed, 25 Nov 2026 18:30:07 GMT",
+      "Content-Type": "text/csv;charset=UTF-8"
+    },
+    "bytes": 413,
+    "title": "Climate at a Glance: contiguous U.S. January-December precipitation",
+    "publisher": "NOAA National Centers for Environmental Information",
+    "units": "inches",
+    "coverage": "Contiguous United States, calendar-year area-average precipitation, 2000-2024",
+    "documentation_url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/12/12/2000-2024",
+    "notes": "Raw CSV header declares January-December precipitation and inches. Climate at a Glance/nClimDiv provides regional climate aggregates. This is not an individual storm, location-specific forecast or flood-risk estimate. Pilot five-year means are not 30-year climate normals."
+  }
+}
