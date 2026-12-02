@@ -1,0 +1,34 @@
+{
+  "schema": "riskscribe.nonblocking_component_backing_policy.v1",
+  "export_mode": "always_export_diagnostics_are_passive",
+  "input_attempts": [1, 2],
+  "api_calls": 0,
+  "image_generations": 0,
+  "masked_edits": 0,
+  "vlm_visual_reviews": 0,
+  "maximum_font_floor_relaxation": 0.15,
+  "raw_readability_measurement": "Actual raw-painting Chromium composite pixels at native glyph/mark samples",
+  "opacity_prediction": "Calibrated native multiply response; final independent actual-pixel checks remain passive",
+  "geometry_cache": "Read-only CPU geometry with original raw-artwork and canonical hashes verified",
+  "selection_order": ["failing_native_component_count", "ocr_clean", "clutter_pixel_union_area", "attempt"],
+  "backing": {
+    "padding_pixels": 18,
+    "bridge_gap_pixels": 45,
+    "opacity_minimum": 0.82,
+    "opacity_maximum": 0.96,
+    "transition_pixels": [2, 3],
+    "pigment_rim_pixels": [2, 4],
+    "cream_backing_on_dark_hero": false,
+    "raw_readable_components_backed": false
+  },
+  "passive_diagnostics": {
+    "exact_canonical_wording_glyphs_chart_data": true,
+    "chromium_geometry": true,
+    "collisions_and_reading_order": true,
+    "independent_pixel_wcag": true,
+    "text_contrast_ratio": 4.5,
+    "quantitative_contrast_ratio": 3.0,
+    "required_pixel_fraction": 0.99,
+    "veto_export_on_failure": false
+  }
+}

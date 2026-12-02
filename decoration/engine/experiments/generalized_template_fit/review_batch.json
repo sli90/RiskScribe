@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "id": "01_wildfire_square",
+      "run_dir": "run_reviewed",
+      "reuse_artwork_run": "run",
+      "revision_reason": "Explicit visual review confirmed that the OCR token RES, was tree foliage, not lettering.",
+      "label": "Wildfire safety",
+      "layout": "Compacted editorial layout from a square source",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/fire-safety/draft/infographic.svg",
+      "scope": "Saved requirement-grounded guidance draft; not a newly retrieved statistical dataset."
+    },
+    {
+      "id": "02_camping_portrait",
+      "inputs_dir": "inputs_revision_01",
+      "run_dir": "run_revision_01",
+      "revision_reason": "Retain the explicit source illustration when the derived composition is reloaded.",
+      "label": "Camping safety",
+      "layout": "Near-square portrait with retained hero illustration",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/campingsafety/draft/infographic.svg",
+      "scope": "Saved requirement-grounded guidance draft; original illustration slot retained."
+    },
+    {
+      "id": "03_asthma_tall",
+      "inputs_dir": "inputs_revision_01",
+      "run_dir": "run_spatial_01",
+      "reuse_artwork_run": "run_revision_01",
+      "revision_reason": "Preserve the explicit source illustration, filter fixed-image conflicts before candidate pruning, and target text rather than hidden image backgrounds for local repair.",
+      "label": "Asthma awareness",
+      "layout": "Compacted portrait with an illustration slot",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/nhlbi-infographics-asthma-in-ai-an-mini-infographic/draft/infographic.svg",
+      "scope": "Saved requirement-grounded health concept copy; this is not medical validation or new statistical evidence."
+    },
+    {
+      "id": "04_land_cover_landscape",
+      "inputs_dir": "inputs_revision_01",
+      "run_dir": "run_contrast_01",
+      "reuse_artwork_run": "run_revision_01",
+      "revision_reason": "Use physical font sizes and matching candidate/final layered-contrast measurements, preserve the data rectangles, and expose the painted chart surface instead of the old white container.",
+      "label": "Mobile County land cover",
+      "layout": "Landscape with native treemap and KPI",
+      "source": "ClearVis_gitHub_Ready/examples/phase4_experiments/five_layouts_three_models/gpt-5.6-sol/req_001/infographic.svg",
+      "rejected_preflight_source": "ClearVis_gitHub_Ready/examples/evaluations/phase4_land_cover_design_plate_v1/gpt-5.6-sol/req_001/infographic.svg",
+      "scope": "Eight canonical land-cover records and the original selected treemap."
+    },
+    {
+      "id": "05_river_wide_reference",
+      "label": "River-gauge history",
+      "layout": "Wide chart-left, story-right layout",
+      "reuse_inputs": "Clearvis_pipeline/outputs/integrated_composition_20261123/river/inputs_readable",
+      "reuse_run": "Clearvis_pipeline/outputs/integrated_composition_20261123/river/run",
+      "scope": "Previously completed corrected result, copied for comparison; six records. No new API calls."
+    },
+    {
+      "id": "06_rainfall_reference",
+      "label": "Recorded rainfall",
+      "layout": "Compacted narrow portrait with a line chart",
+      "reuse_inputs": "Clearvis_pipeline/outputs/integrated_composition_20261123/rainfall/inputs_hierarchy",
+      "reuse_run": "Clearvis_pipeline/outputs/integrated_composition_20261123/rainfall/run",
+      "scope": "Previously completed corrected result, copied for comparison; 100 observations in two series. No new API calls."
+    }
+  ]
+}

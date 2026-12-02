@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, rm, symlink, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { mkdtemp, mkdir, readFile, readdir, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { after, test } from "node:test";
-import { handleRun, publishResult } from "./arxiv-run.ts";
-import type { RunnerOptions } from "./arxiv-run.ts";
+import { handleDecoration, handleRun, publishResult } from "./arxiv-run.ts";
+import type { DecorationRunner, RunnerOptions } from "./arxiv-run.ts";
 
 const roots: string[] = [];
 async function workspace() {
@@ -82,12 +83,99 @@ test("a completed response without required artifacts fails closed", async () =>
 test("artifact publication rejects path traversal, missing files, and symlink escape", async () => {
   const root = await workspace();
   const outputDir = path.join(root, "run");
-  await mkdir(outputDir);
-  await writeFile(path.join(root, "outside.json"), "{}");
-  await symlink(path.join(root, "outside.json"), path.join(outputDir, "linked.json"));
-  for (const relative of ["../outside.json", path.join(root, "outside.json"), "a/../../outside.json", "linked.json", "missing.json", "report.json?x=1", "..\\outside.json"]) {
+  const outside = path.join(root, "outside");
+  await Promise.all([mkdir(outputDir), mkdir(outside)]);
+  await writeFile(path.join(outside, "outside.json"), "{}");
+  await symlink(outside, path.join(outputDir, "linked"), process.platform === "win32" ? "junction" : "dir");
+  for (const relative of ["../outside/outside.json", path.join(outside, "outside.json"), "a/../../outside.json", "linked/outside.json", "missing.json", "report.json?x=1", "..\\outside.json"]) {
     await assert.rejects(publishResult({ status: "needs_data", message: "Needs data", artifacts: { ledger: relative } }, outputDir, "run-test"));
   }
+});
+
+const verifiedRunId = "run-a0b1c2d3-ab12-4abc-8def-0123456789ab";
+const sha = (bytes: Buffer | string) => createHash("sha256").update(bytes).digest("hex");
+
+async function verifiedWorkspace() {
+  const frontendRoot = path.join(await workspace(), "frontend");
+  const publicRun = path.join(frontendRoot, "public/renders/arxiv", verifiedRunId);
+  await mkdir(publicRun, { recursive: true });
+  const artifacts = {
+    svg: "infographic.svg", resolved_manifest: "resolved_manifest.json", layout: "layout.json",
+    verification: "verification.json", decoration_handoff: "decoration_handoff.json", reproduction: "reproduction.json",
+    manifest: "manifest.json",
+  };
+  for (const file of Object.values(artifacts)) await writeFile(path.join(publicRun, file), file);
+  await writeFile(path.join(publicRun, "result.json"), JSON.stringify({ status: "completed", verification: { passed: true }, artifacts }));
+  return { frontendRoot, publicRun };
+}
+
+const completedDecoration: DecorationRunner = async ({ outputDir, model }) => {
+  const attempt = path.join(outputDir, "decoration", `${model}-1234567890ab`);
+  await mkdir(path.join(attempt, "composite"), { recursive: true });
+  const exports = { svg: "composite/final_infographic.svg", png: "composite/final_infographic.png", artwork: "composite/artwork.png" };
+  for (const [key, file] of Object.entries(exports)) await writeFile(path.join(attempt, file), key);
+  await writeFile(path.join(attempt, "result.json"), '{"worker_output_dir":"private"}');
+  return {
+    status: "completed_with_warnings", model, route: "expanded_editorial_spread", execution_outcome: "placement_fallback",
+    diagnostics: { canonical: { passed: true } }, artifact_sha256: Object.fromEntries(Object.keys(exports).map((key) => [key, sha(key)])),
+    artifacts: exports, output_dir: attempt, source_file_sha256: sha(await readFile(path.join(outputDir, "infographic.svg"))),
+    worker_output_dir: "private",
+  };
+};
+
+test("decoration uses a private byte-for-byte handoff of an existing verified browser run", async () => {
+  const { frontendRoot, publicRun } = await verifiedWorkspace();
+  const response = await handleDecoration(request({ run_id: verifiedRunId, model: "gpt" }), { frontendRoot, runner: async (options) => {
+    assert.match(options.outputDir, /outputs[\\/]web-decoration[\\/]/);
+    assert.deepEqual((await readdir(options.outputDir)).sort(), ["decoration_handoff.json", "infographic.svg", "layout.json", "reproduction.json", "resolved_manifest.json", "result.json", "verification.json"]);
+    for (const file of await readdir(options.outputDir)) {
+      assert.deepEqual(await readFile(path.join(options.outputDir, file)), await readFile(path.join(publicRun, file)));
+    }
+    return completedDecoration(options);
+  } });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.deepEqual(Object.keys(body).sort(), ["artifact_urls", "message", "model", "route", "status"]);
+  assert.equal(body.status, "completed_with_warnings");
+  assert.equal(body.route, "expanded_editorial_spread");
+  assert.match(body.message, /fallback/);
+  assert.match(body.artifact_urls.png, /\/decoration\/gpt-1234567890ab\/final_infographic\.png$/);
+  assert.equal(await readFile(path.join(publicRun, "decoration/gpt-1234567890ab/final_infographic.png"), "utf8"), "png");
+  await assert.rejects(readFile(path.join(publicRun, "decoration/gpt-1234567890ab/result.json")), { code: "ENOENT" });
+});
+
+test("decoration refuses a changed export and retains the verified original", async () => {
+  const { frontendRoot, publicRun } = await verifiedWorkspace();
+  const response = await handleDecoration(request({ run_id: verifiedRunId, model: "gpt" }), { frontendRoot, runner: async (options) => {
+    const result = await completedDecoration(options) as { output_dir: string };
+    await writeFile(path.join(result.output_dir, "composite/final_infographic.png"), "tampered");
+    return result;
+  } });
+  assert.equal(response.status, 500);
+  assert.deepEqual((await response.json()).artifact_urls, {});
+  assert.equal(await readFile(path.join(publicRun, "infographic.svg"), "utf8"), "infographic.svg");
+  await assert.rejects(readdir(path.join(publicRun, "decoration")), { code: "ENOENT" });
+});
+
+test("decoration blocks invalid run ids and duplicate in-flight dispatches", async () => {
+  const { frontendRoot } = await verifiedWorkspace();
+  let calls = 0;
+  let started!: () => void;
+  let release!: () => void;
+  const running = new Promise<void>((resolve) => { started = resolve; });
+  const pending = new Promise<void>((resolve) => { release = resolve; });
+  const runner: DecorationRunner = async () => { calls++; started(); await pending; return { status: "failed" }; };
+  for (const body of [{ run_id: "../outside", model: "gpt" }, { run_id: verifiedRunId, model: "other" }, { run_id: verifiedRunId, model: "gpt", env_file: "private" }]) {
+    assert.equal((await handleDecoration(request(body), { frontendRoot, runner })).status, 400);
+  }
+  const input = { run_id: verifiedRunId, model: "gpt" };
+  const first = handleDecoration(request(input), { frontendRoot, runner });
+  await running;
+  assert.equal((await handleDecoration(request(input), { frontendRoot, runner })).status, 409);
+  release();
+  assert.equal((await first).status, 500);
+  assert.equal(calls, 1);
+  await assert.rejects(readFile(path.resolve(frontendRoot, "../outputs/web-decoration", verifiedRunId, ".decoration.lock")), { code: "ENOENT" });
 });
 
 test("only the current run diagnostics are published on a validation failure", async () => {

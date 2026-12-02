@@ -1,0 +1,11 @@
+{
+  "authority_sha256": "41e3255e433787717881de7695951bc3e25be5e23822266b14894b0066b8a94e",
+  "policy_canonical_sha256": "78f155a7ea4fe49ca05bc09a352909d152ba3b51146963701ca6fa3a18b7186e",
+  "credentials_copied": false,
+  "original_files_modified": false,
+  "reference_evaluation_example_packets": 20,
+  "manuscript_bundled": false,
+  "example_packets_bundled": 0,
+  "frozen_paintings_bundled": 0,
+  "policy_file_sha256": "523891a48ec220da7ad50ee12a238d3519bcd5955161a5afbfc021e721c15562"
+}

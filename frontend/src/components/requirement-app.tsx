@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 import { ArrowDownToLine, ArrowRight, Check, FileJson, FileText, LoaderCircle, TriangleAlert } from "lucide-react";
 import { isRecord, parseSourceTables, RUN_STATUSES, STATUS_LABELS } from "@/lib/arxiv-types";
-import type { Orientation, VerifiedRun } from "@/lib/arxiv-types";
+import type { DecorationResult, Orientation, VerifiedRun } from "@/lib/arxiv-types";
 import { withBase } from "@/lib/utils";
 import styles from "./requirement-app.module.css";
 
@@ -21,10 +21,20 @@ const ARTIFACT_LABELS: Record<string, string> = {
   measurement: "Measurement report", retrieval: "Source retrieval", selection: "Layout selection",
 };
 
+function isArtifactUrls(value: unknown): boolean {
+  return isRecord(value) && Object.values(value).every((url) =>
+    typeof url === "string" && url.startsWith(withBase("/api/renders/arxiv/")));
+}
+
 function isRun(value: unknown): value is VerifiedRun {
   return isRecord(value) && RUN_STATUSES.includes(value.status as VerifiedRun["status"]) &&
-    typeof value.message === "string" && isRecord(value.artifact_urls) &&
-    Object.values(value.artifact_urls).every((url) => typeof url === "string" && url.startsWith(withBase("/api/renders/arxiv/")));
+    typeof value.message === "string" && isArtifactUrls(value.artifact_urls);
+}
+
+function isDecoration(value: unknown): value is DecorationResult {
+  return isRecord(value) && value.model === "gpt" &&
+    (value.status === "completed" || value.status === "completed_with_warnings" || value.status === "failed") &&
+    (value.message === undefined || typeof value.message === "string") && isArtifactUrls(value.artifact_urls);
 }
 
 export function RequirementApp() {
@@ -32,21 +42,26 @@ export function RequirementApp() {
   const [orientation, setOrientation] = useState<Orientation>("portrait");
   const [sourceText, setSourceText] = useState("");
   const [fileName, setFileName] = useState("");
+  const [includeArtwork, setIncludeArtwork] = useState(true);
   const [running, setRunning] = useState(false);
+  const [decorating, setDecorating] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [result, setResult] = useState<VerifiedRun | null>(null);
+  const [decoration, setDecoration] = useState<DecorationResult | null>(null);
   const [inputError, setInputError] = useState("");
-  const [previewError, setPreviewError] = useState(false);
+  const [showOriginal, setShowOriginal] = useState(false);
+  const [previewError, setPreviewError] = useState("");
   const [runOrientation, setRunOrientation] = useState<Orientation>("portrait");
   const abortRef = useRef<AbortController | null>(null);
+  const busy = running || decorating;
 
   useEffect(() => () => abortRef.current?.abort(), []);
   useEffect(() => {
-    if (!running) return;
+    if (!running && !decorating) return;
     const start = Date.now();
     const timer = setInterval(() => setElapsed(Math.floor((Date.now() - start) / 1000)), 1000);
     return () => clearInterval(timer);
-  }, [running]);
+  }, [running, decorating]);
 
   async function uploadSource(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
@@ -64,12 +79,39 @@ export function RequirementApp() {
     event.target.value = "";
   }
 
+  async function decorateRun(runId: string) {
+    setDecoration(null);
+    setShowOriginal(false);
+    setDecorating(true);
+    setElapsed(0);
+    try {
+      const response = await fetch(withBase("/api/decorate"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ run_id: runId, model: "gpt" }),
+        cache: "no-store",
+      });
+      const body: unknown = await response.json();
+      if (!isDecoration(body)) throw new Error("Unexpected decoration result");
+      setDecoration(body);
+    } catch {
+      setDecoration({
+        status: "failed", model: "gpt", artifact_urls: {},
+        message: "The artwork result could not be retrieved. A job that already started may still be running.",
+      });
+    } finally {
+      setDecorating(false);
+    }
+  }
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (running) return;
+    if (busy) return;
     setInputError("");
     setResult(null);
-    setPreviewError(false);
+    setDecoration(null);
+    setShowOriginal(false);
+    setPreviewError("");
     let tables;
     try {
       if (sourceText.trim()) tables = parseSourceTables(JSON.parse(sourceText));
@@ -82,6 +124,7 @@ export function RequirementApp() {
     setRunning(true);
     setElapsed(0);
     setRunOrientation(orientation);
+    let verifiedRunId: string | undefined;
     try {
       const response = await fetch(withBase("/api/run"), {
         method: "POST",
@@ -91,8 +134,10 @@ export function RequirementApp() {
         cache: "no-store",
       });
       const body: unknown = await response.json();
+      controller.signal.throwIfAborted();
       if (!isRun(body)) throw new Error("The server returned an unexpected response. No verified SVG is available.");
       setResult(body);
+      if (includeArtwork && body.status === "completed" && body.artifact_urls.svg) verifiedRunId = body.run_id;
     } catch (error) {
       const message = error instanceof Error && error.name === "AbortError"
         ? "The run was cancelled."
@@ -102,9 +147,13 @@ export function RequirementApp() {
       abortRef.current = null;
       setRunning(false);
     }
+    if (verifiedRunId) await decorateRun(verifiedRunId);
   }
 
   const completed = result?.status === "completed" && Boolean(result.artifact_urls.svg);
+  const decoratedAssets = decoration?.status === "failed" ? null : decoration?.artifact_urls;
+  const decoratedPreview = decoratedAssets?.png || decoratedAssets?.svg;
+  const previewUrl = showOriginal ? result?.artifact_urls.svg : decoratedPreview || result?.artifact_urls.svg;
   const reportLinks = Object.entries(result?.artifact_urls ?? {}).filter(([key]) => key !== "svg" && key !== "png");
   const minutes = `${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, "0")}`;
 
@@ -132,7 +181,7 @@ export function RequirementApp() {
               <h2 id="requirement-heading">Define your brief</h2>
             </div>
             <form onSubmit={submit}>
-              <fieldset disabled={running} className={styles.fields}>
+              <fieldset disabled={busy} className={styles.fields}>
                 <label className={styles.label} htmlFor="requirement">What should your infographic explain?</label>
                 <textarea
                   id="requirement" className={styles.requirement} value={requirement}
@@ -171,10 +220,14 @@ export function RequirementApp() {
                   <p className={styles.sourceHint}>Preserve each table’s column definitions, units, and source metadata. The run will report missing or invalid data.</p>
                   {sourceText && <button type="button" className={styles.textButton} onClick={() => { setSourceText(""); setFileName(""); }}>Clear source tables</button>}
                 </details>
+                <div className={styles.artworkChoice}>
+                  <label><input type="checkbox" checked={includeArtwork} onChange={(event) => setIncludeArtwork(event.target.checked)} aria-describedby="artwork-help" /> Include artwork</label>
+                  <p id="artwork-help">GPT Image 2 generates artwork after verification. API charges may apply.</p>
+                </div>
               </fieldset>
               {inputError && <p className={styles.inputError} role="alert"><TriangleAlert size={16} />{inputError}</p>}
-              <button type="submit" className={styles.submit} disabled={running || !requirement.trim()}>
-                {running ? <><LoaderCircle className={styles.spinner} size={18} /> Building your infographic</> : <>Generate infographic <ArrowRight size={18} /></>}
+              <button type="submit" className={styles.submit} disabled={busy || !requirement.trim()}>
+                {busy ? <><LoaderCircle className={styles.spinner} size={18} /> {decorating ? "Adding artwork" : "Building your infographic"}</> : <>Generate infographic <ArrowRight size={18} /></>}
               </button>
               <p className={styles.submitNote}>Charts and layout are selected automatically. Every completed SVG includes its content manifest and verification record.</p>
             </form>
@@ -183,7 +236,7 @@ export function RequirementApp() {
           <section className={styles.outputPanel} aria-labelledby="output-heading" aria-busy={running}>
             <div className={styles.outputHeading}>
               <div className={styles.sectionHeading}><span className={styles.sectionNumber}>02</span><h2 id="output-heading">Your infographic</h2></div>
-              <span className={`${styles.statusPill} ${completed ? styles.verified : ""}`}>{running ? "In progress" : completed ? "Verified" : result ? "Needs attention" : "Ready when you are"}</span>
+              <span className={`${styles.statusPill} ${completed ? styles.verified : ""}`}>{running ? "In progress" : decorating ? "Adding artwork" : completed ? "Verified" : result ? "Needs attention" : "Ready when you are"}</span>
             </div>
 
             {running ? (
@@ -197,13 +250,45 @@ export function RequirementApp() {
             ) : completed && result ? (
               <div>
                 <div className={styles.successLine}><Check size={16} /><span>{result.message}</span></div>
-                <div className={`${styles.preview} ${runOrientation === "landscape" ? styles.widePreview : ""}`}>
-                  {/* SVG is served directly to preserve its measured typography and vector quality. */}
+                {decorating && (
+                  <div className={styles.artworkStatus} role="status">
+                    <LoaderCircle className={styles.spinner} size={16} aria-hidden="true" />
+                    <span>Generating artwork. The verified original is available below.</span>
+                    <span className={styles.artworkElapsed} aria-hidden="true">{minutes} elapsed</span>
+                  </div>
+                )}
+                {decoration && decoration.status !== "completed" && (
+                  <div className={`${styles.artworkStatus} ${styles.artworkWarning}`} role="alert">
+                    <TriangleAlert size={16} aria-hidden="true" />
+                    <div>
+                      <strong>{decoration.status === "failed" ? "Artwork could not be added" : "Artwork completed with warnings"}</strong>
+                      <p>{decoration.message || (decoration.status === "failed"
+                        ? "The verified original is available below."
+                        : "Review the decorated result and the verified original below.")}</p>
+                      {decoration.status === "failed" && result.run_id && (
+                        <button type="button" className={styles.textButton} onClick={() => { if (!busy && result.run_id) void decorateRun(result.run_id); }}>Retry artwork</button>
+                      )}
+                    </div>
+                  </div>
+                )}
+                {decoratedPreview && (
+                  <button type="button" className={`${styles.textButton} ${styles.previewToggle}`} aria-controls="infographic-preview" onClick={() => setShowOriginal(!showOriginal)}>
+                    {showOriginal ? "Show with artwork" : "Show verified original"}
+                  </button>
+                )}
+                <div id="infographic-preview" className={`${styles.preview} ${runOrientation === "landscape" ? styles.widePreview : ""}`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={result.artifact_urls.svg} alt="Verified infographic generated from your requirement" onError={() => setPreviewError(true)} />
-                  {previewError && <p role="alert">The preview could not load. Use the SVG download to inspect the result.</p>}
+                  <img key={previewUrl} src={previewUrl} alt={decoratedPreview && !showOriginal ? "Infographic with generated artwork" : "Verified original infographic"} onError={() => setPreviewError(previewUrl || "")} />
+                  {previewError && previewError === previewUrl && <p role="alert">The preview could not load. Use the download links below to inspect the result.</p>}
                 </div>
-                <a className={styles.download} href={result.artifact_urls.svg} download="riskscribe-infographic.svg"><ArrowDownToLine size={17} /> Download SVG</a>
+                <div className={styles.downloads}>
+                  {decoratedAssets?.svg && <a className={styles.download} href={decoratedAssets.svg} download="riskscribe-decorated.svg"><ArrowDownToLine size={17} /> Decorated SVG</a>}
+                  {decoratedAssets?.png && <a className={styles.download} href={decoratedAssets.png} download="riskscribe-decorated.png"><ArrowDownToLine size={17} /> Decorated PNG</a>}
+                  <a className={styles.download} href={result.artifact_urls.svg} download="riskscribe-infographic.svg"><ArrowDownToLine size={17} /> {decorating || decoration ? "Verified SVG" : "Download SVG"}</a>
+                  {!busy && !decoration && result.run_id && (
+                    <button type="button" className={styles.download} aria-describedby="artwork-help" onClick={() => { if (result.run_id) void decorateRun(result.run_id); }}>Decorate infographic</button>
+                  )}
+                </div>
               </div>
             ) : result ? (
               <div className={styles.failureState} role="alert">

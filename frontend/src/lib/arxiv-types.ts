@@ -7,6 +7,17 @@ export type RunStatus = (typeof RUN_STATUSES)[number];
 export type Orientation = "portrait" | "landscape";
 export type SourceTable = Record<string, unknown>;
 
+export const DECORATION_MODELS = ["gpt", "claude", "gemini"] as const;
+export type DecorationModel = (typeof DECORATION_MODELS)[number];
+
+export interface DecorationResult {
+  status: "completed" | "completed_with_warnings" | "failed";
+  model: DecorationModel;
+  route?: "immersive_in_place" | "expanded_editorial_spread";
+  message?: string;
+  artifact_urls: Record<string, string>;
+}
+
 export interface RequirementInput {
   request: string;
   orientation: Orientation;

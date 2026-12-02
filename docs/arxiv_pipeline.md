@@ -1,6 +1,6 @@
 # Active RiskScribe arXiv pipeline
 
-The `riskscribe-arXiv` branch replaces the application's framework/scaffold/decoration path with the reference-only method. Its output is a verified informative SVG with exact content and traceable layout decisions. New requests use an LLM for story planning; data binding, arithmetic, chart eligibility, measurement, layout search, and SVG rendering run locally.
+The `riskscribe-arXiv` branch uses the reference-only method to produce a verified informative SVG with exact content and traceable layout decisions. New requests use an LLM for story planning. Data binding, arithmetic, chart eligibility, measurement, layout search, and SVG rendering run locally. The optional decoration step begins after verification.
 
 ## Installation and entry points
 
@@ -14,7 +14,7 @@ python -m pip install -e ./riskscribe_supplement
 
 The default install pins `fonttools==4.69.1`, `jsonschema==4.26.0`, and `openai==3.61.0`. The `[preview]` extra adds `CairoSVG==2.9.1`; an existing `rsvg-convert` is used first. The `[test]` extra adds pytest. SVG export requires no rasterizer. The original `riskscribe_supplement/requirements.txt` describes the archived research environment and is not needed for this path.
 
-Both installed commands, `riskscribe-run` and `riskscribe-arxiv`, invoke `clearvis.arxiv.cli:main`. From a source checkout, `python backend/arxiv_runner.py` invokes the same CLI. The old `backend/pipeline_runner.py` path delegates to this runtime for compatibility. Legacy decoration and framework-selection entry points are not registered.
+Both installed commands, `riskscribe-run` and `riskscribe-arxiv`, invoke `clearvis.arxiv.cli:main`. From a source checkout, `python backend/arxiv_runner.py` exposes the same informative stages and adds the optional `--decorate` step. The old `backend/pipeline_runner.py` path delegates to this runtime for compatibility.
 
 For new natural-language requests, set `OPENAI_API_KEY` and optionally `RISKSCRIBE_INTAKE_MODEL` in the repository root `.env`. The default model identifier is `gpt-6.2-astra`; choose an identifier your account can access. The server reads those settings without exposing them to browser code or generated artifacts. Replaying a saved plan or manifest does not call the provider.
 
@@ -99,13 +99,26 @@ The bank contains 1,519 templates from 1,510 references in five organizations: `
 
 Retrieval determines evaluation order, not the winner. All compatible references are searched. The unchanged objective is lexicographic: minimize font degradation, then absolute occupancy error from 0.78, then source-geometry deformation, then stable tie keys. A smaller font can be pruned only after a feasible larger-font candidate from the same template dominates it. A reference's category is source provenance; generated artwork is not independently certified as belonging to that category.
 
-## Results and future handoff
+## Results and decoration handoff
 
 `result.json` contains the status and an artifact map of paths relative to the output directory. Relevant statuses include `completed`, `needs_data`, `validation_failed`, `unsupported_chart`, `no_feasible_layout`, and `configuration_error`. Failures return their stage and reason and do not emit a verified SVG or decoration handoff.
 
 Successful runs also preserve `fitted_measurements.json`, `selected_reference.json`, `source_snapshot.json`, and `reproduction.json`. The reproduction report records content, layout, SVG, bank, and artifact hashes. Reproduce SVG hashes with the same pinned runtime dependencies, particularly `fonttools==4.69.1`, and the bundled font files. Different fontTools versions can serialize equivalent glyph outlines differently; matching reference selections or visual appearance alone does not imply byte-identical SVGs. `progress.json` is the stage ledger. Both `infographic.svg` and optional `infographic.png` retain the declared `1200 × 1600` or `1600 × 1200` canvas; the UI scales their display without changing exported dimensions. The result map includes `svg`, `manifest`, `handoff`, `ledger`, and `selection` aliases for application integration.
 
-`decoration_handoff.json` is a future-stage contract containing the verified SVG hash, resolved content hash, layout hash, selected reference, fixed canvas, and foreground boxes. It explicitly locks foreground geometry and content. No image generation, decoration, legacy renderer, or visual review loop runs in this pipeline.
+`decoration_handoff.json` contains the verified SVG hash, resolved content hash, layout hash, selected reference, fixed canvas, and foreground boxes. The verified run remains the authoritative layout and content record. Decoration requires `result.json` to be `completed` and checks that the SVG, layout, resolved manifest, verification, and handoff agree. Each derivative attempt stores its own files and result receipt under `decoration/` in the run directory.
+
+### Adaptive decoration
+
+The decorator uses the evaluated automatic workflow bundled in `decoration/`. The CLI prepares the actual informative blueprint locally by default. Artwork generation runs when requested through the CLI or the browser’s **Include artwork** option. [Commands and environment setup](../README.md#decorate-a-verified-run)
+
+1. **Plan artwork.** The engine uses measured occupancy, open space, and chart counts to decide the initial route. The selected provider writes a topic-specific art brief. OpenAI and Gemini generate raster artwork. Claude produces SVG artwork that is rasterized locally. The brief and blueprint guide the artwork, and the prompt instructs the model to leave the painting free of text, numbers, and charts.
+2. **Route A on the original canvas.** The artwork model sees the actual informative blueprint at its original canvas size. CPU fitting detects quiet surfaces using luminance and variation in the artwork, then jointly searches for positions and permitted line breaks, font sizes, and scales for the native groups. A second full-page candidate is conditional, and the engine can relax its minimum font size by up to 15%. If one or two components remain unresolved in both the raw and joint checks, one localized seam edit can repair their reading surfaces. A denser unresolved fit escalates to Route B before any seam edit.
+3. **Route B on an expanded canvas.** The engine plans one spread with a scenic illustration area. The policy expands the height by 32% or the width by 30% for a side scenic stage. Native groups move as intact units at their original scale. The artwork model receives the expanded informative blueprint and a brief for that spread.
+4. **Restore and check the native foreground.** Local composition preserves wording, glyph content, chart data, and reading order. Adaptive reflow can change the positions and wrapping of native content in the derivative. The informative SVG and underlying verification records remain intact. Canonical preservation is required. The receipt records Chromium geometry, pixel contrast, and artwork diagnostics as available. Geometry, contrast, and artwork findings can accompany a diagnostic export with warnings.
+
+The derivative receipt gives the initial and final route when selected, the execution outcome, model dispatch counts, and paths to available blueprint, artwork, PNG, and SVG files. It also references the worker log, gallery, protocol, and final audit where available. The adaptive outcome distinguishes `native_fit_pass`, `seam_rescue_pass`, `planned_route_b`, `placement_fallback`, and `execution_fallback`. The separate status field records `prepared` for local preparation, `completed` or `completed_with_warnings` for exports, and `failed` for errors. These are execution statuses and diagnostics. Editorial quality is assessed separately.
+
+The explicit `--artwork` replay accepts a saved opaque PNG at the verified canvas size. It restores the foreground at the original scale and positions without provider calls. That replay uses the fixed input layout and does not execute the adaptive routes.
 
 ## Replay and checks
 

@@ -113,7 +113,7 @@ def _identifier(value: Any, label: str) -> str:
 
 def _dump(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def _count_bounds(request: str) -> dict[str, tuple[int, int]]:
@@ -230,13 +230,17 @@ def _sources(evidence: dict) -> list[dict]:
     return list(result.values())
 
 
-def _check_prose(template: str, facts: dict, *, label: str) -> None:
+def _check_prose(template: str, facts: dict, *, label: str, source_titles: tuple[str, ...] = ()) -> None:
     unknown = set(PLACEHOLDER.findall(template)) - facts.keys()
     if unknown:
         raise IntakeError(f"{label} refers to unknown fact placeholders: {', '.join(sorted(unknown))}.")
-    literal = PLACEHOLDER.sub("", template)
-    # Chemical formula digits are not numerical claims. All other prose digits
-    # must be inserted by a locally evaluated factual assertion.
+    literal = template
+    # Exact titles from the public snapshots used by the charts are citations.
+    for title in source_titles:
+        literal = re.sub(rf"(?<!\w){re.escape(title)}(?!\w)", " ", literal, flags=re.I)
+    literal = PLACEHOLDER.sub("", literal)
+    # Chemical formula digits are also identifiers. Other prose digits must be
+    # inserted by a locally evaluated factual assertion.
     literal = re.sub(r"\b(?:CO2|CH4|N2O|CO₂|CH₄|N₂O)\b", "gas", literal, flags=re.I)
     if re.search(r"\d", literal):
         raise IntakeError(f"{label} contains an unbound numeric claim. Use a fact placeholder instead.")
@@ -351,6 +355,9 @@ def compile_plan(request: str, plan: dict, evidence: dict, *, orientation: str |
                       "source_ids": sorted({sid for cid in used for sid in charts[cid]["source_ids"]}),
                       "evidence_table_sha256": {cid: charts[cid]["table_sha256"] for cid in sorted(used)}}
     all_sources = sorted({sid for c in charts.values() for sid in c["source_ids"]})
+    sources = [s for s in _sources(evidence) if s["source_id"] in all_sources]
+    source_titles = tuple(s["title"] for s in sources
+                          if s["provenance"] == "public_source_snapshot" and re.search(r"\d", s["title"]))
     assertions = []
     for spec in specs:
         if spec.get("kind") == "chart":
@@ -363,7 +370,8 @@ def compile_plan(request: str, plan: dict, evidence: dict, *, orientation: str |
                 "text_origin": "LLM-proposed or replayed story plan; numerical placeholders resolved from exact evidence tables."}
         for field in ("title", "text"):
             template = _text(spec.get(field), f"{spec['id']} {field}", 200 if field == "title" else 3000)
-            _check_prose(template, facts, label=f"{spec['id']} {field}")
+            _check_prose(template, facts, label=f"{spec['id']} {field}",
+                         source_titles=source_titles if field == "text" else ())
             for fid in dict.fromkeys(PLACEHOLDER.findall(template)):
                 assertions.append({"assertion_id": f"{spec['id']}_{field}_{fid}", "item_id": spec["id"],
                                    "field": field, **copy.deepcopy(facts[fid])})
@@ -382,7 +390,6 @@ def compile_plan(request: str, plan: dict, evidence: dict, *, orientation: str |
     if not isinstance(groups, list) or any(not isinstance(g, list) or len(g) < 2 or
            len(g) != len(set(g)) or not set(g) <= set(ids) for g in groups):
         raise IntakeError("Adjacency groups must contain unique, existing body item IDs.")
-    sources = [s for s in _sources(evidence) if s["source_id"] in all_sources]
     for s in sources:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["retrieved_date"]):
             raise IntakeError("Every evidence source needs an actual retrieval or supplied date.")

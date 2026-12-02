@@ -1,0 +1,14 @@
+{
+  "schema": "riskscribe.unified.editorial_policy.v1",
+  "routing": {"minimum_open_window": 0.11, "dense_occupied_ratio": 0.68, "single_chart_max_occupied_ratio": 0.72, "maximum_seconds_per_case": 1},
+  "route_a": {"reuse_approved_exactly": true, "font_floor_relaxation": 0.15, "maximum_unresolved_for_seam": 2, "maximum_masked_jobs": 1, "gap_bridge_pixels": 45},
+  "route_b": {"height_expansion": 0.32, "side_width_expansion": 0.30, "scenic_height_fraction": [0.30, 0.32], "protected_clearance_pixels": 28, "main_scene_fade_pixels": 36, "maximum_image_jobs": 1},
+  "art_direction_model": "gpt-5.4-2026-03-05",
+  "image_model": "gpt-image-2",
+  "maximum_shared_art_direction_calls": 1,
+  "maximum_transport_retries": 0,
+  "blocking_vlm_reviews": 0,
+  "validation": {"text_contrast": 4.5, "quantitative_contrast": 3.0, "eligible_pixel_component_pass_fraction": 0.99, "canonical_words_glyphs_and_chart_geometry_locked": true, "chromium_geometry": true, "diagnostics_passive": true, "export_withholding": false},
+  "native_palette_strengthening": {"maximum_cpu_passes": 3, "target_headroom_ratios": [6, 9, 15]},
+  "manual_per_case_rules": false
+}

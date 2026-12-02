@@ -18,7 +18,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ slug: string[]
       "content-type": type,
       "cache-control": "no-store",
       "x-content-type-options": "nosniff",
-      "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+      "content-security-policy": "default-src 'none'; img-src data:; style-src 'unsafe-inline'; sandbox",
     } });
   } catch {
     return new Response("not found", { status: 404 });

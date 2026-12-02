@@ -1,0 +1,38 @@
+{
+  "envelope_fraction": 0.12,
+  "preferred_fonts": {
+    "display": "Georgia",
+    "body": "Segoe UI"
+  },
+  "font_minimums": {
+    "title": 30,
+    "kpi": 36,
+    "body": 14,
+    "source": 10,
+    "chart": 10
+  },
+  "font_preferred": {
+    "title": 48,
+    "kpi": 56,
+    "body": 18,
+    "source": 12,
+    "chart": 11
+  },
+  "paragraph_gap": 7,
+  "line_height": 1.17,
+  "component_gap": 5,
+  "contrast_ratio": 4.5,
+  "contrast_fraction": 0.99,
+  "plot_quiet_fraction": 0.95,
+  "plot_max_texture": 0.055,
+  "glyph_breathing_pixels": 2,
+  "candidate_limit": 72,
+  "surface_fit_candidate_limit": 72,
+  "surface_fit_rectangles": 8,
+  "solver_seconds": 45,
+  "font_scales": [
+    1.0,
+    0.85,
+    0.0
+  ]
+}

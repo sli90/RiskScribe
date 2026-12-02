@@ -1,0 +1,1 @@
+"""Isolated RiskScribe decoration application."""

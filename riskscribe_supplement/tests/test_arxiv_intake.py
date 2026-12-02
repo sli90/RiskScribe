@@ -81,6 +81,45 @@ def test_no_model_written_data_or_facts():
         compile_plan(payload["request"], plan, evidence)
 
 
+def test_exact_public_source_title_is_preserved_without_exempting_numeric_claims():
+    request = "Explain global temperature anomalies over time."
+    evidence = resolve_evidence(request)
+    table = next(t for t in evidence["tables"] if t["id"] == "nasa_global_annual")
+    title = table["source"]["title"]
+    citation = f"NASA Goddard Institute for Space Studies, {title}, annual series."
+    plan = {
+        "title": "How global temperatures have changed",
+        "style_name": "Short reference brief",
+        "communication_goal": "Explain the annual temperature anomaly series.",
+        "items": [
+            {"id": "context", "kind": "text", "role": "context", "title": "Data source",
+             "text": citation, "purpose": "Identify the dataset."},
+            {"id": "annual", "kind": "chart", "title": "Annual global temperature anomalies",
+             "table_id": table["id"], "x": "year", "y": "value", "task": "trend",
+             "basis": "Compare annual observations in time order.", "purpose": "Show annual changes."},
+            {"id": "action", "kind": "text", "role": "action", "title": "Read the trend",
+             "text": "The highest displayed anomaly was {{peak}} degrees Celsius.",
+             "purpose": "Put the annual observations in context."},
+        ],
+        "facts": [{"id": "peak", "format_spec": ".2f",
+                   "derivation": {"op": "max", "chart_id": "annual", "field": "value"}}],
+        "reading_sequence": ["context", "annual", "action"],
+    }
+    manifest = compile_plan(request, plan, evidence)
+    assert manifest["content"][0]["text"] == citation
+    assert validate_manifest(manifest)["passed"]
+
+    for invalid in (citation.replace("v4", "v5"), citation + " The anomaly reached 999 degrees."):
+        plan["items"][0]["text"] = invalid
+        with pytest.raises(IntakeError, match="unbound numeric claim"):
+            compile_plan(request, plan, evidence)
+
+    plan["items"][0]["text"] = citation
+    table["source"]["provenance"] = "user_supplied"
+    with pytest.raises(IntakeError, match="unbound numeric claim"):
+        compile_plan(request, plan, evidence)
+
+
 def test_incomplete_period_means_do_not_drop_or_fill_rows():
     payload = example()
     evidence = resolve_evidence(payload["request"])

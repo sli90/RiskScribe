@@ -4,7 +4,7 @@ RiskScribe turns a short requirement and source evidence into a verified, inform
 
 **Requirement → validated content manifest → chart selection → content measurement → reference retrieval → constrained fit → informative SVG.**
 
-An LLM proposes the story and its evidence bindings. Local code checks the manifest, calculates numerical assertions from exact tables, locks chart choices, and evaluates every compatible reference layout. The renderer preserves text, data, roles, and the fixed canvas. Missing evidence or an infeasible fit produces an explicit failure report. Grammar fallback and decoration are disabled.
+An LLM proposes the story and its evidence bindings. Local code checks the manifest, calculates numerical assertions from exact tables, locks chart choices, and evaluates every compatible reference layout. The renderer preserves text, data, roles, and the fixed canvas. Missing evidence or an infeasible fit produces an explicit failure report. The deterministic workflow ends at the verified SVG. Decoration runs separately after verification.
 
 ## Run locally
 
@@ -17,7 +17,7 @@ python -m pip install -e ./riskscribe_supplement
 cp .env.example .env
 ```
 
-Set `OPENAI_API_KEY` in the root `.env` for new natural-language requests. `RISKSCRIBE_INTAKE_MODEL` defaults to `gpt-6.2-astra` and can be changed to an API model available to your account. Keys stay on the server. Saved plans and frozen manifests can be replayed without an LLM call.
+Set your `OPENAI_API_KEY` in the root `.env`. The same server-side key is used for story planning, OpenAI art direction, and GPT Image 2 artwork. `RISKSCRIBE_INTAKE_MODEL` defaults to `gpt-6.2-astra` and can be changed to an API model available to your account. Saved plans and frozen manifests can be replayed without an LLM call.
 
 Start the UI:
 
@@ -28,6 +28,8 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000). Enter the requirement, choose an orientation, and optionally provide source tables. The Next.js server invokes the Python runner; no separate Python web server is required. It discovers the root `.venv` automatically. Set `RISKSCRIBE_PYTHON` in the server environment to use another interpreter.
+
+With **Include artwork** selected, **Generate infographic** runs the OpenAI decoration profile after SVG verification. The browser shows the decorated PNG and SVG alongside the verified original. Clear the option to generate only the verified SVG. Artwork uses the bundled `decoration/` runtime and can incur API charges. See [decoration setup](#decorate-a-verified-run).
 
 Optional PNG previews use an installed `rsvg-convert` or CairoSVG:
 
@@ -81,7 +83,43 @@ The current method supports:
 - Fixed portrait `1200 × 1600` or landscape `1600 × 1200` canvases.
 - A frozen bank of 1,519 templates from 1,510 references across five source organizations.
 
-Completed runs include `infographic.svg`, optional `infographic.png`, frozen raw/resolved manifests, chart decisions, measurements, retrieval and fit traces, validation reports, stable hashes, and `decoration_handoff.json`. The handoff locks foreground geometry and content for a future stage; it does not run decoration.
+Completed runs include `infographic.svg`, optional `infographic.png`, frozen raw/resolved manifests, chart decisions, measurements, retrieval and fit traces, validation reports, stable hashes, and `decoration_handoff.json`. The handoff records and protects the verified foreground geometry and content used as the starting point for decoration.
+
+## Decorate a verified run
+
+The decoration pipeline is included in `decoration/`. On Windows, run `.\decoration\setup.cmd` from this checkout. It uses its own Python 3.12 environment with local Chromium, Node.js, and Tesseract. Use `--decoration-package` if you keep the runtime in another directory.
+
+From this repository in PowerShell, validate a completed run and prepare the actual informative blueprint locally. Preparation is the default and makes no provider calls.
+
+```powershell
+& .\decoration\.venv\Scripts\python.exe backend/decorate_infographic.py outputs/co2-example --prepare-only
+```
+
+Run the evaluated adaptive workflow with the selected provider. This can incur API charges.
+
+```powershell
+& .\decoration\.venv\Scripts\python.exe backend/decorate_infographic.py outputs/co2-example --allow-api-calls --model gpt
+```
+
+Choose `gpt` (GPT-5.4 direction and GPT Image 2 artwork), `claude` (Sonnet direction and SVG artwork rasterized locally), or `gemini` (Gemini direction and raster artwork). Model IDs are configured in the decoration package. The command reads the repository `.env` or the file named by `--env-file` for model generation.
+
+The artwork generator receives the actual informative blueprint and a topic-specific brief asking for artwork free of text and charts. Route A uses the original canvas and fits native blocks into quiet surfaces detected on the painting. The engine can try a second candidate and, when eligible, perform one localized seam repair. Route B plans an expanded editorial canvas and translates intact native groups to make space for a scenic illustration. Local composition restores the verified native content in each route. [Workflow details](docs/arxiv_pipeline.md#adaptive-decoration)
+
+For an offline, fixed-geometry composite, use `--artwork <path>` with a saved opaque PNG at the verified canvas size. This mode restores the original positions and scale and skips the adaptive routes.
+
+Each attempt that accepts the verified handoff records its `result.json` and any decorated SVG and PNG under `decoration/` in the completed run directory. The original informative SVG and verification artifacts remain the source of truth. The decoration receipt reports the route, outcome, and available diagnostic results. It distinguishes `prepared`, `completed`, `completed_with_warnings`, and `failed`. An exported derivative can carry fallback or diagnostic warnings. During live runs, the terminal prints the progress gallery and worker log paths to standard error.
+
+### One command
+
+From the repository root with the arXiv Python environment active, replay the saved request and prepare the verified blueprint in the same invocation. The saved plan and prepare-only decoration make no provider calls.
+
+```powershell
+python backend/arxiv_runner.py --input-file examples/arxiv/co2_request.json --output-dir outputs/co2-decorated --decorate
+```
+
+Add `--allow-decoration-api-calls` to run the adaptive workflow. `--decoration-model` selects `gpt` (default), `claude`, or `gemini`. Use `--decoration-python` to point to the decorator's Python interpreter if it differs from the package `.venv`. Optional `--decoration-package` and `--decoration-env-file` set the package and credentials paths.
+
+The command prints one JSON object with the informative result and the `decoration` receipt when requested after verification. If decoration fails, the command exits with status 1 and the original run's on-disk `result.json` still records its independent verification.
 
 ## Validation and repository layout
 
@@ -100,9 +138,11 @@ The packaged core replays all twenty original development cases with the same se
 | Path | Role |
 | --- | --- |
 | `riskscribe_supplement/src/clearvis/arxiv/` | Active intake, evidence, deterministic layout, and rendering runtime |
-| `backend/arxiv_runner.py` | CLI bridge used by the web application |
+| `backend/arxiv_runner.py` | Informative CLI bridge with optional verified decoration |
+| `backend/decorate_infographic.py` | Decoration entry point for a completed, verified run |
+| `decoration/` | Evaluated Route A/B decoration runtime and setup |
 | `backend/pipeline_runner.py` | Compatibility wrapper delegating to the active runner |
-| `frontend/` | Requirement entry, run status, informative preview, and artifact downloads |
+| `frontend/` | Requirement entry, run status, original and decorated previews, and artifact downloads |
 | `examples/arxiv/` | Replayable request examples |
 | [`docs/arxiv_pipeline.md`](docs/arxiv_pipeline.md) | Stage contracts, input formats, outputs, and reproduction details |
 | `LayoutBank/` and other supplement research modules | Retained historical research and discovery code |

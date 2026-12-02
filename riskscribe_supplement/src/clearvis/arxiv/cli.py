@@ -28,7 +28,7 @@ def load_project_environment() -> None:
                     os.environ.setdefault(key, value)
 
 
-def main(argv: list[str] | None = None) -> int:
+def create_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Turn a requirement and real evidence into a verified, undecorated SVG.")
     parser.add_argument("--request", help="A few sentences describing the desired infographic.")
     parser.add_argument("--output-dir", required=True, type=Path, help="A new or empty run directory.")
@@ -39,7 +39,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--input-file", type=Path, help="Read the request JSON from a file instead of stdin.")
     parser.add_argument("--model", help="Override RISKSCRIBE_INTAKE_MODEL for this request.")
     parser.add_argument("--no-preview", action="store_true", help="Skip optional PNG rasterization.")
-    args = parser.parse_args(argv)
+    return parser
+
+
+def generate_from_args(args: argparse.Namespace) -> dict:
     try:
         if args.input_file:
             payload = json.loads(args.input_file.read_text(encoding="utf-8"))
@@ -67,6 +70,11 @@ def main(argv: list[str] | None = None) -> int:
         result = generate(payload, args.output_dir)
     except (OSError, ValueError) as exc:
         result = {"status": "validation_failed", "code": "invalid_request_json", "message": str(exc), "artifacts": {}}
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    result = generate_from_args(create_parser().parse_args(argv))
     print(json.dumps(result, ensure_ascii=False, allow_nan=False))
     return 0 if result.get("status") == "completed" else 1
 

@@ -48,12 +48,31 @@ class ArxivRunnerTests(unittest.TestCase):
     def test_malformed_json_has_machine_readable_failure(self):
         with tempfile.TemporaryDirectory() as directory:
             result = subprocess.run(
-                [sys.executable, str(ROOT / "backend/arxiv_runner.py"), "--output-dir", directory],
+                [sys.executable, str(ROOT / "backend/arxiv_runner.py"), "--output-dir", directory,
+                 "--decorate", "--allow-decoration-api-calls"],
                 input="{bad", text=True, capture_output=True, cwd=ROOT, timeout=30)
             self.assertEqual(result.returncode, 1)
             payload = json.loads(result.stdout)
             self.assertEqual(payload["code"], "invalid_request_json")
             self.assertEqual(payload["artifacts"], {})
+            self.assertNotIn("decoration", payload)
+
+    def test_decoration_failure_keeps_the_verified_informative_run(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "run"
+            result = self.invoke("arxiv_runner.py", output, args=(
+                "--manifest", str(ROOT / "examples/arxiv/benchmark/case_11.json"), "--no-preview",
+                "--decorate", "--decoration-python", str(Path(directory) / "missing-python"),
+            ))
+            self.assertEqual(result.returncode, 1, result.stderr + result.stdout)
+            payload = json.loads(result.stdout)
+            self.assertEqual(payload["status"], "completed")
+            self.assertEqual(payload["decoration"]["status"], "failed")
+            self.assertFalse(payload["decoration_executed"])
+            stored = json.loads((output / "result.json").read_text(encoding="utf-8"))
+            self.assertEqual(stored["status"], "completed")
+            self.assertNotIn("decoration", stored)
+            self.assertTrue((output / stored["artifacts"]["svg"]).is_file())
 
 
 if __name__ == "__main__":

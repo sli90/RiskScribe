@@ -82,9 +82,9 @@ test("the cache key is the exact query string — trailing-space variants are di
 
 test("an empty MAP_URL disables the client: null returned and fetch never called", async () => {
   delete process.env.NEXT_PUBLIC_MAP_URL;
-  const { fetchKgContext: fetchWithoutMap } = await import("./kg.ts?nomap");
+  const disabledModule: typeof import("./kg.ts") = await import(new URL("./kg.ts?nomap", import.meta.url).href);
   let calls = 0;
   globalThis.fetch = (async () => { calls++; return new Response("{}", { status: 200 }); }) as typeof fetch;
-  assert.equal(await fetchWithoutMap("any query"), null);
+  assert.equal(await disabledModule.fetchKgContext("any query"), null);
   assert.equal(calls, 0);
 });

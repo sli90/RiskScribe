@@ -1,0 +1,1133 @@
+{
+  "files": [
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_actual_blueprint_comparison/cpu_actions.py",
+      "source_sha256": "8665bbfac46dfc56eb8933a499dd01ebdeecf61413a6d541d8862e52b86b975e",
+      "packaged": "engine/experiments/methodology_actual_blueprint_comparison/cpu_actions.py",
+      "packaged_sha256": "8665bbfac46dfc56eb8933a499dd01ebdeecf61413a6d541d8862e52b86b975e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_actual_blueprint_comparison/providers.py",
+      "source_sha256": "77914ac82555a311361475f17334ac3bef69a60dcecb3f68fad9b5d5ddaa947f",
+      "packaged": "engine/experiments/methodology_actual_blueprint_comparison/providers.py",
+      "packaged_sha256": "77914ac82555a311361475f17334ac3bef69a60dcecb3f68fad9b5d5ddaa947f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_actual_blueprint_comparison/reporting.py",
+      "source_sha256": "d803117f423ee4dd0ab902bbfa2cce8fd457918885a2da6b735543016cbc309f",
+      "packaged": "engine/experiments/methodology_actual_blueprint_comparison/reporting.py",
+      "packaged_sha256": "d803117f423ee4dd0ab902bbfa2cce8fd457918885a2da6b735543016cbc309f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_actual_blueprint_comparison/runner.py",
+      "source_sha256": "11ec5d6e571449aaa3932bbfe73da740ee2fe2b19a2c2a0f9ab3f00bbfd5a0f8",
+      "packaged": "engine/experiments/methodology_actual_blueprint_comparison/runner.py",
+      "packaged_sha256": "11ec5d6e571449aaa3932bbfe73da740ee2fe2b19a2c2a0f9ab3f00bbfd5a0f8",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_actual_blueprint_comparison/runtime.py",
+      "source_sha256": "36bdb3a06e875ffacc54c954d6d9dd513588ccad26b9c511f31d22fbe7b20500",
+      "packaged": "engine/experiments/methodology_actual_blueprint_comparison/runtime.py",
+      "packaged_sha256": "36bdb3a06e875ffacc54c954d6d9dd513588ccad26b9c511f31d22fbe7b20500",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/contract.py",
+      "source_sha256": "dab7b8f0d424a506e84f4ac8dbf1fb590c20a03cbbaf3486cfa09940411bbb7c",
+      "packaged": "engine/experiments/methodology_model_comparison/contract.py",
+      "packaged_sha256": "c1563223c3f4cffb907f48e04b1c980f0d57663b8fb0622fd47be57d0880ec1c",
+      "portability_changes": [
+        "Use packaged unchanged methodology authority",
+        "Verify exact evaluated policy bytes and record optional non-bundled manuscript verification."
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/cpu_actions.py",
+      "source_sha256": "00944a598eb97941fd670c779bf64cbc836783ac3f19c598e7e20c5c343f89f7",
+      "packaged": "engine/experiments/methodology_model_comparison/cpu_actions.py",
+      "packaged_sha256": "00944a598eb97941fd670c779bf64cbc836783ac3f19c598e7e20c5c343f89f7",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/providers_adapter.py",
+      "source_sha256": "2b27cf33c98a1b459f20e972877c401048f408e9f7f811920597e66cca12877e",
+      "packaged": "engine/experiments/methodology_model_comparison/providers_adapter.py",
+      "packaged_sha256": "2b27cf33c98a1b459f20e972877c401048f408e9f7f811920597e66cca12877e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/README.md",
+      "source_sha256": "fdd271a56314d4d7a7681c989724b81c989dd073abb58080a632326c4b04612b",
+      "packaged": "engine/experiments/methodology_model_comparison/README.md",
+      "packaged_sha256": "fdd271a56314d4d7a7681c989724b81c989dd073abb58080a632326c4b04612b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/replay_reference.py",
+      "source_sha256": "f487b5978da4c96755624e7b49d284ac17c7a823d137388a3faae030f1c56676",
+      "packaged": "engine/experiments/methodology_model_comparison/replay_reference.py",
+      "packaged_sha256": "f487b5978da4c96755624e7b49d284ac17c7a823d137388a3faae030f1c56676",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/reporting.py",
+      "source_sha256": "943c94da3ce19726dda21f6507e84d223b74dba43bb58ae07dfa054bd496fa82",
+      "packaged": "engine/experiments/methodology_model_comparison/reporting.py",
+      "packaged_sha256": "943c94da3ce19726dda21f6507e84d223b74dba43bb58ae07dfa054bd496fa82",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/runner.py",
+      "source_sha256": "2ff4813bc1987b90f9e050fbe3f92b3a064e8a25a1f1ff0c25b135b058b66cd1",
+      "packaged": "engine/experiments/methodology_model_comparison/runner.py",
+      "packaged_sha256": "2ff4813bc1987b90f9e050fbe3f92b3a064e8a25a1f1ff0c25b135b058b66cd1",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/methodology_model_comparison/runtime.py",
+      "source_sha256": "1199abb26fc832958b5a497b129d7f6fb8565c775748c5e2dbb2b061180b6fe6",
+      "packaged": "engine/experiments/methodology_model_comparison/runtime.py",
+      "packaged_sha256": "ef46a0f757f13398883fe08e303d835355258fbbdb8aa5008941f2ee25e903c3",
+      "portability_changes": [
+        "Use identical historical policy from package config"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/art_direction.py",
+      "source_sha256": "fbf6482e48ba7528867238e3ae71bcac4cefaca2cef45c7cd345f1dd97feb22e",
+      "packaged": "engine/experiments/unified_editorial_pipeline/art_direction.py",
+      "packaged_sha256": "fbf6482e48ba7528867238e3ae71bcac4cefaca2cef45c7cd345f1dd97feb22e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/common.py",
+      "source_sha256": "6a8181c7af10684c8c24930cd207490db5a530e792d8b0a3b71947acec2aee5f",
+      "packaged": "engine/experiments/unified_editorial_pipeline/common.py",
+      "packaged_sha256": "6a8181c7af10684c8c24930cd207490db5a530e792d8b0a3b71947acec2aee5f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/image_backend.py",
+      "source_sha256": "c0d6a22e9e7b8ae78d753c75e92829e1430222a921eb207a50639438c0782eb3",
+      "packaged": "engine/experiments/unified_editorial_pipeline/image_backend.py",
+      "packaged_sha256": "a9e010d60f1eefa39b756aacbfa75f2b00082c7cb31d1783622a5c614eca5023",
+      "portability_changes": [
+        "Use bundled unchanged image CLI for masked edits or its source inventory"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/layout.py",
+      "source_sha256": "bf04d64ecec4176f36f279200dec0561b0d6688c5ed6116d1f367793d8733897",
+      "packaged": "engine/experiments/unified_editorial_pipeline/layout.py",
+      "packaged_sha256": "bf04d64ecec4176f36f279200dec0561b0d6688c5ed6116d1f367793d8733897",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/masked_backend.py",
+      "source_sha256": "2a89bdffcbddfcde016d62c5c1a37e27acbe4d00515cad02be5c0fdf71df9e88",
+      "packaged": "engine/experiments/unified_editorial_pipeline/masked_backend.py",
+      "packaged_sha256": "2a89bdffcbddfcde016d62c5c1a37e27acbe4d00515cad02be5c0fdf71df9e88",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/native.py",
+      "source_sha256": "a537099817d90bc035f2f8cd2d50a4ef14729af06cd93be2061e2384cccfd525",
+      "packaged": "engine/experiments/unified_editorial_pipeline/native.py",
+      "packaged_sha256": "a537099817d90bc035f2f8cd2d50a4ef14729af06cd93be2061e2384cccfd525",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/policy.json",
+      "source_sha256": "523891a48ec220da7ad50ee12a238d3519bcd5955161a5afbfc021e721c15562",
+      "packaged": "engine/experiments/unified_editorial_pipeline/policy.json",
+      "packaged_sha256": "523891a48ec220da7ad50ee12a238d3519bcd5955161a5afbfc021e721c15562",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/prompting.py",
+      "source_sha256": "523a9d4fc951d81e26b93e42f9841dad2ed02af4fb4d914eaf988bbf91de9594",
+      "packaged": "engine/experiments/unified_editorial_pipeline/prompting.py",
+      "packaged_sha256": "523a9d4fc951d81e26b93e42f9841dad2ed02af4fb4d914eaf988bbf91de9594",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/README.md",
+      "source_sha256": "6ff6aae437e1bebc126b1baad7c9b013f504a2372e0a32ec0ed46ee03ee55d9c",
+      "packaged": "engine/experiments/unified_editorial_pipeline/README.md",
+      "packaged_sha256": "6ff6aae437e1bebc126b1baad7c9b013f504a2372e0a32ec0ed46ee03ee55d9c",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/reporting.py",
+      "source_sha256": "c04255a9998e018bb42b4a5c7cad291f0d1ab8f3542d26ddaf59cfe4698db16b",
+      "packaged": "engine/experiments/unified_editorial_pipeline/reporting.py",
+      "packaged_sha256": "c04255a9998e018bb42b4a5c7cad291f0d1ab8f3542d26ddaf59cfe4698db16b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/reuse.py",
+      "source_sha256": "025611bcbb1f05d611923324badd5b35921435b511af75263c62c4c20c014efc",
+      "packaged": "engine/experiments/unified_editorial_pipeline/reuse.py",
+      "packaged_sha256": "025611bcbb1f05d611923324badd5b35921435b511af75263c62c4c20c014efc",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/router.py",
+      "source_sha256": "c89b514514fc5ec8ba05e498711959a4fab7cad825cc07b019aa149f5bd717bc",
+      "packaged": "engine/experiments/unified_editorial_pipeline/router.py",
+      "packaged_sha256": "c89b514514fc5ec8ba05e498711959a4fab7cad825cc07b019aa149f5bd717bc",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/route_a.py",
+      "source_sha256": "051b0d9f5a02acd4e9ca92307ec9709629c80e1b0cfdd8dee402669b14993e9e",
+      "packaged": "engine/experiments/unified_editorial_pipeline/route_a.py",
+      "packaged_sha256": "051b0d9f5a02acd4e9ca92307ec9709629c80e1b0cfdd8dee402669b14993e9e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/run.py",
+      "source_sha256": "f8836ef583012c2d081643adf2c4851fecb4fceef52104546b6abf75ec7a6cbf",
+      "packaged": "engine/experiments/unified_editorial_pipeline/run.py",
+      "packaged_sha256": "f8836ef583012c2d081643adf2c4851fecb4fceef52104546b6abf75ec7a6cbf",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/unified_editorial_pipeline/budget_bootstrap/sitecustomize.py",
+      "source_sha256": "093456de7cc16342de3d386e5c9caac449bcd8a97c1e9d25181dc2eea3e1f4d6",
+      "packaged": "engine/experiments/unified_editorial_pipeline/budget_bootstrap/sitecustomize.py",
+      "packaged_sha256": "093456de7cc16342de3d386e5c9caac449bcd8a97c1e9d25181dc2eea3e1f4d6",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/audit_results.py",
+      "source_sha256": "5ec22d86ea2f73f23b983ae5359df72a59d80909d25dbcafe6cbbd33dc6e81e9",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/audit_results.py",
+      "packaged_sha256": "5ec22d86ea2f73f23b983ae5359df72a59d80909d25dbcafe6cbbd33dc6e81e9",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/benchmark.py",
+      "source_sha256": "e1276fcdc4ffbcb96e689ba4b9edbd52472d83b94eb5374f62f0d2009c2b247e",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/benchmark.py",
+      "packaged_sha256": "e1276fcdc4ffbcb96e689ba4b9edbd52472d83b94eb5374f62f0d2009c2b247e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/compile_rescue_worker.py",
+      "source_sha256": "e1b5f4a8de626e88662ce9dd7b80e375a01f368ff5530bdbb8dc0b0509ef854f",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/compile_rescue_worker.py",
+      "packaged_sha256": "e1b5f4a8de626e88662ce9dd7b80e375a01f368ff5530bdbb8dc0b0509ef854f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/cpu.py",
+      "source_sha256": "e31fe276f73ff6bb427349e6fc70ccab4ae1ae2dbe29f7965966949d98f72029",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/cpu.py",
+      "packaged_sha256": "e31fe276f73ff6bb427349e6fc70ccab4ae1ae2dbe29f7965966949d98f72029",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/cpu_preserve_frozen_lines.py",
+      "source_sha256": "e6ce73f5aee46174ce9df435f67f05ce5b3b38187ba982a74e957957359ec8a0",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/cpu_preserve_frozen_lines.py",
+      "packaged_sha256": "e6ce73f5aee46174ce9df435f67f05ce5b3b38187ba982a74e957957359ec8a0",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/freeze.py",
+      "source_sha256": "35fd6d5e7e86d724261b1626945fb3e7500b13bc2c32a1a9ecf1dc5469b2361b",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/freeze.py",
+      "packaged_sha256": "35fd6d5e7e86d724261b1626945fb3e7500b13bc2c32a1a9ecf1dc5469b2361b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/gemini_provider.py",
+      "source_sha256": "0216cbebd7644afac5bb700d8e02ffb07565a0701795b6838729d77bfa09b5a5",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/gemini_provider.py",
+      "packaged_sha256": "0216cbebd7644afac5bb700d8e02ffb07565a0701795b6838729d77bfa09b5a5",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/input_prepare.py",
+      "source_sha256": "8975b74497e2bc55afd0c75aa2799cb2058ed53e428a9e4b5f3365a981a4908f",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/input_prepare.py",
+      "packaged_sha256": "8975b74497e2bc55afd0c75aa2799cb2058ed53e428a9e4b5f3365a981a4908f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/preflight.py",
+      "source_sha256": "83760b5013eb89bd3775010b0fadd7033dc4c10d94b69ef5537c8f84859ff690",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/preflight.py",
+      "packaged_sha256": "83760b5013eb89bd3775010b0fadd7033dc4c10d94b69ef5537c8f84859ff690",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/prompts.py",
+      "source_sha256": "f5f348fecc52e0520687baf7a9cc547b67f8d123bf662b037716546a689662dd",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/prompts.py",
+      "packaged_sha256": "f5f348fecc52e0520687baf7a9cc547b67f8d123bf662b037716546a689662dd",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/providers.py",
+      "source_sha256": "4f136dd9e8a8495a9b26c139e707a85cfca085d2c9e0276f80c1e51bb20e0f2a",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/providers.py",
+      "packaged_sha256": "5b675a18c42f7fdeb4d507a04d7ec6fa72621a20670f05978202974aaf5055a7",
+      "portability_changes": [
+        "Use byte-identical packaged image CLI"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/README.md",
+      "source_sha256": "3d45e1adbb68eff3223e6a87705162ecf57a317cbe47fa2b7f0cf29ca34bbcac",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/README.md",
+      "packaged_sha256": "3d45e1adbb68eff3223e6a87705162ecf57a317cbe47fa2b7f0cf29ca34bbcac",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/references.py",
+      "source_sha256": "6aea98708fd4d11dce7cd43698b765d74259cc63e088e9359b0c735bc8cf205e",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/references.py",
+      "packaged_sha256": "6aea98708fd4d11dce7cd43698b765d74259cc63e088e9359b0c735bc8cf205e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/reporting.py",
+      "source_sha256": "c380c1d1894a1817704e7dce4496d1f4ad094493a9269794bde9e3712d74212b",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/reporting.py",
+      "packaged_sha256": "c380c1d1894a1817704e7dce4496d1f4ad094493a9269794bde9e3712d74212b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/resume_cached_directions.py",
+      "source_sha256": "a833cb3284b44a028b66150519e91568859bec98ccc3267d20bdc4a17eda8df8",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/resume_cached_directions.py",
+      "packaged_sha256": "a833cb3284b44a028b66150519e91568859bec98ccc3267d20bdc4a17eda8df8",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/run.py",
+      "source_sha256": "57e4fb9186ef5a84d7916a7d645e845d813c4bd5251eba9381d1e095381de995",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/run.py",
+      "packaged_sha256": "57e4fb9186ef5a84d7916a7d645e845d813c4bd5251eba9381d1e095381de995",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/run_comparison.py",
+      "source_sha256": "10b191728a9f07eee176adfc37880e0295556daa5b08fec9cb4a9ebcf8425cad",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/run_comparison.py",
+      "packaged_sha256": "10b191728a9f07eee176adfc37880e0295556daa5b08fec9cb4a9ebcf8425cad",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/timing.py",
+      "source_sha256": "f5110c8b911ee1c95b2af7de52d39f5c700a223faba80075a404318bc1b9647b",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/timing.py",
+      "packaged_sha256": "f5110c8b911ee1c95b2af7de52d39f5c700a223faba80075a404318bc1b9647b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/frozen_multimodel_benchmark/timing_report.py",
+      "source_sha256": "57e46b719a84e61faa538011e34e16e09782715f4e701d2a6211f4d2a8eea5c9",
+      "packaged": "engine/experiments/frozen_multimodel_benchmark/timing_report.py",
+      "packaged_sha256": "57e46b719a84e61faa538011e34e16e09782715f4e701d2a6211f4d2a8eea5c9",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/art_direction.py",
+      "source_sha256": "a7b2601244b46d492d9169a47c3eedb96c48838b330462d4cbfc128781944fd4",
+      "packaged": "engine/experiments/generalized_template_fit/art_direction.py",
+      "packaged_sha256": "1433694592bacc7d305ffa097c4a2e7c6f3c44d6af12a92f524e9af7591bcfe1",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine",
+        "Use packaged unchanged prompt reference"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/batch.py",
+      "source_sha256": "a7ec31e614207189b2ac2c2c91dc24ac5269cfe2d48e78e97a70334f56a37275",
+      "packaged": "engine/experiments/generalized_template_fit/batch.py",
+      "packaged_sha256": "a7ec31e614207189b2ac2c2c91dc24ac5269cfe2d48e78e97a70334f56a37275",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/canonical_charts.py",
+      "source_sha256": "66ee23485822371ff682491ce9ac5779c4f97334ed2d933d7b152cf919cc969c",
+      "packaged": "engine/experiments/generalized_template_fit/canonical_charts.py",
+      "packaged_sha256": "66ee23485822371ff682491ce9ac5779c4f97334ed2d933d7b152cf919cc969c",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/chart_reflow.py",
+      "source_sha256": "3098af3c3fd417d8708f9b3eb8bb8572e92d1fc61d087e189b3d71d52c829bef",
+      "packaged": "engine/experiments/generalized_template_fit/chart_reflow.py",
+      "packaged_sha256": "f5f5c539647548708fa8306cf522079f2e7d2cf1ae5a6242f2df912754d925bb",
+      "portability_changes": [
+        "Use packaged unchanged ClearVis chart/style helper closure"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/engine.py",
+      "source_sha256": "d519a100ea8b484434c7a0c72cade15c9c5f90ec88d6dce8c2f9b039aa24f72f",
+      "packaged": "engine/experiments/generalized_template_fit/engine.py",
+      "packaged_sha256": "0d43bb7c38ccff41c9b3192b0d935b99c63cafe760d0e44a69a076cddb5cdcaa",
+      "portability_changes": [
+        "Use packaged unchanged ClearVis chart/style helper closure"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/image_backend.py",
+      "source_sha256": "116b373be28bee3c255dd3ba9d2d3351aff4587bf3db70bd7dd89f3bf04250ae",
+      "packaged": "engine/experiments/generalized_template_fit/image_backend.py",
+      "packaged_sha256": "9ab1798c8b9530c5d189be116863c405034e3695ae0167d64b3e31b92362b150",
+      "portability_changes": [
+        "Use byte-identical packaged image CLI"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/integrated_report.py",
+      "source_sha256": "4d51fadb5bdec11b3004c0fa0a0779e757a634ae7b9594c37e1a57d416422f38",
+      "packaged": "engine/experiments/generalized_template_fit/integrated_report.py",
+      "packaged_sha256": "a895628474e7cee9a3df78857c43fcf06099d2bc5114b225d2579c0edbc4cf18",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/layout_batch_20261123.json",
+      "source_sha256": "fd0f147ff3d2d1fe872e54ada4b4387e916c524e2223e43f733fce4e0d87f95e",
+      "packaged": "engine/experiments/generalized_template_fit/layout_batch_20261123.json",
+      "packaged_sha256": "fd0f147ff3d2d1fe872e54ada4b4387e916c524e2223e43f733fce4e0d87f95e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/native_browser.cjs",
+      "source_sha256": "c269248eebe486a7d177b8e9ba4791843e9902d98dd117e6ca9fdc8b6e64bf27",
+      "packaged": "engine/experiments/generalized_template_fit/native_browser.cjs",
+      "packaged_sha256": "c269248eebe486a7d177b8e9ba4791843e9902d98dd117e6ca9fdc8b6e64bf27",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/native_browser.py",
+      "source_sha256": "9c73c127845c9e0d9354157da54b722f87f089d8267f6148d1e03a4224685844",
+      "packaged": "engine/experiments/generalized_template_fit/native_browser.py",
+      "packaged_sha256": "9c73c127845c9e0d9354157da54b722f87f089d8267f6148d1e03a4224685844",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/pipeline.py",
+      "source_sha256": "13106688efc1ce27848856b4b338728c58e611c747554739cd1c5d14314657ab",
+      "packaged": "engine/experiments/generalized_template_fit/pipeline.py",
+      "packaged_sha256": "13106688efc1ce27848856b4b338728c58e611c747554739cd1c5d14314657ab",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/policy.json",
+      "source_sha256": "4902d618510460ba46c73b7dda2d3e547b4ba88b21cf67ab02a580c06b50e40a",
+      "packaged": "engine/experiments/generalized_template_fit/policy.json",
+      "packaged_sha256": "4902d618510460ba46c73b7dda2d3e547b4ba88b21cf67ab02a580c06b50e40a",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/prepare_integrated.py",
+      "source_sha256": "fc6171db41e5e38da54bd9be9a73c797006621e0557d9fc9a7e5a556d7d18790",
+      "packaged": "engine/experiments/generalized_template_fit/prepare_integrated.py",
+      "packaged_sha256": "fc6171db41e5e38da54bd9be9a73c797006621e0557d9fc9a7e5a556d7d18790",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/README.md",
+      "source_sha256": "edfbe20ccd5e9200ad89eabade43d75038638ec20c6731af31eeb442a8f5065a",
+      "packaged": "engine/experiments/generalized_template_fit/README.md",
+      "packaged_sha256": "edfbe20ccd5e9200ad89eabade43d75038638ec20c6731af31eeb442a8f5065a",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/refine.py",
+      "source_sha256": "99b22e80cbae8ca4bb0823fa4e9a2b2b595168cbc676d0278a3b50d417b2c419",
+      "packaged": "engine/experiments/generalized_template_fit/refine.py",
+      "packaged_sha256": "99b22e80cbae8ca4bb0823fa4e9a2b2b595168cbc676d0278a3b50d417b2c419",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/reflow.py",
+      "source_sha256": "61ada0dd975341fe513b841a3524cbbb834f6e9b4ac3df5bdec3b8f9462d5f71",
+      "packaged": "engine/experiments/generalized_template_fit/reflow.py",
+      "packaged_sha256": "61ada0dd975341fe513b841a3524cbbb834f6e9b4ac3df5bdec3b8f9462d5f71",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/report.py",
+      "source_sha256": "97c3bbc3d129adacb68120ac1e4317862eac82c1e4e4fdd4ae390fc576015f97",
+      "packaged": "engine/experiments/generalized_template_fit/report.py",
+      "packaged_sha256": "c30ed8aa6ccf479d2ff879fa797b9935372227b480bcc726ca31f8c81565fa60",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/review_batch.json",
+      "source_sha256": "29367ca52da2bff3143b8ee54052565ddac81f9f3feb59eceb54316e14783350",
+      "packaged": "engine/experiments/generalized_template_fit/review_batch.json",
+      "packaged_sha256": "29367ca52da2bff3143b8ee54052565ddac81f9f3feb59eceb54316e14783350",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/review_batch.py",
+      "source_sha256": "96e9a4269ec4d6ca181551127ebb344d2fac4696af1a8956b3d24fc06e72856b",
+      "packaged": "engine/experiments/generalized_template_fit/review_batch.py",
+      "packaged_sha256": "062c684fdf14721583271748f21b3588536189c7286eee5502b9e55488f35a99",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/run.py",
+      "source_sha256": "202aa0e653bc60521542dd98326614eaa1e790db31fbb32469a04e9c7001211a",
+      "packaged": "engine/experiments/generalized_template_fit/run.py",
+      "packaged_sha256": "202aa0e653bc60521542dd98326614eaa1e790db31fbb32469a04e9c7001211a",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/source_adapter.py",
+      "source_sha256": "21b262b37f245a85b20c0b99e6a349b87f697ec01fd9997b2d625ea62c596d1f",
+      "packaged": "engine/experiments/generalized_template_fit/source_adapter.py",
+      "packaged_sha256": "21b262b37f245a85b20c0b99e6a349b87f697ec01fd9997b2d625ea62c596d1f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/standard_gallery_qa.cjs",
+      "source_sha256": "6227345aae120abfed00fb9352be64b013c71d1d986d0e26b794113cfb479cc8",
+      "packaged": "engine/experiments/generalized_template_fit/standard_gallery_qa.cjs",
+      "packaged_sha256": "44e3707e0a99cc346dc56fbe398910a8e88502f364347ce59b2859acd2480e6e",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/standard_pipeline.py",
+      "source_sha256": "a10189b33614acda131f37f36b874d4e5db853692e195c7c2b90dd1c28d2e756",
+      "packaged": "engine/experiments/generalized_template_fit/standard_pipeline.py",
+      "packaged_sha256": "a10189b33614acda131f37f36b874d4e5db853692e195c7c2b90dd1c28d2e756",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/standard_policy.json",
+      "source_sha256": "08925806b8bcf5162d6245cf34196ff5df775fe0ad6a0702e9acff830df91664",
+      "packaged": "engine/experiments/generalized_template_fit/standard_policy.json",
+      "packaged_sha256": "08925806b8bcf5162d6245cf34196ff5df775fe0ad6a0702e9acff830df91664",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/standard_report.py",
+      "source_sha256": "4f54e45eb0a24b4146504adc660c0b4f279121bc30b53cc7d5cf3cf70f72c345",
+      "packaged": "engine/experiments/generalized_template_fit/standard_report.py",
+      "packaged_sha256": "4f54e45eb0a24b4146504adc660c0b4f279121bc30b53cc7d5cf3cf70f72c345",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/surface_detection.py",
+      "source_sha256": "c5017528b222b7c33d4d433ccea028be97c5477abc75af72e146a99a78246cc8",
+      "packaged": "engine/experiments/generalized_template_fit/surface_detection.py",
+      "packaged_sha256": "c5017528b222b7c33d4d433ccea028be97c5477abc75af72e146a99a78246cc8",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/verify_report.py",
+      "source_sha256": "08dc8ed03d694acb8bcbd34ca1fbfa26c5c183d0148213f5f668458fea787e6a",
+      "packaged": "engine/experiments/generalized_template_fit/verify_report.py",
+      "packaged_sha256": "08dc8ed03d694acb8bcbd34ca1fbfa26c5c183d0148213f5f668458fea787e6a",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/generalized_template_fit/workflow.py",
+      "source_sha256": "685c99f24beb1892cc713d26251c23388d361714b5a03fc114cdb0fc4844b237",
+      "packaged": "engine/experiments/generalized_template_fit/workflow.py",
+      "packaged_sha256": "71b2b434efa1c9b3e4c41201cbba3045021f19192b710a4ebdc5ab08d3b68107",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine",
+        "Resolve the packaged image-generation helper instead of a user-specific system skill path."
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/batch.py",
+      "source_sha256": "0ea305dcc09906cdfee2a78a60366b3c42441c2efdee69bdbd74a2f8a4df1697",
+      "packaged": "engine/experiments/automatic_decoration/batch.py",
+      "packaged_sha256": "445fd29ff9b02186c417118cc60bef58b57f28b5fca54620c122ad4b5297dfff",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/batch_gallery.py",
+      "source_sha256": "ae586ca2f7158c95d1311e568a03e10126f836039539d847c73710cc93333879",
+      "packaged": "engine/experiments/automatic_decoration/batch_gallery.py",
+      "packaged_sha256": "ae586ca2f7158c95d1311e568a03e10126f836039539d847c73710cc93333879",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/browser_smoke.cjs",
+      "source_sha256": "2ac9e3127edc1e1a821c05647194e9c146b7ecf03d7e011ffc0e6770562f2f32",
+      "packaged": "engine/experiments/automatic_decoration/browser_smoke.cjs",
+      "packaged_sha256": "2ac9e3127edc1e1a821c05647194e9c146b7ecf03d7e011ffc0e6770562f2f32",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/chrome_masks.py",
+      "source_sha256": "9dd389cbf24ed66835d4d0f513db146ec1a76dad246882c5a72f820ca053a32c",
+      "packaged": "engine/experiments/automatic_decoration/chrome_masks.py",
+      "packaged_sha256": "9dd389cbf24ed66835d4d0f513db146ec1a76dad246882c5a72f820ca053a32c",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/intake.py",
+      "source_sha256": "3f72b756f516d92142272aee2cbf96a5ad47119df25fd821efad28e507b812a6",
+      "packaged": "engine/experiments/automatic_decoration/intake.py",
+      "packaged_sha256": "3f72b756f516d92142272aee2cbf96a5ad47119df25fd821efad28e507b812a6",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/native_layout.py",
+      "source_sha256": "d9f8565556136e56648fe4a7e13c905ae77ef724156a817cedfddea54fec1978",
+      "packaged": "engine/experiments/automatic_decoration/native_layout.py",
+      "packaged_sha256": "0e5d7dcedda832fe051d91d9aed885ba8a0cd8e1f10ebb7eabd4d4f8f6f4f11a",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/outline_wordwrap.py",
+      "source_sha256": "afbcf5a19b53c5eab20ab0c353c1d8bd6e5f97ea0c592a2ab73b89991f285e76",
+      "packaged": "engine/experiments/automatic_decoration/outline_wordwrap.py",
+      "packaged_sha256": "afbcf5a19b53c5eab20ab0c353c1d8bd6e5f97ea0c592a2ab73b89991f285e76",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/quantitative_marks.py",
+      "source_sha256": "c234ad8e887b80d7c7ef4068dd0177dbd19897a011dca00e32c2daede8430dbd",
+      "packaged": "engine/experiments/automatic_decoration/quantitative_marks.py",
+      "packaged_sha256": "c234ad8e887b80d7c7ef4068dd0177dbd19897a011dca00e32c2daede8430dbd",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/README.md",
+      "source_sha256": "156f9fd96be5f632ae90fda0d374d540c827d3f2d4e0e0391eddab71ec8f7585",
+      "packaged": "engine/experiments/automatic_decoration/README.md",
+      "packaged_sha256": "156f9fd96be5f632ae90fda0d374d540c827d3f2d4e0e0391eddab71ec8f7585",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/run.py",
+      "source_sha256": "5beb0f943bbffbcbec35047569685c7814b5c5692f8b637402a16c412a25ecc9",
+      "packaged": "engine/experiments/automatic_decoration/run.py",
+      "packaged_sha256": "68fc4d913e0cb7b27a1cd788d1983a83c09399f2227fbb6f8d1e68c567a31f0d",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/surface_pockets.py",
+      "source_sha256": "3c442cdf558a33288f1c34279908bb3de97ea0029446a0b5e2df191a6c756fcd",
+      "packaged": "engine/experiments/automatic_decoration/surface_pockets.py",
+      "packaged_sha256": "3c442cdf558a33288f1c34279908bb3de97ea0029446a0b5e2df191a6c756fcd",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/upload_app.py",
+      "source_sha256": "80fb24f5e30307e847a3aa161c061b981da460c53a3d06606b01d6a0f18ebc81",
+      "packaged": "engine/experiments/automatic_decoration/upload_app.py",
+      "packaged_sha256": "8e300ddf8d6a8d66ec553d4b14c6406721107d6dac451a78cf43f0b690bac46c",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/validation.py",
+      "source_sha256": "f3b3736ca7cb172c0a71e4eb9a7405d45f975154491d89c9afafee1a275cd163",
+      "packaged": "engine/experiments/automatic_decoration/validation.py",
+      "packaged_sha256": "f3b3736ca7cb172c0a71e4eb9a7405d45f975154491d89c9afafee1a275cd163",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/automatic_decoration/__init__.py",
+      "source_sha256": "997ac20099c9f2cce7fd107ae3ec00cf1da0623afaca82655ada7c533771ddab",
+      "packaged": "engine/experiments/automatic_decoration/__init__.py",
+      "packaged_sha256": "997ac20099c9f2cce7fd107ae3ec00cf1da0623afaca82655ada7c533771ddab",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/adaptive_native.py",
+      "source_sha256": "37b31667dee1e006202e9fb02726cd8275b2bf8d20e49393a55f7a5be62030ca",
+      "packaged": "engine/experiments/adaptive_decoration_v2/adaptive_native.py",
+      "packaged_sha256": "57bad06d2b5c609a1f5146e02247bc3ff94008b83b88fa3d4d1ab39b16277aae",
+      "portability_changes": [
+        "Rebase workspace-relative runtime paths into packaged engine"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/adaptive_surface_detection.py",
+      "source_sha256": "bae8215e825107ba42b462d86b09854e3f9b3e3c9056d0855726275034179273",
+      "packaged": "engine/experiments/adaptive_decoration_v2/adaptive_surface_detection.py",
+      "packaged_sha256": "bae8215e825107ba42b462d86b09854e3f9b3e3c9056d0855726275034179273",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/adaptive_surface_pockets.py",
+      "source_sha256": "bc2a202d5e0720fae262bef1383b9fd686ca22062bb1c09eab52edd85597576a",
+      "packaged": "engine/experiments/adaptive_decoration_v2/adaptive_surface_pockets.py",
+      "packaged_sha256": "bc2a202d5e0720fae262bef1383b9fd686ca22062bb1c09eab52edd85597576a",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/batch.py",
+      "source_sha256": "41efcb470fe6e6274cfa52b37f4c62bc6541a3eb7404436b17fa6e035c60b575",
+      "packaged": "engine/experiments/adaptive_decoration_v2/batch.py",
+      "packaged_sha256": "41efcb470fe6e6274cfa52b37f4c62bc6541a3eb7404436b17fa6e035c60b575",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/cached_seam.py",
+      "source_sha256": "70390d836c5882bca5697d69a9c02bf8fbaea5fb0d8c8e0d6197f64071a8d174",
+      "packaged": "engine/experiments/adaptive_decoration_v2/cached_seam.py",
+      "packaged_sha256": "70390d836c5882bca5697d69a9c02bf8fbaea5fb0d8c8e0d6197f64071a8d174",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/calibrate_stage1.py",
+      "source_sha256": "b4cb5706ba1ea384a0ebe56cf8da0cc9d43c05f06c11bea8c4fd097befa504ef",
+      "packaged": "engine/experiments/adaptive_decoration_v2/calibrate_stage1.py",
+      "packaged_sha256": "b4cb5706ba1ea384a0ebe56cf8da0cc9d43c05f06c11bea8c4fd097befa504ef",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/masked_backend.py",
+      "source_sha256": "3545d71db13ac963a6e88bb544fe77c8841daf058ffd3a24832c26f2b56f97e9",
+      "packaged": "engine/experiments/adaptive_decoration_v2/masked_backend.py",
+      "packaged_sha256": "1f7e33f0a5fb6e1912c132e0e1b93c404520d00db84e56a8c67579ac33d100f2",
+      "portability_changes": [
+        "Use bundled unchanged image CLI for masked edits or its source inventory"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/model_history.py",
+      "source_sha256": "8fa6f7c4b53ec8158282685f8655083a099b787ee95a978d23bbd0997968a141",
+      "packaged": "engine/experiments/adaptive_decoration_v2/model_history.py",
+      "packaged_sha256": "8fa6f7c4b53ec8158282685f8655083a099b787ee95a978d23bbd0997968a141",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/native_ink.py",
+      "source_sha256": "4656c99171ea505711c3bb42ed9dee61b6cf354154b6961d2217a94e01e84c91",
+      "packaged": "engine/experiments/adaptive_decoration_v2/native_ink.py",
+      "packaged_sha256": "4656c99171ea505711c3bb42ed9dee61b6cf354154b6961d2217a94e01e84c91",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/ocr_gate.py",
+      "source_sha256": "f649d581eb6065a3071f5eeeab9d5ef805a9bab4779af6cd7c4d5582898ba7e2",
+      "packaged": "engine/experiments/adaptive_decoration_v2/ocr_gate.py",
+      "packaged_sha256": "f649d581eb6065a3071f5eeeab9d5ef805a9bab4779af6cd7c4d5582898ba7e2",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/policy.json",
+      "source_sha256": "feac56ae09d4d71915684433bf45e4836be276d766f6be64c98c58b0cdb31cec",
+      "packaged": "engine/experiments/adaptive_decoration_v2/policy.json",
+      "packaged_sha256": "feac56ae09d4d71915684433bf45e4836be276d766f6be64c98c58b0cdb31cec",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/provenance.py",
+      "source_sha256": "8fec1a492496eeae19ce446b7e9dcf25da8a0c6a2d167b3b9b8f69b24ce89a2c",
+      "packaged": "engine/experiments/adaptive_decoration_v2/provenance.py",
+      "packaged_sha256": "ae041dbe24ff73275d9275c3316980ad1923571e0a10bcbbadd61c41c5915f67",
+      "portability_changes": [
+        "Use bundled unchanged image CLI for masked edits or its source inventory"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/raster_cache.py",
+      "source_sha256": "b32f9ed0f4c17cce6c1eb83784215857b847816a20bad3bbeb23f1e38fbb7b9b",
+      "packaged": "engine/experiments/adaptive_decoration_v2/raster_cache.py",
+      "packaged_sha256": "b32f9ed0f4c17cce6c1eb83784215857b847816a20bad3bbeb23f1e38fbb7b9b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/README.md",
+      "source_sha256": "8b9d35933f2eae4c9c57a202e42b8b421b2dfbb7613695bae1c64ecf87b6aaaa",
+      "packaged": "engine/experiments/adaptive_decoration_v2/README.md",
+      "packaged_sha256": "8b9d35933f2eae4c9c57a202e42b8b421b2dfbb7613695bae1c64ecf87b6aaaa",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/reporting.py",
+      "source_sha256": "edcd8e8371526da6a4abd2d42359b91c9b2b0f33f1da745772646349fba849fd",
+      "packaged": "engine/experiments/adaptive_decoration_v2/reporting.py",
+      "packaged_sha256": "edcd8e8371526da6a4abd2d42359b91c9b2b0f33f1da745772646349fba849fd",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/reused_rescue.py",
+      "source_sha256": "1f2c731b56b902888c895cf765c6df2b6ac1519cee9c1a9b203de6ec61e12e87",
+      "packaged": "engine/experiments/adaptive_decoration_v2/reused_rescue.py",
+      "packaged_sha256": "1f2c731b56b902888c895cf765c6df2b6ac1519cee9c1a9b203de6ec61e12e87",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/seam_rescue.py",
+      "source_sha256": "dfc901bf8dcaf03213e023b5f8fdac3637b4f2e82303feed4ed9c14243394670",
+      "packaged": "engine/experiments/adaptive_decoration_v2/seam_rescue.py",
+      "packaged_sha256": "dfc901bf8dcaf03213e023b5f8fdac3637b4f2e82303feed4ed9c14243394670",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/stage2_native.py",
+      "source_sha256": "adc22b2b70ce74bc2e712c722b26a7c299fa4dc5fb99d2c0ec7d04f3b0a0c861",
+      "packaged": "engine/experiments/adaptive_decoration_v2/stage2_native.py",
+      "packaged_sha256": "adc22b2b70ce74bc2e712c722b26a7c299fa4dc5fb99d2c0ec7d04f3b0a0c861",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/target_planner.py",
+      "source_sha256": "63e8b15c1442c3ec3448876bcf26beeecb814dbe0a22e48a0fb98e1d704dc9b6",
+      "packaged": "engine/experiments/adaptive_decoration_v2/target_planner.py",
+      "packaged_sha256": "63e8b15c1442c3ec3448876bcf26beeecb814dbe0a22e48a0fb98e1d704dc9b6",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/visual_review.py",
+      "source_sha256": "9c54703190034dc8a33614ae773d8de919f96f7514fb1ad522c5a03a7dc54766",
+      "packaged": "engine/experiments/adaptive_decoration_v2/visual_review.py",
+      "packaged_sha256": "9c54703190034dc8a33614ae773d8de919f96f7514fb1ad522c5a03a7dc54766",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/adaptive_decoration_v2/workflow.py",
+      "source_sha256": "19197bc9a82519ac5f42b1005e30de447ead5c077fee3241420b4a98d3942849",
+      "packaged": "engine/experiments/adaptive_decoration_v2/workflow.py",
+      "packaged_sha256": "19197bc9a82519ac5f42b1005e30de447ead5c077fee3241420b4a98d3942849",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/backing.py",
+      "source_sha256": "6998c7a1df73a9cf3a4d1399e0965ce7a7f13b0fbedf6733443dbf9c55ea3149",
+      "packaged": "engine/experiments/nonblocking_component_backing/backing.py",
+      "packaged_sha256": "6998c7a1df73a9cf3a4d1399e0965ce7a7f13b0fbedf6733443dbf9c55ea3149",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/common.py",
+      "source_sha256": "0372cb08af2602e7bc104a8ead9e044c5e0fdc5239faefe5c5d403ddf7c7476d",
+      "packaged": "engine/experiments/nonblocking_component_backing/common.py",
+      "packaged_sha256": "0372cb08af2602e7bc104a8ead9e044c5e0fdc5239faefe5c5d403ddf7c7476d",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/native.py",
+      "source_sha256": "44724f10b0114f4c0ef4dde881453bea3b3ff443804237b704e2db944d915c5d",
+      "packaged": "engine/experiments/nonblocking_component_backing/native.py",
+      "packaged_sha256": "44724f10b0114f4c0ef4dde881453bea3b3ff443804237b704e2db944d915c5d",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/policy.json",
+      "source_sha256": "64ffbc4473bb7729162e021f0e0657d1f35d93f7ec0718a8828670aec79d46cb",
+      "packaged": "engine/experiments/nonblocking_component_backing/policy.json",
+      "packaged_sha256": "64ffbc4473bb7729162e021f0e0657d1f35d93f7ec0718a8828670aec79d46cb",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/README.md",
+      "source_sha256": "ca30f823290115509b1bff6b5ff39114bf2990cd096128ad5bbddd59aeacfc2b",
+      "packaged": "engine/experiments/nonblocking_component_backing/README.md",
+      "packaged_sha256": "ca30f823290115509b1bff6b5ff39114bf2990cd096128ad5bbddd59aeacfc2b",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/reporting.py",
+      "source_sha256": "f767ac1dfedc3eea5bc9f7fd1ea81851b78f5c9c143dc86f1f44815fa0d90390",
+      "packaged": "engine/experiments/nonblocking_component_backing/reporting.py",
+      "packaged_sha256": "f767ac1dfedc3eea5bc9f7fd1ea81851b78f5c9c143dc86f1f44815fa0d90390",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/nonblocking_component_backing/run.py",
+      "source_sha256": "7becbfdad875b5382ed75d57bfd3f391a174be5beaae015d7dd7c155d802c6e1",
+      "packaged": "engine/experiments/nonblocking_component_backing/run.py",
+      "packaged_sha256": "7becbfdad875b5382ed75d57bfd3f391a174be5beaae015d7dd7c155d802c6e1",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/art_direction.py",
+      "source_sha256": "6e66d3edb9d711b1e81c81e1f029c1bd8e2bd4498cb9f5139a14703cab2cef4f",
+      "packaged": "engine/experiments/editorial_spread_pilot/art_direction.py",
+      "packaged_sha256": "6e66d3edb9d711b1e81c81e1f029c1bd8e2bd4498cb9f5139a14703cab2cef4f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/common.py",
+      "source_sha256": "29225676a99439d5625716cc99d28e7f9aa6020606d670bfc0b49a1ef77e2b8e",
+      "packaged": "engine/experiments/editorial_spread_pilot/common.py",
+      "packaged_sha256": "29225676a99439d5625716cc99d28e7f9aa6020606d670bfc0b49a1ef77e2b8e",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/image_backend.py",
+      "source_sha256": "93020080897c3e4bd2d79e8ef95f70cb432459e9a601441edb60a8bdb3d593b1",
+      "packaged": "engine/experiments/editorial_spread_pilot/image_backend.py",
+      "packaged_sha256": "353054f2bf28fd91e131cc6a0d9b0f5c211300c89354725ab129eabc16e5e9f2",
+      "portability_changes": [
+        "Use bundled unchanged image CLI for masked edits or its source inventory"
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/layout.py",
+      "source_sha256": "b34937e316c332cc55fa3b669a75b7337f6d0548d3f651cbab770ba116c6c390",
+      "packaged": "engine/experiments/editorial_spread_pilot/layout.py",
+      "packaged_sha256": "b34937e316c332cc55fa3b669a75b7337f6d0548d3f651cbab770ba116c6c390",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/native.py",
+      "source_sha256": "ff93875bf6a2cf50d1c0635da8ee49641ed68cb0a06fdc6f538acbc87c72cbff",
+      "packaged": "engine/experiments/editorial_spread_pilot/native.py",
+      "packaged_sha256": "ff93875bf6a2cf50d1c0635da8ee49641ed68cb0a06fdc6f538acbc87c72cbff",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/policy.json",
+      "source_sha256": "4d7a06bf29310b74109d8b8e5d930997d851b4b82ed970a53fb226ce37b2328f",
+      "packaged": "engine/experiments/editorial_spread_pilot/policy.json",
+      "packaged_sha256": "4d7a06bf29310b74109d8b8e5d930997d851b4b82ed970a53fb226ce37b2328f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/README.md",
+      "source_sha256": "7d81f16e1adda2fd4f79d20371680b14f2b8178c9ffdf8f6edd9181d066ab3fa",
+      "packaged": "engine/experiments/editorial_spread_pilot/README.md",
+      "packaged_sha256": "7d81f16e1adda2fd4f79d20371680b14f2b8178c9ffdf8f6edd9181d066ab3fa",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/reporting.py",
+      "source_sha256": "3e4012f2561a2d0af8899d2e702f9c06d2dd46266f0396dc94f3eee15e008bac",
+      "packaged": "engine/experiments/editorial_spread_pilot/reporting.py",
+      "packaged_sha256": "3e4012f2561a2d0af8899d2e702f9c06d2dd46266f0396dc94f3eee15e008bac",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/run.py",
+      "source_sha256": "5017e1c7f8a82c52040a5bd6880e77cc11ffaff32cb6c5f7a310c1ed7b1d1a52",
+      "packaged": "engine/experiments/editorial_spread_pilot/run.py",
+      "packaged_sha256": "5017e1c7f8a82c52040a5bd6880e77cc11ffaff32cb6c5f7a310c1ed7b1d1a52",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/editorial_spread_pilot/budget_bootstrap/sitecustomize.py",
+      "source_sha256": "093456de7cc16342de3d386e5c9caac449bcd8a97c1e9d25181dc2eea3e1f4d6",
+      "packaged": "engine/experiments/editorial_spread_pilot/budget_bootstrap/sitecustomize.py",
+      "packaged_sha256": "093456de7cc16342de3d386e5c9caac449bcd8a97c1e9d25181dc2eea3e1f4d6",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/reference_capacity_recovery/cache_audit.py",
+      "source_sha256": "cd7d9155aac91410611e933f5f2fce245dd894b088117853de3cbe02937f42ff",
+      "packaged": "engine/experiments/reference_capacity_recovery/cache_audit.py",
+      "packaged_sha256": "cd7d9155aac91410611e933f5f2fce245dd894b088117853de3cbe02937f42ff",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/reference_capacity_recovery/cpu_slots.py",
+      "source_sha256": "2356fbc489d5e1221d8a3d6aeca156b9cf8814db70bca2b6728c659f619e346f",
+      "packaged": "engine/experiments/reference_capacity_recovery/cpu_slots.py",
+      "packaged_sha256": "2356fbc489d5e1221d8a3d6aeca156b9cf8814db70bca2b6728c659f619e346f",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/reference_capacity_recovery/README.md",
+      "source_sha256": "bef4d9ea148a9ceac178ab517c94ce5a33844bedbf7f1cfc245b2ccc97aae2c4",
+      "packaged": "engine/experiments/reference_capacity_recovery/README.md",
+      "packaged_sha256": "bef4d9ea148a9ceac178ab517c94ce5a33844bedbf7f1cfc245b2ccc97aae2c4",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/reference_capacity_recovery/recovery.py",
+      "source_sha256": "d078e21b683d1486e841bd4face902363b126f1c492c35792c6959a758b133de",
+      "packaged": "engine/experiments/reference_capacity_recovery/recovery.py",
+      "packaged_sha256": "d078e21b683d1486e841bd4face902363b126f1c492c35792c6959a758b133de",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/reference_capacity_recovery/stop_stalled.py",
+      "source_sha256": "1de515f56099e8d704c2e96ded090f3c082214c98977937c361269c088b00ba0",
+      "packaged": "engine/experiments/reference_capacity_recovery/stop_stalled.py",
+      "packaged_sha256": "1de515f56099e8d704c2e96ded090f3c082214c98977937c361269c088b00ba0",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/briefs.py",
+      "source_sha256": "961edd6d92f3bd0e6a43be6370702596a5ab97ee1d2e3825e4666e5587e3636d",
+      "packaged": "engine/experiments/art_brief_recovery/briefs.py",
+      "packaged_sha256": "961edd6d92f3bd0e6a43be6370702596a5ab97ee1d2e3825e4666e5587e3636d",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/README.md",
+      "source_sha256": "bcd7411fdbf550310cd2855b8d20d59ccd6e8208beda5488c6c808bba6837fb2",
+      "packaged": "engine/experiments/art_brief_recovery/README.md",
+      "packaged_sha256": "88aa25fd5c75ca19555df058efc30e32162039638c1a633e9ec1bc2ef9830d91",
+      "portability_changes": [
+        "Use historical relative paths in the example command."
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/recovery_cpu.py",
+      "source_sha256": "66f057a87a2d8989373b570f1f4d7508f0d12f5b74463c8c6850268a4eac06fd",
+      "packaged": "engine/experiments/art_brief_recovery/recovery_cpu.py",
+      "packaged_sha256": "66f057a87a2d8989373b570f1f4d7508f0d12f5b74463c8c6850268a4eac06fd",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/recovery_provider.py",
+      "source_sha256": "cc53e2aa5b7f7a966075fd794a3a5616b66a4f1aa474df1742f438cd5561fc91",
+      "packaged": "engine/experiments/art_brief_recovery/recovery_provider.py",
+      "packaged_sha256": "cc53e2aa5b7f7a966075fd794a3a5616b66a4f1aa474df1742f438cd5561fc91",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/reporting.py",
+      "source_sha256": "056c8339296fc24fced6d271366dac4b0078ae58a6836114a13173028457059d",
+      "packaged": "engine/experiments/art_brief_recovery/reporting.py",
+      "packaged_sha256": "056c8339296fc24fced6d271366dac4b0078ae58a6836114a13173028457059d",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/runner.py",
+      "source_sha256": "d0b6becbeda3589ff09f876eb62a75975da9a36e119f70910cf0b69cba0a172c",
+      "packaged": "engine/experiments/art_brief_recovery/runner.py",
+      "packaged_sha256": "d0b6becbeda3589ff09f876eb62a75975da9a36e119f70910cf0b69cba0a172c",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/art_brief_recovery/stop_dispatch.py",
+      "source_sha256": "2bd5849848be18ac4c531e60d5deb4e33eedcc5f979f24a752a19851673d7d90",
+      "packaged": "engine/experiments/art_brief_recovery/stop_dispatch.py",
+      "packaged_sha256": "2bd5849848be18ac4c531e60d5deb4e33eedcc5f979f24a752a19851673d7d90",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/execution_cache_continuation/README.md",
+      "source_sha256": "e6ddd3d886c983441bb76c261d8d71c21f2eb110c9850f3e15faad128de750d3",
+      "packaged": "engine/experiments/execution_cache_continuation/README.md",
+      "packaged_sha256": "c9e9f3b9b691d61cfd7292e376a3a4eadd9c84c8bf29a24bf360759523b38415",
+      "portability_changes": [
+        "Use historical relative paths in the example command."
+      ]
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/execution_cache_continuation/runner.py",
+      "source_sha256": "9b6acbbc30be3de72798844490577fd59548ca7031b533ee1b776d94149fb793",
+      "packaged": "engine/experiments/execution_cache_continuation/runner.py",
+      "packaged_sha256": "9b6acbbc30be3de72798844490577fd59548ca7031b533ee1b776d94149fb793",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/gemini_response_shape_recovery/shapes.py",
+      "source_sha256": "e4b64f3f99101a1d3d255485be644b149cc3eb3b8127fafdb873fad5cb270dd8",
+      "packaged": "engine/experiments/gemini_response_shape_recovery/shapes.py",
+      "packaged_sha256": "e4b64f3f99101a1d3d255485be644b149cc3eb3b8127fafdb873fad5cb270dd8",
+      "portability_changes": []
+    },
+    {
+      "source": "Clearvis_pipeline/experiments/claude_case02_filter_recovery/svg_allowance.py",
+      "source_sha256": "805cd54e78f92ade733643bcd23f220fb24837eb4bc4543649a0151688bcf342",
+      "packaged": "engine/experiments/claude_case02_filter_recovery/svg_allowance.py",
+      "packaged_sha256": "805cd54e78f92ade733643bcd23f220fb24837eb4bc4543649a0151688bcf342",
+      "portability_changes": []
+    },
+    {
+      "source": "imagegen/scripts/image_gen.py",
+      "source_sha256": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873",
+      "packaged": "tools/image_gen.py",
+      "packaged_sha256": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873",
+      "portability_changes": []
+    },
+    {
+      "source": "imagegen/scripts/remove_chroma_key.py",
+      "source_sha256": "fa2989807052b857bed08f7fee0caa2502b54c46afc0a6f28cd706c25f636630",
+      "packaged": "tools/remove_chroma_key.py",
+      "packaged_sha256": "fa2989807052b857bed08f7fee0caa2502b54c46afc0a6f28cd706c25f636630",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/__init__.py",
+      "source_sha256": "0500a09befe0aaf62a675d2b8bdd3da003da3db2657d2b8ab88a81947eba7093",
+      "packaged": "engine/vendor/clearvis/__init__.py",
+      "packaged_sha256": "0500a09befe0aaf62a675d2b8bdd3da003da3db2657d2b8ab88a81947eba7093",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase3_fact_packet.py",
+      "source_sha256": "3cb87a3cae2c094777307e595b40fcc2a512840bcfd1f2f07175e791b172a248",
+      "packaged": "engine/vendor/clearvis/phase3_fact_packet.py",
+      "packaged_sha256": "3cb87a3cae2c094777307e595b40fcc2a512840bcfd1f2f07175e791b172a248",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_charts.py",
+      "source_sha256": "8559882ad1592c3a540569c1d681dd26cd3a6a19e5e6ec07deec62457ce5531d",
+      "packaged": "engine/vendor/clearvis/phase4_charts.py",
+      "packaged_sha256": "8559882ad1592c3a540569c1d681dd26cd3a6a19e5e6ec07deec62457ce5531d",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_contract.py",
+      "source_sha256": "835986c35626979bed7e08b7032a1b45abbcb932b167c66952de5f3596b14ea5",
+      "packaged": "engine/vendor/clearvis/phase4_contract.py",
+      "packaged_sha256": "835986c35626979bed7e08b7032a1b45abbcb932b167c66952de5f3596b14ea5",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_creative_layout.py",
+      "source_sha256": "af206f0027b8a5db9efbdf08739d301984bc4b74801737315686ac15d7836025",
+      "packaged": "engine/vendor/clearvis/phase4_creative_layout.py",
+      "packaged_sha256": "af206f0027b8a5db9efbdf08739d301984bc4b74801737315686ac15d7836025",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_decoration_llm.py",
+      "source_sha256": "4e7da393f1a5491817b0bcf2f136c3432bc8191e0cfbf26476439e0b35b2a04a",
+      "packaged": "engine/vendor/clearvis/phase4_decoration_llm.py",
+      "packaged_sha256": "4e7da393f1a5491817b0bcf2f136c3432bc8191e0cfbf26476439e0b35b2a04a",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_google_maps.py",
+      "source_sha256": "dee8dd63ae37ee4bd92566c17114500679d4e6722f52dc7e0052dc000f2259a2",
+      "packaged": "engine/vendor/clearvis/phase4_google_maps.py",
+      "packaged_sha256": "dee8dd63ae37ee4bd92566c17114500679d4e6722f52dc7e0052dc000f2259a2",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_layout.py",
+      "source_sha256": "2262ab6b78fc860ca30d81413c6199acaaa99156291df713a227db3c5a0db6b6",
+      "packaged": "engine/vendor/clearvis/phase4_layout.py",
+      "packaged_sha256": "2262ab6b78fc860ca30d81413c6199acaaa99156291df713a227db3c5a0db6b6",
+      "portability_changes": []
+    },
+    {
+      "source": "FLAI_PLATFORM-decoration/riskscribe/riskscribe_supplement/src/clearvis/phase4_svg_surfaces.py",
+      "source_sha256": "1afcd192ed79fc43399d7ad64172e2903491b80723c74541de272f41ad06b490",
+      "packaged": "engine/vendor/clearvis/phase4_svg_surfaces.py",
+      "packaged_sha256": "1afcd192ed79fc43399d7ad64172e2903491b80723c74541de272f41ad06b490",
+      "portability_changes": []
+    }
+  ],
+  "original_files_modified": false,
+  "credentials_copied": false
+}

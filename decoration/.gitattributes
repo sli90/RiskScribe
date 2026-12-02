@@ -1,0 +1,3 @@
+# The release inventory deliberately hashes raw engine and tool files.
+engine/** -text
+tools/** -text

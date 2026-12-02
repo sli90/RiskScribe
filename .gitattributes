@@ -1,0 +1,2 @@
+# Evidence snapshots are verified by their raw SHA-256, including line endings.
+riskscribe_supplement/src/clearvis/arxiv/resources/evidence/*.csv -text

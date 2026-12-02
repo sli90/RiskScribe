@@ -1,0 +1,41 @@
+{
+  "description": "Five additional real layouts; existing saved content is locked, not newly retrieved. No per-template fitter or policy changes.",
+  "geometry_authority": "Occupied component geometry in each supplied SVG, not equality with raw MinerU regions.",
+  "cases": [
+    {
+      "id": "camping_portrait",
+      "label": "Camping safety | compact portrait with retained image",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/campingsafety/draft/infographic.svg",
+      "registry": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/campingsafety/draft/immutable_registry.json",
+      "content_scope": "Previously generated requirement-grounded concept copy, not a validated statistical dataset."
+    },
+    {
+      "id": "fire_square",
+      "label": "Fire safety | square editorial layout",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/fire-safety/draft/infographic.svg",
+      "registry": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/fire-safety/draft/immutable_registry.json",
+      "content_scope": "Previously generated requirement-grounded concept copy, not a validated statistical dataset."
+    },
+    {
+      "id": "flood_landscape",
+      "label": "Flood preparation | wide layout with retained image",
+      "source": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/flood-prepare-2023/draft/infographic.svg",
+      "registry": "ClearVis_gitHub_Ready/examples/evaluations/layoutbank_82_background_media_aware_batch_v1/cases/flood-prepare-2023/draft/immutable_registry.json",
+      "content_scope": "Previously generated requirement-grounded concept copy, not a validated statistical dataset."
+    },
+    {
+      "id": "rainfall_tall",
+      "label": "Recorded rainfall | tall layout with native line chart",
+      "source": "ClearVis_gitHub_Ready/examples/phase4_experiments/five_layouts_three_models/gpt-5.6-sol/req_005/infographic.svg",
+      "registry": "ClearVis_gitHub_Ready/examples/phase4_experiments/five_layouts_three_models/gpt-5.6-sol/req_005/immutable_registry.json",
+      "content_scope": "Previously retrieved records and native selected chart; no retrieval or selection rerun."
+    },
+    {
+      "id": "river_wide",
+      "label": "River gauges | wide layout with native bubble chart",
+      "source": "ClearVis_gitHub_Ready/examples/phase4_experiments/five_layouts_three_models/gpt-5.6-sol/req_009/infographic.svg",
+      "registry": "ClearVis_gitHub_Ready/examples/phase4_experiments/five_layouts_three_models/gpt-5.6-sol/req_009/immutable_registry.json",
+      "content_scope": "Previously retrieved records and native selected chart; no retrieval or selection rerun."
+    }
+  ]
+}

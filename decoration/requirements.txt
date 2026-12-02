@@ -1,0 +1,15 @@
+# Versions in the environment used for the evaluated decoration implementation.
+# Python 3.12; no Torch/diffusion/GPU packages are needed for this pipeline.
+numpy==2.5.4
+scipy==1.18.1
+Pillow==13.0.0
+opencv-python-headless==4.11.0.86
+CairoSVG==2.9.1
+defusedxml==0.7.1
+pydantic==2.14.3
+openai==3.46.0
+anthropic==2.5.0
+google-genai==2.34.0
+python-dotenv==1.2.1
+psutil==7.2.2
+fonttools==4.69.0

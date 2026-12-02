@@ -1,0 +1,29 @@
+{
+  "gpt": {
+    "id": "gpt",
+    "label": "OpenAI",
+    "art_model": "gpt-image-2",
+    "reasoning_model": "gpt-5.4-2026-03-05",
+    "method": "raster_image_generation"
+  },
+  "claude": {
+    "id": "claude",
+    "label": "Claude",
+    "art_model": "claude-sonnet-5-5",
+    "reasoning_model": "claude-sonnet-5-5",
+    "method": "svg_code_generation_python_render"
+  },
+  "gemini": {
+    "id": "gemini",
+    "label": "Gemini",
+    "art_model": "gemini-3-pro-image",
+    "reasoning_model": "gemini-3.1-pro-preview",
+    "method": "raster_image_generation",
+    "image_size": "2K",
+    "allowed_returned_reasoning_models": [
+      "gemini-3.1-pro-preview",
+      "gemini-3.1-pro-preview-01-2026",
+      "3.1-pro-preview-01-2026"
+    ]
+  }
+}
